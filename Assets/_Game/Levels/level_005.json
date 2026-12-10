@@ -1,0 +1,29 @@
+{
+  "stageId": "sweetgifts-a",
+  "grids": [
+    { "id": "Grid_1", "width": 4, "height": 3, "inactive": ["2,0", "3,0"] },
+    { "id": "inventory", "width": 5, "height": 3, "inactive": [] }
+  ],
+  "defs": [
+    { "id": "vayngudacattag_3x2", "width": 3, "height": 2, "cells": [] },
+    { "id": "vayngudagapgon_3x2", "width": 3, "height": 2, "cells": [] },
+    { "id": "daydaivayngu_2x1", "width": 2, "height": 1, "cells": [] },
+    { "id": "chainuochoa_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "lokemduongda_1x1", "width": 1, "height": 1, "cells": [] },
+    { "id": "hopquarong_1x1", "width": 1, "height": 1, "cells": [] },
+    { "id": "lokemduongdatronghopqua_1x1", "width": 1, "height": 1, "cells": [] },
+    { "id": "daybuoctocscrunchie_1x1", "width": 1, "height": 1, "cells": [] }
+  ],
+  "blocks": [
+    { "def": "vayngudacattag_3x2", "grid": "inventory", "x": 0, "y": 1 },
+    { "def": "chainuochoa_1x2", "grid": "inventory", "x": 3, "y": 1 },
+    { "def": "hopquarong_1x1", "grid": "inventory", "x": 4, "y": 2 },
+    { "def": "lokemduongda_1x1", "grid": "inventory", "x": 4, "y": 1 },
+    { "def": "daydaivayngu_2x1", "grid": "inventory", "x": 0, "y": 0 },
+    { "def": "daybuoctocscrunchie_1x1", "grid": "inventory", "x": 2, "y": 0 }
+  ],
+  "rules": [
+    { "inputs": ["daydaivayngu_2x1", "vayngudacattag_3x2"], "outputs": ["vayngudagapgon_3x2"], "isBidirectional": true },
+    { "inputs": ["lokemduongda_1x1", "hopquarong_1x1"], "outputs": ["lokemduongdatronghopqua_1x1"], "isBidirectional": false }
+  ]
+}

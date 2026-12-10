@@ -1,0 +1,220 @@
+{
+  "stageId": "sweetbox-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_4",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "khaybotdonutbacai_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaodauchien01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotduongkemray_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuibatsotmatcha_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuibatsotkemdau_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieudaucat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutkemblueberry_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutran_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutmatcha_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutkemdau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutkemdauhoanthien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donutracduong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "khaybotdonutbacai_3x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "chaodauchien01_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3,
+      "locked": true
+    },
+    {
+      "def": "batbotduongkemray_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "tuibatsotmatcha_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "tuibatsotkemdau_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "nhieudaucat_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "donutkemblueberry_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "khaybotdonutbacai_3x1",
+        "chaodauchien01_2x2"
+      ],
+      "outputs": [
+        "donutran_2x2",
+        "donutran_2x2",
+        "donutran_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotmatcha_1x2",
+        "donutran_2x2"
+      ],
+      "outputs": [
+        "donutmatcha_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotkemdau_1x2",
+        "donutran_2x2"
+      ],
+      "outputs": [
+        "donutkemdau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieudaucat_1x1",
+        "donutkemdau_2x2"
+      ],
+      "outputs": [
+        "donutkemdauhoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batbotduongkemray_1x1",
+        "donutran_2x2"
+      ],
+      "outputs": [
+        "donutracduong_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

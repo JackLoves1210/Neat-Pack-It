@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_008
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetgifts-b
+  background: {fileID: 21300000, guid: 2a052f3c8d6f4b84c907a2c8c306f317, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 522bc17148524bd498bcf2ea4c4f1f66, type: 3}
+  containerFront: {fileID: 21300000, guid: 9e2656dae1ecb38459bb4dfa4939920e, type: 3}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 6.3342223
+  containerFrontOffset: {x: 0.0031111112, y: 0.13688889}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 0cf47a9ceeb5bc94a981ce16712a1f80, type: 3}
+    center: {x: -1.7826667, y: 0.67244434}
+    sortingOrder: -45
+    scale: 1
+  - sprite: {fileID: 21300000, guid: d3680ad04b6361c40a1bfaa4b4f91740, type: 3}
+    center: {x: 2.2555556, y: 3.6124446}
+    sortingOrder: -45
+    scale: 1
+  - sprite: {fileID: 21300000, guid: bd77cdb49a8a1d54face4c9217db4b70, type: 3}
+    center: {x: 2.2555556, y: 2.7724445}
+    sortingOrder: -45
+    scale: 1
+  - sprite: {fileID: 21300000, guid: 06b5f87f07b392c48b56fb26218fa30e, type: 3}
+    center: {x: 2.2555556, y: 1.9324446}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 0.8
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.3626667, y: 1.9324446}
+  - gridId: Grid_2
+    center: {x: 1.4155556, y: 1.9324446}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: vaybinhan01_2x3
+    sprite: {fileID: 21300000, guid: e8f050a36f60a8c40936c07108d01f71, type: 3}
+  - defId: thobong_2x3
+    sprite: {fileID: 21300000, guid: 08a9f55c701efc94da75d950b5f3c626, type: 3}
+  - defId: aoquanbo01_2x2
+    sprite: {fileID: 21300000, guid: d6b2615c3e8f84f4c8ebaf475551675a, type: 3}
+  - defId: banla01_2x2
+    sprite: {fileID: 21300000, guid: 51125a6d0991cfa40943d6e912a805b4, type: 3}
+  - defId: hopdepmo01_2x2
+    sprite: {fileID: 21300000, guid: 1cf4b09f815fff64abbceb01eb6a8c4a, type: 3}
+  - defId: naphopdep01_2x2
+    sprite: {fileID: 21300000, guid: 5612d107234a0ba4b9f382bb4215b705, type: 3}
+  - defId: tattrai_1x2
+    sprite: {fileID: 21300000, guid: ac1522de0398cbd45a4bf803432a3128, type: 3}
+  - defId: tattphai_1x2
+    sprite: {fileID: 21300000, guid: b7ce6df05d927824690958c2862b93f3, type: 3}
+  - defId: nuochoaxitquancao01_1x2
+    sprite: {fileID: 21300000, guid: 3e20368ceb6bef545bb0f8f5716ae2f2, type: 3}
+  - defId: doitat_1x2
+    sprite: {fileID: 21300000, guid: 1b821b0571c149d4a8898351d5eca261, type: 3}
+  - defId: hopdepdong01_2x2
+    sprite: {fileID: 21300000, guid: b1de37b22aa00c545811686d060eaa16, type: 3}
+  - defId: vayphanggap_2x2
+    sprite: {fileID: 21300000, guid: 83b827870afdbf64682ea56979e20137, type: 3}
+  winPhoto: {fileID: 21300000, guid: 3fb08de3c06818045a1bb9899397d33d, type: 3}

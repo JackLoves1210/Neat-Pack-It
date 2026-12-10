@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_019
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: kitpack-c
+  background: {fileID: 21300000, guid: 4d9beb1f916d0854d8cfba5fbe1c9be9, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: ac833c860881d6749b697991a746f98c, type: 3}
+  containerFront: {fileID: 21300000, guid: d256a96853dd10640843c5f53eb2c787, type: 3}
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 4.6569
+  containerFrontOffset: {x: -0.07695, y: 0.29070002}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 3eaac8f3ff754774aa22d263615eabef, type: 3}
+    center: {x: -0.07695, y: 3.896}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.0741, y: 4.3634}
+  - gridId: Grid_2
+    center: {x: -0.0627, y: 1.16}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: ocungssddidong_1x2
+    sprite: {fileID: 21300000, guid: e80dfff9c49aae54e854cc89ffcd0202, type: 3}
+  - defId: cucsacduphong_2x2
+    sprite: {fileID: 21300000, guid: 41639f3bb4142b34088cc744df8ee8ad, type: 3}
+  - defId: khaydungthenhomo_3x1
+    sprite: {fileID: 21300000, guid: ae45da27057fdaa4ebd2cf0a935fc761, type: 3}
+  - defId: thenho_1x1
+    sprite: {fileID: 21300000, guid: ea2100e638073a645a71ae7855291638, type: 3}
+  - defId: camhanhtrinhgopro_1x1
+    sprite: {fileID: 21300000, guid: 06f11baedf31c844dbb72529fb2933e5, type: 3}
+  - defId: casetainghemo01_1x1
+    sprite: {fileID: 21300000, guid: 9ae36bf37e6062942b0b2aaada5d9415, type: 3}
+  - defId: haitainghe_1x1
+    sprite: {fileID: 21300000, guid: 9bdfe23859124f64aa6154292c1e8e18, type: 3}
+  - defId: cuondaysac_1x1
+    sprite: {fileID: 21300000, guid: 9304121d5769cca49baf981e27ce5b83, type: 3}
+  - defId: casetainghedong01_1x1
+    sprite: {fileID: 21300000, guid: b67fb1744a858a041aee774d8bd09e7a, type: 3}
+  - defId: khaydungthenhodong_3x1
+    sprite: {fileID: 21300000, guid: ee75edbe20392f5469126e2b46cfde15, type: 3}
+  winPhoto: {fileID: 21300000, guid: d96796cbbd1a0fc45b3dd3910a235112, type: 3}

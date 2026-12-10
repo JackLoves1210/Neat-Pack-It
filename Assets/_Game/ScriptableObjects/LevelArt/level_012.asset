@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_012
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: grill-d
+  background: {fileID: 21300000, guid: ead185d75c9ab71428ac1e1aad2e182a, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: b3a61b3e1abdb3043986a5074c2283e4, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.8}
+  containerWidth: 8.696686
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.15
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.8415115}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cahongsong_3x1
+    sprite: {fileID: 21300000, guid: d63d1e59efd5e5d47879c0aeb7565c9f, type: 3}
+  - defId: logiavicanuong_1x1
+    sprite: {fileID: 21300000, guid: 9483f7671e317704592e544220ea44be, type: 3}
+  - defId: latchanhvang_1x1
+    sprite: {fileID: 21300000, guid: 34f472c7ed4892d42abea6b9bb46881a, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: f9568b048c5f6e744bd7318ca9ff9fa8, type: 3}
+  - defId: tomhumcatnua_1x2
+    sprite: {fileID: 21300000, guid: fd552d22aef694948a866ff1f0a00e34, type: 3}
+  - defId: sotbotoikemcayquet_1x1
+    sprite: {fileID: 21300000, guid: a3067737008585f4e8365ef98eb8e996, type: 3}
+  - defId: sodiepnuong_1x1
+    sprite: {fileID: 21300000, guid: df5b06d755729f444879f3ac36cb5b11, type: 3}
+  - defId: khayraucunuong_2x2
+    sprite: {fileID: 21300000, guid: 74f8452df1edab6488745b579eeb1308, type: 3}
+  - defId: cahongkhua_3x1
+    sprite: {fileID: 21300000, guid: 5bacae45e5c0cee41a4244786c689341, type: 3}
+  - defId: cahongchanh_3x1
+    sprite: {fileID: 21300000, guid: fc2224f7c1fafac4195d099c03518d5d, type: 3}
+  - defId: cahongtamgiavichanh_3x1
+    sprite: {fileID: 21300000, guid: f77d6fc7c73f54e4f805fd0e8260b66e, type: 3}
+  - defId: cahongtamgiavi_3x1
+    sprite: {fileID: 21300000, guid: 802269acf1882174c85c69aa5b98e6a0, type: 3}
+  - defId: tomhumcatnuanuong_1x2
+    sprite: {fileID: 21300000, guid: 7766fce97d968f443a4cd68d055e2bf6, type: 3}
+  winPhoto: {fileID: 21300000, guid: 79148c16d6667164492d813b7fff8031, type: 3}

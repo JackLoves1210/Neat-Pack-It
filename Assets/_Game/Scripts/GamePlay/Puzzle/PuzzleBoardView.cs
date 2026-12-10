@@ -1,0 +1,897 @@
+using System;
+using System.Collections.Generic;
+using DG.Tweening;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+
+/// <summary>
+/// Bàn chơi Make It Fit: dựng lưới + block từ PuzzleRules, xử lý kéo–thả (GDD 2.2) và ghép (GDD 2.3), chạy animation
+/// theo sự kiện của luật. Không tự tính thắng/thua: hỏi Rules.IsWin rồi bắn OnWin.
+///
+/// Bố cục + art lấy từ LevelArtSO (nền, khung chứa, tâm từng lưới, sprite block).
+/// Scene level (Level_###.unity): builder gọi Bake() lúc dựng -> nền/khung/khay/gốc lưới nằm sẵn trong scene (chỉnh tay được),
+/// lúc chạy Load() dùng các anchor đó thay vì tự dựng.
+/// Input: pollPointer = true thì tự đọc Pointer.current (scene thử); false thì nhận PointerDown/Drag/Up từ GameInput.
+/// </summary>
+public class PuzzleBoardView : MonoBehaviour
+{
+    [Serializable]
+    public class GridAnchor
+    {
+        public string gridId;
+        [Tooltip("Góc dưới-trái của ô (0,0)")]
+        public Transform origin;
+    }
+
+    [Header("Bố cục đã bake trong scene level (trống = tự dựng theo LevelArt)")]
+    public List<GridAnchor> anchors = new List<GridAnchor>();
+    public bool IsBaked => anchors != null && anchors.Count > 0;
+
+    [Header("Input")]
+    [Tooltip("true: tự đọc Pointer.current (scene thử). false: GameController chuyển chạm từ GameInput vào.")]
+    public bool pollPointer = true;
+
+    [Header("Art chung")]
+    public BlockView blockPrefab;
+    public Sprite cellSprite;
+    public bool showTrayPanel = false;
+    [Tooltip("Khay đặt sát ngay dưới hộp, cách mép dưới hộp bấy nhiêu (world). Âm = giữ vị trí trong LevelArt.")]
+    public float trayGap = 0.3f;
+    public Sprite trayPanelSprite;
+    public Color trayPanelColor = new Color(1f, 0.97f, 0.9f, 0.85f);
+    public Sprite wrongMarkSprite;
+    public Color cellColor = new Color(1f, 1f, 1f, 0.18f);
+    public Color validColor = new Color(0.45f, 0.9f, 0.45f, 0.55f);
+    public Color invalidColor = new Color(0.95f, 0.35f, 0.35f, 0.55f);
+
+    [Header("FX ghép")]
+    [Tooltip("Quầng sáng mềm (glow1)")]
+    public Sprite fxGlowSprite;
+    [Tooltip("Hạt lấp lánh (sparkle)")]
+    public Sprite fxSparkleSprite;
+    public Color mergeFlashColor = new Color(1f, 0.96f, 0.78f, 0.95f);
+    public Color hoverGlowColor = new Color(1f, 0.85f, 0.3f, 1f);
+    public Color[] sparkleColors = { new Color(1f, 1f, 1f), new Color(1f, 0.9f, 0.5f), new Color(1f, 0.75f, 0.85f) };
+
+    [Header("Kéo (PuzzleBlockParametersSO)")]
+    public float liftScale = 1.1f;
+    public float liftHeight = 0.3f;
+    public float maxTilt = 6f;
+    public float snapDuration = 0.2f;
+    public float hoverScale = 1.04f;
+    [Tooltip("Di chuyển quá khoảng này (world) mới tính là kéo; nhỏ hơn = tap")]
+    public float dragThreshold = 0.15f;
+
+    /// <summary>Bắn khi khay trống (thắng).</summary>
+    public event Action OnWin;
+    /// <summary>Bắn khi kéo ngược chiều công thức (merge_fail).</summary>
+    public event Action OnWrongCombine;
+    /// <summary>Bắn đúng lúc 2 món chạm nhau khi ghép (cho âm thanh / rung).</summary>
+    public event Action OnMerged;
+    /// <summary>Bắn khi nhấc một món lên / đặt xuống lưới.</summary>
+    public event Action OnPicked, OnPlaced;
+    /// <summary>Trả true để chặn input (popup đang mở...).</summary>
+    public Func<bool> InputLocked;
+
+    /// <summary>Lấy BlockView (pool). Mặc định Instantiate blockPrefab.</summary>
+    public Func<BlockView> SpawnBlock;
+    /// <summary>Trả BlockView (pool). Mặc định Destroy.</summary>
+    public Action<BlockView> DespawnBlock;
+
+    public PuzzleRules Rules { get; } = new PuzzleRules();
+    public LevelArtSO Art { get; private set; }
+    public bool IsBusy => busyCount > 0;
+
+    readonly Dictionary<int, BlockView> views = new Dictionary<int, BlockView>();
+    readonly Dictionary<string, Transform> origins = new Dictionary<string, Transform>();
+    float cellSize = 1.25f, cellGap = 0.04f;
+    readonly List<SpriteRenderer> previewCells = new List<SpriteRenderer>();
+    readonly List<GameObject> staticObjects = new List<GameObject>();
+    readonly List<PuzzleRules.RuleEvent> events = new List<PuzzleRules.RuleEvent>();
+    SpriteRenderer wrongMark;
+    Camera cam;
+    int busyCount;
+
+    // Trạng thái kéo
+    BlockView held;
+    bool pressed, dragging;
+    Vector2 pressWorld, grabOffset, lastPointer;
+    BlockView hoverTarget;
+    float tilt;
+
+    float Pitch => cellSize + cellGap;
+
+    #region Dựng
+
+    public float CellSize => cellSize;
+    public float CellGap => cellGap;
+
+    public void Load(LevelModel level, LevelArtSO art)
+    {
+        Clear();
+        cam = Camera.main;
+        Art = art;
+        cellSize = art != null ? art.cellSize : 1.25f;
+        cellGap = art != null ? art.cellGap : 0.04f;
+
+        Rules.Reset(level);
+        if (IsBaked)
+        {
+            foreach (var a in anchors) if (a.origin != null) origins[a.gridId] = a.origin;
+            foreach (var g in Rules.Grids.Values)
+                if (!origins.ContainsKey(g.Id)) Debug.LogError($"[Puzzle] Scene level thiếu anchor lưới {g.Id}", this);
+        }
+        else BuildStage(art);
+        TightenTray();
+        foreach (var g in Rules.Grids.Values) BuildGridCells(g);
+        foreach (var b in Rules.Blocks.Values) CreateView(b).PopIn();
+
+        if (wrongMark == null && wrongMarkSprite != null)
+        {
+            var go = new GameObject("WrongMark");
+            go.transform.SetParent(transform, false);
+            wrongMark = go.AddComponent<SpriteRenderer>();
+            wrongMark.sprite = wrongMarkSprite;
+            wrongMark.sortingOrder = 90;
+            go.SetActive(false);
+        }
+    }
+
+    public void Clear()
+    {
+        DOTween.Kill(this);
+        foreach (var v in views.Values) if (v != null) Release(v);
+        views.Clear();
+        foreach (var go in staticObjects) if (go != null) Destroy(go);
+        staticObjects.Clear();
+        origins.Clear();
+        HidePreview();
+        HideHoverGlow();
+        foreach (var fx in fxPool) if (fx != null) { fx.transform.DOKill(); fx.DOKill(); fx.gameObject.SetActive(false); }
+        if (wrongMark != null) wrongMark.gameObject.SetActive(false);
+        held = null; hoverTarget = null; pressed = dragging = false; busyCount = 0;
+        Art = null;
+    }
+
+    /// <summary>Dựng sẵn nền/khung/khay/gốc lưới thành object trong scene (gọi từ Editor builder).</summary>
+    public void Bake(LevelModel level, LevelArtSO art)
+    {
+        cellSize = art != null ? art.cellSize : 1.25f;
+        cellGap = art != null ? art.cellGap : 0.04f;
+        anchors.Clear();
+        Rules.Reset(level);
+        BuildStage(art);
+        foreach (var kv in origins) anchors.Add(new GridAnchor { gridId = kv.Key, origin = kv.Value });
+        staticObjects.Clear();
+        origins.Clear();
+    }
+
+    /// <summary>Nền, khung chứa, khay và gốc toạ độ của từng lưới.</summary>
+    void BuildStage(LevelArtSO art)
+    {
+        if (art != null && art.background != null && art.backgroundBottom != null)
+        {
+            // Nền 2 mảnh cùng bề rộng: ghép dọc, phủ bề rộng 10.8, căn giữa theo tổng chiều cao.
+            Vector2 ts = art.background.bounds.size, bs2 = art.backgroundBottom.bounds.size;
+            float kt = 10.8f / ts.x, kb = 10.8f / bs2.x;
+            float total = ts.y * kt + bs2.y * kb;
+            float s = Mathf.Max(1f, 19.6f / total);
+            float top = total * s * 0.5f;
+            var bgT = NewStatic("Background", art.background, -100, new Vector2(0f, top - ts.y * kt * s * 0.5f));
+            bgT.transform.localScale = Vector3.one * kt * s;
+            var bgB = NewStatic("BackgroundBottom", art.backgroundBottom, -100,
+                new Vector2(0f, top - ts.y * kt * s - bs2.y * kb * s * 0.5f));
+            bgB.transform.localScale = Vector3.one * kb * s;
+        }
+        else if (art != null && art.background != null)
+        {
+            var bg = NewStatic("Background", art.background, -100, Vector2.zero);
+            Vector2 bs = art.background.bounds.size;
+            bg.transform.localScale = Vector3.one * Mathf.Max(10.8f / bs.x, 24f / bs.y);
+        }
+
+        if (art != null && art.container != null)
+        {
+            float k = art.containerWidth / art.container.bounds.size.x;
+            var c = NewStatic("Container", art.container, -60, art.containerCenter);
+            c.transform.localScale = Vector3.one * k;
+            if (art.containerFront != null)
+            {
+                float bottom = art.containerCenter.y - art.container.bounds.size.y * k * 0.5f;
+                var f = NewStatic("ContainerFront", art.containerFront, 40,
+                    new Vector2(art.containerCenter.x, bottom + art.containerFront.bounds.size.y * k * 0.5f) + art.containerFrontOffset);
+                f.transform.localScale = Vector3.one * k;
+            }
+            if (art.overlays != null)
+            {
+                foreach (var o in art.overlays)
+                {
+                    if (o.sprite == null) continue;
+                    var ov = NewStatic(o.sprite.name, o.sprite, o.sortingOrder, o.center);
+                    ov.transform.localScale = Vector3.one * k * (o.scale > 0f ? o.scale : 1f);
+                }
+            }
+        }
+
+        float defaultY = 2.7f;
+        foreach (var g in Rules.Grids.Values)
+        {
+            Vector2 size = new Vector2(g.Width * Pitch - cellGap, g.Height * Pitch - cellGap);
+            Vector2 center;
+            if (art == null || !art.TryGetGridCenter(g.Id, out center))
+            {
+                center = g.IsInventory ? new Vector2(0f, -4.3f) : new Vector2(0f, defaultY);
+                if (!g.IsInventory) defaultY -= size.y + 0.4f;
+                Debug.LogWarning($"[Puzzle] LevelArt thiếu vị trí lưới {g.Id} — dùng mặc định {center}");
+            }
+
+            var origin = new GameObject(g.Id).transform;
+            origin.SetParent(transform, false);
+            origin.position = center - size * 0.5f;
+            origins[g.Id] = origin;
+            staticObjects.Add(origin.gameObject);
+
+            // Khay không có tấm nền: món nằm thẳng trên bàn như bản gốc (bật lại bằng showTrayPanel).
+            if (g.IsInventory && showTrayPanel && trayPanelSprite != null)
+            {
+                var panel = NewStatic("TrayPanel", trayPanelSprite, -50, center);
+                panel.color = trayPanelColor;
+                panel.drawMode = SpriteDrawMode.Sliced;
+                panel.size = size + new Vector2(0.5f, 0.5f);
+            }
+        }
+    }
+
+    SpriteRenderer NewStatic(string name, Sprite sprite, int order, Vector2 pos)
+    {
+        var go = new GameObject(name);
+        go.transform.SetParent(transform, false);
+        go.transform.position = pos;
+        var sr = go.AddComponent<SpriteRenderer>();
+        sr.sprite = sprite;
+        sr.sortingOrder = order;
+        staticObjects.Add(go);
+        return sr;
+    }
+
+    BlockView Acquire()
+    {
+        var v = SpawnBlock != null ? SpawnBlock() : Instantiate(blockPrefab, transform);
+        v.gameObject.SetActive(true);
+        return v;
+    }
+
+    void Release(BlockView v)
+    {
+        v.transform.DOKill();
+        if (DespawnBlock != null) DespawnBlock(v);
+        else Destroy(v.gameObject);
+    }
+
+    void BuildGridCells(PuzzleRules.Grid g)
+    {
+        if (g.IsInventory && !showTrayPanel) return;   // khay không vẽ ô
+        if (g.Tag != null) return;                      // khe có tag: hình khe đã vẽ sẵn trong art
+        var origin = Origin(g.Id);
+        if (origin == null) { Debug.LogWarning($"[Puzzle] Thiếu anchor cho lưới {g.Id}"); return; }
+        for (int x = 0; x < g.Width; x++)
+        for (int y = 0; y < g.Height; y++)
+        {
+            if (!g.Active[x, y]) continue;
+            var go = new GameObject($"cell_{g.Id}_{x}_{y}");
+            go.transform.SetParent(origin, false);
+            go.transform.position = CellCenter(g.Id, new Cell(x, y));
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = cellSprite;
+            sr.color = cellColor;
+            sr.sortingOrder = -40;
+            FitSprite(sr, cellSize);
+            staticObjects.Add(go);
+        }
+    }
+
+    BlockView CreateView(PuzzleRules.Block b)
+    {
+        var v = Acquire();
+        var art = Art != null ? Art.GetBlockSprite(b.Def.Id) : null;
+        if (art == null) Debug.LogWarning($"[Puzzle] Thiếu sprite cho block {b.Def.Id}");
+        v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap), OrderFor(b));
+        v.transform.position = BlockCenter(b.GridId, b.Pos, b.Def);
+        views[b.Uid] = v;
+        return v;
+    }
+
+    static void FitSprite(SpriteRenderer sr, float size)
+    {
+        if (sr.sprite == null) return;
+        Vector2 s = sr.sprite.bounds.size;
+        sr.transform.localScale = new Vector3(size / s.x, size / s.y, 1f);
+    }
+
+    #endregion
+
+    #region Toạ độ
+
+    /// <summary>Kéo khay lên sát dưới hộp (như bản gốc) để camera zoom gần được. Chỉ dịch dọc, không đổi x.</summary>
+    void TightenTray()
+    {
+        if (trayGap < 0f) return;
+        var tray = Origin(PuzzleRules.InventoryId);
+        if (tray == null || !Rules.Grids.TryGetValue(PuzzleRules.InventoryId, out var inv)) return;
+        float bottom = float.MaxValue;
+        foreach (var g in Rules.Grids.Values)
+        {
+            if (g.IsInventory) continue;
+            var o = Origin(g.Id);
+            if (o != null) bottom = Mathf.Min(bottom, o.position.y);
+        }
+        foreach (var sr in GetComponentsInChildren<SpriteRenderer>(false))
+            if (sr.sprite != null && sr.sortingOrder == -60) bottom = Mathf.Min(bottom, sr.bounds.min.y);
+        if (bottom == float.MaxValue) return;
+        float height = inv.Height * Pitch - cellGap;
+        float top = bottom - trayGap;
+        var p = tray.position; p.y = top - height; tray.position = p;
+    }
+
+    /// <summary>Vùng nội dung để camera focus: mọi lưới (cả khay) + hình hộp/nắp/overlay (không tính nền).</summary>
+    public Bounds ContentBounds()
+    {
+        bool has = false;
+        var result = new Bounds();
+        void Add(Bounds b) { if (!has) { result = b; has = true; } else result.Encapsulate(b); }
+        foreach (var g in Rules.Grids.Values)
+        {
+            var o = Origin(g.Id);
+            if (o == null) continue;
+            var size = new Vector3(g.Width * Pitch - cellGap, g.Height * Pitch - cellGap, 0f);
+            Add(new Bounds(o.position + size * 0.5f, size));
+        }
+        foreach (var sr in GetComponentsInChildren<SpriteRenderer>(false))
+            if (sr.sprite != null && (sr.sortingOrder == -60 || sr.sortingOrder == 40) && sr.name != "TrayPanel")
+                Add(sr.bounds);
+        return result;
+    }
+
+    Transform Origin(string gridId) => origins.TryGetValue(gridId, out var t) ? t : null;
+
+    Vector3 CellCenter(string gridId, Cell c)
+    {
+        var o = Origin(gridId).position;
+        return o + new Vector3((c.x + 0.5f) * Pitch - cellGap * 0.5f, (c.y + 0.5f) * Pitch - cellGap * 0.5f, 0f);
+    }
+
+    Vector3 BlockCenter(string gridId, Cell pos, BlockDef def)
+    {
+        var o = Origin(gridId).position;
+        return o + new Vector3(pos.x * Pitch + (def.Width * Pitch - cellGap) * 0.5f,
+                               pos.y * Pitch + (def.Height * Pitch - cellGap) * 0.5f, 0f);
+    }
+
+    /// <summary>Hàng thấp vẽ đè hàng cao (đồ phía trước che đồ phía sau). Khay dưới bảng.</summary>
+    int OrderFor(PuzzleRules.Block b) => (b.GridId == PuzzleRules.InventoryId ? 0 : 20) + 10 - Math.Min(9, b.Pos.y);
+
+    /// <summary>Ô gần nhất để đặt block đang kéo (theo góc dưới-trái khung WxH của nó).</summary>
+    Cell SnapPos(string gridId, Vector3 blockCenter, BlockDef def)
+    {
+        var o = Origin(gridId).position;
+        Vector3 corner = blockCenter - new Vector3((def.Width * Pitch - cellGap) * 0.5f, (def.Height * Pitch - cellGap) * 0.5f, 0f);
+        return new Cell(Mathf.RoundToInt((corner.x - o.x) / Pitch), Mathf.RoundToInt((corner.y - o.y) / Pitch));
+    }
+
+    BlockView ViewAt(Vector2 world, BlockView ignore = null)
+    {
+        BlockView best = null;
+        int bestOrder = int.MinValue;
+        foreach (var b in Rules.Blocks.Values)
+        {
+            if (!views.TryGetValue(b.Uid, out var v) || v == ignore || Origin(b.GridId) == null) continue;
+            foreach (var c in b.Cells())
+            {
+                Vector3 cc = CellCenter(b.GridId, c);
+                if (Mathf.Abs(world.x - cc.x) <= Pitch * 0.5f && Mathf.Abs(world.y - cc.y) <= Pitch * 0.5f
+                    && v.sprite.sortingOrder > bestOrder)
+                {
+                    best = v; bestOrder = v.sprite.sortingOrder;
+                }
+            }
+        }
+        return best;
+    }
+
+    #endregion
+
+    #region Input
+
+    void Update()
+    {
+        if (!pollPointer) return;
+        var pointer = Pointer.current;
+        if (pointer == null || cam == null) return;
+        Vector2 world = cam.ScreenToWorldPoint(pointer.position.ReadValue());
+
+        if (pointer.press.wasPressedThisFrame) PointerDown(world);
+        else if (pointer.press.isPressed && pressed) PointerDrag(world);
+        else if (pointer.press.wasReleasedThisFrame && pressed) PointerUp(world);
+    }
+
+    bool CanInput => !IsBusy && (InputLocked == null || !InputLocked())
+                     && !(pollPointer && EventSystem.current != null && EventSystem.current.IsPointerOverGameObject());
+
+    public void PointerDown(Vector2 world)
+    {
+        if (cam == null) cam = Camera.main;
+        if (!CanInput) return;
+        var v = ViewAt(world);
+        if (v == null) return;
+        if (Rules.Blocks[v.Uid].Locked) { ShakeNo(v); return; }   // thiết bị cố định: không nhấc lên được
+        held = v;
+        pressed = true;
+        dragging = false;
+        pressWorld = lastPointer = world;
+        grabOffset = (Vector2)v.transform.position - world;
+    }
+
+    public void PointerDrag(Vector2 world)
+    {
+        if (held == null) return;
+        if (!dragging)
+        {
+            if (Vector2.Distance(world, pressWorld) < dragThreshold) return;
+            dragging = true;
+            held.transform.DOKill();
+            held.SetOrder(60);
+            held.transform.DOScale(held.BaseScale * liftScale, 0.12f);
+            OnPicked?.Invoke();
+        }
+
+        Vector3 target = world + grabOffset + Vector2.up * liftHeight;
+        held.transform.position = Vector3.Lerp(held.transform.position, target, 0.6f);
+
+        // Nghiêng theo vận tốc kéo (tối đa maxTilt độ)
+        float vx = (world.x - lastPointer.x) / Mathf.Max(Time.deltaTime, 0.001f);
+        tilt = Mathf.Lerp(tilt, Mathf.Clamp(-vx * 1.5f, -maxTilt, maxTilt), 0.25f);
+        held.transform.localRotation = Quaternion.Euler(0, 0, tilt);
+        lastPointer = world;
+
+        UpdateHover();
+        if (hoverTarget == null) UpdatePreview(); else HidePreview();
+    }
+
+    public void PointerUp(Vector2 world)
+    {
+        pressed = false;
+        var v = held;
+        held = null;
+        if (v == null) return;
+
+        if (!dragging)
+        {
+            // Tap: block trên bảng về khay (GDD 2.2 — người chơi không xoay được)
+            events.Clear();
+            if (Rules.Blocks[v.Uid].GridId != PuzzleRules.InventoryId && Rules.ReturnToInventory(v.Uid, events)) PlayEvents();
+            return;
+        }
+
+        dragging = false;
+        tilt = 0f;
+        HidePreview();
+        SetHover(null);
+        // Món chạy theo tay có độ trễ (lerp): tính chỗ thả theo vị trí NGÓN TAY, không theo vị trí đang trễ.
+        v.transform.position = (Vector3)(world + grabOffset + Vector2.up * liftHeight) + Vector3.forward * v.transform.position.z;
+
+        // 1) Ghép nếu đang trỏ vào món khác
+        var target = FindCombineTarget(v);
+        if (target != null)
+        {
+            events.Clear();
+            var result = Rules.TryCombine(v.Uid, target.Uid, events);
+            if (result == PuzzleRules.CombineResult.Combined) { PlayCombine(v, target); return; }
+            if (result == PuzzleRules.CombineResult.WrongDirection) { ShowWrongMark(target.transform.position); ShakeNo(target); }
+        }
+
+        // 2) Đặt vào lưới
+        if (TryFindDrop(v, out string gridId, out Cell pos))
+        {
+            events.Clear();
+            if (Rules.TryPlace(v.Uid, gridId, pos, events)) { OnPlaced?.Invoke(); PlayEvents(); return; }
+        }
+
+        // 3) Không hợp lệ: về chỗ cũ
+        var b = Rules.Blocks[v.Uid];
+        busyCount++;
+        v.MoveTo(BlockCenter(b.GridId, b.Pos, b.Def), snapDuration).OnComplete(() =>
+        {
+            busyCount--;
+            v.SetOrder(OrderFor(b));
+        });
+    }
+
+    #endregion
+
+    #region Ghép + preview
+
+    /// <summary>Vùng nhận diện bán kính (0.2 + 0.5 x kích thước) quanh tâm món đích (GDD 2.3).</summary>
+    BlockView FindCombineTarget(BlockView dragged)
+    {
+        BlockView best = null;
+        float bestDist = float.MaxValue;
+        foreach (var v in views.Values)
+        {
+            if (v == dragged) continue;
+            if (Rules.ProbeCombine(dragged.Uid, v.Uid, out _) == PuzzleRules.CombineResult.None) continue;
+            float size = Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
+            float radius = 0.2f * Pitch + 0.5f * size;
+            float d = Vector2.Distance(dragged.transform.position, v.transform.position);
+            if (d <= radius && d < bestDist) { best = v; bestDist = d; }
+        }
+        return best;
+    }
+
+    void UpdateHover() => SetHover(FindCombineTarget(held));
+
+    /// <summary>
+    /// Món đích khi rê tới: ghép đúng chiều -> nhịp phồng + quầng sáng phía sau (gợi ý "thả vào đây");
+    /// sai chiều -> chỉ phóng nhẹ như cũ (không lộ đáp án, thả xuống mới báo X).
+    /// </summary>
+    void SetHover(BlockView v)
+    {
+        if (hoverTarget == v) return;
+        if (hoverTarget != null)
+        {
+            hoverTarget.transform.DOKill();
+            hoverTarget.transform.DOScale(hoverTarget.BaseScale, 0.1f);
+        }
+        HideHoverGlow();
+        if (fadedHeld != null) { fadedHeld.sprite.DOKill(); fadedHeld.sprite.DOFade(1f, 0.1f); fadedHeld = null; }
+        hoverTarget = v;
+        if (v == null) return;
+
+        bool valid = held != null && Rules.ProbeCombine(held.Uid, v.Uid, out _) == PuzzleRules.CombineResult.Combined;
+        v.transform.DOKill();
+        if (!valid)
+        {
+            v.transform.DOScale(v.BaseScale * hoverScale, 0.1f);
+            return;
+        }
+        // Món đang kéo hơi trong để thấy món đích "đáp lại"
+        fadedHeld = held;
+        held.sprite.DOKill();
+        held.sprite.DOFade(0.6f, 0.1f);
+        v.transform.localScale = Vector3.one * v.BaseScale;
+        v.transform.DOScale(v.BaseScale * (hoverScale + 0.05f), 0.35f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+        if (fxGlowSprite != null)
+        {
+            if (hoverGlow == null) hoverGlow = NewFxRenderer("HoverGlow");
+            hoverGlow.sprite = fxGlowSprite;
+            hoverGlow.sortingOrder = v.sprite.sortingOrder - 1;
+            hoverGlow.transform.position = v.transform.position;
+            float size = FootprintSize(v) * 2.4f;
+            hoverGlow.color = new Color(hoverGlowColor.r, hoverGlowColor.g, hoverGlowColor.b, 0f);
+            hoverGlow.gameObject.SetActive(true);
+            hoverGlow.transform.DOKill(); hoverGlow.DOKill();
+            hoverGlow.transform.localScale = Vector3.one * ScaleFor(fxGlowSprite, size * 0.8f);
+            hoverGlow.DOFade(hoverGlowColor.a, 0.15f);
+            hoverGlow.transform.DOScale(ScaleFor(fxGlowSprite, size), 0.35f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+        }
+    }
+
+    void HideHoverGlow()
+    {
+        if (hoverGlow == null) return;
+        hoverGlow.transform.DOKill(); hoverGlow.DOKill();
+        hoverGlow.gameObject.SetActive(false);
+    }
+
+    bool TryFindDrop(BlockView v, out string gridId, out Cell pos)
+    {
+        // Ưu tiên lưới bảng, rồi tới khay; lấy lưới mà block nằm gọn trong ô bật.
+        string bestGrid = null; Cell bestPos = default;
+        foreach (var g in Rules.Grids.Values)
+        {
+            if (Origin(g.Id) == null) continue;
+            var p = SnapPos(g.Id, v.transform.position - Vector3.up * liftHeight, v.Def);
+            if (!Rules.FitsShape(v.Def, g, p)) continue;
+            if (bestGrid == null || !g.IsInventory) { bestGrid = g.Id; bestPos = p; }
+        }
+        gridId = bestGrid; pos = bestPos;
+        return bestGrid != null;
+    }
+
+    void UpdatePreview()
+    {
+        HidePreview();
+        if (!TryFindDrop(held, out string gridId, out Cell pos)) return;
+        bool ok = Rules.CanPlace(held.Uid, gridId, pos);
+        int i = 0;
+        foreach (var c in held.Def.Cells)
+        {
+            var sr = PreviewCell(i++);
+            FitSprite(sr, cellSize);
+            sr.transform.position = CellCenter(gridId, pos + c);
+            sr.color = ok ? validColor : invalidColor;
+            sr.gameObject.SetActive(true);
+        }
+    }
+
+    SpriteRenderer PreviewCell(int index)
+    {
+        while (previewCells.Count <= index)
+        {
+            var go = new GameObject("preview");
+            go.transform.SetParent(transform, false);
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = cellSprite;
+            sr.sortingOrder = 55;
+            FitSprite(sr, cellSize);
+            previewCells.Add(sr);
+        }
+        return previewCells[index];
+    }
+
+    void HidePreview()
+    {
+        foreach (var c in previewCells) c.gameObject.SetActive(false);
+    }
+
+    void ShowWrongMark(Vector3 at)
+    {
+        OnWrongCombine?.Invoke();
+        if (wrongMark == null) return;
+        var t = wrongMark.transform;
+        t.DOKill();
+        t.position = at + Vector3.back * 0.1f;
+        t.localScale = Vector3.zero;
+        wrongMark.gameObject.SetActive(true);
+        DOTween.Sequence().SetTarget(t)
+            .Append(t.DOScale(0.9f, 0.2f).SetEase(Ease.OutBack))
+            .AppendInterval(0.4f)
+            .Append(t.DOScale(0f, 0.15f))
+            .OnComplete(() => wrongMark.gameObject.SetActive(false));
+    }
+
+    #endregion
+
+    #region Animation ghép
+
+    SpriteRenderer hoverGlow;
+    BlockView fadedHeld;
+    readonly List<SpriteRenderer> fxPool = new List<SpriteRenderer>();
+
+    SpriteRenderer NewFxRenderer(string name)
+    {
+        var go = new GameObject(name);
+        go.transform.SetParent(transform, false);
+        return go.AddComponent<SpriteRenderer>();
+    }
+
+    SpriteRenderer GetFx(Sprite sprite, int order)
+    {
+        SpriteRenderer sr = null;
+        foreach (var f in fxPool) if (f != null && !f.gameObject.activeSelf) { sr = f; break; }
+        if (sr == null) { sr = NewFxRenderer("fx"); fxPool.Add(sr); }
+        sr.transform.DOKill(); sr.DOKill();
+        sr.sprite = sprite;
+        sr.sortingOrder = order;
+        sr.transform.rotation = Quaternion.identity;
+        sr.gameObject.SetActive(true);
+        return sr;
+    }
+
+    static float ScaleFor(Sprite s, float worldSize) => s != null && s.bounds.size.x > 0f ? worldSize / s.bounds.size.x : 1f;
+
+    float FootprintSize(BlockView v) => Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
+
+    /// <summary>
+    /// Ghép (~0.6s): món kéo bị HÚT vào món đích (lùi nhẹ rồi lao vào, xoay, thu nhỏ) trong lúc món đích nén lại
+    /// -> chạm: chớp sáng + hạt lấp lánh + rung -> món đích phồng rồi tan -> món mới nảy ra (vượt cỡ, lắc nhẹ) trên quầng sáng.
+    /// Món mới không vừa chỗ cũ thì nảy ra từ chỗ ghép rồi bay vòng cung về khay.
+    /// </summary>
+    void PlayCombine(BlockView dragged, BlockView target)
+    {
+        busyCount++;
+        Vector3 center = target.transform.position;
+        float size = Mathf.Max(FootprintSize(target), FootprintSize(dragged));
+        const float absorb = 0.2f;
+
+        // Công cụ giữ lại (GDD 2.3): block vẫn còn trong Rules sau TryCombine.
+        bool keepDrag = Rules.Blocks.ContainsKey(dragged.Uid);
+        bool keepTarget = Rules.Blocks.ContainsKey(target.Uid);
+        if (!keepDrag) views.Remove(dragged.Uid);
+        if (!keepTarget) views.Remove(target.Uid);
+        dragged.transform.DOKill();
+        target.transform.DOKill();
+        target.transform.localScale = Vector3.one * target.BaseScale;
+        dragged.SetOrder(65);
+
+        var seq = DOTween.Sequence().SetTarget(this);
+        // 1) Hút vào + nén đón (công cụ giữ lại: chỉ "chấm" vào món đích rồi về chỗ)
+        Vector3 dip = keepDrag ? Vector3.Lerp(dragged.transform.position, center, 0.75f) : center;
+        seq.Append(dragged.transform.DOMove(dip, absorb).SetEase(Ease.InBack, 2.2f));
+        if (!keepDrag)
+        {
+            seq.Join(dragged.transform.DOScale(dragged.BaseScale * 0.5f, absorb).SetEase(Ease.InQuad));
+            seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -20f), absorb));
+        }
+        else seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -25f), absorb));
+        seq.Join(target.transform.DOScale(new Vector3(target.BaseScale * 1.1f, target.BaseScale * 0.86f, 1f), absorb).SetEase(Ease.OutQuad));
+
+        // 2) Chạm
+        seq.AppendCallback(() =>
+        {
+            if (!keepDrag) Release(dragged);
+            Burst(center, size);
+            OnMerged?.Invoke();
+        });
+        if (keepDrag)
+        {
+            var kb = Rules.Blocks[dragged.Uid];
+            seq.Insert(absorb + 0.02f, dragged.transform.DORotate(Vector3.zero, 0.2f));
+            seq.Insert(absorb + 0.02f, dragged.MoveTo(BlockCenter(kb.GridId, kb.Pos, kb.Def), snapDuration));
+            seq.InsertCallback(absorb + 0.02f + snapDuration, () => dragged.SetOrder(OrderFor(kb)));
+        }
+        if (keepTarget)
+        {
+            seq.Append(target.transform.DOScale(target.BaseScale * 1.12f, 0.09f).SetEase(Ease.OutQuad));
+            seq.Append(target.transform.DOScale(target.BaseScale, 0.2f).SetEase(Ease.OutBack, 3f));
+        }
+        else
+        {
+            seq.Append(target.transform.DOScale(target.BaseScale * 1.22f, 0.09f).SetEase(Ease.OutQuad));
+            seq.Join(target.sprite.DOFade(0f, 0.12f));
+            seq.AppendCallback(() => Release(target));
+        }
+
+        // 3) Món mới
+        float spawnAt = absorb + 0.05f;
+        foreach (var e in events)
+        {
+            if (e.Type == PuzzleRules.EventType.Removed) continue;
+            var b = Rules.Blocks[e.Uid];
+            Vector3 dest = BlockCenter(b.GridId, b.Pos, b.Def);
+            if (e.Type == PuzzleRules.EventType.Moved)
+            {
+                if (views.TryGetValue(e.Uid, out var mv)) seq.Insert(spawnAt, mv.MoveTo(dest, snapDuration));
+                continue;
+            }
+
+            var v = CreateView(b);
+            var t = v.transform;
+            t.localScale = Vector3.zero;
+            t.position = center;
+            bool inPlace = (dest - center).sqrMagnitude < 0.01f;
+            v.SetOrder(62);
+            int finalOrder = OrderFor(b);
+            if (inPlace)
+            {
+                seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.18f, 0.16f).SetEase(Ease.OutQuad));
+                seq.Insert(spawnAt + 0.16f, t.DOScale(v.BaseScale, 0.18f).SetEase(Ease.OutBack, 3f));
+                seq.Insert(spawnAt + 0.05f, t.DOPunchRotation(new Vector3(0f, 0f, 9f), 0.4f, 7, 0.6f));
+            }
+            else
+            {
+                seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.1f, 0.16f).SetEase(Ease.OutBack));
+                seq.Insert(spawnAt + 0.12f, t.DOJump(dest, 1.2f, 1, 0.45f).SetEase(Ease.InOutQuad));
+                seq.Insert(spawnAt + 0.45f, t.DOScale(v.BaseScale, 0.12f));
+            }
+            seq.InsertCallback(spawnAt + 0.5f, () => v.SetOrder(finalOrder));
+        }
+
+        seq.OnComplete(() =>
+        {
+            busyCount--;
+            if (Rules.IsWin) OnWin?.Invoke();
+        });
+    }
+
+    /// <summary>Chớp sáng tròn + vòng hạt lấp lánh bung ra quanh tâm.</summary>
+    void Burst(Vector3 center, float size)
+    {
+        if (fxGlowSprite != null)
+        {
+            var flash = GetFx(fxGlowSprite, 70);
+            flash.transform.position = center;
+            flash.color = mergeFlashColor;
+            flash.transform.localScale = Vector3.one * ScaleFor(fxGlowSprite, size * 0.5f);
+            flash.transform.DOScale(ScaleFor(fxGlowSprite, size * 2.1f), 0.4f).SetEase(Ease.OutCubic);
+            flash.DOFade(0f, 0.4f).SetEase(Ease.InQuad).OnComplete(() => flash.gameObject.SetActive(false));
+
+            // Quầng ấm còn đọng lại phía sau món mới
+            var under = GetFx(fxGlowSprite, 15);
+            under.transform.position = center;
+            under.color = new Color(hoverGlowColor.r, hoverGlowColor.g, hoverGlowColor.b, 0.85f);
+            under.transform.localScale = Vector3.one * ScaleFor(fxGlowSprite, size * 1.2f);
+            under.transform.DOScale(ScaleFor(fxGlowSprite, size * 1.7f), 0.7f).SetEase(Ease.OutQuad);
+            under.DOFade(0f, 0.7f).SetEase(Ease.InQuad).OnComplete(() => under.gameObject.SetActive(false));
+        }
+        if (fxSparkleSprite == null) return;
+        const int count = 9;
+        float start = UnityEngine.Random.Range(0f, 360f);
+        for (int i = 0; i < count; i++)
+        {
+            var sp = GetFx(fxSparkleSprite, 71);
+            float ang = (start + i * 360f / count + UnityEngine.Random.Range(-12f, 12f)) * Mathf.Deg2Rad;
+            var dir = new Vector3(Mathf.Cos(ang), Mathf.Sin(ang), 0f);
+            float dist = size * UnityEngine.Random.Range(0.55f, 0.95f);
+            float s = size * UnityEngine.Random.Range(0.14f, 0.26f);
+            var c = sparkleColors.Length > 0 ? sparkleColors[i % sparkleColors.Length] : Color.white;
+            sp.color = c;
+            sp.transform.position = center + dir * size * 0.15f;
+            sp.transform.localScale = Vector3.zero;
+            float dur = UnityEngine.Random.Range(0.4f, 0.55f);
+            sp.transform.DOMove(center + dir * dist, dur).SetEase(Ease.OutCubic);
+            sp.transform.DORotate(new Vector3(0f, 0f, UnityEngine.Random.Range(-120f, 120f)), dur, RotateMode.FastBeyond360);
+            DOTween.Sequence().SetTarget(sp.transform)
+                .Append(sp.transform.DOScale(ScaleFor(fxSparkleSprite, s), dur * 0.35f).SetEase(Ease.OutBack))
+                .Append(sp.transform.DOScale(0f, dur * 0.65f).SetEase(Ease.InQuad))
+                .OnComplete(() => sp.gameObject.SetActive(false));
+        }
+    }
+
+    /// <summary>Lắc "không" cho món đích khi ghép sai chiều.</summary>
+    void ShakeNo(BlockView v)
+    {
+        var t = v.transform;
+        t.DOKill(true);
+        t.localScale = Vector3.one * v.BaseScale;
+        var b = Rules.Blocks[v.Uid];
+        Vector3 home = BlockCenter(b.GridId, b.Pos, b.Def);
+        t.position = home;
+        t.DOPunchPosition(Vector3.right * 0.18f, 0.4f, 14, 0.6f).OnComplete(() => t.position = home);
+        t.DOPunchRotation(new Vector3(0f, 0f, 6f), 0.4f, 10, 0.6f);
+    }
+
+    #endregion
+
+    #region Animation theo sự kiện luật
+
+    void PlayEvents()
+    {
+        busyCount++;
+        var seq = DOTween.Sequence().SetTarget(this);
+        foreach (var e in events)
+        {
+            switch (e.Type)
+            {
+                case PuzzleRules.EventType.Moved:
+                {
+                    var b = Rules.Blocks[e.Uid];
+                    var v = views[e.Uid];
+                    v.SetOrder(60);
+                    seq.Join(v.MoveTo(BlockCenter(b.GridId, b.Pos, b.Def), snapDuration)
+                        .OnComplete(() => { v.SetOrder(OrderFor(b)); v.Land(); }));
+                    break;
+                }
+                case PuzzleRules.EventType.Removed:
+                {
+                    if (!views.TryGetValue(e.Uid, out var v)) break;
+                    views.Remove(e.Uid);
+                    v.transform.DOKill();
+                    seq.Join(v.transform.DOScale(0f, 0.18f).SetEase(Ease.InBack).OnComplete(() => Release(v)));
+                    break;
+                }
+                case PuzzleRules.EventType.Spawned:
+                {
+                    var b = Rules.Blocks[e.Uid];
+                    var v = CreateView(b);
+                    v.transform.localScale = Vector3.zero;
+                    seq.Insert(0.15f, v.transform.DOScale(v.BaseScale, 0.3f).SetEase(Ease.OutBack));
+                    break;
+                }
+            }
+        }
+        seq.OnComplete(() =>
+        {
+            busyCount--;
+            if (Rules.IsWin) OnWin?.Invoke();
+        });
+    }
+
+    #endregion
+
+    void OnDisable()
+    {
+        DOTween.Kill(this);
+        if (wrongMark != null) wrongMark.transform.DOKill();
+    }
+}

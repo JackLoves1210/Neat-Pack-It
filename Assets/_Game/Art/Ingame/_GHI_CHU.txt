@@ -1,0 +1,9 @@
+Mỗi level:
+  1_nen                  ảnh nền màn chơi
+  2_khung_chua           khung chứa / bảng (vali, vỉ nướng, đĩa...) và phần nắp/viền đè lên
+  3_trang_tri            đồ trang trí hiện trong lúc chơi
+  4_trang_tri_khi_thang  đồ trang trí bật ra khi hoàn thành (nằm trong ảnh chụp thắng)
+  5_mon_ban_dau          các món có sẵn trong khay lúc bắt đầu
+  6_mon_trung_gian       các món chỉ xuất hiện giữa chừng khi ghép (kể cả nhánh không dùng)
+  7_mon_hoan_thanh       các món nằm trên bảng khi thắng
+index.csv: danh sách mọi file, loại và nguồn.

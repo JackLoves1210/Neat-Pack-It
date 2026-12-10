@@ -1,0 +1,167 @@
+{
+  "stageId": "kitpack-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "ocungssddidong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cucsacduphong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungthenhomo_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thenho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "camhanhtrinhgopro_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghemo01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitainghe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuondaysac_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghedong01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungthenhodong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "ocungssddidong_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "cucsacduphong_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "khaydungthenhomo_3x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "thenho_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "camhanhtrinhgopro_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "casetainghemo01_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "haitainghe_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "cuondaysac_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "haitainghe_1x1",
+        "casetainghemo01_1x1"
+      ],
+      "outputs": [
+        "casetainghedong01_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thenho_1x1",
+        "khaydungthenhomo_3x1"
+      ],
+      "outputs": [
+        "khaydungthenhodong_3x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

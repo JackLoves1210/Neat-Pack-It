@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_009
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: grill-a
+  background: {fileID: 21300000, guid: 5634777919cfc83488b0016a22c0911c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: f575505dab66f87408a32b527134a278, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.8}
+  containerWidth: 7.4242654
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.036083914, y: 3.2149649}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: suontomahawkgiavi_1x2
+    sprite: {fileID: 21300000, guid: b563881dac2fba0448967e10df4c4687, type: 3}
+  - defId: suontomahawknguocgiavi_1x2
+    sprite: {fileID: 21300000, guid: b222b0beb9082c848ac152f9a1935392, type: 3}
+  - defId: xiengo_1x2
+    sprite: {fileID: 21300000, guid: 8483e741c7b3f374fa62716f9c078512, type: 3}
+  - defId: nhieumangtay_1x2
+    sprite: {fileID: 21300000, guid: 5a4129cc8abcbb54fb4173c237a487b9, type: 3}
+  - defId: suonlon_2x1
+    sprite: {fileID: 21300000, guid: 17a23ff5d729cd942a7809f9b37281a3, type: 3}
+  - defId: nhieungocat_2x1
+    sprite: {fileID: 21300000, guid: 6349507c5b6200e48b6cae68920f235d, type: 3}
+  - defId: ngoxien_1x2
+    sprite: {fileID: 21300000, guid: 8a0e7d5d971d97c45bed042fa0370bf2, type: 3}
+  winPhoto: {fileID: 21300000, guid: 8980302c4078d7049984a30481e109d4, type: 3}

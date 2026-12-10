@@ -1,0 +1,413 @@
+{
+  "stageId": "sweetbox-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 1,
+      "inactive": [
+        "1,0",
+        "3,0"
+      ]
+    },
+    {
+      "id": "Grid_2",
+      "width": 4,
+      "height": 1,
+      "inactive": [
+        "0,0",
+        "2,0",
+        "3,0"
+      ]
+    },
+    {
+      "id": "Grid_3",
+      "width": 4,
+      "height": 1,
+      "inactive": [
+        "0,0",
+        "1,0",
+        "2,0"
+      ]
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "nhanbanhlon_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daobep_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tosocolatrangchay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noinuocsoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tonhieuthanhsocoladen_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonhinhmeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonhinhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonhinhtraitim_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonhinhtaymeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhanbanhcat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tosocoladenchay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 2
+    },
+    {
+      "id": "nhanhinhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhanhinhtraitim_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhanhinhmeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhanhinhtaymeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocoladenhinhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocolatranghinhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocoladentraitimhanhnhan_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocolatrangtraitimhanhnhan_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocoladenhinhmeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocolatranghinhmeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocoladentaymeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "viensocolatrangtaymeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "nhanbanhlon_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "daobep_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "tosocolatrangchay_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "noinuocsoi_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "tonhieuthanhsocoladen_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "khuonhinhmeo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "khuonhinhla_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "khuonhinhtraitim_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "khuonhinhtaymeo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daobep_1x2",
+        "nhanbanhlon_2x2"
+      ],
+      "outputs": [
+        "nhanbanhcat_1x1",
+        "nhanbanhcat_1x1",
+        "nhanbanhcat_1x1",
+        "nhanbanhcat_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khuonhinhmeo_1x1",
+        "nhanbanhcat_1x1"
+      ],
+      "outputs": [
+        "nhanhinhmeo_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "khuonhinhla_1x1",
+        "nhanbanhcat_1x1"
+      ],
+      "outputs": [
+        "nhanhinhla_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "khuonhinhtraitim_1x1",
+        "nhanbanhcat_1x1"
+      ],
+      "outputs": [
+        "nhanhinhtraitim_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "khuonhinhtaymeo_1x1",
+        "nhanbanhcat_1x1"
+      ],
+      "outputs": [
+        "nhanhinhtaymeo_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tonhieuthanhsocoladen_2x2",
+        "noinuocsoi_2x2"
+      ],
+      "outputs": [
+        "tosocoladenchay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhanhinhla_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "outputs": [
+        "viensocoladenhinhla_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhla_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "outputs": [
+        "viensocolatranghinhla_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhtraitim_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "outputs": [
+        "viensocoladentraitimhanhnhan_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhtraitim_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "outputs": [
+        "viensocolatrangtraitimhanhnhan_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhmeo_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "outputs": [
+        "viensocoladenhinhmeo_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhmeo_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "outputs": [
+        "viensocolatranghinhmeo_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhtaymeo_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "outputs": [
+        "viensocoladentaymeo_1x1",
+        "tosocoladenchay_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhanhinhtaymeo_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "outputs": [
+        "viensocolatrangtaymeo_1x1",
+        "tosocolatrangchay_2x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}

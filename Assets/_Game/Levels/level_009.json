@@ -1,0 +1,111 @@
+{
+  "stageId": "grill-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "suontomahawkgiavi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "suontomahawknguocgiavi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "xiengo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "nhieumangtay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "suonlon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "nhieungocat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "ngoxien_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    }
+  ],
+  "blocks": [
+    {
+      "def": "suontomahawkgiavi_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "suontomahawknguocgiavi_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "xiengo_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "nhieumangtay_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "suonlon_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "nhieungocat_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "nhieungocat_2x1",
+        "xiengo_1x2"
+      ],
+      "outputs": [
+        "ngoxien_1x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}

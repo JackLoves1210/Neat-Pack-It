@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_017
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: kitpack-a
+  background: {fileID: 21300000, guid: e260ab2c3333f704390d8ef833bcb854, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 581dd3f05515ba84389de62928ce76b1, type: 3}
+  containerFront: {fileID: 21300000, guid: ae26fa9f1176d6845a05fcf6a8be5b7d, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.743135
+  containerFrontOffset: {x: 0.003081081, y: 0.28345945}
+  overlays:
+  - sprite: {fileID: 21300000, guid: b1c4178173ea1984ebd8e42200a05cb6, type: 3}
+    center: {x: 0.006162162, y: 3.6324325}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.9405406}
+  - gridId: Grid_2
+    center: {x: 0, y: 1.1675677}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cuonlenhong_1x2
+    sprite: {fileID: 21300000, guid: eec571ad2c5f8724fa17b8f4102b0bde, type: 3}
+  - defId: tuidungcaydancosan_2x2
+    sprite: {fileID: 21300000, guid: ca1a17aed149af246a674c43c17b324a, type: 3}
+  - defId: haicaydanlendon_1x2
+    sprite: {fileID: 21300000, guid: a0b1ab44c2320f242becaf1573452e3b, type: 3}
+  - defId: hopdungghimnhieumaumo_1x1
+    sprite: {fileID: 21300000, guid: c8b48604e1b8c3044918cfdcae4ed197, type: 3}
+  - defId: naphopdungghim_1x1
+    sprite: {fileID: 21300000, guid: 1b9f925a406c059499e5ecadd2d49f1c, type: 3}
+  - defId: thuocdaycuon_1x1
+    sprite: {fileID: 21300000, guid: 0e47bff253ce05644940b62a85bc767a, type: 3}
+  - defId: cuonlenvangchuabuoc_1x2
+    sprite: {fileID: 21300000, guid: d1e806b4c1912c8449caf7984b315f1b, type: 3}
+  - defId: daybuoclen_1x1
+    sprite: {fileID: 21300000, guid: 0a71e3829dcbe3846bf870d4d02efa62, type: 3}
+  - defId: tuidungcaydancosandaydu_2x2
+    sprite: {fileID: 21300000, guid: 7acf9b8676d20be46857fcc90c8d36dc, type: 3}
+  - defId: hopdungghimnhieumau_1x1
+    sprite: {fileID: 21300000, guid: 381341a844091ce4d8f96db2e6531018, type: 3}
+  - defId: cuonlenvang_1x2
+    sprite: {fileID: 21300000, guid: d5edf7e64306e5445a88aec91eeb84d1, type: 3}
+  winPhoto: {fileID: 21300000, guid: 1d686d7029839274e8b9276ae85d69e9, type: 3}

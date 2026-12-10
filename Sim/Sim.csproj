@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Dùng chung file luật với Unity (C# thuần) -->
+    <Compile Include="../Assets/_Game/Scripts/Core/Rules/PuzzleModel.cs" />
+    <Compile Include="../Assets/_Game/Scripts/Core/Rules/PuzzleRules.cs" />
+    <Compile Include="../Assets/_Game/Scripts/Core/Rules/LevelClock.cs" />
+  </ItemGroup>
+</Project>

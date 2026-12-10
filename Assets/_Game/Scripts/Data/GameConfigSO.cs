@@ -1,0 +1,37 @@
+using UnityEngine;
+
+/// <summary>
+/// Mọi số liệu thiết kế + dữ liệu level của game (một asset, builder tạo nếu chưa có).
+/// Tooltip ghi tên hằng số gốc trong GDD để tra cứu.
+/// </summary>
+[CreateAssetMenu(menuName = GameInfo.MenuRoot + "/Game Config", fileName = "GameConfig")]
+public class GameConfigSO : ScriptableObject
+{
+    [Header("Thưởng")]
+    [Tooltip("Coin nhận khi thắng một level (GDD chưa nêu — giả định)")]
+    public int winCoin = 10;
+
+    [Header("Đồng hồ (GDD 2.4)")]
+    [Tooltip("GameplayController._defaultTimeToWin")]
+    public float timeToWin = 180f;
+
+    [Tooltip("_starMilestones: tỉ lệ thời gian CÒN LẠI; tụt dưới mỗi mốc thì mất 1 sao (tối thiểu 1)")]
+    public float[] starMilestones = { 0.66f, 0.33f };
+
+    [Header("Meta (GDD 2.6)")]
+    [Tooltip("ChapterConfigSO: mỗi chapter 4 stage")]
+    public int levelsPerChapter = 4;
+
+    [Tooltip("Thông tin stage theo thứ tự chơi (lineup AB1). Builder đồng bộ từ Design/merge_book.md.")]
+    public LevelInfo[] levelInfos = new LevelInfo[0];
+
+    [Header("Level")]
+    [Tooltip("Level JSON theo index (level_001.json -> [0]). Chỗ trống = level chưa làm dữ liệu. Builder đồng bộ.")]
+    public TextAsset[] levels = new TextAsset[0];
+
+    [Tooltip("Art + bố cục theo index, song song với levels. Builder sinh từ Art/Ingame.")]
+    public LevelArtSO[] levelArts = new LevelArtSO[0];
+
+    [Header("Màu nền camera")]
+    public Color backgroundColor = new Color(0.97f, 0.80f, 0.70f);
+}

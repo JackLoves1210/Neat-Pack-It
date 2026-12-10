@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_013
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetbox-a
+  background: {fileID: 21300000, guid: c4b47e8ee29898c479f0ce61ae5c0d44, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: baa76eb9dd306b44fb390fc010222c1d, type: 3}
+  containerFront: {fileID: 21300000, guid: 42ca9473963ceaf43b44fea165b4b73b, type: 3}
+  containerCenter: {x: 0, y: 2.7}
+  containerWidth: 6.0879993
+  containerFrontOffset: {x: 0, y: 0.19199999}
+  overlays:
+  - sprite: {fileID: 21300000, guid: db36a978b6fdaf149b2b385220cd4a68, type: 3}
+    center: {x: 0, y: 2.808}
+    sortingOrder: 40
+    scale: 1
+  - sprite: {fileID: 21300000, guid: 76b8234a21b6b17409e447dad03d7d3a, type: 3}
+    center: {x: 0, y: 2.9720001}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.3039999, y: 4.076}
+  - gridId: Grid_2
+    center: {x: 1.336, y: 4.076}
+  - gridId: Grid_3
+    center: {x: -1.3039999, y: 1.5760001}
+  - gridId: Grid_4
+    center: {x: 1.336, y: 1.5760001}
+  - gridId: inventory
+    center: {x: 0, y: -4.8}
+  blocks:
+  - defId: khaybotdonutbacai_3x1
+    sprite: {fileID: 21300000, guid: 35797ae52fa756442ab6a70c91601fd8, type: 3}
+  - defId: chaodauchien01_2x2
+    sprite: {fileID: 21300000, guid: b2f35eb0d0399ee44941585319d7b901, type: 3}
+  - defId: batbotduongkemray_1x1
+    sprite: {fileID: 21300000, guid: c233ab9eaa3c21746b7b5f3a214abf18, type: 3}
+  - defId: tuibatsotmatcha_1x2
+    sprite: {fileID: 21300000, guid: ab7a17526e83dad419cf83dbdbfef575, type: 3}
+  - defId: tuibatsotkemdau_1x2
+    sprite: {fileID: 21300000, guid: c23c577a70e01844b930dce3d7308fb0, type: 3}
+  - defId: nhieudaucat_1x1
+    sprite: {fileID: 21300000, guid: 80900e796de52ec4eac11765fb47b097, type: 3}
+  - defId: donutkemblueberry_2x2
+    sprite: {fileID: 21300000, guid: 06d7c13a0cf3b1f4c9efaaab5f3d292f, type: 3}
+  - defId: donutran_2x2
+    sprite: {fileID: 21300000, guid: 6a622d516814ec9458c6bb96c0219e76, type: 3}
+  - defId: donutmatcha_2x2
+    sprite: {fileID: 21300000, guid: d0079034c2be0d347aa36416d0a42163, type: 3}
+  - defId: donutkemdau_2x2
+    sprite: {fileID: 21300000, guid: bdddf09636cb23e4c9849e9581bb8f4e, type: 3}
+  - defId: donutkemdauhoanthien_2x2
+    sprite: {fileID: 21300000, guid: 3fd6415c7ad4d224a9a3a6de2879ff36, type: 3}
+  - defId: donutracduong_2x2
+    sprite: {fileID: 21300000, guid: 7a8c404284eebae4eb702540a7ca4f43, type: 3}
+  winPhoto: {fileID: 21300000, guid: 008c380cb1978c749a76f1f0b99b529e, type: 3}

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_018
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: kitpack-b
+  background: {fileID: 21300000, guid: 459f9f3d085735641a63bb5913b2697d, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 20e029db1f186e54897bb54c754374b5, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 6.0192003
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 03eff5492f2072346a25c1af477ef0c4, type: 3}
+    center: {x: 0.0228, y: 4.1809998}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0228, y: 4.6826}
+  - gridId: Grid_2
+    center: {x: 0.0228, y: 1.4449999}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tongdocattockhongluoi_1x2
+    sprite: {fileID: 21300000, guid: 69582aef3a490774a9b2782b8ec3de68, type: 3}
+  - defId: luoidaotongdo_1x1
+    sprite: {fileID: 21300000, guid: 5973251f88beb9d419793ce12b277d76, type: 3}
+  - defId: chaixittoc_1x2
+    sprite: {fileID: 21300000, guid: d78f03aaf3607444398acaa8fd4967c0, type: 3}
+  - defId: maysaytochinhchuL_2x2
+    sprite: {fileID: 21300000, guid: e7b6453189614194a930114a94477cfa, type: 3}
+  - defId: logomtocmo_1x1
+    sprite: {fileID: 21300000, guid: dbea8b4395a2ec54e9930a21852b72b6, type: 3}
+  - defId: naplogom_1x1
+    sprite: {fileID: 21300000, guid: a7a7af6881f2a12468f2b7267633c7f1, type: 3}
+  - defId: cayluoclon_1x2
+    sprite: {fileID: 21300000, guid: 62eee5d40f1810b4ea3824deb5d88afc, type: 3}
+  - defId: binhxitamtocmo_1x1
+    sprite: {fileID: 21300000, guid: cca2877ece804ff4db130136a1b4a1e7, type: 3}
+  - defId: napbinhxitcovoi_1x2
+    sprite: {fileID: 21300000, guid: 8371b133076ebda458d8e51effb803bb, type: 3}
+  - defId: hopdunglouontoc_1x2
+    sprite: {fileID: 21300000, guid: cb7a21f68bfc06e4295c8b02a1b95484, type: 3}
+  - defId: binhxitamtoc_1x2
+    sprite: {fileID: 21300000, guid: ade5c85d8475bfe4695437a0d81c40eb, type: 3}
+  - defId: logom_1x1
+    sprite: {fileID: 21300000, guid: fb58836818d9d024ab83ea48742cf8c6, type: 3}
+  - defId: tongdocattoc_1x2
+    sprite: {fileID: 21300000, guid: 07693efc6e0fb1b4e9b0e5db059d377c, type: 3}
+  winPhoto: {fileID: 21300000, guid: ce893137bd8b6fc46b9cefac22594c1f, type: 3}

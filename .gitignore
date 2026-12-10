@@ -136,3 +136,13 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# --- Neat Pack ---
+/Sim/bin/
+/Sim/obj/
+!/Sim/Sim.csproj
+/Tools/out/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.claude/worktrees/

@@ -1,0 +1,330 @@
+{
+  "stageId": "sweetbox-d",
+  "grids": [
+    {
+      "id": "Grid_A",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "A"
+    },
+    {
+      "id": "Grid_B",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "B"
+    },
+    {
+      "id": "Grid_C",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "C"
+    },
+    {
+      "id": "Grid_D",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "D"
+    },
+    {
+      "id": "Grid_E",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "E"
+    },
+    {
+      "id": "Grid_F",
+      "width": 2,
+      "height": 2,
+      "inactive": [],
+      "tag": "F"
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "caykeodaimiengcam_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengkeotovoquadua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengkeotovotrangquadua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengkeotoruotquadua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daocatkeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goikeoskittles_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goikeodeohinhthu_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keo02_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieukeohinhburger_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "D"
+    },
+    {
+      "id": "nhieukeohinhquatrung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "A"
+    },
+    {
+      "id": "miengkeovotrangruot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengkeovoxanhvotrang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caykeodaimiengdua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieukeohinhmiengcam_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "E"
+    },
+    {
+      "id": "nhieukeohinhmiengduahau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "B"
+    },
+    {
+      "id": "nhieukeodeohinhthu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "C"
+    },
+    {
+      "id": "nhieukeoskittles_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "tag": "F"
+    }
+  ],
+  "blocks": [
+    {
+      "def": "caykeodaimiengcam_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "miengkeotovoquadua_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "miengkeotovotrangquadua_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "miengkeotoruotquadua_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "daocatkeo_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "goikeoskittles_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "goikeodeohinhthu_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "keo02_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "nhieukeohinhburger_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "nhieukeohinhquatrung_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "miengkeotoruotquadua_1x2",
+        "miengkeotovotrangquadua_2x2"
+      ],
+      "outputs": [
+        "miengkeovotrangruot_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "miengkeotovotrangquadua_2x2",
+        "miengkeotovoquadua_2x2"
+      ],
+      "outputs": [
+        "miengkeovoxanhvotrang_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "miengkeovotrangruot_2x2",
+        "miengkeotovoquadua_2x2"
+      ],
+      "outputs": [
+        "caykeodaimiengdua_1x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "miengkeotoruotquadua_1x2",
+        "miengkeovoxanhvotrang_2x2"
+      ],
+      "outputs": [
+        "caykeodaimiengdua_1x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "daocatkeo_1x1",
+        "caykeodaimiengcam_1x2"
+      ],
+      "outputs": [
+        "nhieukeohinhmiengcam_2x2",
+        "daocatkeo_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daocatkeo_1x1",
+        "caykeodaimiengdua_1x2"
+      ],
+      "outputs": [
+        "nhieukeohinhmiengduahau_2x2",
+        "daocatkeo_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keo02_2x1",
+        "goikeodeohinhthu_1x2"
+      ],
+      "outputs": [
+        "nhieukeodeohinhthu_2x2",
+        "keo02_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keo02_2x1",
+        "goikeoskittles_2x1"
+      ],
+      "outputs": [
+        "nhieukeoskittles_2x2",
+        "keo02_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

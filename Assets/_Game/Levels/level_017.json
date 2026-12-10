@@ -1,0 +1,184 @@
+{
+  "stageId": "kitpack-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "cuonlenhong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidungcaydancosan_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haicaydanlendon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungghimnhieumaumo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "naphopdungghim_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thuocdaycuon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonlenvangchuabuoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daybuoclen_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidungcaydancosandaydu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungghimnhieumau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonlenvang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "cuonlenhong_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "tuidungcaydancosan_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "haicaydanlendon_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "hopdungghimnhieumaumo_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "naphopdungghim_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "thuocdaycuon_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "cuonlenvangchuabuoc_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "daybuoclen_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "haicaydanlendon_1x2",
+        "tuidungcaydancosan_2x2"
+      ],
+      "outputs": [
+        "tuidungcaydancosandaydu_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "naphopdungghim_1x1",
+        "hopdungghimnhieumaumo_1x1"
+      ],
+      "outputs": [
+        "hopdungghimnhieumau_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daybuoclen_1x1",
+        "cuonlenvangchuabuoc_1x2"
+      ],
+      "outputs": [
+        "cuonlenvang_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

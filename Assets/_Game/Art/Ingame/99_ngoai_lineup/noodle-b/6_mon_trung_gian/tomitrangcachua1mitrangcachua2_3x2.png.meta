@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 37b3e872b26e3e349b81531faff37f1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1717815919028743114
+    second: tomitrangcachua1mitrangcachua2_3x2_0
+  - first:
+      213: 5115679498767567341
+    second: tomitrangcachua1mitrangcachua2_3x2_1
+  - first:
+      213: -2870078055654942611
+    second: tomitrangcachua1mitrangcachua2_3x2_2
+  - first:
+      213: 3528783280965816496
+    second: tomitrangcachua1mitrangcachua2_3x2_3
+  - first:
+      213: 3117988157999500750
+    second: tomitrangcachua1mitrangcachua2_3x2_4
+  - first:
+      213: 6222996812919731453
+    second: tomitrangcachua1mitrangcachua2_3x2_5
+  - first:
+      213: 8317482229449919302
+    second: tomitrangcachua1mitrangcachua2_3x2_6
+  - first:
+      213: 2347255851682721658
+    second: tomitrangcachua1mitrangcachua2_3x2_7
+  - first:
+      213: 1525530852103797033
+    second: tomitrangcachua1mitrangcachua2_3x2_8
+  - first:
+      213: 7923167511031972545
+    second: tomitrangcachua1mitrangcachua2_3x2_9
+  - first:
+      213: 7492786461738255577
+    second: tomitrangcachua1mitrangcachua2_3x2_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 432
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634d7c4e5871928e0800000000000000
+      internalID: -1717815919028743114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 269
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de90acc666b8ef640800000000000000
+      internalID: 5115679498767567341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 263
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d681b07f63f6b28d0800000000000000
+      internalID: -2870078055654942611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 261
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b01e4f92b1c8f030800000000000000
+      internalID: 3528783280965816496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_4
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 260
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd4f6bb5b1554b20800000000000000
+      internalID: 3117988157999500750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_5
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 200
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4f77861a68c5650800000000000000
+      internalID: 6222996812919731453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 214
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b8cff0502ad6370800000000000000
+      internalID: 8317482229449919302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 203
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f6184c2c0239020800000000000000
+      internalID: 2347255851682721658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929bb853a36cb2510800000000000000
+      internalID: 1525530852103797033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 8
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c20afe5fdeb4fd60800000000000000
+      internalID: 7923167511031972545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomitrangcachua1mitrangcachua2_3x2_10
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4c3c5a699bbf760800000000000000
+      internalID: 7492786461738255577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tomitrangcachua1mitrangcachua2_3x2_0: -1717815919028743114
+      tomitrangcachua1mitrangcachua2_3x2_1: 5115679498767567341
+      tomitrangcachua1mitrangcachua2_3x2_10: 7492786461738255577
+      tomitrangcachua1mitrangcachua2_3x2_2: -2870078055654942611
+      tomitrangcachua1mitrangcachua2_3x2_3: 3528783280965816496
+      tomitrangcachua1mitrangcachua2_3x2_4: 3117988157999500750
+      tomitrangcachua1mitrangcachua2_3x2_5: 6222996812919731453
+      tomitrangcachua1mitrangcachua2_3x2_6: 8317482229449919302
+      tomitrangcachua1mitrangcachua2_3x2_7: 2347255851682721658
+      tomitrangcachua1mitrangcachua2_3x2_8: 1525530852103797033
+      tomitrangcachua1mitrangcachua2_3x2_9: 7923167511031972545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

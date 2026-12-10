@@ -1,0 +1,218 @@
+{
+  "stageId": "travel-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "giaybupbetrai_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaybupbethieu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "doisneakerthieuday_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daygiay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "aonhan_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banla_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vaygap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongaoquangap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaybupbesamba_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaysneaker_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "aogap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongaovaygap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongvayaogap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "giaybupbetrai_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "hopgiaybupbethieu_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "doisneakerthieuday_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "daygiay_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "aonhan_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "banla_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "vaygap_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "chongaoquangap_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "giaybupbetrai_1x2",
+        "hopgiaybupbethieu_2x2"
+      ],
+      "outputs": [
+        "hopgiaybupbesamba_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daygiay_1x1",
+        "doisneakerthieuday_2x2"
+      ],
+      "outputs": [
+        "hopgiaysneaker_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banla_1x2",
+        "aonhan_2x2"
+      ],
+      "outputs": [
+        "aogap_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "vaygap_2x2",
+        "aogap_2x2"
+      ],
+      "outputs": [
+        "chongaovaygap_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "aogap_2x2",
+        "vaygap_2x2"
+      ],
+      "outputs": [
+        "chongvayaogap_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

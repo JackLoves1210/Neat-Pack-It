@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_015
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetbox-c
+  background: {fileID: 21300000, guid: 11c41c8299d20d14e94b8be0bd12bc8a, type: 3}
+  backgroundBottom: {fileID: 21300000, guid: 3c992784c6cfe394a8fe8cb588c59c4c, type: 3}
+  container: {fileID: 21300000, guid: d0b9963aa79510b45a52b4424bf4e563, type: 3}
+  containerFront: {fileID: 21300000, guid: b3dcb7a7ad026c84cbb5fbe7f9535dde, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.88165
+  containerFrontOffset: {x: 0.0032249999, y: 0.23865}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.79995}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cotbanhdau_1x2
+    sprite: {fileID: 21300000, guid: 1b37559133695d7479efb6d112ffb037, type: 3}
+  - defId: cotbanhxoai_1x2
+    sprite: {fileID: 21300000, guid: 8cff9927bdaec4644abc4619eeeca40a, type: 3}
+  - defId: tuibatkemxoai_2x1
+    sprite: {fileID: 21300000, guid: 357fd4aaf2f75a546afe503b9584feff, type: 3}
+  - defId: tuibatsotdautay_2x1
+    sprite: {fileID: 21300000, guid: 261b3e4f7f197e14dbfebdfacaefb878, type: 3}
+  - defId: miengbanhkemvietquat_1x2
+    sprite: {fileID: 21300000, guid: 9b286d21010008649a49daa1bc0ddd69, type: 3}
+  - defId: nhieudautay_1x1
+    sprite: {fileID: 21300000, guid: d1d70b4921feaea45adc62dc46ec4abe, type: 3}
+  - defId: batxoaicatvuong_1x1
+    sprite: {fileID: 21300000, guid: a55e0fe8e21b59c4b8afe772b95fea76, type: 3}
+  - defId: banhphukemxoai_1x2
+    sprite: {fileID: 21300000, guid: 9e1d595e088215a499448f975926f9ad, type: 3}
+  - defId: banhphukemdau_1x2
+    sprite: {fileID: 21300000, guid: 2db7ecd6955da354485392d02e7cb841, type: 3}
+  - defId: banhkemxoai_1x2
+    sprite: {fileID: 21300000, guid: b2468ae6df3b6eb46ba0bb63089c4845, type: 3}
+  - defId: banhkemdautay_1x2
+    sprite: {fileID: 21300000, guid: 5d2ade992e1001845bdd119e76e329d3, type: 3}
+  winPhoto: {fileID: 21300000, guid: 9ba7eec684f95e24392ba0e228e4154c, type: 3}

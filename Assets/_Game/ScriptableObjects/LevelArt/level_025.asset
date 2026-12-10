@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_025
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: drawingspace-a
+  background: {fileID: 21300000, guid: c74eb74eb3d126b47839fc15892005ce, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 30ac07e06d7ce8d4b9a1d609e2aecae9, type: 3}
+  containerFront: {fileID: 21300000, guid: 7194e516cab6def45beea4e1bccb4c90, type: 3}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 5.118431
+  containerFrontOffset: {x: 0, y: 0.33443135}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.010196078, y: 3.0505881}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tuypmaudo_2x1
+    sprite: {fileID: 21300000, guid: 1becf44875ef73941929eddd26cc1c3c, type: 3}
+  - defId: tuypmauxanhduong_2x1
+    sprite: {fileID: 21300000, guid: 3637991e5083a3047a932f9b2e2aa628, type: 3}
+  - defId: tuypmauvang_2x1
+    sprite: {fileID: 21300000, guid: c910ccbeba8f368459b7aeb811879f49, type: 3}
+  - defId: sovemo_4x3
+    sprite: {fileID: 21300000, guid: 2cf41832c43f73b4a8444eec944a1aa6, type: 3}
+  - defId: giayvesketchlungtung_2x3
+    sprite: {fileID: 21300000, guid: 2cee87ff560c3e747916c29488fab41a, type: 3}
+  - defId: tuidungbutmo_3x1
+    sprite: {fileID: 21300000, guid: 168f525aa4d677446b7e864625c7d38a, type: 3}
+  - defId: butchi_2x1
+    sprite: {fileID: 21300000, guid: cb6ecc5d803934e4783619736db223c8, type: 3}
+  - defId: cuctay_1x1
+    sprite: {fileID: 21300000, guid: 98af47aa13b8eaa4ea0cfa091a8c2e3d, type: 3}
+  - defId: nambutlong_1x3
+    sprite: {fileID: 21300000, guid: 9b7533308f80d0c4782b64219d34571f, type: 3}
+  - defId: sovedong_2x3
+    sprite: {fileID: 21300000, guid: 7a07aa6024447b240896761ebaa5e989, type: 3}
+  - defId: tudungbutchi_3x1
+    sprite: {fileID: 21300000, guid: 5787c4da3e56ec34080499003a1530ab, type: 3}
+  - defId: tuidungbuttay_3x1
+    sprite: {fileID: 21300000, guid: 973a4c610edf8b54a815ce6a356177e8, type: 3}
+  - defId: tudungbutlong_3x1
+    sprite: {fileID: 21300000, guid: 0c45a29e8c6a89b409a100f85f385c92, type: 3}
+  - defId: tudungbutchilong_3x1
+    sprite: {fileID: 21300000, guid: 93cbe24028ab9af4bbfca3c4083e8226, type: 3}
+  - defId: tudungbuttaylong_3x1
+    sprite: {fileID: 21300000, guid: 941757f2483cbe2458e211bf5efd1d91, type: 3}
+  - defId: tudungbutchitay_3x1
+    sprite: {fileID: 21300000, guid: 49b984b0495ef3840b6e9c7f18328d25, type: 3}
+  - defId: tuidungbutdong_3x1
+    sprite: {fileID: 21300000, guid: 297dea846d7922049b507b3c4b6e74f6, type: 3}
+  winPhoto: {fileID: 0}

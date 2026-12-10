@@ -1,0 +1,232 @@
+{
+  "stageId": "grill-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 6,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "cahongsong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "logiavicanuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "latchanhvang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tomhumcatnua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sotbotoikemcayquet_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sodiepnuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khayraucunuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cahongkhua_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cahongchanh_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cahongtamgiavichanh_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cahongtamgiavi_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tomhumcatnuanuong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "cahongsong_3x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "logiavicanuong_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "latchanhvang_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1,
+      "usableTimes": 1
+    },
+    {
+      "def": "tomhumcatnua_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "tomhumcatnua_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "sotbotoikemcayquet_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0,
+      "usableTimes": 2
+    },
+    {
+      "def": "sodiepnuong_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "khayraucunuong_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_1x2",
+        "cahongsong_3x1"
+      ],
+      "outputs": [
+        "cahongkhua_3x1",
+        "daongan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latchanhvang_1x1",
+        "cahongkhua_3x1"
+      ],
+      "outputs": [
+        "cahongchanh_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "logiavicanuong_1x1",
+        "cahongchanh_3x1"
+      ],
+      "outputs": [
+        "cahongtamgiavichanh_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "logiavicanuong_1x1",
+        "cahongkhua_3x1"
+      ],
+      "outputs": [
+        "cahongtamgiavi_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latchanhvang_1x1",
+        "cahongtamgiavi_3x1"
+      ],
+      "outputs": [
+        "cahongtamgiavichanh_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "sotbotoikemcayquet_1x1",
+        "tomhumcatnua_1x2"
+      ],
+      "outputs": [
+        "tomhumcatnuanuong_1x2",
+        "sotbotoikemcayquet_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 03eff5492f2072346a25c1af477ef0c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6008542474615061163
+    second: tuidungdocattoc_top_0
+  - first:
+      213: -7263651478980051123
+    second: tuidungdocattoc_top_1
+  - first:
+      213: 2900033474454797162
+    second: tuidungdocattoc_top_2
+  - first:
+      213: -577884910574790862
+    second: tuidungdocattoc_top_3
+  - first:
+      213: -4626648624443048322
+    second: tuidungdocattoc_top_4
+  - first:
+      213: 4726251534727533838
+    second: tuidungdocattoc_top_5
+  - first:
+      213: 2263822247441397835
+    second: tuidungdocattoc_top_6
+  - first:
+      213: 3922418721133728327
+    second: tuidungdocattoc_top_7
+  - first:
+      213: 7722172013768240683
+    second: tuidungdocattoc_top_8
+  - first:
+      213: -532027768607722415
+    second: tuidungdocattoc_top_9
+  - first:
+      213: -5205243393402673322
+    second: tuidungdocattoc_top_10
+  - first:
+      213: 6489479887464997177
+    second: tuidungdocattoc_top_11
+  - first:
+      213: 1018419844455119033
+    second: tuidungdocattoc_top_12
+  - first:
+      213: -7872629947261323503
+    second: tuidungdocattoc_top_13
+  - first:
+      213: -2080351956837619048
+    second: tuidungdocattoc_top_14
+  - first:
+      213: -6235972069711027194
+    second: tuidungdocattoc_top_15
+  - first:
+      213: 6857067475646661166
+    second: tuidungdocattoc_top_16
+  - first:
+      213: -2213117648925376784
+    second: tuidungdocattoc_top_17
+  - first:
+      213: 6251700744415234222
+    second: tuidungdocattoc_top_18
+  - first:
+      213: -5975493888814328428
+    second: tuidungdocattoc_top_19
+  - first:
+      213: -6692477484258376471
+    second: tuidungdocattoc_top_20
+  - first:
+      213: -2769192459225697168
+    second: tuidungdocattoc_top_21
+  - first:
+      213: 7939082428386107202
+    second: tuidungdocattoc_top_22
+  - first:
+      213: 5526441533613849838
+    second: tuidungdocattoc_top_23
+  - first:
+      213: 1685592785745352757
+    second: tuidungdocattoc_top_24
+  - first:
+      213: 6345572152793664378
+    second: tuidungdocattoc_top_25
+  - first:
+      213: -4789400840943900003
+    second: tuidungdocattoc_top_26
+  - first:
+      213: -3255805918337289202
+    second: tuidungdocattoc_top_27
+  - first:
+      213: 1735662593768701978
+    second: tuidungdocattoc_top_28
+  - first:
+      213: 2862324879582758430
+    second: tuidungdocattoc_top_29
+  - first:
+      213: -7011124894546537374
+    second: tuidungdocattoc_top_30
+  - first:
+      213: 2989639219007199341
+    second: tuidungdocattoc_top_31
+  - first:
+      213: -6030177469409779537
+    second: tuidungdocattoc_top_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_0
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 291
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baaf649cb81a26350800000000000000
+      internalID: 6008542474615061163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 261
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f372fd673523b90800000000000000
+      internalID: -7263651478980051123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_2
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 273
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bbe99741dfe3820800000000000000
+      internalID: 2900033474454797162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 251
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23791205cb0faf7f0800000000000000
+      internalID: -577884910574790862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_4
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eb58fc697dacfb0800000000000000
+      internalID: -4626648624443048322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_5
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 287
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e055496eab4079140800000000000000
+      internalID: 4726251534727533838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_6
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 286
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48fe5df656ba6f10800000000000000
+      internalID: 2263822247441397835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 921
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74294858b0b3f6630800000000000000
+      internalID: 3922418721133728327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_8
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 259
+        width: 61
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e6e1f588aaa2b60800000000000000
+      internalID: 7722172013768240683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_9
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 272
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1543e71309bdd98f0800000000000000
+      internalID: -532027768607722415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 268
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657e8c656b243c7b0800000000000000
+      internalID: -5205243393402673322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_11
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 247
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931a46d23934f0a50800000000000000
+      internalID: 6489479887464997177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 256
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b4f4e377222e00800000000000000
+      internalID: 1018419844455119033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_13
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 277
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117f26126ccceb290800000000000000
+      internalID: -7872629947261323503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_14
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89aa7ecdaea1123e0800000000000000
+      internalID: -2080351956837619048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_15
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 270
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604ed9331706579a0800000000000000
+      internalID: -6235972069711027194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 268
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22cdcee982392f50800000000000000
+      internalID: 6857067475646661166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_17
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 258
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feb7a1593d6941e0800000000000000
+      internalID: -2213117648925376784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 273
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea84ae044b082c650800000000000000
+      internalID: 6251700744415234222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_19
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 268
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49554b7b7f7c21da0800000000000000
+      internalID: -5975493888814328428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_20
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4ca73bf2b8f13a0800000000000000
+      internalID: -6692477484258376471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_21
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 256
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0747921512ad199d0800000000000000
+      internalID: -2769192459225697168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_22
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 270
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fdf72d7694d2e60800000000000000
+      internalID: 7939082428386107202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_23
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 273
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecb4036b4dd1bc40800000000000000
+      internalID: 5526441533613849838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_24
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 251
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538105e35bd646710800000000000000
+      internalID: 1685592785745352757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_25
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 261
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b80efa040001850800000000000000
+      internalID: 6345572152793664378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_26
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 266
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ae49c7f41a88db0800000000000000
+      internalID: -4789400840943900003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_27
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 256
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0434eb64cd01d2d0800000000000000
+      internalID: -3255805918337289202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_28
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 261
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10448fdeef461810800000000000000
+      internalID: 1735662593768701978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_29
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 259
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e160b4f005509b720800000000000000
+      internalID: 2862324879582758430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_30
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 264
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264d7a01e0b73be90800000000000000
+      internalID: -7011124894546537374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 245
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d681087a7055d7920800000000000000
+      internalID: 2989639219007199341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tuidungdocattoc_top_32
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 254
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa024437a81805ca0800000000000000
+      internalID: -6030177469409779537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tuidungdocattoc_top_0: 6008542474615061163
+      tuidungdocattoc_top_1: -7263651478980051123
+      tuidungdocattoc_top_10: -5205243393402673322
+      tuidungdocattoc_top_11: 6489479887464997177
+      tuidungdocattoc_top_12: 1018419844455119033
+      tuidungdocattoc_top_13: -7872629947261323503
+      tuidungdocattoc_top_14: -2080351956837619048
+      tuidungdocattoc_top_15: -6235972069711027194
+      tuidungdocattoc_top_16: 6857067475646661166
+      tuidungdocattoc_top_17: -2213117648925376784
+      tuidungdocattoc_top_18: 6251700744415234222
+      tuidungdocattoc_top_19: -5975493888814328428
+      tuidungdocattoc_top_2: 2900033474454797162
+      tuidungdocattoc_top_20: -6692477484258376471
+      tuidungdocattoc_top_21: -2769192459225697168
+      tuidungdocattoc_top_22: 7939082428386107202
+      tuidungdocattoc_top_23: 5526441533613849838
+      tuidungdocattoc_top_24: 1685592785745352757
+      tuidungdocattoc_top_25: 6345572152793664378
+      tuidungdocattoc_top_26: -4789400840943900003
+      tuidungdocattoc_top_27: -3255805918337289202
+      tuidungdocattoc_top_28: 1735662593768701978
+      tuidungdocattoc_top_29: 2862324879582758430
+      tuidungdocattoc_top_3: -577884910574790862
+      tuidungdocattoc_top_30: -7011124894546537374
+      tuidungdocattoc_top_31: 2989639219007199341
+      tuidungdocattoc_top_32: -6030177469409779537
+      tuidungdocattoc_top_4: -4626648624443048322
+      tuidungdocattoc_top_5: 4726251534727533838
+      tuidungdocattoc_top_6: 2263822247441397835
+      tuidungdocattoc_top_7: 3922418721133728327
+      tuidungdocattoc_top_8: 7722172013768240683
+      tuidungdocattoc_top_9: -532027768607722415
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

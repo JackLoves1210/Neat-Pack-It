@@ -1,0 +1,387 @@
+using Crystal;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+/// <summary>
+/// Builder — prefab UI (Resources/UICanvases/&lt;TênClass&gt;.prefab, tên file trùng tên class để
+/// UIManager.OpenUI&lt;T&gt;() tự tìm). Toạ độ theo khung 1080x1920; popup đặt theo tâm (anchor Center).
+/// </summary>
+public static partial class GameBuilder
+{
+    static readonly Color ColHashtag = new Color(0.25f, 0.55f, 0.85f);
+
+    static void CreateUIPrefabs(Ctx ctx)
+    {
+        BuildHome(ctx);
+        BuildHud(ctx);
+        BuildPopupLevelInfo(ctx);
+        BuildPopupWin(ctx);
+        BuildPopupLose(ctx);
+        BuildPopupSetting(ctx);
+        BuildPopupNotice(ctx);
+        CreateGameUIPrefabs(ctx);   // GameBuilder.Game.cs
+    }
+
+    #region Khung chung
+
+    /// <summary>Root của một màn UI: stretch + component UICanvas + CanvasGroup.</summary>
+    static T NewCanvasRoot<T>(string name) where T : UICanvas
+    {
+        var go = NewUI(name, null);
+        Stretch((RectTransform)go.transform);
+        var ui = go.AddComponent<T>();
+        ui.rectTransform = (RectTransform)go.transform;
+        ui.canvasGroup = go.AddComponent<CanvasGroup>();
+        ui.isAnimFadeBg = true;
+        return ui;
+    }
+
+    static RectTransform NewSafeArea(Transform parent)
+    {
+        var safe = NewUI("SafeArea", parent);
+        Stretch((RectTransform)safe.transform);
+        safe.AddComponent<SafeArea>();
+        return (RectTransform)safe.transform;
+    }
+
+    /// <summary>Popup art: nền tối chặn chạm -> SafeArea -> Container -> khung art (giữ tỉ lệ) có AnimOpenUI.</summary>
+    static RectTransform ArtPopup(UICanvas ui, Sprite frame, float scale, Vector2 offset)
+    {
+        var bg = NewUI("bg", ui.transform);
+        Stretch((RectTransform)bg.transform);
+        AddImage(bg, null, ColOverlay, false);   // Raycast ON: chặn chạm xuyên xuống gameplay
+
+        var safe = NewSafeArea(ui.transform);
+        var container = NewUI("Container", safe);
+        Stretch((RectTransform)container.transform);
+
+        var popup = ArtImage(container.transform, "popup", frame, Center, offset, scale, true);
+        popup.gameObject.AddComponent<AnimOpenUI>();
+        return popup.rectTransform;
+    }
+
+    static TMP_Text Txt(Transform parent, string name, string text, float size, Color color, Vector2 pos, Vector2 box,
+        FontStyles style = FontStyles.Bold, Vector2? anchor = null)
+    {
+        return AddTextAt(parent, name, text, size, color, anchor ?? Center, pos, box, TextAlignmentOptions.Center, style);
+    }
+
+    /// <summary>Chữ sáng viền tối đặt lên art (ribbon, tab) — art Neat Pack không còn chữ in sẵn.</summary>
+    static TMP_Text ArtLabel(Component art, string text, float size, float yOffset, Ctx ctx)
+    {
+        var rt = ((Graphic)art).rectTransform;
+        var t = Txt(rt, "label", text, size, ColLight, new Vector2(0, yOffset), new Vector2(rt.sizeDelta.x * 0.8f, size * 1.4f));
+        t.textWrappingMode = TextWrappingModes.NoWrap;
+        if (ctx.outlineFont != null) t.fontSharedMaterial = ctx.outlineFont;
+        return t;
+    }
+
+    /// <summary>Hàng 3 tim (sao) căn giữa tại pos.</summary>
+    static StarRow BuildStarRow(Transform parent, string name, Vector2 pos, float heartSize, float spacing, Ctx ctx,
+        Vector2? anchor = null)
+    {
+        var go = NewUI(name, parent);
+        Place(go, anchor ?? Center, anchor ?? Center, pos, new Vector2(heartSize * 3 + spacing * 2, heartSize));
+        var row = go.AddComponent<StarRow>();
+        row.onSprite = ctx.heartOn;
+        row.offSprite = ctx.heartOff;
+        row.stars = new Image[LevelClock.MaxStars];
+        for (int i = 0; i < row.stars.Length; i++)
+        {
+            var star = NewUI("star" + i, go.transform);
+            Place(star, Center, Center, new Vector2((i - 1) * (heartSize + spacing), i == 1 ? heartSize * 0.12f : 0f),
+                new Vector2(heartSize, heartSize));
+            var img = AddDecor(star, ctx.heartOn, Color.white);
+            img.preserveAspect = true;
+            row.stars[i] = img;
+        }
+        return row;
+    }
+
+    /// <summary>Nút khung vuông + icon ở giữa (Home, Hint...).</summary>
+    static Button IconButton(Transform parent, string name, Sprite frame, Sprite icon, Vector2 anchor, Vector2 pos,
+        float scale, float iconScale, Ctx ctx)
+    {
+        var btn = ArtButton(parent, name, frame, anchor, pos, scale, ctx, null, out _);
+        var img = ArtImage(btn.transform, "icon", icon, Center, new Vector2(0, 6), iconScale);
+        img.preserveAspect = true;
+        return btn;
+    }
+
+    #endregion
+
+    #region Home
+
+    static void BuildHome(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<HomeScreen>("HomeScreen");
+        ui.isAnimFadeBg = false;
+        CoverImage(ui.transform, "bg", ctx.homeBg);
+
+        var safe = NewSafeArea(ui.transform);
+
+        // Thanh trên: tổng tim + nút cài đặt
+        var pill = ArtImage(safe, "hearts", ctx.heartPill, TopLeft, new Vector2(190, -85), 1.1f);
+        ui.totalStarsText = AddTextAt(pill.transform, "amount", "0", 54, ColLight, Center, new Vector2(42, 2),
+            new Vector2(160, 80), TextAlignmentOptions.Center, FontStyles.Bold);
+        ui.btnSetting = ArtButton(safe, "btn-setting", ctx.btnSettingGear, TopRight, new Vector2(-90, -85), 1.1f, ctx, null, out _);
+
+        ArtImage(safe, "logo", ctx.logo, TopCenter, new Vector2(0, -265), 0.5f);
+
+        // Trang Sticker Book (chapter)
+        var page = ArtImage(safe, "page", ctx.page, Center, new Vector2(0, -50), 0.95f);
+        var pageT = page.transform;
+        ArtImage(pageT, "chapter-underline", ctx.chapterUnderline, TopCenter, new Vector2(0, -110), 1.1f);
+        ui.chapterText = Txt(pageT, "chapter", "Chapter 1", 56, ColText, new Vector2(0, -62), new Vector2(760, 90),
+            anchor: TopCenter);
+        ui.pageText = Txt(pageT, "page-number", "1/1", 36, ColText, new Vector2(0, 60), new Vector2(300, 60),
+            FontStyles.Normal, BottomCenter);
+
+        ui.cards = new HomeLevelCard[4];
+        var slots = new[] { new Vector2(-190, 185), new Vector2(190, 185), new Vector2(-190, -265), new Vector2(190, -265) };
+        for (int i = 0; i < ui.cards.Length; i++)
+        {
+            ui.cards[i] = BuildLevelCard(pageT, "card" + i, slots[i], ctx);
+        }
+
+        ui.btnPrev = ArtButton(safe, "btn-prev", ctx.btnPrev, Center, new Vector2(-470, -50), 1f, ctx, null, out _);
+        ui.btnNext = ArtButton(safe, "btn-next", ctx.btnNext, Center, new Vector2(470, -50), 1f, ctx, null, out _);
+
+        // Dưới: Sticker Book + Play
+        ui.btnSticker = ArtButton(safe, "btn-sticker", ctx.btnSticker, BottomLeft, new Vector2(130, 190), 0.8f, ctx, null, out _);
+        ui.btnPlay = ArtButton(safe, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(40, 190), 1f, ctx, "Level 1",
+            out ui.playLabel, 64);
+        ui.playImage = (Image)ui.btnPlay.targetGraphic;
+        ui.playSprite = ctx.btnPlay;
+        ui.playLockedSprite = ctx.btnPlayLocked;
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/HomeScreen.prefab");
+    }
+
+    static HomeLevelCard BuildLevelCard(Transform parent, string name, Vector2 pos, Ctx ctx)
+    {
+        var root = NewUI(name, parent);
+        Place(root, Center, Center, pos, new Vector2(300, 420));
+        var card = root.AddComponent<HomeLevelCard>();
+        card.lockedSprite = ctx.cardLocked;
+        card.currentSprite = ctx.cardCurrent;
+        card.doneSprite = ctx.cardDone;
+
+        var frame = ArtImage(root.transform, "frame", ctx.cardCurrent, Center, new Vector2(0, 30), 1.05f, true);
+        frame.preserveAspect = true;
+        card.frame = frame;
+        card.button = frame.gameObject.AddComponent<Button>();
+        card.button.targetGraphic = frame;
+
+        var badge = ArtImage(frame.transform, "badge", ctx.cardBadge, TopLeft, new Vector2(40, -40), 0.9f);
+        card.numberText = AddTextAt(badge.transform, "number", "1", 46, ColText, Center, new Vector2(0, -8),
+            new Vector2(80, 60), TextAlignmentOptions.Center, FontStyles.Bold);
+
+        card.lockIcon = ArtImage(frame.transform, "lock", ctx.lockIcon, Center, new Vector2(0, 10), 1.2f).gameObject;
+        card.starRow = BuildStarRow(frame.transform, "stars", new Vector2(0, 30), 62, 6, ctx, BottomCenter);
+        card.titleText = Txt(root.transform, "title", "Weekend Escape", 38, ColText, new Vector2(0, 26), new Vector2(340, 56),
+            anchor: BottomCenter);
+        return card;
+    }
+
+    #endregion
+
+    #region HUD
+
+    static void BuildHud(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<GamePlay>("GamePlay");
+        ui.isAnimFadeBg = false;
+
+        // Vùng chạm gameplay: con ĐẦU TIÊN -> nằm dưới mọi nút
+        var input = NewUI("GameInput", ui.transform);
+        Stretch((RectTransform)input.transform);
+        AddImage(input, null, new Color(0, 0, 0, 0), false);
+        input.AddComponent<GameInput>();
+
+        var safe = NewSafeArea(ui.transform);
+
+        // Thanh trên: tạm dừng, Level + tên stage
+        var top = NewUI("Top", safe);
+        Place(top, new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(0, -150), new Vector2(0, 300));
+        ui.btnPause = ArtButton(top.transform, "btn-pause", ctx.btnSettingGear, new Vector2(0f, 1f), new Vector2(90, -70),
+            1.05f, ctx, null, out _);
+        ui.levelText = Txt(top.transform, "level", "Level 1", 58, ColText, new Vector2(0, -60), new Vector2(600, 80),
+            anchor: TopCenter);
+        ui.titleText = Txt(top.transform, "title", "Weekend Escape", 38, ColText, new Vector2(0, -120), new Vector2(700, 60),
+            FontStyles.Normal, TopCenter);
+
+        // Đồng hồ: khung + thanh xanh (Filled) + 2 vạch mốc sao + giờ + sao hiện tại
+        float barScale = 1.35f;
+        var holder = ArtImage(top.transform, "timer", ctx.timeHolder, TopCenter, new Vector2(-50, -215), barScale);
+        var fill = ArtImage(holder.transform, "fill", ctx.timeFill, Center, new Vector2(0, 2), barScale);
+        fill.type = Image.Type.Filled;
+        fill.fillMethod = Image.FillMethod.Horizontal;
+        fill.fillOrigin = (int)Image.OriginHorizontal.Left;
+        ui.timeFill = fill;
+
+        float fillWidth = fill.rectTransform.sizeDelta.x;
+        foreach (float m in ctx.gameConfig.starMilestones)
+        {
+            ArtImage(holder.transform, "mark-" + m, ctx.timeMark, Center, new Vector2(-fillWidth / 2f + fillWidth * m, 0), 1.2f);
+        }
+
+        var clockIcon = ArtImage(holder.transform, "clock", ctx.timerIcon, new Vector2(0f, 0.5f), new Vector2(0, 0), 1.3f);
+        ui.timeText = AddTextAt(clockIcon.transform, "time", "3:00", 26, ColText, Center, Vector2.zero, new Vector2(80, 40),
+            TextAlignmentOptions.Center, FontStyles.Bold);
+        ui.starRow = BuildStarRow(top.transform, "stars", new Vector2(360, -215), 48, 4, ctx, TopCenter);
+
+        // Hint: góc trên phải, cùng hàng nút tạm dừng (để vùng dưới trống cho khay)
+        ui.btnHint = IconButton(top.transform, "btn-hint", ctx.btnHintFrame, ctx.hintIcon, new Vector2(1f, 1f), new Vector2(-90, -72),
+            0.95f, 0.32f, ctx);
+
+        // Cheat (Editor / Development build)
+        var cheat = NewUI("Cheat", safe);
+        Place(cheat, new Vector2(0f, 0f), new Vector2(1f, 0f), new Vector2(0, 90), new Vector2(0, 120));
+        ui.cheatGroup = cheat;
+        ui.btnCheatWin = AddButtonAt(cheat.transform, "btn-cheat-win", "WIN", ColGreen, Center, new Vector2(-260, 0),
+            new Vector2(220, 100), ctx, out _, 40);
+        ui.btnCheatLose = AddButtonAt(cheat.transform, "btn-cheat-lose", "LOSE", ColRed, Center, new Vector2(0, 0),
+            new Vector2(220, 100), ctx, out _, 40);
+        ui.btnCheatReset = AddButtonAt(cheat.transform, "btn-cheat-reset", "RESET", ColGrey, Center, new Vector2(260, 0),
+            new Vector2(220, 100), ctx, out _, 40);
+
+        BuildGameHud(ui, safe, ctx);   // GameBuilder.Game.cs
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/GamePlay.prefab");
+    }
+
+    #endregion
+
+    #region Popup
+
+    static void BuildPopupLevelInfo(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<PopupLevelInfo>("PopupLevelInfo");
+        var popup = ArtPopup(ui, ctx.levelInfoTape, 1f, new Vector2(0, 80));
+
+        // Băng giấy hơi nghiêng: xoay chữ theo cho khớp.
+        var content = NewUI("content", popup);
+        Stretch((RectTransform)content.transform);
+        content.transform.localRotation = Quaternion.Euler(0, 0, -3.5f);
+
+        ui.levelText = Txt(content.transform, "level", "Level 1", 46, ColText, new Vector2(0, 140), new Vector2(800, 60),
+            FontStyles.Normal);
+        ui.titleText = Txt(content.transform, "title", "Weekend Escape", 68, ColText, new Vector2(0, 70), new Vector2(900, 90));
+        ui.descText = Txt(content.transform, "desc", "Fit everything neatly!", 38, ColText, new Vector2(0, -20),
+            new Vector2(860, 110), FontStyles.Normal);
+        ui.starRow = BuildStarRow(content.transform, "stars", new Vector2(0, -115), 70, 8, ctx);
+
+        ui.btnClose = ArtButton(popup, "btn-close", ctx.btnClose, Center, new Vector2(440, 230), 0.9f, ctx, null, out _);
+        ui.btnPlay = ArtButton(popup, "btn-play", ctx.btnPlay, Center, new Vector2(0, -380), 1f, ctx, "Play", out _, 72);
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/PopupLevelInfo.prefab");
+    }
+
+    static void BuildPopupWin(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<PopupWin>("PopupWin");
+        var popup = ArtPopup(ui, ctx.winPop, 1f, new Vector2(0, -20));   // 880 x 1172, tâm (0,0) -> mép trên +586
+
+        ArtLabel(ArtImage(popup, "title", ctx.winTitle, Center, new Vector2(0, 586), 1f), "Completed", 78, 22, ctx);
+        ui.levelText = Txt(popup, "level", "Level 1", 46, ColText, new Vector2(0, 450), new Vector2(760, 60), FontStyles.Normal);
+        ui.titleText = Txt(popup, "stage", "Weekend Escape", 56, ColText, new Vector2(0, 390), new Vector2(800, 80));
+
+        // Ảnh chụp bức tranh (CaptureScreenshotAsync — chưa làm, khung trống)
+        var photoFrame = ArtImage(popup, "photo-frame", ctx.winPhoto, Center, new Vector2(0, 90), 0.72f);
+        var photo = NewUI("photo", photoFrame.transform);
+        Place(photo, Center, Center, Vector2.zero, photoFrame.rectTransform.sizeDelta - new Vector2(40, 40));
+        ui.photo = photo.AddComponent<RawImage>();
+        ui.photo.color = new Color(1, 1, 1, 0);
+        ui.photo.raycastTarget = false;
+
+        ui.starRow = BuildStarRow(popup, "stars", new Vector2(0, -150), 110, 14, ctx);
+        ui.captionText = Txt(popup, "caption", "Packed with love and little dreams!", 40, ColText, new Vector2(0, -265),
+            new Vector2(780, 70), FontStyles.Italic);
+        ui.hashtagText = Txt(popup, "hashtags", "#WeekendEscape #NeatPack", 36, ColHashtag, new Vector2(0, -320),
+            new Vector2(780, 60));
+        ui.rewardText = Txt(popup, "reward", "+10 coins", 36, ColText, new Vector2(0, -370), new Vector2(500, 50),
+            FontStyles.Normal);
+
+        ui.btnHome = IconButton(popup, "btn-home", ctx.btnHomeFrame, ctx.homeIcon, Center, new Vector2(-250, -480), 1.2f,
+            1.1f, ctx);
+        ui.btnNext = ArtButton(popup, "btn-next", ctx.btnNextBaked, Center, new Vector2(90, -480), 1f, ctx, "Next", out _, 72);
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/PopupWin.prefab");
+    }
+
+    static void BuildPopupLose(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<PopupLose>("PopupLose");
+        var popup = ArtPopup(ui, ctx.losePop, 1f, new Vector2(0, 40));   // 868 x 760 -> mép trên +380
+
+        ArtLabel(ArtImage(popup, "title", ctx.loseTitle, Center, new Vector2(0, 380), 1f), "Time's up!", 68, 18, ctx);
+        ui.levelText = Txt(popup, "level", "Level 1", 50, ColText, new Vector2(0, 245), new Vector2(700, 60));
+        ArtImage(popup, "capy", ctx.capyTimeUp, Center, new Vector2(0, 60), 0.75f);
+        ui.reasonText = Txt(popup, "reason", "You ran out of time!\nTry again?", 42, ColText, new Vector2(0, -175),
+            new Vector2(760, 120), FontStyles.Normal);
+
+        ui.btnHome = ArtButton(popup, "btn-home", ctx.btnOrange, Center, new Vector2(-190, -360), 0.9f, ctx, "Home", out _, 60);
+        ui.btnRetry = ArtButton(popup, "btn-replay", ctx.btnReplayBaked, Center, new Vector2(190, -360), 0.9f, ctx, "Replay", out _, 60);
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/PopupLose.prefab");
+    }
+
+    static void BuildPopupSetting(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<PopupSetting>("PopupSetting");
+        var popup = ArtPopup(ui, ctx.settingPop, 1f, new Vector2(0, 80));   // 868 x 566 -> mép trên +283
+
+        ArtLabel(ArtImage(popup, "title", ctx.settingTitle, Center, new Vector2(0, 283), 1f), "Setting", 78, 8, ctx);
+        ui.btnClose = ArtButton(popup, "btn-close", ctx.btnClose, Center, new Vector2(400, 250), 0.9f, ctx, null, out _);
+
+        ui.bgOn = ctx.toggleOn;
+        ui.bgOff = ctx.toggleOff;
+        ui.music = BuildToggle(popup, "music", new Vector2(-240, -20), ctx.icMusicOn, ctx.icMusicOff, ctx);
+        ui.sound = BuildToggle(popup, "sound", new Vector2(0, -20), ctx.icSoundOn, ctx.icSoundOff, ctx);
+        ui.vibrate = BuildToggle(popup, "vibrate", new Vector2(240, -20), ctx.icVibrateOn, ctx.icVibrateOff, ctx);
+
+        // Chỉ hiện khi mở trong ván chơi (tạm dừng)
+        var inGame = NewUI("InGame", popup);
+        Place(inGame, Center, Center, new Vector2(0, -420), new Vector2(800, 200));
+        ui.inGameGroup = inGame;
+        ui.btnHome = ArtButton(inGame.transform, "btn-home", ctx.btnOrange, Center, new Vector2(-190, 0), 0.9f, ctx, "Home",
+            out _, 60);
+        ui.btnReplay = ArtButton(inGame.transform, "btn-replay", ctx.btnReplayBaked, Center, new Vector2(190, 0), 0.9f, ctx,
+            "Replay", out _, 60);
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/PopupSetting.prefab");
+    }
+
+    static PopupSetting.SettingToggle BuildToggle(Transform parent, string name, Vector2 pos, Sprite iconOn, Sprite iconOff, Ctx ctx)
+    {
+        var btn = ArtButton(parent, "btn-" + name, ctx.toggleOn, Center, pos, 1.05f, ctx, null, out _);
+        var icon = ArtImage(btn.transform, "icon", iconOn, Center, new Vector2(0, 8), 1.1f);
+        icon.preserveAspect = true;
+        return new PopupSetting.SettingToggle
+        {
+            button = btn,
+            background = (Image)btn.targetGraphic,
+            icon = icon,
+            iconOn = iconOn,
+            iconOff = iconOff,
+        };
+    }
+
+    static void BuildPopupNotice(Ctx ctx)
+    {
+        var ui = NewCanvasRoot<PopupNotice>("PopupNotice");
+        var popup = ArtPopup(ui, ctx.noticePop, 1f, new Vector2(0, 60));   // 868 x 730, tab vàng ở giữa mép trên
+        var tab = Txt(popup, "tab-title", "Notice", 70, ColLight, new Vector2(0, 285), new Vector2(400, 100));
+        if (ctx.outlineFont != null) tab.fontSharedMaterial = ctx.outlineFont;
+
+        ui.titleText = Txt(popup, "title", "Coming soon", 62, ColText, new Vector2(0, 100), new Vector2(720, 80));
+        ui.messageText = Txt(popup, "message", "", 46, ColText, new Vector2(0, -60), new Vector2(720, 220), FontStyles.Normal);
+        ui.btnOk = ArtButton(popup, "btn-ok", ctx.btnGreen, Center, new Vector2(0, -250), 0.9f, ctx, "OK", out _, 64);
+
+        SavePrefab(ui.gameObject, UICanvasDir + "/PopupNotice.prefab");
+    }
+
+    #endregion
+}

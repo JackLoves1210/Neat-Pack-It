@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_003
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: suitcase-c
+  background: {fileID: 21300000, guid: b95a111a877f58541811d39848c2d4fd, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: fdf110add7b6ac34384375545e405022, type: 3}
+  containerFront: {fileID: 21300000, guid: 6f7d8487d2dfac841a5d9905942be817, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.173684
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 008fbc1ca1c57ef449754244e05831d7, type: 3}
+    center: {x: 0.17807017, y: 4.119649}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1.12
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 0.72105277}
+  - gridId: Grid_2
+    center: {x: 0.17807017, y: 4.8777194}
+  - gridId: Grid_4
+    center: {x: 1.3278947, y: 4.8777194}
+  - gridId: Grid_5
+    center: {x: 2.4777193, y: 4.8777194}
+  - gridId: inventory
+    center: {x: 0, y: -4.8}
+  blocks:
+  - defId: bangphannhieumaudong_2x3
+    sprite: {fileID: 21300000, guid: 9468eed04fe254b48901acb5eac5be18, type: 3}
+  - defId: luoc_1x2
+    sprite: {fileID: 21300000, guid: e794399728403f74aa480dcc95a3d691, type: 3}
+  - defId: binhxitkhoang_1x2
+    sprite: {fileID: 21300000, guid: da7962cf0547b7b48a5e48c135134e79, type: 3}
+  - defId: binhxitkhumui_1x2
+    sprite: {fileID: 21300000, guid: 63d5b357decc8f041986671b4556c96b, type: 3}
+  - defId: chainuochoa_1x2
+    sprite: {fileID: 21300000, guid: 4b612e419cba84b4b8e14cd6b0e9e413, type: 3}
+  - defId: tuypkemnen_1x2
+    sprite: {fileID: 21300000, guid: 1f521781b7ed7ed4781b07e5b5f29c3b, type: 3}
+  - defId: tuypkemtrangda_1x2
+    sprite: {fileID: 21300000, guid: a1fbca5817ce9944fb49a234691f84bb, type: 3}
+  - defId: hopphanmo_1x2
+    sprite: {fileID: 21300000, guid: 1f094abdf8405bf44aa93c526ed6465a, type: 3}
+  - defId: bongdanhphan_1x1
+    sprite: {fileID: 21300000, guid: 8803a793f676f3546bcdeaa949c31670, type: 3}
+  - defId: hopphandong_1x1
+    sprite: {fileID: 21300000, guid: 20711a28e36d8574092f24848a1bd80a, type: 3}
+  winPhoto: {fileID: 21300000, guid: a9092399b88f1334c90743df820e48e3, type: 3}

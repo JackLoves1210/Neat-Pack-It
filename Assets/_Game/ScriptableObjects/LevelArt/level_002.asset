@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_002
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: suitcase-b
+  background: {fileID: 21300000, guid: 18847398d1bda0d49bb8dcb339941bd4, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 4dc3221b961f99c4fa5a9097f909a7f3, type: 3}
+  containerFront: {fileID: 21300000, guid: f76c5e6409737b24ab0e36c345fdca8d, type: 3}
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 7.386
+  containerFrontOffset: {x: -0.060000002, y: 0.18}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.83, y: 2.42}
+  - gridId: Grid_2
+    center: {x: 1.626, y: 2.42}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: hopgiaythethaothieumotchiec_2x2
+    sprite: {fileID: 21300000, guid: fe1ea571aeadebb40be0051d39b73a87, type: 3}
+  - defId: giaythethaobenphai_1x2
+    sprite: {fileID: 21300000, guid: ba161a4222b5f6c4391322c86e558026, type: 3}
+  - defId: hopgiaythethaodu_2x2
+    sprite: {fileID: 21300000, guid: c8801c4d68da3da4e92c64bd067c2a9c, type: 3}
+  - defId: chongaovay_2x2
+    sprite: {fileID: 21300000, guid: aa9b58b857544584eacc322ddc625bb8, type: 3}
+  - defId: tuivaidungdotrangdiemmo_2x1
+    sprite: {fileID: 21300000, guid: 96ea01621fea79245bb85827dfb23c73, type: 3}
+  - defId: dotrangdiem_2x1
+    sprite: {fileID: 21300000, guid: fa7d67f4555b4fe498774c9ef6e10db1, type: 3}
+  - defId: tuivaidungdotrangdiem_2x1
+    sprite: {fileID: 21300000, guid: eb5593ae6b192b24bbebe6c29831d57f, type: 3}
+  - defId: chaixitkhumuigiay_2x1
+    sprite: {fileID: 21300000, guid: 32277b63ff42a2f499c099422694b30a, type: 3}
+  winPhoto: {fileID: 21300000, guid: 36d9961f3ca2d574d8f5e4902d0f7ba6, type: 3}

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_023
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: travel-c
+  background: {fileID: 21300000, guid: 5241a063bf89d1646bb2d900944a6f1e, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e5cd262a6fb594448a1b0fb9698c24a5, type: 3}
+  containerFront: {fileID: 21300000, guid: 89d3208a1c944a447ac62d48a00c4be2, type: 3}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 7.8145328
+  containerFrontOffset: {x: 0.10893333, y: 0.24653332}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.037266664, y: 4.0738}
+  - gridId: Grid_2
+    center: {x: -0.11466666, y: 0.5879334}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: giaybupbetrai_1x2
+    sprite: {fileID: 21300000, guid: e0d2cd9ac6097b440ad88504a0750c70, type: 3}
+  - defId: hopgiaybupbethieu_2x2
+    sprite: {fileID: 21300000, guid: 109dcfafeda5cfa4f96541742249e8fe, type: 3}
+  - defId: doisneakerthieuday_2x2
+    sprite: {fileID: 21300000, guid: dcd581dd6c92ddb48961eb15a14084d6, type: 3}
+  - defId: daygiay_1x1
+    sprite: {fileID: 21300000, guid: 9450ba4898b17e64382d2bbe8de93a34, type: 3}
+  - defId: aonhan_2x2
+    sprite: {fileID: 21300000, guid: dd81d4f8933533e4882226f7b01f02b1, type: 3}
+  - defId: banla_1x2
+    sprite: {fileID: 21300000, guid: d73efbe3a622e9f4fa98bd6b344e596b, type: 3}
+  - defId: vaygap_2x2
+    sprite: {fileID: 21300000, guid: 43a6d921aed7d8a4ba150bf7ad22dfb5, type: 3}
+  - defId: chongaoquangap_2x2
+    sprite: {fileID: 21300000, guid: bb1fe064e35354841bb8935802b757d4, type: 3}
+  - defId: hopgiaybupbesamba_2x2
+    sprite: {fileID: 21300000, guid: 5c1d48badb03a1c43b70827edcc4a7fb, type: 3}
+  - defId: hopgiaysneaker_2x2
+    sprite: {fileID: 21300000, guid: aeb44eaf80dfecf4389a3ec34b7f6a34, type: 3}
+  - defId: aogap_2x2
+    sprite: {fileID: 21300000, guid: 9f16d3c8ddf0c1a45a8456de859828a0, type: 3}
+  - defId: chongaovaygap_2x2
+    sprite: {fileID: 21300000, guid: d9f93c6e049962241b6462777ece3f35, type: 3}
+  - defId: chongvayaogap_2x2
+    sprite: {fileID: 21300000, guid: 02bf79c6e2189bc4fac42a4cd9901a2e, type: 3}
+  winPhoto: {fileID: 21300000, guid: 9c78f235d594a15408593b15f79d4dcb, type: 3}

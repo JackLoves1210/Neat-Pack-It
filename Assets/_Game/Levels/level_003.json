@@ -1,0 +1,168 @@
+{
+  "stageId": "suitcase-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 3,
+      "inactive": [
+        "0,0",
+        "1,0"
+      ]
+    },
+    {
+      "id": "Grid_2",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_4",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_5",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "bangphannhieumaudong_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": []
+    },
+    {
+      "id": "luoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "binhxitkhoang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "binhxitkhumui_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "chainuochoa_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "tuypkemnen_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "tuypkemtrangda_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "hopphanmo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "bongdanhphan_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "hopphandong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    }
+  ],
+  "blocks": [
+    {
+      "def": "bangphannhieumaudong_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "luoc_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "binhxitkhoang_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "binhxitkhumui_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "chainuochoa_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "tuypkemtrangda_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "hopphanmo_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "bongdanhphan_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "tuypkemnen_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "bongdanhphan_1x1",
+        "hopphanmo_1x2"
+      ],
+      "outputs": [
+        "hopphandong_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

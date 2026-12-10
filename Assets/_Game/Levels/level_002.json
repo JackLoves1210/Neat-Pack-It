@@ -1,0 +1,30 @@
+{
+  "stageId": "suitcase-b",
+  "grids": [
+    { "id": "Grid_1", "width": 2, "height": 3, "inactive": [] },
+    { "id": "Grid_2", "width": 2, "height": 3, "inactive": [] },
+    { "id": "inventory", "width": 5, "height": 4, "inactive": [] }
+  ],
+  "defs": [
+    { "id": "hopgiaythethaothieumotchiec_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "giaythethaobenphai_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "hopgiaythethaodu_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "chongaovay_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "tuivaidungdotrangdiemmo_2x1", "width": 2, "height": 1, "cells": [] },
+    { "id": "dotrangdiem_2x1", "width": 2, "height": 1, "cells": [] },
+    { "id": "tuivaidungdotrangdiem_2x1", "width": 2, "height": 1, "cells": [] },
+    { "id": "chaixitkhumuigiay_2x1", "width": 2, "height": 1, "cells": [] }
+  ],
+  "blocks": [
+    { "def": "hopgiaythethaothieumotchiec_2x2", "grid": "inventory", "x": 0, "y": 2 },
+    { "def": "chongaovay_2x2", "grid": "inventory", "x": 2, "y": 2 },
+    { "def": "giaythethaobenphai_1x2", "grid": "inventory", "x": 4, "y": 2 },
+    { "def": "tuivaidungdotrangdiemmo_2x1", "grid": "inventory", "x": 0, "y": 1 },
+    { "def": "dotrangdiem_2x1", "grid": "inventory", "x": 2, "y": 1 },
+    { "def": "chaixitkhumuigiay_2x1", "grid": "inventory", "x": 0, "y": 0 }
+  ],
+  "rules": [
+    { "inputs": ["giaythethaobenphai_1x2", "hopgiaythethaothieumotchiec_2x2"], "outputs": ["hopgiaythethaodu_2x2"], "isBidirectional": false },
+    { "inputs": ["dotrangdiem_2x1", "tuivaidungdotrangdiemmo_2x1"], "outputs": ["tuivaidungdotrangdiem_2x1"], "isBidirectional": false }
+  ]
+}

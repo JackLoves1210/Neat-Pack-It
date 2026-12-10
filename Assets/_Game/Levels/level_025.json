@@ -1,0 +1,326 @@
+{
+  "stageId": "drawingspace-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "tuypmaudo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuypmauxanhduong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuypmauvang_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sovemo_4x3",
+      "width": 4,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giayvesketchlungtung_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidungbutmo_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butchi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuctay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nambutlong_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sovedong_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudungbutchi_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidungbuttay_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudungbutlong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudungbutchilong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudungbuttaylong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudungbutchitay_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidungbutdong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "tuypmaudo_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "tuypmauxanhduong_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "tuypmauvang_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "sovemo_4x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "giayvesketchlungtung_2x3",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "tuidungbutmo_3x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "butchi_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "cuctay_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "nambutlong_1x3",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "giayvesketchlungtung_2x3",
+        "sovemo_4x3"
+      ],
+      "outputs": [
+        "sovedong_2x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "butchi_2x1",
+        "tuidungbutmo_3x1"
+      ],
+      "outputs": [
+        "tudungbutchi_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuctay_1x1",
+        "tuidungbutmo_3x1"
+      ],
+      "outputs": [
+        "tuidungbuttay_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nambutlong_1x3",
+        "tuidungbutmo_3x1"
+      ],
+      "outputs": [
+        "tudungbutlong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchi_2x1",
+        "tudungbutlong_3x1"
+      ],
+      "outputs": [
+        "tudungbutchilong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nambutlong_1x3",
+        "tudungbutchi_3x1"
+      ],
+      "outputs": [
+        "tudungbutchilong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nambutlong_1x3",
+        "tuidungbuttay_3x1"
+      ],
+      "outputs": [
+        "tudungbuttaylong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuctay_1x1",
+        "tudungbutlong_3x1"
+      ],
+      "outputs": [
+        "tudungbuttaylong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchi_2x1",
+        "tuidungbuttay_3x1"
+      ],
+      "outputs": [
+        "tudungbutchitay_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuctay_1x1",
+        "tudungbutchi_3x1"
+      ],
+      "outputs": [
+        "tudungbutchitay_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuctay_1x1",
+        "tudungbutchilong_3x1"
+      ],
+      "outputs": [
+        "tuidungbutdong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchi_2x1",
+        "tudungbuttaylong_3x1"
+      ],
+      "outputs": [
+        "tuidungbutdong_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nambutlong_1x3",
+        "tudungbutchitay_3x1"
+      ],
+      "outputs": [
+        "tuidungbutdong_3x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

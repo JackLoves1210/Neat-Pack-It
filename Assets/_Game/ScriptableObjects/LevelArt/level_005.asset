@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_005
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetgifts-a
+  background: {fileID: 21300000, guid: 1a5e00f4528403f4db9675b1c8737fda, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 41fe278c01bfc7d469a642858eedf7e8, type: 3}
+  containerFront: {fileID: 21300000, guid: bee0c5f960a91874bab429f63a180870, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 6.3424997
+  containerFrontOffset: {x: 0, y: 0.28289473}
+  overlays:
+  - sprite: {fileID: 21300000, guid: b5b7b035400504d4aa0982532c3e3aea, type: 3}
+    center: {x: 1.29, y: 1.626842}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.916842}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: vayngudacattag_3x2
+    sprite: {fileID: 21300000, guid: 3a7eb95871867534380973e1aab0f3c1, type: 3}
+  - defId: vayngudagapgon_3x2
+    sprite: {fileID: 21300000, guid: c311c2f2641b0f34a9b957d73713b00a, type: 3}
+  - defId: daydaivayngu_2x1
+    sprite: {fileID: 21300000, guid: c9510ce5e1dc4b549ad39fc0ba817d6b, type: 3}
+  - defId: chainuochoa_1x2
+    sprite: {fileID: 21300000, guid: 7e5ad72b82059284a89dbb06823c3841, type: 3}
+  - defId: lokemduongda_1x1
+    sprite: {fileID: 21300000, guid: c7a498dc32943404c84d6dc3e4e4fb5f, type: 3}
+  - defId: hopquarong_1x1
+    sprite: {fileID: 21300000, guid: ecd0c34ed5af2694d9375da6e51856ec, type: 3}
+  - defId: lokemduongdatronghopqua_1x1
+    sprite: {fileID: 21300000, guid: e7781c6d8bca47141bcaca8393f21400, type: 3}
+  - defId: daybuoctocscrunchie_1x1
+    sprite: {fileID: 21300000, guid: c34ef99fa964a984b9464e7125adb765, type: 3}
+  winPhoto: {fileID: 21300000, guid: 4731ae3e4b3f6c24a8aace65bee0317a, type: 3}

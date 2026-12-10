@@ -1,0 +1,984 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d890745024eeff94b913fc24e657ef17, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfigSO
+  winCoin: 10
+  timeToWin: 180
+  starMilestones:
+  - 0.66
+  - 0.33
+  levelsPerChapter: 4
+  levelInfos:
+  - stageId: suitcase-a
+    title: Weekend Escape
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#WeekendEscape #NeatPack'
+  - stageId: suitcase-b
+    title: Dreamy Getaway
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DreamyGetaway #NeatPack'
+  - stageId: suitcase-c
+    title: Makeup Box
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MakeupBox #NeatPack'
+  - stageId: suitcase-d
+    title: Duck Suitcase
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DuckSuitcase #NeatPack'
+  - stageId: sweetgifts-a
+    title: Gift With Love
+    theme: Sweet Gifts
+    description: Fit everything neatly into the sweet gifts!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GiftWithLove #NeatPack'
+  - stageId: sweetgifts-d
+    title: Cozy Sleepover
+    theme: Sweet Gifts
+    description: Fit everything neatly into the sweet gifts!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CozySleepover #NeatPack'
+  - stageId: sweetgifts-c
+    title: Pretty in Pink
+    theme: Sweet Gifts
+    description: Fit everything neatly into the sweet gifts!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#PrettyinPink #NeatPack'
+  - stageId: sweetgifts-b
+    title: Bunny Surprise
+    theme: Sweet Gifts
+    description: Fit everything neatly into the sweet gifts!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BunnySurprise #NeatPack'
+  - stageId: grill-a
+    title: Patio Grill Out
+    theme: Grill
+    description: Fit everything neatly into the grill!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#PatioGrillOut #NeatPack'
+  - stageId: grill-b
+    title: Whole Roast BBQ
+    theme: Grill
+    description: Fit everything neatly into the grill!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#WholeRoastBBQ #NeatPack'
+  - stageId: grill-c
+    title: Hearty Skewers
+    theme: Grill
+    description: Fit everything neatly into the grill!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#HeartySkewers #NeatPack'
+  - stageId: grill-d
+    title: Grand Grill Party
+    theme: Grill
+    description: Fit everything neatly into the grill!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GrandGrillParty #NeatPack'
+  - stageId: sweetbox-a
+    title: Donut Day
+    theme: Sweet Box
+    description: Fit everything neatly into the sweet box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DonutDay #NeatPack'
+  - stageId: sweetbox-b
+    title: Chocolate Workshop
+    theme: Sweet Box
+    description: Fit everything neatly into the sweet box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ChocolateWorkshop #NeatPack'
+  - stageId: sweetbox-c
+    title: Cake Box
+    theme: Sweet Box
+    description: Fit everything neatly into the sweet box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CakeBox #NeatPack'
+  - stageId: sweetbox-d
+    title: Candy Fest
+    theme: Sweet Box
+    description: Fit everything neatly into the sweet box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CandyFest #NeatPack'
+  - stageId: kitpack-a
+    title: Sewing Kit
+    theme: Kit Pack
+    description: Fit everything neatly into the kit pack!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SewingKit #NeatPack'
+  - stageId: kitpack-b
+    title: Beauty Essentials
+    theme: Kit Pack
+    description: Fit everything neatly into the kit pack!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BeautyEssentials #NeatPack'
+  - stageId: kitpack-c
+    title: Tech Kit
+    theme: Kit Pack
+    description: Fit everything neatly into the kit pack!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#TechKit #NeatPack'
+  - stageId: kitpack-d
+    title: Care Kit
+    theme: Kit Pack
+    description: Fit everything neatly into the kit pack!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CareKit #NeatPack'
+  - stageId: travel-e
+    title: Beauty Essentials
+    theme: Travel
+    description: Fit everything neatly into the travel!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BeautyEssentials #NeatPack'
+  - stageId: travel-f
+    title: Winter Getaway
+    theme: Travel
+    description: Fit everything neatly into the travel!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#WinterGetaway #NeatPack'
+  - stageId: travel-c
+    title: Summer Trip
+    theme: Travel
+    description: Fit everything neatly into the travel!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SummerTrip #NeatPack'
+  - stageId: travel-d
+    title: Long Term travel
+    theme: Travel
+    description: Fit everything neatly into the travel!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LongTermtravel #NeatPack'
+  - stageId: drawingspace-a
+    title: Drawing Set
+    theme: Drawing Space
+    description: Fit everything neatly into the drawing space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DrawingSet #NeatPack'
+  - stageId: drawingspace-b
+    title: Meownalisa
+    theme: Drawing Space
+    description: Fit everything neatly into the drawing space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Meownalisa #NeatPack'
+  - stageId: drawingspace-c
+    title: Resin Set
+    theme: Drawing Space
+    description: Fit everything neatly into the drawing space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ResinSet #NeatPack'
+  - stageId: drawingspace-d
+    title: Epoxy Resin Beach
+    theme: Drawing Space
+    description: Fit everything neatly into the drawing space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#EpoxyResinBeach #NeatPack'
+  - stageId: cozycorners-a
+    title: Around World
+    theme: Cozy Corners
+    description: Fit everything neatly into the cozy corners!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#AroundWorld #NeatPack'
+  - stageId: cozycorners-d
+    title: Kitchen Cozy
+    theme: Cozy Corners
+    description: Fit everything neatly into the cozy corners!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#KitchenCozy #NeatPack'
+  - stageId: cozycorners-c
+    title: Little Greek
+    theme: Cozy Corners
+    description: Fit everything neatly into the cozy corners!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LittleGreek #NeatPack'
+  - stageId: cozycorners-b
+    title: Night Shelf
+    theme: Cozy Corners
+    description: Fit everything neatly into the cozy corners!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#NightShelf #NeatPack'
+  - stageId: farmproduct-a
+    title: Garden Harvest Box
+    theme: Farm's Product
+    description: Fit everything neatly into the farm's product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GardenHarvestBox #NeatPack'
+  - stageId: farmproduct-b
+    title: Fresh Dairy Crate
+    theme: Farm's Product
+    description: Fit everything neatly into the farm's product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FreshDairyCrate #NeatPack'
+  - stageId: farmproduct-c
+    title: Sweet Fruit Basket
+    theme: Farm's Product
+    description: Fit everything neatly into the farm's product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SweetFruitBasket #NeatPack'
+  - stageId: farmproduct-d
+    title: Honey & Pantry
+    theme: Farm's Product
+    description: Fit everything neatly into the farm's product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#HoneyPantry #NeatPack'
+  - stageId: roomcabinet-a
+    title: Spice Cabinet
+    theme: Kitchen Cabinet
+    description: Fit everything neatly into the kitchen cabinet!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SpiceCabinet #NeatPack'
+  - stageId: roomcabinet-b
+    title: Kitchen Cupboard
+    theme: Kitchen Cabinet
+    description: Fit everything neatly into the kitchen cabinet!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#KitchenCupboard #NeatPack'
+  - stageId: roomcabinet-c
+    title: Spice Cabinet
+    theme: Kitchen Cabinet
+    description: Fit everything neatly into the kitchen cabinet!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SpiceCabinet #NeatPack'
+  - stageId: roomcabinet-d
+    title: Ceramic Tea Set
+    theme: Kitchen Cabinet
+    description: Fit everything neatly into the kitchen cabinet!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CeramicTeaSet #NeatPack'
+  - stageId: roomcabinet-e
+    title: Bathroom Shelves
+    theme: Family room
+    description: Fit everything neatly into the family room!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BathroomShelves #NeatPack'
+  - stageId: roomcabinet-f
+    title: Medical Cabinet
+    theme: Family room
+    description: Fit everything neatly into the family room!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MedicalCabinet #NeatPack'
+  - stageId: roomcabinet-g
+    title: Desk drawers
+    theme: Family room
+    description: Fit everything neatly into the family room!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Deskdrawers #NeatPack'
+  - stageId: roomcabinet-h
+    title: Toy storage cabinet
+    theme: Family room
+    description: Fit everything neatly into the family room!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Toystoragecabinet #NeatPack'
+  - stageId: jobskit-a
+    title: Sewing box
+    theme: Jobs Kit
+    description: Fit everything neatly into the jobs kit!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Sewingbox #NeatPack'
+  - stageId: jobskit-b
+    title: Barista Set
+    theme: Jobs Kit
+    description: Fit everything neatly into the jobs kit!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BaristaSet #NeatPack'
+  - stageId: jobskit-c
+    title: First Aid Box
+    theme: Jobs Kit
+    description: Fit everything neatly into the jobs kit!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FirstAidBox #NeatPack'
+  - stageId: jobskit-d
+    title: Painting set
+    theme: Jobs Kit
+    description: Fit everything neatly into the jobs kit!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Paintingset #NeatPack'
+  - stageId: teabreak-a
+    title: Tea Set Outside
+    theme: Tea Break
+    description: Fit everything neatly into the tea break!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#TeaSetOutside #NeatPack'
+  - stageId: teabreak-b
+    title: Royal High Tea
+    theme: Tea Break
+    description: Fit everything neatly into the tea break!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#RoyalHighTea #NeatPack'
+  - stageId: teabreak-c
+    title: Matcha & Croissant
+    theme: Tea Break
+    description: Fit everything neatly into the tea break!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MatchaCroissant #NeatPack'
+  - stageId: teabreak-d
+    title: Mooncake Atelier
+    theme: Tea Break
+    description: Fit everything neatly into the tea break!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MooncakeAtelier #NeatPack'
+  - stageId: lunchbox-a
+    title: Japanese Bento
+    theme: Lunchbox
+    description: Fit everything neatly into the lunchbox!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#JapaneseBento #NeatPack'
+  - stageId: lunchbox-b
+    title: Cute Onigiri
+    theme: Lunchbox
+    description: Fit everything neatly into the lunchbox!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CuteOnigiri #NeatPack'
+  - stageId: lunchbox-c
+    title: Gyoza Feast
+    theme: Lunchbox
+    description: Fit everything neatly into the lunchbox!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GyozaFeast #NeatPack'
+  - stageId: lunchbox-e
+    title: Fried Box
+    theme: Lunchbox
+    description: Fit everything neatly into the lunchbox!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FriedBox #NeatPack'
+  - stageId: workshopspace-a
+    title: Candle Birthday
+    theme: Workshop Space
+    description: Fit everything neatly into the workshop space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CandleBirthday #NeatPack'
+  - stageId: workshopspace-b
+    title: MeowCarpet
+    theme: Workshop Space
+    description: Fit everything neatly into the workshop space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MeowCarpet #NeatPack'
+  - stageId: workshopspace-c
+    title: Terrarium
+    theme: Workshop Space
+    description: Fit everything neatly into the workshop space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Terrarium #NeatPack'
+  - stageId: workshopspace-d
+    title: Ceramic Space
+    theme: Workshop Space
+    description: Fit everything neatly into the workshop space!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CeramicSpace #NeatPack'
+  - stageId: lunch-f
+    title: Sweet Tea Set
+    theme: Sweet Desert
+    description: Fit everything neatly into the sweet desert!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SweetTeaSet #NeatPack'
+  - stageId: foodinthedish-f
+    title: Dessert Box
+    theme: Sweet Desert
+    description: Fit everything neatly into the sweet desert!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DessertBox #NeatPack'
+  - stageId: foodinthedish-a
+    title: Sweet Pancake Breakfast
+    theme: Sweet Desert
+    description: Fit everything neatly into the sweet desert!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SweetPancakeBreakfast #NeatPack'
+  - stageId: sweetdesert-a
+    title: Sunset Sweet
+    theme: Sweet Desert
+    description: Fit everything neatly into the sweet desert!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SunsetSweet #NeatPack'
+  - stageId: eventbox-a
+    title: Baby box
+    theme: Event box
+    description: Fit everything neatly into the event box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Babybox #NeatPack'
+  - stageId: eventbox-b
+    title: Celebration gift
+    theme: Event box
+    description: Fit everything neatly into the event box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Celebrationgift #NeatPack'
+  - stageId: eventbox-c
+    title: Christmas Present
+    theme: Event box
+    description: Fit everything neatly into the event box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ChristmasPresent #NeatPack'
+  - stageId: eventbox-d
+    title: Halloween set
+    theme: Event box
+    description: Fit everything neatly into the event box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Halloweenset #NeatPack'
+  - stageId: sushi-a
+    title: Sushi Craft
+    theme: Sushi
+    description: Fit everything neatly into the sushi!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SushiCraft #NeatPack'
+  - stageId: sushi-b
+    title: Leaf Wrap Sushi
+    theme: Sushi
+    description: Fit everything neatly into the sushi!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LeafWrapSushi #NeatPack'
+  - stageId: sushi-c
+    title: Mise en place
+    theme: Sushi
+    description: Fit everything neatly into the sushi!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Miseenplace #NeatPack'
+  - stageId: sushi-d
+    title: Sushi Platter
+    theme: Sushi
+    description: Fit everything neatly into the sushi!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SushiPlatter #NeatPack'
+  - stageId: westernfood-a
+    title: Sizzling Steak
+    theme: Western Food
+    description: Fit everything neatly into the western food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SizzlingSteak #NeatPack'
+  - stageId: westernfood-b
+    title: Ratatouille
+    theme: Western Food
+    description: Fit everything neatly into the western food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Ratatouille #NeatPack'
+  - stageId: westernfood-c
+    title: Beef Wellington
+    theme: Western Food
+    description: Fit everything neatly into the western food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BeefWellington #NeatPack'
+  - stageId: westernfood-d
+    title: Cheese Fondue
+    theme: Western Food
+    description: Fit everything neatly into the western food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CheeseFondue #NeatPack'
+  - stageId: fastfood-a
+    title: Fast Pizza Box
+    theme: Fast Food
+    description: Fit everything neatly into the fast food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FastPizzaBox #NeatPack'
+  - stageId: fastfood-b
+    title: Crispy Chicken Tray
+    theme: Fast Food
+    description: Fit everything neatly into the fast food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CrispyChickenTray #NeatPack'
+  - stageId: fastfood-c
+    title: Classic Burger Set
+    theme: Fast Food
+    description: Fit everything neatly into the fast food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ClassicBurgerSet #NeatPack'
+  - stageId: fastfood-d
+    title: Fresh Taco Plate
+    theme: Fast Food
+    description: Fit everything neatly into the fast food!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FreshTacoPlate #NeatPack'
+  - stageId: breakfastfam-a
+    title: Sweet Breakfast
+    theme: Breakfast Family
+    description: Fit everything neatly into the breakfast family!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SweetBreakfast #NeatPack'
+  - stageId: breakfastfam-b
+    title: Coffee morning
+    theme: Breakfast Family
+    description: Fit everything neatly into the breakfast family!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Coffeemorning #NeatPack'
+  - stageId: breakfastfam-c
+    title: American Breakfast
+    theme: Breakfast Family
+    description: Fit everything neatly into the breakfast family!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#AmericanBreakfast #NeatPack'
+  - stageId: breakfastfam-d
+    title: Ramen Bowl
+    theme: Breakfast Family
+    description: Fit everything neatly into the breakfast family!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#RamenBowl #NeatPack'
+  - stageId: painting-a
+    title: Art Picnic Set
+    theme: Painting
+    description: Fit everything neatly into the painting!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ArtPicnicSet #NeatPack'
+  - stageId: painting-b
+    title: Painting Corner
+    theme: Painting
+    description: Fit everything neatly into the painting!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#PaintingCorner #NeatPack'
+  - stageId: painting-c
+    title: Little Artist
+    theme: Painting
+    description: Fit everything neatly into the painting!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LittleArtist #NeatPack'
+  - stageId: painting-d
+    title: Dreamy Gallery
+    theme: Painting
+    description: Fit everything neatly into the painting!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#DreamyGallery #NeatPack'
+  - stageId: desk-a
+    title: Cozy Study
+    theme: Desk Decor
+    description: Fit everything neatly into the desk decor!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CozyStudy #NeatPack'
+  - stageId: desk-b
+    title: Sweet Corner
+    theme: Desk Decor
+    description: Fit everything neatly into the desk decor!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SweetCorner #NeatPack'
+  - stageId: desk-c
+    title: Calm Workspace
+    theme: Desk Decor
+    description: Fit everything neatly into the desk decor!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CalmWorkspace #NeatPack'
+  - stageId: desk-d
+    title: Gaming Time
+    theme: Desk Decor
+    description: Fit everything neatly into the desk decor!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GamingTime #NeatPack'
+  - stageId: garden-a
+    title: Little Garden
+    theme: Garden
+    description: Fit everything neatly into the garden!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LittleGarden #NeatPack'
+  - stageId: garden-b
+    title: Blooming Corner
+    theme: Garden
+    description: Fit everything neatly into the garden!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BloomingCorner #NeatPack'
+  - stageId: garden-c
+    title: Garden Time
+    theme: Garden
+    description: Fit everything neatly into the garden!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GardenTime #NeatPack'
+  - stageId: garden-d
+    title: Flower Stand
+    theme: Garden
+    description: Fit everything neatly into the garden!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FlowerStand #NeatPack'
+  - stageId: picnic-e
+    title: Spring Bento
+    theme: Picnic Session
+    description: Fit everything neatly into the picnic session!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SpringBento #NeatPack'
+  - stageId: picnic-f
+    title: Summer Picnic
+    theme: Picnic Session
+    description: Fit everything neatly into the picnic session!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SummerPicnic #NeatPack'
+  - stageId: picnic-g
+    title: Autumn Basket
+    theme: Picnic Session
+    description: Fit everything neatly into the picnic session!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#AutumnBasket #NeatPack'
+  - stageId: picnic-h
+    title: Winter Treats
+    theme: Picnic Session
+    description: Fit everything neatly into the picnic session!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#WinterTreats #NeatPack'
+  - stageId: gift-d
+    title: Graduation Gift
+    theme: Gift Box
+    description: Fit everything neatly into the gift box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#GraduationGift #NeatPack'
+  - stageId: gift-b
+    title: Lavender Stationery Box
+    theme: Gift Box
+    description: Fit everything neatly into the gift box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#LavenderStationeryBox #NeatPack'
+  - stageId: gift-c
+    title: Romantic Present
+    theme: Gift Box
+    description: Fit everything neatly into the gift box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#RomanticPresent #NeatPack'
+  - stageId: gift-a
+    title: Birthday Gift
+    theme: Gift Box
+    description: Fit everything neatly into the gift box!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BirthdayGift #NeatPack'
+  - stageId: thefridge-a
+    title: Cozy Fridge
+    theme: The Fridge
+    description: Fit everything neatly into the the fridge!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#CozyFridge #NeatPack'
+  - stageId: thefridge-b
+    title: Side refrigerator
+    theme: The Fridge
+    description: Fit everything neatly into the the fridge!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Siderefrigerator #NeatPack'
+  - stageId: thefridge-c
+    title: Freezer Restock
+    theme: The Fridge
+    description: Fit everything neatly into the the fridge!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FreezerRestock #NeatPack'
+  - stageId: thefridge-d
+    title: Kitchen Pantry
+    theme: The Fridge
+    description: Fit everything neatly into the the fridge!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#KitchenPantry #NeatPack'
+  - stageId: asiahotpot-a
+    title: Sichuan Hotpot
+    theme: Asia Hotpot
+    description: Fit everything neatly into the asia hotpot!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SichuanHotpot #NeatPack'
+  - stageId: asiahotpot-b
+    title: Twin Hotpot
+    theme: Asia Hotpot
+    description: Fit everything neatly into the asia hotpot!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#TwinHotpot #NeatPack'
+  - stageId: asiahotpot-c
+    title: Hotpot Night
+    theme: Asia Hotpot
+    description: Fit everything neatly into the asia hotpot!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#HotpotNight #NeatPack'
+  - stageId: asiahotpot-d
+    title: Hotpot Family
+    theme: Asia Hotpot
+    description: Fit everything neatly into the asia hotpot!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#HotpotFamily #NeatPack'
+  - stageId: lunch-b
+    title: Italian Spaghetti
+    theme: Lunch
+    description: Fit everything neatly into the lunch!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ItalianSpaghetti #NeatPack'
+  - stageId: lunch-c
+    title: Bento Lunch Box
+    theme: Lunch
+    description: Fit everything neatly into the lunch!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BentoLunchBox #NeatPack'
+  - stageId: lunch-d
+    title: Outdoor BBQ Party
+    theme: Lunch
+    description: Fit everything neatly into the lunch!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#OutdoorBBQParty #NeatPack'
+  - stageId: lunch-e
+    title: Korean Feast
+    theme: Lunch
+    description: Fit everything neatly into the lunch!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#KoreanFeast #NeatPack'
+  - stageId: brunch-a
+    title: Fish'n Chip
+    theme: Brunch Meal
+    description: Fit everything neatly into the brunch meal!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#FishnChip #NeatPack'
+  - stageId: brunch-b
+    title: Oatmeal
+    theme: Brunch Meal
+    description: Fit everything neatly into the brunch meal!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#Oatmeal #NeatPack'
+  - stageId: brunch-c
+    title: Simple Breakfast
+    theme: Brunch Meal
+    description: Fit everything neatly into the brunch meal!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#SimpleBreakfast #NeatPack'
+  - stageId: brunch-d
+    title: ColdCut
+    theme: Brunch Meal
+    description: Fit everything neatly into the brunch meal!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#ColdCut #NeatPack'
+  levels:
+  - {fileID: 4900000, guid: b7301284af3f8ac4e8507b218ae43fd0, type: 3}
+  - {fileID: 4900000, guid: ab3e6b68d09ee044f89048ea91f97b7e, type: 3}
+  - {fileID: 4900000, guid: 00582c1f9605b614db19e77fd21fc2e6, type: 3}
+  - {fileID: 4900000, guid: 6a8bba20be94e264a912c8e9116adfea, type: 3}
+  - {fileID: 4900000, guid: cafb3c6b8685e7845a04f76a1709de79, type: 3}
+  - {fileID: 4900000, guid: dfa122e7d041586499f4abbc73ef24f6, type: 3}
+  - {fileID: 4900000, guid: 94cc717b2bba83f48aaae8efe7bacadd, type: 3}
+  - {fileID: 4900000, guid: b98487455dc2c324ba80afe43614c078, type: 3}
+  - {fileID: 4900000, guid: cb7cd991bfb2a784f8477d33963a7eb9, type: 3}
+  - {fileID: 4900000, guid: d0d8a27809f1e83469a1fac2cc028f76, type: 3}
+  - {fileID: 4900000, guid: 91dc8d8cae82a7f45880a1167bd39d60, type: 3}
+  - {fileID: 4900000, guid: efb7fe897ba2e504f8cf0ed13006af72, type: 3}
+  - {fileID: 4900000, guid: bfd704139047bf84cb39f4d49bc1ced6, type: 3}
+  - {fileID: 4900000, guid: 6c2413a69bf0e794f8ab4051062c4eb3, type: 3}
+  - {fileID: 4900000, guid: 26402e059224f30478b69e7630431a8b, type: 3}
+  - {fileID: 4900000, guid: 49e000b3e9a2f8f4280de385cf0ce35f, type: 3}
+  - {fileID: 4900000, guid: f2f2642037f0d104795c6090655cb0bc, type: 3}
+  - {fileID: 4900000, guid: 83beb01f865d3764584b45b7eeda044c, type: 3}
+  - {fileID: 4900000, guid: 5ba214f9dc7fdc1479ff1db53b2dc833, type: 3}
+  - {fileID: 4900000, guid: 44c13dc341eed71498f82fd78564ce32, type: 3}
+  - {fileID: 4900000, guid: b682bacd8b2baae4d9d5a1c142085a8c, type: 3}
+  - {fileID: 4900000, guid: 1eb871be2696b4a4fbf0e7a778c8fac9, type: 3}
+  - {fileID: 4900000, guid: 64257c2a3db1b5b46abbace754e20f38, type: 3}
+  - {fileID: 4900000, guid: acba046a7b138994bb8b376a9f7a1e9f, type: 3}
+  - {fileID: 4900000, guid: 8c2527a8b6e14974890b58e3279debd3, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  levelArts:
+  - {fileID: 11400000, guid: 2276b4febb5efcc4c80809bf8ca44ffd, type: 2}
+  - {fileID: 11400000, guid: 484a7f689149a3e4e8728f8ec68cf238, type: 2}
+  - {fileID: 11400000, guid: fd59c49345e829e4b9bba326d1a4aadf, type: 2}
+  - {fileID: 11400000, guid: d109e6cc538cdfb458ba0b5a4b734df4, type: 2}
+  - {fileID: 11400000, guid: e419004f96b12ec49b42cbbf8218e073, type: 2}
+  - {fileID: 11400000, guid: f3e02e8014e17a543a7b38d64466375e, type: 2}
+  - {fileID: 11400000, guid: 4a1e56ec1d8749346a7dcaf72dd0fff9, type: 2}
+  - {fileID: 11400000, guid: 013ccc7b4934f924dac60b93001290db, type: 2}
+  - {fileID: 11400000, guid: 3c8b6b418c2a3ee4ea3d32faeaf7f6cc, type: 2}
+  - {fileID: 11400000, guid: 289d0cac4bde2b64cbcf450ca8085e2c, type: 2}
+  - {fileID: 11400000, guid: 68278cc7cc13c944082e80d262c92a97, type: 2}
+  - {fileID: 11400000, guid: 28e9451c9545266439fa92a50ccad584, type: 2}
+  - {fileID: 11400000, guid: 967d4ad617322c749a4a5bce41fc30aa, type: 2}
+  - {fileID: 11400000, guid: ee5e4134feed7f14cbed25736a32d33a, type: 2}
+  - {fileID: 11400000, guid: 9f65587fee7c63f4685cdd0823267103, type: 2}
+  - {fileID: 11400000, guid: 21939a576cd75e045aac60c3d27c4772, type: 2}
+  - {fileID: 11400000, guid: 503bcb254d4fd6543afbbe8449b517c9, type: 2}
+  - {fileID: 11400000, guid: 11c30c3b53831824496495ed05b35397, type: 2}
+  - {fileID: 11400000, guid: 920b28ce0c8af54448615ee6720a22fd, type: 2}
+  - {fileID: 11400000, guid: 5949e00a5945cf149b22dd07f255e0d0, type: 2}
+  - {fileID: 11400000, guid: bd162e5915536dc4bb62387965c8a864, type: 2}
+  - {fileID: 11400000, guid: da55e92d640f13d449884255ea15b8ee, type: 2}
+  - {fileID: 11400000, guid: fe781758240d5a847b966b83ed5ad02d, type: 2}
+  - {fileID: 11400000, guid: 2f4bf0f5d175ff34795fd1bac71db133, type: 2}
+  - {fileID: 11400000, guid: a4f873d861bb9064da7666e4b8035698, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  backgroundColor: {r: 0.98, g: 0.8, b: 0.76, a: 1}

@@ -1,0 +1,630 @@
+using System.Collections.Generic;
+using System.IO;
+using System.Text.RegularExpressions;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+
+/// <summary>
+/// Builder — dữ liệu level:
+///   - GameConfig.levels   : level_###.json đặt đúng index (### - 1); thiếu số nào thì chỗ đó để trống.
+///   - GameConfig.levelArts: LevelArtSO sinh cho mỗi level có JSON, từ thư mục Art/Ingame/&lt;chapter&gt;/L###_&lt;stageId&gt;/
+///       1_nen (nền) · 2_khung_chua (khung; file "*_top*" = phần trước vẽ đè đồ) · 5/6/7 (sprite block theo defId)
+///       · 8_anh_thang_that/&lt;stageId&gt;.png (ảnh thắng).
+///     Bố cục world: mặc định 1 bảng ở trên + khay 4xN ở dưới; level có số đo riêng thì ghi trong LayoutOverrides.
+///     Asset LevelArt do builder sinh lại mỗi lần build — chỉnh bố cục ở đây, không chỉnh tay asset.
+/// </summary>
+public static partial class GameBuilder
+{
+    const string LevelArtDir = ConfigDir + "/LevelArt";
+    const string IngameArtDir = ArtDir + "/Ingame";
+
+    const float LevelCellSize = 1.25f;
+    const float LevelCellGap = 0.04f;
+    static readonly Vector2 DefaultTrayCenter = new Vector2(0f, -4.3f);
+    const float DefaultBoardCenterY = 3.18f;
+
+    /// <summary>
+    /// Số đo riêng theo stage, tính bằng PIXEL của ảnh khung (gốc = tâm ảnh, y hướng lên):
+    ///   cellPx    = khoảng cách 1 ô trên ảnh (bước ô = cellSize + cellGap) -> quyết định tỉ lệ khung;
+    ///   grids     = tâm lòng chứa ứng với từng lưới bảng;
+    ///   frontPx   = lệch phần trước (_top) so với vị trí căn đáy-giữa.
+    /// containerCenter = tâm khung trong world.
+    /// </summary>
+    class LayoutOverride
+    {
+        public Vector2 containerCenter;
+        public float cellPx;
+        public Dictionary<string, Vector2> grids = new Dictionary<string, Vector2>();
+        public Vector2 frontPx;
+        /// <summary>0 = mặc định LevelCellSize. Khung cao/to thì giảm để vừa màn hình.</summary>
+        public float cellSize;
+        /// <summary>null = DefaultTrayCenter.</summary>
+        public Vector2? trayCenter;
+        /// <summary>Lớp đè thêm: tên file trong 2_khung_chua -> tâm pixel (gốc = tâm khung, y lên).</summary>
+        // Các lớp ảnh: tên file -> tâm pixel (x, y) [, z = hệ số co giãn, 0 = 1]. Tên có hậu tố "#n" để dùng 1 ảnh nhiều lần.
+        public Dictionary<string, Vector3> overlays = new Dictionary<string, Vector3>();
+        /// <summary>Lớp lót DƯỚI khung (thảm...): tên file trong 2_khung_chua -> tâm pixel.</summary>
+        public Dictionary<string, Vector3> underlays = new Dictionary<string, Vector3>();
+        /// <summary>Đồ trang trí nằm cố định trên bảng (ô inactive): tên file trong 3_trang_tri -> tâm pixel.</summary>
+        public Dictionary<string, Vector3> decor = new Dictionary<string, Vector3>();
+        /// <summary>Tên file khung khi 2_khung_chua có nhiều ảnh (null = ảnh đầu tiên không phải _top).</summary>
+        public string containerName;
+        /// <summary>Tên file phần trước (vẽ đè đồ, căn đáy-giữa + frontPx). null = file "*_top*" đầu tiên; "" = không có.</summary>
+        public string frontName;
+    }
+
+    static readonly Dictionary<string, LayoutOverride> LayoutOverrides = new Dictionary<string, LayoutOverride>
+    {
+        // valivintage 1145x770: lòng vali x 36..1093, 4 ô ngang.
+        ["suitcase-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.7f),
+            cellPx = 1145f / 5.75f * (LevelCellSize + LevelCellGap),
+            grids = { ["Grid_1"] = new Vector2(-8f, 95f) },
+        },
+        // valinhohaingan 1231x960: 2 ngăn, đáy ngăn trái x 90..530, phải x 665..1108, y 140..780 (từ đỉnh).
+        ["suitcase-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 215f,
+            grids = { ["Grid_1"] = new Vector2(-305f, 20f), ["Grid_2"] = new Vector2(271f, 20f) },
+            frontPx = new Vector2(-10f, 30f),
+        },
+        // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x208, túi ~225 px), ngăn dưới 5x3.
+        // 3 túi phải chứa Grid_2/4/5 (túi 1-2 để trống như ảnh thắng). Khung cao -> ô nhỏ hơn.
+        ["suitcase-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 228f,
+            cellSize = 1.12f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(0f, -330f),
+                ["Grid_2"] = new Vector2(35f, 487f),     // túi 3
+                ["Grid_4"] = new Vector2(261f, 487f),    // túi 4
+                ["Grid_5"] = new Vector2(487f, 487f),    // túi 5
+            },
+            overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 338f) },
+        },
+        // valiconvit 953x1041: vali chữ L, lòng 4x4 bỏ góc trên-trái 2x2 (ô ~202 px), tâm lưới (0, 86).
+        // valiconvit_top khớp ở dy 783 (mặc định 811) -> lệch lên 28 px. BG22_2 = thảm lót dưới vali.
+        ["suitcase-d"] = new LayoutOverride
+        {
+            containerName = "valiconvit",
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 202f,
+            grids = { ["Grid_1"] = new Vector2(0f, 86f) },
+            frontPx = new Vector2(0f, 28f),
+            underlays = { ["BG22_2"] = new Vector2(-40f, -60f) },
+        },
+        // hopquasinhnhat 1121x994: lòng hộp (giấy rơm) x 84..1036, y 112..770 (từ đỉnh) -> 4x3 ô ~228 px, tâm (0, 56).
+        // _top khớp ở dy 741 (mặc định 791). Thiệp "Happy" (3_trang_tri, 2x1) nằm cố định ở 2 ô dưới-phải (inactive).
+        ["sweetgifts-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 228f,
+            grids = { ["Grid_1"] = new Vector2(0f, 56f) },
+            frontPx = new Vector2(0f, 50f),
+            decor = { ["thiepquatang_2x1"] = new Vector2(228f, -172f) },
+        },
+        // hopquamotherday 1135x1384 (không có _top): lòng giấy lụa x 80..1050, y 222..1170 (từ đỉnh) -> 4x4 ô ~238 px, tâm (-2, -4).
+        // Nước hoa (1x2, ô 3,0-1) + scrunchie (ô 2,0) là đồ trang trí cố định (3_trang_tri). Khung cao -> ô nhỏ hơn.
+        ["sweetgifts-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 238f,
+            cellSize = 1.12f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-2f, -4f) },
+            decor =
+            {
+                ["chainuochoa_1x2"] = new Vector2(355f, -242f),
+                ["daybuoctocscrunchie_1x1"] = new Vector2(117f, -361f),
+            },
+        },
+        // hopgiay01 1042x1045 (hộp bướm): 5 ngăn — trên-trái/trên-giữa 2x2 (y 147..417), dưới-trái/dưới-giữa 2x3 (y 430..798),
+        // cột phải 1x4 (x 708..855, dư 1 khoảng dưới cho ngôi sao Decor_90). Ô ~128 px; khung to -> ô nhỏ.
+        // top_1 = viền trước (lệch -12, +77 so với căn đáy); top_2/top_3 = vách ngăn đè lên đồ (tâm tìm bằng so khớp ảnh).
+        ["sweetgifts-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 128f,
+            cellSize = 0.95f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-233.5f, -91.5f),
+                ["Grid_2"] = new Vector2(40.5f, -91.5f),
+                ["Grid_3"] = new Vector2(-233.5f, 240.5f),
+                ["Grid_4"] = new Vector2(40.5f, 240.5f),
+                ["Grid_5"] = new Vector2(260.5f, 119.5f),
+            },
+            frontPx = new Vector2(-12f, 77f),
+            overlays = { ["hopgiay01_top_2"] = new Vector2(-89f, 83f), ["hopgiay01_top_3"] = new Vector2(41.5f, 52.5f) },
+            decor = { ["Decor_90"] = new Vector2(260.5f, -205.5f) },
+        },
+        // hopquanao01 1018x1249 (nắp mở phía trên): 2 ngăn 3x5, ô ~135 px; ngăn trái tâm (-219, -155.5), phải (227.5, -155.5).
+        // _top khớp ở dy 1108 (mặc định 1130). 3 món trang trí (túi thơm, kẹp, scrunchie) chiếm cột phải ngăn phải (inactive);
+        // khăn hồng Bag_52_04 lót dưới góc trái (không chiếm ô).
+        ["sweetgifts-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 135f,
+            cellSize = 0.8f,
+            grids = { ["Grid_1"] = new Vector2(-219f, -155.5f), ["Grid_2"] = new Vector2(227.5f, -155.5f) },
+            frontPx = new Vector2(0.5f, 22f),
+            decor =
+            {
+                ["Bag_52_04"] = new Vector2(-286.5f, -358f),
+                ["Bag_52_03"] = new Vector2(362.5f, 114.5f),
+                ["Bag_52_02"] = new Vector2(362.5f, -20.5f),
+                ["Bag_52_01"] = new Vector2(362.5f, -155.5f),
+            },
+        },
+        // vinuong1 823x594: vỉ nướng x 116..699, y 43..459 (từ đỉnh) -> 4x3 ô ~143 px, tâm (-4, 46).
+        ["grill-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 143f,
+            grids = { ["Grid_1"] = new Vector2(-4f, 46f) },
+        },
+        // vinuong2 1198x1016 (lò tròn): vỉ x 79..1108, y 12..931 -> lưới 4x4 ô ~175 px ở giữa, tâm (-5, 36).
+        // 3_trang_tri: vòng rau củ bag_10_01 lót quanh mép vỉ, bánh mì tuỷ bò (trái) + cà tím (phải) nằm ngoài lưới.
+        ["grill-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 175f,
+            cellSize = 1.12f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-5f, 36f) },
+            decor =
+            {
+                ["bag_10_01"] = new Vector2(-5f, 36f),
+                ["xuongtuybonuong_1x2_"] = new Vector2(-440f, 36f),
+                ["nhieucatimnuong_1x2"] = new Vector2(430f, 36f),
+            },
+        },
+        // vinuong1_dim: cùng khung với grill-a (823x594) -> 4x3 ô 143 px, tâm (-4, 46). Cà chua nướng (2x1) nằm sẵn ô (0..1, 2).
+        ["grill-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 143f,
+            grids = { ["Grid_1"] = new Vector2(-4f, 46f) },
+            decor = { ["caycachuanuong_2x1"] = new Vector2(-147f, 189f) },
+        },
+        // vinuong4_on 1257x592 (than hồng): vỉ x 126..1131, y 21..559 -> 6x3 ô ~172 px, tâm (0, 6).
+        ["grill-d"] = new LayoutOverride
+        {
+            containerName = "vinuong4_on",
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 172f,
+            cellSize = 1.15f,
+            grids = { ["Grid_1"] = new Vector2(0f, 6f) },
+        },
+        // hopbanhdonut 761x764: 4 ngăn 2x2 (ô ~130 px). _top khớp lệch +24; 2 thanh vách ngang (top_2*) đè lên đồ.
+        ["sweetbox-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.7f),
+            cellPx = 130f,
+            cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-163f, 172f),
+                ["Grid_2"] = new Vector2(167f, 172f),
+                ["Grid_3"] = new Vector2(-163f, -140.5f),
+                ["Grid_4"] = new Vector2(167f, -140.5f),
+            },
+            frontPx = new Vector2(0f, 24f),
+            overlays = { ["hopbanhdonut_top_2"] = new Vector2(0f, 13.5f), ["hopbanhdonut_top_2_1_0"] = new Vector2(0f, 34f) },
+        },
+        // hopchoco 958x626: 12 hốc 4x3 (cột cách 142 px, hàng tâm y 104/229/353 từ đỉnh) = 3 lưới 4x1.
+        // 8 hốc có sẵn socola trang trí (3_trang_tri, ảnh 280 px -> x0.5), 4 hốc trống cho người chơi. Khăn ren BG14_2 lót dưới (x0.55).
+        ["sweetbox-b"] = new LayoutOverride
+        {
+            containerName = "hopchoco",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 142f,
+            grids = { ["Grid_1"] = new Vector2(0f, 209f), ["Grid_2"] = new Vector2(0f, 84f), ["Grid_3"] = new Vector2(0f, -40f) },
+            underlays = { ["BG14_2"] = new Vector3(0f, -60f, 0.55f) },
+            decor =
+            {
+                ["viensocoladenhinhcau_1x1"] = new Vector3(-71f, 209f, 0.5f),
+                ["viensocolatrangvuonghinhmeo_1x1"] = new Vector3(213f, 209f, 0.5f),
+                ["viensocolatranghinhcau_1x1"] = new Vector3(-213f, 84f, 0.5f),
+                ["viensocoladenvuonghinhmeo_1x1"] = new Vector3(71f, 84f, 0.5f),
+                ["viensocoladenhinhcau_1x1#2"] = new Vector3(213f, 84f, 0.5f),
+                ["viensocoladenvuonghinhmeo_1x1#2"] = new Vector3(-213f, -40f, 0.5f),
+                ["viensocolatranghinhcau_1x1#2"] = new Vector3(-71f, -40f, 0.5f),
+                ["viensocolatrangvuonghinhmeo_1x1#2"] = new Vector3(71f, -40f, 0.5f),
+            },
+        },
+        // hopcake 1377x612: lòng hộp x 230..1148, y 84..467 -> lưới 3x2 ô 200 px ở giữa, tâm (0, 31). _top lệch +37. Nền 2 mảnh.
+        ["sweetbox-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            grids = { ["Grid_1"] = new Vector2(0f, 31f) },
+            frontPx = new Vector2(0.5f, 37f),
+        },
+        // hopkeo 1533x895: hộp tròn tâm (-17.5, 30), 6 khe nan quạt cách tâm ~264 px, mỗi khe = lưới 2x2 có tag
+        // (A trên, B trên-phải, C dưới-phải, D dưới, E dưới-trái, F trên-trái — theo ảnh thắng). Ô 160 px (món ~320 px).
+        ["sweetbox-d"] = new LayoutOverride
+        {
+            containerName = "hopkeo",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 160f,
+            cellSize = 0.8f,
+            grids =
+            {
+                ["Grid_A"] = new Vector2(-17.5f, 294f),
+                ["Grid_B"] = new Vector2(211.5f, 162f),
+                ["Grid_C"] = new Vector2(211.5f, -102f),
+                ["Grid_D"] = new Vector2(-17.5f, -234f),
+                ["Grid_E"] = new Vector2(-246.5f, -102f),
+                ["Grid_F"] = new Vector2(-246.5f, 162f),
+            },
+            frontPx = new Vector2(-17.5f, 38f),
+            overlays = { ["nhieukeobocnhieumau_2x2"] = new Vector3(-17.5f, 30f, 0.9f) },
+        },
+        // tuidungdolen 932x1179: nắp (lòng 800x438, tâm y 250) + ngăn dưới (800x390, tâm y -187) -> 2 lưới 4x2 ô 185 px.
+        // _bottom = mép trước ngăn dưới; _top = túi lưới trên nắp.
+        ["kitpack-a"] = new LayoutOverride
+        {
+            containerName = "tuidungdolen",
+            frontName = "tuidungdolen_bottom",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 185f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(0f, 250f), ["Grid_2"] = new Vector2(0f, -200f) },
+            frontPx = new Vector2(0.5f, 46f),
+            overlays = { ["tuidungdolen_top"] = new Vector2(1f, 200f) },
+        },
+        // tuidungdocattoc 1056x1396: nắp (lòng ~840x428, tâm y 418) + ngăn dưới (tâm y ~-150) -> 2 lưới 4x2 ô 200 px.
+        ["kitpack-b"] = new LayoutOverride
+        {
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 200f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(4f, 418f), ["Grid_2"] = new Vector2(4f, -150f) },
+            overlays = { ["tuidungdocattoc_top"] = new Vector2(4f, 330f) },
+        },
+        // tuidungdodientu 817x1328: nắp xanh (675x472, tâm (-13, 362)) + ngăn dưới (tâm (-10, -191)) -> 2 lưới 3x2 ô 200 px.
+        ["kitpack-c"] = new LayoutOverride
+        {
+            containerName = "tuidungdodientu",
+            frontName = "tuidungdodientu_bottom",
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 200f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-13f, 362f), ["Grid_2"] = new Vector2(-11f, -200f) },
+            frontPx = new Vector2(-13.5f, 51f),
+            overlays = { ["tuidungdodientu_top"] = new Vector2(-13.5f, 280f) },
+        },
+        // tuidungdocuutzhuong 1176x1335: nắp (806x442, tâm (-7, 268)) + ngăn dưới (890x464, tâm (-6, -288)) -> 2 lưới 4x2 ô 200 px.
+        // _top = mép trước (lệch +36); _top_1 = túi lưới trên nắp.
+        ["kitpack-d"] = new LayoutOverride
+        {
+            containerName = "tuidungdocuutzhuong",
+            frontName = "tuidungdocuutzhuong_top",
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 200f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-7f, 268f), ["Grid_2"] = new Vector2(-6f, -300f) },
+            frontPx = new Vector2(0.5f, 36f),
+            overlays = { ["tuidungdocuutzhuong_top_1"] = new Vector2(-5.5f, 204f) },
+        },
+        // tuiskincare 1113x1788: nắp (lòng 940x591, tâm y 497) = Grid_2 4x2; ngăn dưới (951x675, tâm y -304) = Grid_1 4x3. Ô 220 px.
+        // _bottom = mép trước; _top = túi lưới dưới nắp.
+        ["travel-e"] = new LayoutOverride
+        {
+            containerName = "tuiskincare",
+            frontName = "tuiskincare_bottom",
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 220f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-3f, -295f), ["Grid_2"] = new Vector2(-3f, 497f) },
+            frontPx = new Vector2(0.5f, 58f),
+            overlays = { ["tuiskincare_top"] = new Vector2(-2.5f, 330f) },
+        },
+        // valimuadong 1150x1187: lòng 925x819 tâm (15.5, 50) -> 4x4 ô 205 px.
+        ["travel-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 205f,
+            grids = { ["Grid_1"] = new Vector2(15f, 45f) },
+            frontPx = new Vector2(-3.5f, 29f),
+        },
+        // validulich2 1363x1385: nắp (906x456, tâm (-6.5, 274.5)) + ngăn dưới (907x474, tâm (-20, -333.5)) -> 2 lưới 4x2 ô 225 px.
+        ["travel-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 225f,
+            grids = { ["Grid_1"] = new Vector2(-6.5f, 274.5f), ["Grid_2"] = new Vector2(-20f, -333.5f) },
+            frontPx = new Vector2(19f, 43f),
+        },
+        // validulich 1899x1367 mở ngang: nửa trái (680x905, tâm (-458.5, -19)), nửa phải (686x906, tâm (440.5, -8.5)) -> 2 lưới 3x4 ô 226 px.
+        // BG24_2 = khăn lót dưới vali.
+        ["travel-d"] = new LayoutOverride
+        {
+            containerName = "validulich",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 226f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-458.5f, -19f), ["Grid_2"] = new Vector2(440.5f, -8.5f) },
+            frontPx = new Vector2(-8.5f, 37f),
+            underlays = { ["BG24_2"] = new Vector2(0f, -40f) },
+        },
+        // hopgodungcongcu 1255x1464: lòng 1078x1031 tâm (-2.5, 140.5) -> 4x4 ô 255 px.
+        ["drawingspace-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 255f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-2.5f, 135f) },
+            frontPx = new Vector2(0f, 82f),
+        },
+    };
+
+    /// <summary>Đồng bộ levels + levelArts theo số file level_###.json.</summary>
+    static void SyncLevels(GameConfigSO cfg)
+    {
+        Directory.CreateDirectory(LevelArtDir);
+        var jsons = LoadLevelJsons();
+        int count = Mathf.Max(cfg.levelInfos != null ? cfg.levelInfos.Length : 0, 0);
+        var byIndex = new Dictionary<int, TextAsset>();
+        var re = new Regex(@"level_(\d+)$");
+        foreach (var j in jsons)
+        {
+            var m = re.Match(j.name);
+            if (!m.Success) { Debug.LogWarning($"[{GameInfo.Name}] Bỏ qua {j.name}: tên phải là level_###.json"); continue; }
+            int index = int.Parse(m.Groups[1].Value) - 1;
+            byIndex[index] = j;
+            count = Mathf.Max(count, index + 1);
+        }
+
+        cfg.levels = new TextAsset[count];
+        cfg.levelArts = new LevelArtSO[count];
+        foreach (var kv in byIndex)
+        {
+            cfg.levels[kv.Key] = kv.Value;
+            var model = JsonUtility.FromJson<LevelModel>(kv.Value.text);
+            cfg.levelArts[kv.Key] = CreateLevelArt(kv.Key + 1, model);
+        }
+        Debug.Log($"[{GameInfo.Name}] Level có dữ liệu: {byIndex.Count}/{count}.");
+    }
+
+    static LevelArtSO CreateLevelArt(int number, LevelModel model)
+    {
+        string path = $"{LevelArtDir}/level_{number:000}.asset";
+        var art = AssetDatabase.LoadAssetAtPath<LevelArtSO>(path);
+        if (art == null)
+        {
+            art = ScriptableObject.CreateInstance<LevelArtSO>();
+            AssetDatabase.CreateAsset(art, path);
+        }
+
+        art.stageId = model.stageId;
+        art.cellSize = LevelCellSize;
+        art.cellGap = LevelCellGap;
+
+        string dir = FindLevelArtDir(number, model.stageId);
+        if (dir == null) Debug.LogWarning($"[{GameInfo.Name}] Không thấy thư mục art L{number:000}_{model.stageId} trong {IngameArtDir}");
+
+        art.background = FirstSprite(dir, "1_nen", null);
+        art.backgroundBottom = SecondSprite(dir, "1_nen");
+        LayoutOverrides.TryGetValue(model.stageId ?? "", out var lov);
+        string cname = lov?.containerName;
+        art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top"));
+        string fname = lov?.frontName;
+        art.containerFront = fname == "" ? null : FirstSprite(dir, "2_khung_chua", n => fname != null ? n == fname : n.Contains("_top"));
+        art.overlays = new LevelArtSO.Overlay[0];
+        art.winPhoto = dir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/8_anh_thang_that/{model.stageId}.png") : null;
+
+        var blocks = new List<LevelArtSO.BlockArt>();
+        foreach (var def in model.defs)
+        {
+            Sprite s = null;
+            foreach (var sub in new[] { "5_mon_ban_dau", "6_mon_trung_gian", "7_mon_hoan_thanh" })
+            {
+                if (dir == null) break;
+                s = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{sub}/{def.id}.png");
+                if (s != null) break;
+            }
+            if (s == null) Debug.LogWarning($"[{GameInfo.Name}] Level {number}: thiếu sprite block '{def.id}'");
+            blocks.Add(new LevelArtSO.BlockArt { defId = def.id, sprite = s });
+        }
+        art.blocks = blocks.ToArray();
+
+        LayoutLevel(art, model);
+        EditorUtility.SetDirty(art);
+        return art;
+    }
+
+    static void LayoutLevel(LevelArtSO art, LevelModel model)
+    {
+        LayoutOverrides.TryGetValue(model.stageId ?? "", out var ov);
+        if (ov != null && ov.cellSize > 0f) art.cellSize = ov.cellSize;
+        float pitch = art.cellSize + art.cellGap;
+        var boardGrids = new List<GridModel>();
+        GridModel tray = null;
+        foreach (var g in model.grids)
+        {
+            if (g.id == PuzzleRules.InventoryId) tray = g; else boardGrids.Add(g);
+        }
+
+        var placements = new List<LevelArtSO.GridPlacement>();
+        float containerPxW = art.container != null ? art.container.rect.width : 1000f;
+        art.containerFrontOffset = Vector2.zero;
+
+        if (ov != null)
+        {
+            float k = pitch / ov.cellPx;          // world / pixel
+            art.containerCenter = ov.containerCenter;
+            art.containerWidth = containerPxW * k;
+            art.containerFrontOffset = ov.frontPx * k;
+            foreach (var g in boardGrids)
+            {
+                if (!ov.grids.TryGetValue(g.id, out var px))
+                {
+                    Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: LayoutOverrides thiếu {g.id}");
+                    px = Vector2.zero;
+                }
+                placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = ov.containerCenter + px * k });
+            }
+            var overlays = new List<LevelArtSO.Overlay>();
+            var layers = new List<(string sub, string name, Vector3 px, int order)>();
+            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -70));
+            foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45));
+            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40));
+            string levelDir = art.container != null
+                ? Path.GetDirectoryName(Path.GetDirectoryName(AssetDatabase.GetAssetPath(art.container))).Replace('\\', '/')
+                : null;
+            foreach (var kv in layers)
+            {
+                string file = kv.name.Split('#')[0];
+                var sp = levelDir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{levelDir}/{kv.sub}/{file}.png") : null;
+                if (sp == null) { Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: thiếu lớp {kv.name}.png"); continue; }
+                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f });
+            }
+            art.overlays = overlays.ToArray();
+        }
+        else
+        {
+            // Chưa đo: các lưới xếp ngang cách 0.4 quanh tâm bảng; khung ước lượng rộng hơn bảng ~12%.
+            float totalW = -0.4f;
+            foreach (var g in boardGrids) totalW += g.width * pitch - art.cellGap + 0.4f;
+            var boardCenter = new Vector2(0f, DefaultBoardCenterY);
+            float x = boardCenter.x - totalW * 0.5f;
+            foreach (var g in boardGrids)
+            {
+                float w = g.width * pitch - art.cellGap;
+                placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = new Vector2(x + w * 0.5f, boardCenter.y) });
+                x += w + 0.4f;
+            }
+            art.containerWidth = Mathf.Max(totalW, 1f) * 1.12f;
+            art.containerCenter = boardCenter - new Vector2(0f, 0.08f * art.containerWidth);
+            Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: bố cục khung ước lượng — thêm LayoutOverrides theo art.");
+        }
+
+        if (tray != null)
+            placements.Add(new LevelArtSO.GridPlacement { gridId = tray.id, center = ov?.trayCenter ?? DefaultTrayCenter });
+        art.grids = placements.ToArray();
+    }
+
+    static string FindLevelArtDir(int number, string stageId)
+    {
+        if (!Directory.Exists(IngameArtDir)) return null;
+        foreach (var d in Directory.GetDirectories(IngameArtDir, $"L{number:000}_{stageId}", SearchOption.AllDirectories))
+            return d.Replace('\\', '/');
+        return null;
+    }
+
+    /// <summary>Ảnh thứ 2 (theo tên) trong thư mục, hoặc null — dùng cho nền 2 mảnh.</summary>
+    static Sprite SecondSprite(string dir, string sub)
+    {
+        if (dir == null || !Directory.Exists($"{dir}/{sub}")) return null;
+        var files = Directory.GetFiles($"{dir}/{sub}", "*.png");
+        if (files.Length < 2) return null;
+        System.Array.Sort(files, string.CompareOrdinal);
+        return AssetDatabase.LoadAssetAtPath<Sprite>(files[1].Replace('\\', '/'));
+    }
+
+    static Sprite FirstSprite(string dir, string sub, System.Func<string, bool> filter)
+    {
+        if (dir == null || !Directory.Exists($"{dir}/{sub}")) return null;
+        var files = Directory.GetFiles($"{dir}/{sub}", "*.png");
+        System.Array.Sort(files, string.CompareOrdinal);
+        foreach (var f in files)
+        {
+            string name = Path.GetFileNameWithoutExtension(f);
+            if (filter != null && !filter(name)) continue;
+            return AssetDatabase.LoadAssetAtPath<Sprite>(f.Replace('\\', '/'));
+        }
+        return null;
+    }
+
+    #region Scene level
+
+    const string LevelSceneDir = SceneDir + "/Levels";
+
+    static string LevelScenePath(int number) => $"{LevelSceneDir}/Level_{number:000}.unity";
+
+    /// <summary>Scene level đang có (đã sắp theo số) — để đưa vào Build Settings.</summary>
+    static List<string> LevelScenePaths()
+    {
+        var list = new List<string>();
+        if (!Directory.Exists(LevelSceneDir)) return list;
+        foreach (var f in Directory.GetFiles(LevelSceneDir, "Level_*.unity")) list.Add(f.Replace('\\', '/'));
+        list.Sort(string.CompareOrdinal);
+        return list;
+    }
+
+    [MenuItem(GameInfo.MenuRoot + "/Rebuild Level Scenes (overwrite)", priority = 5)]
+    static void RebuildLevelScenesMenu()
+    {
+        if (EditorApplication.isPlaying) return;
+        if (!EditorUtility.DisplayDialog(GameInfo.Name, "Dựng lại TOÀN BỘ scene Level_### từ LevelArt?\nChỉnh tay trong các scene đó sẽ mất.", "Dựng lại", "Huỷ")) return;
+        foreach (var path in LevelScenePaths()) AssetDatabase.DeleteAsset(path);
+        BuildAll();   // tạo lại mọi scene level còn thiếu (= tất cả)
+    }
+
+    /// <summary>
+    /// Mỗi level có JSON -> 1 scene Level_###.unity: nền, khung chứa, khay, gốc lưới + PuzzleBoardView (bake sẵn, chỉnh tay được).
+    /// overwrite = false: giữ nguyên scene đã có (không mất chỉnh tay), chỉ tạo scene còn thiếu.
+    /// </summary>
+    static void BuildLevelScenes(Ctx ctx, bool overwrite = false)
+    {
+        Directory.CreateDirectory(LevelSceneDir);
+        // NewScene(Single) dỡ asset chưa lưu khỏi bộ nhớ -> lưu rồi nạp lại config + LevelArt từ đĩa.
+        AssetDatabase.SaveAssets();
+        var cfg = AssetDatabase.LoadAssetAtPath<GameConfigSO>(GameConfigPath);
+        var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PoolPrefabDir + "/BlockView.prefab").GetComponent<BlockView>();
+        int made = 0;
+        for (int i = 0; i < cfg.levels.Length; i++)
+        {
+            if (cfg.levels[i] == null) continue;
+            string path = LevelScenePath(i + 1);
+            if (!overwrite && File.Exists(path)) continue;
+
+            var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+            var model = JsonUtility.FromJson<LevelModel>(cfg.levels[i].text);
+            var art = AssetDatabase.LoadAssetAtPath<LevelArtSO>($"{LevelArtDir}/level_{i + 1:000}.asset");
+            if (art == null) Debug.LogError($"[{GameInfo.Name}] Thiếu LevelArt level_{i + 1:000} — scene level sẽ thiếu nền/khung.");
+            var board = NewBoard(null, ctx, prefab, false);
+            board.Bake(model, art);
+            EditorSceneManager.SaveScene(scene, path);
+            made++;
+        }
+        Debug.Log($"[{GameInfo.Name}] Scene level: tạo {made}, tổng {LevelScenePaths().Count} ({LevelSceneDir}).");
+    }
+
+    #endregion
+
+    /// <summary>Thiết lập PuzzleBoardView (nằm trong scene level).</summary>
+    static PuzzleBoardView NewBoard(Transform parent, Ctx ctx, BlockView blockPrefab, bool pollPointer)
+    {
+        var go = new GameObject("PuzzleBoard");
+        if (parent != null) go.transform.SetParent(parent, false);
+        var board = go.AddComponent<PuzzleBoardView>();
+        board.pollPointer = pollPointer;
+        board.blockPrefab = blockPrefab;
+        board.cellSprite = ctx.square;
+        board.trayPanelSprite = ctx.uiSliced;
+        board.wrongMarkSprite = Art("UI/04_Man_choi_Gameplay/2_icon/ui_mergesai.png", ctx.circle);
+        board.fxGlowSprite = Art("UI/07_Ket_qua_Result/6_hieu_ung/glow1.png", ctx.circle);
+        board.fxSparkleSprite = Art("UI/00_Khoi_dong_Loading/6_hieu_ung/sparkle3.png", ctx.circle);
+        return board;
+    }
+
+    static BlockView CreateBlockPrefab()
+    {
+        var go = new GameObject("BlockView");
+        var sr = go.AddComponent<SpriteRenderer>();
+        var view = go.AddComponent<BlockView>();
+        view.sprite = sr;
+        return SavePrefab(go, PoolPrefabDir + "/BlockView.prefab").GetComponent<BlockView>();
+    }
+}

@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 1f84f0f0bb17b2148a7079fc93b016ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -721395284663117630
+    second: BG_picnic-f_0
+  - first:
+      213: -4960443953456291305
+    second: BG_picnic-f_1
+  - first:
+      213: -3952695550425293009
+    second: BG_picnic-f_2
+  - first:
+      213: -1306946792483032982
+    second: BG_picnic-f_3
+  - first:
+      213: 1555793487764327342
+    second: BG_picnic-f_4
+  - first:
+      213: 6566850471479117023
+    second: BG_picnic-f_5
+  - first:
+      213: -4175765755121137773
+    second: BG_picnic-f_6
+  - first:
+      213: -4814147451582499502
+    second: BG_picnic-f_7
+  - first:
+      213: -4171302247335005615
+    second: BG_picnic-f_8
+  - first:
+      213: 8142381367242688065
+    second: BG_picnic-f_9
+  - first:
+      213: 3179311714551486513
+    second: BG_picnic-f_10
+  - first:
+      213: -3750597216859067903
+    second: BG_picnic-f_11
+  - first:
+      213: 2539293711433650052
+    second: BG_picnic-f_12
+  - first:
+      213: 6013059169059927171
+    second: BG_picnic-f_13
+  - first:
+      213: -1728757566004823934
+    second: BG_picnic-f_14
+  - first:
+      213: -5233654897243148115
+    second: BG_picnic-f_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG_picnic-f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1476
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8530b8fc61df5f0800000000000000
+      internalID: -721395284663117630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1426
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712e0028186f82bb0800000000000000
+      internalID: -4960443953456291305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_2
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1293
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f12a3d6543529c0800000000000000
+      internalID: -3952695550425293009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_3
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1266
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6076b511daccdde0800000000000000
+      internalID: -1306946792483032982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_4
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1268
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab0f062fe9479510800000000000000
+      internalID: 1555793487764327342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_5
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd48e9d06b3222b50800000000000000
+      internalID: 6566850471479117023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_6
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1263
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39783cc7b23bc06c0800000000000000
+      internalID: -4175765755121137773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_7
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1221
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255b2143666b03db0800000000000000
+      internalID: -4814147451582499502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_8
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1193
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152fec0e4be8c16c0800000000000000
+      internalID: -4171302247335005615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1119
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146824c96bc8ff070800000000000000
+      internalID: 8142381367242688065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1107
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1385410e82f2f1c20800000000000000
+      internalID: 3179311714551486513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_11
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1051
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aeb89e3b333fbc0800000000000000
+      internalID: -3750597216859067903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_12
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1095
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fc2624d226d3320800000000000000
+      internalID: 2539293711433650052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_13
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 986
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384f839a47da27350800000000000000
+      internalID: 6013059169059927171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 890
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288738f27283208e0800000000000000
+      internalID: -1728757566004823934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_picnic-f_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 759
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0b6dc99925e57b0800000000000000
+      internalID: -5233654897243148115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG_picnic-f_0: -721395284663117630
+      BG_picnic-f_1: -4960443953456291305
+      BG_picnic-f_10: 3179311714551486513
+      BG_picnic-f_11: -3750597216859067903
+      BG_picnic-f_12: 2539293711433650052
+      BG_picnic-f_13: 6013059169059927171
+      BG_picnic-f_14: -1728757566004823934
+      BG_picnic-f_15: -5233654897243148115
+      BG_picnic-f_2: -3952695550425293009
+      BG_picnic-f_3: -1306946792483032982
+      BG_picnic-f_4: 1555793487764327342
+      BG_picnic-f_5: 6566850471479117023
+      BG_picnic-f_6: -4175765755121137773
+      BG_picnic-f_7: -4814147451582499502
+      BG_picnic-f_8: -4171302247335005615
+      BG_picnic-f_9: 8142381367242688065
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

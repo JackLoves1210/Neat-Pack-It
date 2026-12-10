@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_016
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetbox-d
+  background: {fileID: 21300000, guid: cac9eb4d6d1776647aa7442cb7192773, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 5fd6edbc0e8d60c4fa4fea8ed35a6887, type: 3}
+  containerFront: {fileID: 21300000, guid: ea636fad2a26ba441be3778130b50538, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.04825
+  containerFrontOffset: {x: -0.09187501, y: 0.19950001}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 8bf43831d3e0492498d27ee67d1039a0, type: 3}
+    center: {x: -0.09187501, y: 2.7575}
+    sortingOrder: 40
+    scale: 0.9
+  cellSize: 0.8
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_A
+    center: {x: -0.09187501, y: 4.1435}
+  - gridId: Grid_B
+    center: {x: 1.110375, y: 3.4505}
+  - gridId: Grid_C
+    center: {x: 1.110375, y: 2.0644999}
+  - gridId: Grid_D
+    center: {x: -0.09187501, y: 1.3714998}
+  - gridId: Grid_E
+    center: {x: -1.2941251, y: 2.0644999}
+  - gridId: Grid_F
+    center: {x: -1.2941251, y: 3.4505}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: caykeodaimiengcam_1x2
+    sprite: {fileID: 21300000, guid: 1c72ceb84309c474888accdd97fd1d21, type: 3}
+  - defId: miengkeotovoquadua_2x2
+    sprite: {fileID: 21300000, guid: 7a485bc2a5c01ee43be5f23f955096cd, type: 3}
+  - defId: miengkeotovotrangquadua_2x2
+    sprite: {fileID: 21300000, guid: 2f0933cc5caba604ca68b2a311540fa8, type: 3}
+  - defId: miengkeotoruotquadua_1x2
+    sprite: {fileID: 21300000, guid: 9d654e61b93edeb40b367d66db937947, type: 3}
+  - defId: daocatkeo_1x1
+    sprite: {fileID: 21300000, guid: 6f592bd979ac3824ebfc7216e775541c, type: 3}
+  - defId: goikeoskittles_2x1
+    sprite: {fileID: 21300000, guid: 05a9f7cd4e25e1c45887d567586de1dd, type: 3}
+  - defId: goikeodeohinhthu_1x2
+    sprite: {fileID: 21300000, guid: 228eab5fa0c121649b61548768c3e267, type: 3}
+  - defId: keo02_2x1
+    sprite: {fileID: 21300000, guid: ed8ead1c825a205498b8845b88d26fcc, type: 3}
+  - defId: nhieukeohinhburger_2x2
+    sprite: {fileID: 21300000, guid: 4aee337c124631a43aea5105275cf43c, type: 3}
+  - defId: nhieukeohinhquatrung_2x2
+    sprite: {fileID: 21300000, guid: c791a205125425642aaef48d79cc28fd, type: 3}
+  - defId: miengkeovotrangruot_2x2
+    sprite: {fileID: 21300000, guid: 94b3f00064dfc4a4daa771eefbd2a2f4, type: 3}
+  - defId: miengkeovoxanhvotrang_2x2
+    sprite: {fileID: 21300000, guid: 54b41abc75be3204fa880a98b6c0fc0e, type: 3}
+  - defId: caykeodaimiengdua_1x2
+    sprite: {fileID: 21300000, guid: 506644558053fb14b82ba448721b0001, type: 3}
+  - defId: nhieukeohinhmiengcam_2x2
+    sprite: {fileID: 21300000, guid: d0c2ca5ec93cf1f4797ba65fa113fe06, type: 3}
+  - defId: nhieukeohinhmiengduahau_2x2
+    sprite: {fileID: 21300000, guid: 71ddcda8527837649a756486286958c4, type: 3}
+  - defId: nhieukeodeohinhthu_2x2
+    sprite: {fileID: 21300000, guid: 9023b906c5b098f42a93cbbfda045d36, type: 3}
+  - defId: nhieukeoskittles_2x2
+    sprite: {fileID: 21300000, guid: 833a86df18e87044488befe50d7b1a6c, type: 3}
+  winPhoto: {fileID: 21300000, guid: bb5cb36037ca4914fa514762358cd624, type: 3}

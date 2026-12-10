@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_014
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetbox-b
+  background: {fileID: 21300000, guid: 3c3f2506407418045bce9b971aa651a0, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: d975e1004f74de54da9b5f43d7947908, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.702957
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 000063e9817365e47a081ab9af31e68c, type: 3}
+    center: {x: 0, y: 2.0549295}
+    sortingOrder: -70
+    scale: 0.55
+  - sprite: {fileID: 21300000, guid: 7196696a144111548a65610f4247afb6, type: 3}
+    center: {x: -0.645, y: 4.498662}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: a2dd8f7ec9b2b3d4888ea591e0b3ec6a, type: 3}
+    center: {x: 1.935, y: 4.498662}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: 54310a5627ddba24e9fc78644ad836b0, type: 3}
+    center: {x: -1.935, y: 3.3630986}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: e9ac46b9f233f4842998c57d989b8079, type: 3}
+    center: {x: 0.645, y: 3.3630986}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: 7196696a144111548a65610f4247afb6, type: 3}
+    center: {x: 1.935, y: 3.3630986}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: e9ac46b9f233f4842998c57d989b8079, type: 3}
+    center: {x: -1.935, y: 2.2366197}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: 54310a5627ddba24e9fc78644ad836b0, type: 3}
+    center: {x: -0.645, y: 2.2366197}
+    sortingOrder: -45
+    scale: 0.5
+  - sprite: {fileID: 21300000, guid: a2dd8f7ec9b2b3d4888ea591e0b3ec6a, type: 3}
+    center: {x: 0.645, y: 2.2366197}
+    sortingOrder: -45
+    scale: 0.5
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 4.498662}
+  - gridId: Grid_2
+    center: {x: 0, y: 3.3630986}
+  - gridId: Grid_3
+    center: {x: 0, y: 2.2366197}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: nhanbanhlon_2x2
+    sprite: {fileID: 21300000, guid: 9ec60deb54dedb64494185fb633bcd5e, type: 3}
+  - defId: daobep_1x2
+    sprite: {fileID: 21300000, guid: 4c2b1b81f8cb3a24b97aa65f998e2ee4, type: 3}
+  - defId: tosocolatrangchay_2x2
+    sprite: {fileID: 21300000, guid: 6c9ce5df029f1844d9210d522bdb49f9, type: 3}
+  - defId: noinuocsoi_2x2
+    sprite: {fileID: 21300000, guid: 8cfebd51fc7edd34ea3ac381c3e44eda, type: 3}
+  - defId: tonhieuthanhsocoladen_2x2
+    sprite: {fileID: 21300000, guid: f870a4745e82f0b4ba17d7fefccd6a59, type: 3}
+  - defId: khuonhinhmeo_1x1
+    sprite: {fileID: 21300000, guid: 06ee385a3dc17c048833c6c4b330378c, type: 3}
+  - defId: khuonhinhla_1x1
+    sprite: {fileID: 21300000, guid: a1aaeddf860bbf54d90a2328c9b73f90, type: 3}
+  - defId: khuonhinhtraitim_1x1
+    sprite: {fileID: 21300000, guid: 0c9f709ff0bde1d44960751d947662ad, type: 3}
+  - defId: khuonhinhtaymeo_1x1
+    sprite: {fileID: 21300000, guid: 780486e15e750174f92405a54cae2567, type: 3}
+  - defId: nhanbanhcat_1x1
+    sprite: {fileID: 21300000, guid: 1ffeb5cf98f8e274d905ff97c26a5ebf, type: 3}
+  - defId: tosocoladenchay_2x2
+    sprite: {fileID: 21300000, guid: 10c554752b544514e88c1db38e1a66fd, type: 3}
+  - defId: nhanhinhla_1x1
+    sprite: {fileID: 21300000, guid: ead958a0702e72c42b34c25f108858e5, type: 3}
+  - defId: nhanhinhtraitim_1x1
+    sprite: {fileID: 21300000, guid: df8377b1448c3cb4e8f8d43bf955f6dd, type: 3}
+  - defId: nhanhinhmeo_1x1
+    sprite: {fileID: 21300000, guid: f7285963228a99544b9438014feb8d6e, type: 3}
+  - defId: nhanhinhtaymeo_1x1
+    sprite: {fileID: 21300000, guid: b7d02e81ea56ff94aa4157ecf273f25b, type: 3}
+  - defId: viensocoladenhinhla_1x1
+    sprite: {fileID: 21300000, guid: 33ead6b91ea71a64e89b83645d2855e4, type: 3}
+  - defId: viensocolatranghinhla_1x1
+    sprite: {fileID: 21300000, guid: c0519f915ab911f4fab2e3c807f09adb, type: 3}
+  - defId: viensocoladentraitimhanhnhan_1x1
+    sprite: {fileID: 21300000, guid: 773f64d499aa7fb4dbcca445810dcbf7, type: 3}
+  - defId: viensocolatrangtraitimhanhnhan_1x1
+    sprite: {fileID: 21300000, guid: 3ad3633710665b24ca50dcbe71eff8a6, type: 3}
+  - defId: viensocoladenhinhmeo_1x1
+    sprite: {fileID: 21300000, guid: 9de7441ee26a79542b9af5afd83634be, type: 3}
+  - defId: viensocolatranghinhmeo_1x1
+    sprite: {fileID: 21300000, guid: 9b453fd4c9f806c4da1106ca4ee1dde9, type: 3}
+  - defId: viensocoladentaymeo_1x1
+    sprite: {fileID: 21300000, guid: 858a2ae6fbdf12a42a4a93279469d65c, type: 3}
+  - defId: viensocolatrangtaymeo_1x1
+    sprite: {fileID: 21300000, guid: c119d99617bb20d45bf16461943d4bab, type: 3}
+  winPhoto: {fileID: 21300000, guid: af42b4ee278f77c4ca7596931f652ecd, type: 3}
