@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_110
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: asiahotpot-b
+  background: {fileID: 21300000, guid: 1f5909dfba5c3eb4d9f36dd0b8c8dec3, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: a41cd7740a63f8a459075f9883431c88, type: 3}
+  containerFront: {fileID: 21300000, guid: 430afeb5854fd3d4ebaa5c8ae6a1cd52, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 8.846567
+  containerFrontOffset: {x: 0, y: 0.19432835}
+  overlays:
+  - sprite: {fileID: 21300000, guid: af9f28436d1993545ab6de9256d97839, type: 3}
+    center: {x: 3.1092536, y: 4.278507}
+    sortingOrder: -45
+    scale: 0.6
+  cellSize: 1.2
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0046268655, y: 2.4185076}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tangthitbolon_2x2
+    sprite: {fileID: 21300000, guid: 74abeb6b55324374bbf12eafeaba96a6, type: 3}
+  - defId: diahacao_2x1
+    sprite: {fileID: 21300000, guid: 1bae332f7b477054d99a34387eca0654, type: 3}
+  - defId: goicavien_1x2
+    sprite: {fileID: 21300000, guid: 7272e186ee38fbb4eaf051f108be8ff4, type: 3}
+  - defId: daocanngan_1x2
+    sprite: {fileID: 21300000, guid: ae1fd095372fe2f488ef070f27c46818, type: 3}
+  - defId: tuidauphunon_1x2
+    sprite: {fileID: 21300000, guid: 5fac18daccf2fa64bbf2e49c0a69eeaf, type: 3}
+  - defId: tuinamhuong_2x2
+    sprite: {fileID: 21300000, guid: ace780df7c44f2a4382492ff6fc9a8de, type: 3}
+  - defId: diacavien_2x1
+    sprite: {fileID: 21300000, guid: a936bcc0092085b45b30f41fd1c76dd6, type: 3}
+  - defId: vogoicavien_1x1
+    sprite: {fileID: 21300000, guid: 4743e626ccbee724588f9d68515c4a71, type: 3}
+  - defId: diabachibo_1x2
+    sprite: {fileID: 21300000, guid: 6817c20094a25d849b33d3ed98853698, type: 3}
+  - defId: dianamhuong_2x1
+    sprite: {fileID: 21300000, guid: 913e9a6d0184828468eec86bd93c1d8c, type: 3}
+  - defId: votuinamhuong_1x1
+    sprite: {fileID: 21300000, guid: b3e4e020bc06e32459e2bae7a04e6642, type: 3}
+  - defId: diadauphunon_1x2
+    sprite: {fileID: 21300000, guid: 4b672c6b07d661a428c58e026cdbd884, type: 3}
+  - defId: votuidauphu_1x1
+    sprite: {fileID: 21300000, guid: d481bf261e13ac74c8f07af5de0f7e2c, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 8ed83937fd0679b4bbde8f26d8722486, type: 3}
+  - {fileID: 21300000, guid: 3f119e756129e224cbf0495353170b45, type: 3}
+  - {fileID: 21300000, guid: f34c7340094560d48ba7b2654cae5b31, type: 3}
+  - {fileID: 21300000, guid: 11aced91deca1c74da2b2a9442be2b4e, type: 3}
+  - {fileID: 21300000, guid: 131a3327e3099d24ba98067a072163b7, type: 3}
+  - {fileID: 21300000, guid: fed6dbb10c5e9bd4d857bf6e3f9a8897, type: 3}

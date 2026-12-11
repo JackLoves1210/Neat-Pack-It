@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_102
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: gift-b
+  background: {fileID: 21300000, guid: 601e535c81d2c56478444b2c31fed015, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 2b9209d52a153c24eb0dbed9f8bdfefe, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.7599998
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.1470587, y: 2.6982353}
+  - gridId: Grid_2
+    center: {x: 1.7817646, y: 2.6982353}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: lonennho01_1x1
+    sprite: {fileID: 21300000, guid: e7c99cf712cc76245b30a11a5f5641db, type: 3}
+  - defId: hopdungmo01_3x2
+    sprite: {fileID: 21300000, guid: 13339e59887218346ab5ad9cb80e56b3, type: 3}
+  - defId: naphopdungmo01_3x2
+    sprite: {fileID: 21300000, guid: 2eb948f47a11df14ab341c0d2134b9b6, type: 3}
+  - defId: cothomphong_1x2
+    sprite: {fileID: 21300000, guid: 012e7faac17e5e144a85ce77ba38f758, type: 3}
+  - defId: binhgiunhiet_2x3
+    sprite: {fileID: 21300000, guid: 09c91c62f2a896546b19db3221a20469, type: 3}
+  - defId: donghobaothuc_2x2
+    sprite: {fileID: 21300000, guid: e52c7e9d8a8b98840b00c04d8c3a7b0b, type: 3}
+  - defId: bangdeongu_2x1
+    sprite: {fileID: 21300000, guid: 52e6b96b5b8570649abc2ac9cd4f4656, type: 3}
+  - defId: hoakho_1x3
+    sprite: {fileID: 21300000, guid: cb8ba90300536e14ea2dda921c2e79f5, type: 3}
+  - defId: giayep_1x3
+    sprite: {fileID: 21300000, guid: 43d8e476992064d43afbb807a4ca6764, type: 3}
+  - defId: hopdungcothom02_3x2
+    sprite: {fileID: 21300000, guid: 33215698fbb01b642b868d67306597fb, type: 3}
+  - defId: hoaep_1x3
+    sprite: {fileID: 21300000, guid: 22bbbf12ea39b524b9962aed6688cfe9, type: 3}
+  - defId: hopdungdong01_3x2
+    sprite: {fileID: 21300000, guid: 2b679a76e4fb4294a8cd76b8042678a7, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 20d0b40ecab6e6144a14f81dfc703980, type: 3}
+  - {fileID: 21300000, guid: 3a6ea4dea7193f440ad91422273f2585, type: 3}

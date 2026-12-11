@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_105
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: thefridge-a
+  background: {fileID: 21300000, guid: 289b996884c007c46976ded8445ac3cc, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 9ec52c513d12f524db5ce0719bdfe4db, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.1}
+  containerWidth: 9.207
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 0.95
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.581625, y: 3.3065624}
+  - gridId: Grid_2
+    center: {x: -0.581625, y: 1.0233749}
+  - gridId: Grid_3
+    center: {x: -0.581625, y: 5.008125}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: thungtraicaytrong01_2x2
+    sprite: {fileID: 21300000, guid: dd0fad8b4dbdb374692fd52e473922da, type: 3}
+  - defId: thungrauday01_2x2
+    sprite: {fileID: 21300000, guid: 7e9cdfbb7fab02f488d3389029cec37a, type: 3}
+  - defId: rotraicay_2x2
+    sprite: {fileID: 21300000, guid: 75c6d2be1245ab74dbd7779647a23d08, type: 3}
+  - defId: khaytrungmo_3x2
+    sprite: {fileID: 21300000, guid: c259f7d49e481f94f8e7ea0342d2dfef, type: 3}
+  - defId: nhieutrungga_2x1
+    sprite: {fileID: 21300000, guid: 9ada62fba3369be4b9a5aed6e0a5d65e, type: 3}
+  - defId: loduachuotmuoi_1x2
+    sprite: {fileID: 21300000, guid: f6d267056a642024389db547c1576b7e, type: 3}
+  - defId: looliungam_1x2
+    sprite: {fileID: 21300000, guid: 66add5a6b47e9904e8654b65dd1b1a98, type: 3}
+  - defId: hopsuachualon_2x2
+    sprite: {fileID: 21300000, guid: 92d5b430911ca794c8ffd1b81b4efbfa, type: 3}
+  - defId: hopbo_1x1
+    sprite: {fileID: 21300000, guid: 3060c90af956a3b4bbfa4fb0cc2ea3c5, type: 3}
+  - defId: thungtraicayday01_2x2
+    sprite: {fileID: 21300000, guid: b588e00350e70034aafe783128e8ee07, type: 3}
+  - defId: khaytrungdong_3x1
+    sprite: {fileID: 21300000, guid: 7b8757a600da9564ea0eae6677def1fd, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 680da61bfec89774f82f6aff69883865, type: 3}
+  - {fileID: 21300000, guid: 6f1a7cbf23a32174ebb73063f7e7d3c3, type: 3}
+  - {fileID: 21300000, guid: 5b2a7ef1c4756c84ea367bc2a6b84235, type: 3}

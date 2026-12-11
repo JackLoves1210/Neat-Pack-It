@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_083
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: breakfastfam-c
+  background: {fileID: 21300000, guid: 6bbf084ded66fea4d86f73987c2b8ea9, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 359c22ed1c2b60a439bddfda68986348, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.9923635
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.4487274}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: obanhmisandwich01_2x2
+    sprite: {fileID: 21300000, guid: 2f044ea2539bab6418dd3181362773f4, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: bec042277d5e86349afb27445a36caca, type: 3}
+  - defId: maynuongbanhmi_2x2
+    sprite: {fileID: 21300000, guid: cc80f42cc5b71fc43b69291a70dbfdd2, type: 3}
+  - defId: chaorankembep_2x2
+    sprite: {fileID: 21300000, guid: f50a4da5532ebce429eb3dc75e58a03c, type: 3}
+  - defId: haiquatrung_1x1
+    sprite: {fileID: 21300000, guid: 62768a8c36b43a84084c47a7441ff216, type: 3}
+  - defId: diabaconsong_2x1
+    sprite: {fileID: 21300000, guid: 1be3ec1122255e541a8a4a9e63060b5f, type: 3}
+  - defId: camtuoi_1x1
+    sprite: {fileID: 21300000, guid: 18092397803f9654da3ded0467200f72, type: 3}
+  - defId: mayvatnuoccam_2x2
+    sprite: {fileID: 21300000, guid: d687c29a781f40c438236014ad212571, type: 3}
+  - defId: diasucosancachuabi_3x3
+    sprite: {fileID: 21300000, guid: 18934ba0120f4dd409b4a290bd4574c2, type: 3}
+  - defId: hailatsandwich_2x2
+    sprite: {fileID: 21300000, guid: afb0c86450ef4b94d979ea4f38f20b84, type: 3}
+  - defId: hailatsandwichnuong_2x2
+    sprite: {fileID: 21300000, guid: 0f2dfe5d8da4fb845a3e6d3f03ab1fd2, type: 3}
+  - defId: haiquatrungopla_2x2
+    sprite: {fileID: 21300000, guid: ab2baf201d72f4a429a833c846981bcf, type: 3}
+  - defId: diabaconchin_2x1
+    sprite: {fileID: 21300000, guid: 2af3df69ffd39204482b383ea3a2c5ad, type: 3}
+  - defId: cocnuoccam_1x1
+    sprite: {fileID: 21300000, guid: 9c7d58b9532927f40b22c6135c6af231, type: 3}
+  - defId: diabanhmi_3x3
+    sprite: {fileID: 21300000, guid: 8fe056e6e9ecb8a42ac1beec59cc0701, type: 3}
+  - defId: diatrungop_3x3
+    sprite: {fileID: 21300000, guid: 9dbb022c090d35848a1850bfeaa4ef23, type: 3}
+  - defId: diabacon_3x3
+    sprite: {fileID: 21300000, guid: 41b01121fff877f45a8cd33f5f6956d2, type: 3}
+  - defId: diabanhmitrung_3x3
+    sprite: {fileID: 21300000, guid: 87a4edbce6cfdc34ab2a556255a88aae, type: 3}
+  - defId: diabanhmibacon_3x3
+    sprite: {fileID: 21300000, guid: ae69aa5c3325c7344817ac65edb87404, type: 3}
+  - defId: diatrungbacon_3x3
+    sprite: {fileID: 21300000, guid: d4f2eb14a2a6acb4798b6372f55d480a, type: 3}
+  - defId: diadoansangkieumy_3x3
+    sprite: {fileID: 21300000, guid: 5f71bc032d215d24aa94bf68bfde6792, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 750a7b0ad77e869458c6472866435ad1, type: 3}
+  - {fileID: 21300000, guid: bec7f467124cd9646b0804738aacde41, type: 3}
+  - {fileID: 21300000, guid: 56de812287681e24d976adf0afe27859, type: 3}
+  - {fileID: 21300000, guid: 69c80e016dc5a284b9180fd659ade584, type: 3}
+  - {fileID: 21300000, guid: b0b120442417213439afaa44b127f22a, type: 3}
+  - {fileID: 21300000, guid: 02063f1105e6eab4f96eb698374073e6, type: 3}
+  - {fileID: 21300000, guid: 10469cdc0fa9ec74cb172347322964d7, type: 3}
+  - {fileID: 21300000, guid: ba9e24b962ece524ab3f57c78d0656d0, type: 3}
+  - {fileID: 21300000, guid: 131c2c3c862b8554ca2e05621cf10ad6, type: 3}
+  - {fileID: 21300000, guid: a39c76fa905bce441b24a19efe5aee9e, type: 3}
+  - {fileID: 21300000, guid: d0af7388676e9de4da8471d70ff93076, type: 3}
+  - {fileID: 21300000, guid: 7cbe862bce94b2247be6649f50055119, type: 3}

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_117
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: brunch-a
+  background: {fileID: 21300000, guid: 18f8547b1f37f0a40b0bd1c104be1768, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 3c66aa13d64533c4ba028c4aef40959c, type: 3}
+  containerFront: {fileID: 21300000, guid: 0d216fe42f3ee2e44b4fe1225c1408c2, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.8805385
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.015461538, y: 2.266}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: miengphilecattuyetcat_2x1
+    sprite: {fileID: 21300000, guid: f597b6ebcb98cea4c833cf08d0b8e593, type: 3}
+  - defId: nhieukhoaitaynguyenvo_2x1
+    sprite: {fileID: 21300000, guid: eb4699c3740123245b2bb5da51611696, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 4153496d27d982f45b6ee03633713e34, type: 3}
+  - defId: daonaovo_1x2
+    sprite: {fileID: 21300000, guid: 4bda9824a5d7e2b468cc6855f69521f3, type: 3}
+  - defId: batbotuotchien_2x2
+    sprite: {fileID: 21300000, guid: 25feca87afd36e64e86554afc5e4bcfe, type: 3}
+  - defId: noidauchien_2x2
+    sprite: {fileID: 21300000, guid: 2c35b0061ee4b8a4f849bbd3613efdbb, type: 3}
+  - defId: chanhvangcat_1x1
+    sprite: {fileID: 21300000, guid: 891a6b44fe44f8d4ba57e11ac9c2ea4e, type: 3}
+  - defId: nhieukhoaitaygotvo_2x1
+    sprite: {fileID: 21300000, guid: 5517cb274c1f7c343b9925986df6d5ee, type: 3}
+  - defId: nhieukhoaitaycatdoc_2x1
+    sprite: {fileID: 21300000, guid: 02558deafcab78d4088d6441cc0e37eb, type: 3}
+  - defId: catambot_2x1
+    sprite: {fileID: 21300000, guid: f9269462dcee8ae42ae5907a4a43766d, type: 3}
+  - defId: hopgiayboccachienbot_2x1
+    sprite: {fileID: 21300000, guid: 8a739f1f090d5084db331accaa6bdf6d, type: 3}
+  - defId: hopgiaybockhoaitaycat_2x1
+    sprite: {fileID: 21300000, guid: 56f9a37ea14d5f84cb3590d3f8bb3d6b, type: 3}
+  - defId: hopgiayboccachanhvang_2x1
+    sprite: {fileID: 21300000, guid: cae375496fc2d954f8087a7767d4b1cf, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 7c657eb816602bb4484fe38ccaff17b2, type: 3}
+  - {fileID: 21300000, guid: 67494da1543932f4c87302fe213c2011, type: 3}
+  - {fileID: 21300000, guid: 98d942b2c009f0247b5fe21d388fc41e, type: 3}
+  - {fileID: 21300000, guid: 84fc3b39864acb94f8b5e8673d6684dc, type: 3}
+  - {fileID: 21300000, guid: 71ab60b16f97c46448677d01f70d35e2, type: 3}
+  - {fileID: 21300000, guid: 2c86b577e8f26344e9d63533d8b7e143, type: 3}
+  - {fileID: 21300000, guid: e2cd8dede2d9e7e4a855a121d01c6097, type: 3}
