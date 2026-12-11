@@ -680,5 +680,103 @@ public static partial class GameBuilder
             frontPx = new Vector2(-1f, 47f),
             grids = { ["Grid_1"] = new Vector2(-4f, 25f) },
         },
+        ["festival-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            containerName = "khantraibandailephucsinh",
+            cellPx = 185f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(0f, 124f) },
+        },
+        ["festival-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            containerName = "khantraibananletaon",
+            frontName = "",
+            cellPx = 250f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(0f, 86f) },
+            decor = { ["khantraibananletaon_top"] = new Vector3(0f, 86f, 1f) },
+        },
+        ["festival-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            containerName = "khantraibanangiangsinh",
+            cellPx = 210f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
+        },
+        ["festival-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 260f,
+            cellSize = 1.1f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(0f, 378f),
+                ["Grid_2"] = new Vector2(-300f, -160f),
+                ["Grid_3"] = new Vector2(300f, -160f),
+            },
+        },
+        ["foodinthedish-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 150f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(0f, 27f) },
+        },
+        ["foodinthedish-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(7f, 33f) },
+        },
+        ["foodinthedish-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 115f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
+        },
+        ["journal-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 120f,
+            cellSize = 1.15f,
+            grids = { ["Grid_1"] = new Vector2(-21f, 14f) },
+        },
+        ["journal-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 135f,
+            cellSize = 1.25f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-276f, 3f),
+                ["Grid_2"] = new Vector2(237f, 3f),
+            },
+        },
+        ["journal-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 115f,
+            cellSize = 0.85f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-292f, -69f),
+                ["Grid_2"] = new Vector2(-292f, -433f),
+                ["Grid_3"] = new Vector2(59f, -16f),
+                ["Grid_4"] = new Vector2(59f, -374f),
+                ["Grid_5"] = new Vector2(364f, -69f),
+            },
+        },
+        ["lunch-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 180f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-8f, -9f) },
+        },
     };
 }
