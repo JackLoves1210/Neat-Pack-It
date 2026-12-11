@@ -1,0 +1,242 @@
+{
+  "stageId": "picnic-g",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "obanhmikepdai_4x1",
+      "width": 4,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cucphomaicamembert_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhsungbohlonhinhchuL_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,1",
+        "1,1",
+        "1,0"
+      ],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaybotbanhcupcake_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonuongvuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuibatsotdautay_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuibatsotvani_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lodungoliungam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "obanhmikepcat_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdebanhcupcakenuong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdebanhcupcakekemvani_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdebanhcupcakekemdau_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopcupcakehoanthien_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "obanhmikepdai_4x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1,
+      "usableTimes": 1
+    },
+    {
+      "def": "cucphomaicamembert_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "banhsungbohlonhinhchuL_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "khaybotbanhcupcake_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "lonuongvuong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "locked": true
+    },
+    {
+      "def": "tuibatsotdautay_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "tuibatsotvani_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "lodungoliungam_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_1x2",
+        "obanhmikepdai_4x1"
+      ],
+      "outputs": [
+        "obanhmikepcat_1x2",
+        "obanhmikepcat_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaybotbanhcupcake_2x2",
+        "lonuongvuong_2x2"
+      ],
+      "outputs": [
+        "hopdebanhcupcakenuong_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotvani_2x1",
+        "hopdebanhcupcakenuong_1x2"
+      ],
+      "outputs": [
+        "hopdebanhcupcakekemvani_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotdautay_2x1",
+        "hopdebanhcupcakenuong_1x2"
+      ],
+      "outputs": [
+        "hopdebanhcupcakekemdau_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotvani_2x1",
+        "hopdebanhcupcakekemdau_1x2"
+      ],
+      "outputs": [
+        "hopcupcakehoanthien_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatsotdautay_2x1",
+        "hopdebanhcupcakekemvani_1x2"
+      ],
+      "outputs": [
+        "hopcupcakehoanthien_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

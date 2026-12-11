@@ -458,5 +458,41 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-17.5f, 35.5f) },
         },
+        // giopicnickieunhat 1521x1354: lòng gỗ 1129x675 -> 5x3 ô 220 px.
+        ["picnic-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 220f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-4.5f, 68f) },
+            frontPx = new Vector2(0f, 112f),
+        },
+        // giopicnicnho 1744x1726: giỏ mở nắp, lòng caro dưới ~1096x864 -> 4x3 ô 230 px.
+        ["picnic-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.2f),
+            cellPx = 230f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(29f, -262f) },
+            frontPx = new Vector2(-12.5f, 34f),
+        },
+        // giopicnickieuchauau 1498x1437: lòng 932x890 -> 4x4 ô 215 px.
+        ["picnic-g"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 215f,
+            cellSize = 1.25f,
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 85f) },
+            frontPx = new Vector2(-1.5f, 121f),
+        },
+        // giopicnicconapday 1257x1104: lòng vải chấm bi -> 4x3 ô 220 px (đo bằng mắt).
+        ["picnic-h"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 220f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 30f) },
+            frontPx = new Vector2(-0.5f, 71f),
+        },
     };
 }

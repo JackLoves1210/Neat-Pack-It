@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_098
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: picnic-f
+  background: {fileID: 21300000, guid: 1f84f0f0bb17b2148a7079fc93b016ae, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 7f0d119c8982fb0469b89bc9f39ea269, type: 3}
+  containerFront: {fileID: 21300000, guid: 438c6922973d5644bae03c3ff265c54f, type: 3}
+  containerCenter: {x: 0, y: 2.2}
+  containerWidth: 8.644174
+  containerFrontOffset: {x: -0.06195652, y: 0.16852173}
+  overlays: []
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.14373912, y: 0.9013914}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tobotmibanh_2x2
+    sprite: {fileID: 21300000, guid: fc0a5d4bc6409614cb861d3682d05f50, type: 3}
+  - defId: cucbokemdaocat_2x1
+    sprite: {fileID: 21300000, guid: 83df4eadbd5dc3844b82f89de1f9096c, type: 3}
+  - defId: maydanhbot_2x2
+    sprite: {fileID: 21300000, guid: 52ef11621211a70488148f181e24a263, type: 3}
+  - defId: khaynuongtrong_2x3
+    sprite: {fileID: 21300000, guid: 20033b16f0faa894cacda0868b68ac20, type: 3}
+  - defId: lonuongvuong02_3x3
+    sprite: {fileID: 21300000, guid: b55834d296aa161439c09dc6b6afa4fa, type: 3}
+  - defId: nhieuchanhvang_1x1
+    sprite: {fileID: 21300000, guid: f402016c41d6d304793f61b4f899f19a, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 0b1f45f7b668d034380c97bb0cfb2adc, type: 3}
+  - defId: binhvatchanh_1x1
+    sprite: {fileID: 21300000, guid: 07b6d8c94422c7f4396b2412e2a6d0f5, type: 3}
+  - defId: loduongtrang_1x1
+    sprite: {fileID: 21300000, guid: fd0b35512bb0f2a4fa6bc00133d494a8, type: 3}
+  - defId: binhnuoclon_2x2
+    sprite: {fileID: 21300000, guid: 643130277e8397141ac0a5ca24831934, type: 3}
+  - defId: tobotmibo_2x2
+    sprite: {fileID: 21300000, guid: 9cae223dcf3175040ab0589d74448a2e, type: 3}
+  - defId: tobotmidanh_2x2
+    sprite: {fileID: 21300000, guid: 2b22715417ff10a4a9eba0f6988a084f, type: 3}
+  - defId: khaynuongbotmi_2x3
+    sprite: {fileID: 21300000, guid: 8d43c9e77e8f992469860df7a85c0396, type: 3}
+  - defId: obanhminuong_2x3
+    sprite: {fileID: 21300000, guid: c16f844da5939f14d844a065ed8a5217, type: 3}
+  - defId: nhieuchanhvangcat_1x1
+    sprite: {fileID: 21300000, guid: 33cec609df221524cbafab7df2db61f7, type: 3}
+  - defId: cocnuoccotchanh_1x1
+    sprite: {fileID: 21300000, guid: c0d0d276c04058546bca71b7f0f92b25, type: 3}
+  - defId: binhnuoccotchanh_2x2
+    sprite: {fileID: 21300000, guid: 9e38197422bbd7d48876a60e0640949e, type: 3}
+  - defId: binhnuocduong_2x2
+    sprite: {fileID: 21300000, guid: d3965ce6da4230c4db10ba291fe91a7a, type: 3}
+  - defId: chainuocchanhduong_1x2
+    sprite: {fileID: 21300000, guid: 63e2e0ffaf897de4babbee2ef05318ec, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 3c62c6c85e8bd074da354beb1b856976, type: 3}
+  - {fileID: 21300000, guid: 5740ed60bbbc68044bd8fb7e944279b2, type: 3}
+  - {fileID: 21300000, guid: 4db81130246249d40a4953c1ab71812f, type: 3}
+  - {fileID: 21300000, guid: 0b7e225014a9f3e41a4c832e25b63423, type: 3}
+  - {fileID: 21300000, guid: 6ac29a73afa8fe94eba9e1d42f34d22c, type: 3}
+  - {fileID: 21300000, guid: 310e5cb2af2bbcf499d23c30cb70f5f5, type: 3}
+  - {fileID: 21300000, guid: 6f5cb6dbde37a564c8fb8202f6f150c4, type: 3}
+  - {fileID: 21300000, guid: 8294e7fa54043324c81758e5cad53151, type: 3}

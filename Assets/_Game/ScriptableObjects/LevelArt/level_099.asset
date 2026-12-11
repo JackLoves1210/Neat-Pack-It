@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_099
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: picnic-g
+  background: {fileID: 21300000, guid: d0d4da76f8f89e843a3a88e243f71606, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 609e619c344265840b06ba2e001fad58, type: 3}
+  containerFront: {fileID: 21300000, guid: 0a4f77f4cccdc6b4592b8540c1119b96, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 8.988
+  containerFrontOffset: {x: -0.009, y: 0.726}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.009, y: 2.91}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: obanhmikepdai_4x1
+    sprite: {fileID: 21300000, guid: 090ec56fb29d6124c8fc7e94ed04d869, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: ef2bd8de1ffdfb84b9e19cd06bdcf7af, type: 3}
+  - defId: cucphomaicamembert_1x1
+    sprite: {fileID: 21300000, guid: 57e4661fc68287347b40281318b0d460, type: 3}
+  - defId: banhsungbohlonhinhchuL_2x2
+    sprite: {fileID: 21300000, guid: 9f8c2049da5fbf94b905777328a9bbbf, type: 3}
+  - defId: khaybotbanhcupcake_2x2
+    sprite: {fileID: 21300000, guid: 51396df3084a8b049aa75158f95da105, type: 3}
+  - defId: lonuongvuong_2x2
+    sprite: {fileID: 21300000, guid: 506a7f8fd1319b444b088319f7a78022, type: 3}
+  - defId: tuibatsotdautay_2x1
+    sprite: {fileID: 21300000, guid: faf3ebfac66c6a4429b569d619fcceca, type: 3}
+  - defId: tuibatsotvani_2x1
+    sprite: {fileID: 21300000, guid: 20bf957f323173d46af80e2790a8f335, type: 3}
+  - defId: lodungoliungam_1x1
+    sprite: {fileID: 21300000, guid: 06ddfa2aaafe65649a558003f1b5bd59, type: 3}
+  - defId: obanhmikepcat_1x2
+    sprite: {fileID: 21300000, guid: 00d16975e5602c247a19e160ee17cc29, type: 3}
+  - defId: hopdebanhcupcakenuong_1x2
+    sprite: {fileID: 21300000, guid: d6c19ca0cfe6d2a4891ba2a3c923f840, type: 3}
+  - defId: hopdebanhcupcakekemvani_1x2
+    sprite: {fileID: 21300000, guid: a810c569dad0bd246834adc8ac14a1df, type: 3}
+  - defId: hopdebanhcupcakekemdau_1x2
+    sprite: {fileID: 21300000, guid: 733b4bbd8c143a042b5e749dc1fa253c, type: 3}
+  - defId: hopcupcakehoanthien_1x2
+    sprite: {fileID: 21300000, guid: 8149df99bf106d440891d3a9e0786f30, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 871e18c5a658ef04e83de2c14375b89a, type: 3}
+  - {fileID: 21300000, guid: bfd592e59b59fbb4c85851bc51faa610, type: 3}
+  - {fileID: 21300000, guid: 08afd3b697dc9dc4291fc23258115d6c, type: 3}
+  - {fileID: 21300000, guid: 4248905d3dfccc64687ce17d20fb1fc1, type: 3}
+  - {fileID: 21300000, guid: 92dcc4db75c58794ca5e87ec20a3fde5, type: 3}
+  - {fileID: 21300000, guid: 133957ffa87656a40b67d3a18d6f3eed, type: 3}
+  - {fileID: 21300000, guid: d71b0f634e7328e469a63859984fe1c0, type: 3}
+  - {fileID: 21300000, guid: ab6939bd492929c4cbb0f8406bdb5784, type: 3}
+  - {fileID: 21300000, guid: 1f0b5a98ac90dde4fb2d23c6ebc54aab, type: 3}
+  - {fileID: 21300000, guid: 2fda12105cd518545a6120008c486551, type: 3}

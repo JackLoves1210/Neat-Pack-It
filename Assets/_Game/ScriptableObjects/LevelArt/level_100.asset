@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_100
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: picnic-h
+  background: {fileID: 21300000, guid: 959aefcd28cccaa4a89b190edbda3ac2, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 54b57d3ab9e8b944c8dcee32dd74e096, type: 3}
+  containerFront: {fileID: 21300000, guid: 2889c3ed2050d2b48aa6e4ce1e8adb83, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.6562724
+  containerFrontOffset: {x: -0.0030454544, y: 0.43245453}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.5827274}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: binhmokalaphinhchuL_2x1
+    sprite: {fileID: 21300000, guid: 79025f5d370820b4ab6a37c3e5e9d8da, type: 3}
+  - defId: lothuytinhtrong_1x2
+    sprite: {fileID: 21300000, guid: 4a415fc6ef281644c8fe89e8df444c8d, type: 3}
+  - defId: rodungquacaphetrong_2x2
+    sprite: {fileID: 21300000, guid: 70de5166ce715cf4bb0c60ab23cff928, type: 3}
+  - defId: mayxatcaphe_3x3
+    sprite: {fileID: 21300000, guid: 26448c15468418345b6e40e93b4fab40, type: 3}
+  - defId: chaokepbepkhongdau_2x2
+    sprite: {fileID: 21300000, guid: 4c94b13e1fa885f418e8dbf1d078d566, type: 3}
+  - defId: khaybanhsukemkhongnhanrachday_2x2
+    sprite: {fileID: 21300000, guid: db40500576cc0c440afd1c5f8befa66d, type: 3}
+  - defId: tuibatnhanbanhsukem_1x2
+    sprite: {fileID: 21300000, guid: 16a109088c866fd45927308aac1ca146, type: 3}
+  - defId: batrayduongtrang_2x1
+    sprite: {fileID: 21300000, guid: 9ba2f096b5294024aa88e8e5919d244a, type: 3}
+  - defId: hopbanhchurroskemsotchocola_2x1
+    sprite: {fileID: 21300000, guid: 82e2f552553d5474e9ea7a64871d52d3, type: 3}
+  - defId: rodunghatcaphetuoi_2x2
+    sprite: {fileID: 21300000, guid: edeb2ddf5ffab0e418c9475f3170adef, type: 3}
+  - defId: chaocapherang_2x2
+    sprite: {fileID: 21300000, guid: 69a2b083d85c03648a95c0b98917126d, type: 3}
+  - defId: lothuytinhhatcaphe_1x2
+    sprite: {fileID: 21300000, guid: ca390c2080d0e504bac74efde9c72125, type: 3}
+  - defId: hopbanhsukembomnhan_2x2
+    sprite: {fileID: 21300000, guid: 6cfc10043d4676c449b4ec966c8c8598, type: 3}
+  - defId: hopbanhchurrosracduongkemsotchocola_2x1
+    sprite: {fileID: 21300000, guid: 5d91522dece75de4693ac15e72dbb830, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a92fcb97d167e2a469aa756677d0fa39, type: 3}
+  - {fileID: 21300000, guid: 6a852ee2b83a6114c9c55996ec35f92d, type: 3}
+  - {fileID: 21300000, guid: 3b8c530db474eaa46977b74de7f33c4c, type: 3}
+  - {fileID: 21300000, guid: 2b27198a294e86c4a8b7fb4506538d58, type: 3}
+  - {fileID: 21300000, guid: 59953e20baf95234f90af6d199c0371e, type: 3}
+  - {fileID: 21300000, guid: 88fee301e192ea64a870cd4979e54fe6, type: 3}
+  - {fileID: 21300000, guid: b21e4e2e97cf7f749bf34bbaa2f19e36, type: 3}
+  - {fileID: 21300000, guid: 9532d4c7ee18f9547a59755c00cf9f1e, type: 3}
+  - {fileID: 21300000, guid: b77d9650e9e37e0499c0076f099b8ef2, type: 3}
+  - {fileID: 21300000, guid: 7dfbbc0b03da3b3429e4d2ab71341d39, type: 3}
+  - {fileID: 21300000, guid: cff310c4300ab124188659599ed87def, type: 3}
+  - {fileID: 21300000, guid: d979ae8df50ba2e4db4b2f4e9c6de61b, type: 3}
+  - {fileID: 21300000, guid: ac7259968b562ab4f92498701f6a4ce4, type: 3}
+  - {fileID: 21300000, guid: 80e71862fd329c248814230557e465ed, type: 3}
+  - {fileID: 21300000, guid: 30fabaaaedb658b48ae9112555d1bd4f, type: 3}
