@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_157
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: packagedelivery-e
+  background: {fileID: 21300000, guid: 95227c48ad7395243af80f7d0f75c95f, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: a52347898eb43f141bad9b3a62a0af33, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.748352
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.04729411, y: 3.2227058}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: chainhuakhong_1x2
+    sprite: {fileID: 21300000, guid: 738e8a654f7c9334fb07bdbc2935673c, type: 3}
+  - defId: coccaphepkemrayloc_2x3
+    sprite: {fileID: 21300000, guid: d0b99e5f23c2968478cfe7194fad9187, type: 3}
+  - defId: batbotcaphe_1x1
+    sprite: {fileID: 21300000, guid: 4da3436a432420448b6d135715aac15e, type: 3}
+  - defId: amnuocsoi_2x2
+    sprite: {fileID: 21300000, guid: 82d1dff131209d5409703c4c5a4e24c1, type: 3}
+  - defId: cockemsua_1x2
+    sprite: {fileID: 21300000, guid: a063bee8ae659714da4f27d2f48f1cba, type: 3}
+  - defId: goibanhsungbo_2x1
+    sprite: {fileID: 21300000, guid: ea26e73ceb270d14ba81810aa07a4974, type: 3}
+  - defId: nhieugoiduong_1x2
+    sprite: {fileID: 21300000, guid: f030b30eabf16f0408a24bbffb12813e, type: 3}
+  - defId: batbanhqui_2x2
+    sprite: {fileID: 21300000, guid: ce9119b90d42dd4449d9e6f7acb09e9b, type: 3}
+  - defId: giaynilongboc_2x2
+    sprite: {fileID: 21300000, guid: 810f0a74da288b64eb6eb79e911c8aad, type: 3}
+  - defId: onghutnhua_2x1
+    sprite: {fileID: 21300000, guid: d1d42e3f2337bf1489475eb190e9756a, type: 3}
+  - defId: cocphacaphechoaphe_2x3
+    sprite: {fileID: 21300000, guid: 8580d1eabe6d9694b88738ec2e766206, type: 3}
+  - defId: coccaphe_2x2
+    sprite: {fileID: 21300000, guid: 64f73d4e00c2f314aa37b2830b6fee86, type: 3}
+  - defId: coccaphesua_2x2
+    sprite: {fileID: 21300000, guid: a723f148c5aee414390c826d4a7f3ced, type: 3}
+  - defId: chaicaphe_1x2
+    sprite: {fileID: 21300000, guid: eb89e982698dad64dbae6e4e11eaf009, type: 3}
+  - defId: bocbanhqui_2x2
+    sprite: {fileID: 21300000, guid: 4934f38f8f4f5a148835c0de25ac6eae, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: e9f9836af84743a4db3ce44c3e51a9f2, type: 3}
+  - {fileID: 21300000, guid: 5a3856c9ceca1c242a1055414ceaf860, type: 3}
+  - {fileID: 21300000, guid: 5f38cc8407a893f4ab4849ec30586baf, type: 3}
