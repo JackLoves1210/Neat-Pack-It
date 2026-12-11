@@ -1,0 +1,155 @@
+{
+  "stageId": "campcook-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "haicuhanhtay_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotuotchien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidausoibepcamping_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsottuongca_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsotmayo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuhanhtaycatvong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuhanhtaycatvongtambot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "roonionrings_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "haicuhanhtay_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "daongan_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "batbotuotchien_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "usableTimes": 1
+    },
+    {
+      "def": "noidausoibepcamping_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "usableTimes": 1,
+      "locked": true
+    },
+    {
+      "def": "batsottuongca_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "batsotmayo_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_2x1",
+        "haicuhanhtay_2x1"
+      ],
+      "outputs": [
+        "nhieuhanhtaycatvong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuhanhtaycatvong_2x2",
+        "batbotuotchien_2x2"
+      ],
+      "outputs": [
+        "nhieuhanhtaycatvongtambot_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhieuhanhtaycatvongtambot_2x2",
+        "noidausoibepcamping_2x2"
+      ],
+      "outputs": [
+        "roonionrings_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
