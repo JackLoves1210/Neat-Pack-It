@@ -2283,7 +2283,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #3: kéo `daongan_1x2` lên `duilonmuoi_2x2`
   → còn 7 món lên bảng: `batkhong_1x1`[1], `binhquaoliungam_1x2`[2], `cayxucxichsalami_2x1`[2], `daongan_1x2`[2], `nhieubanhcrackervuong_1x2`[2], `nhieumiengthitmuoicat_2x1`[2], `nhieuphomaicheddarcatvuongnho_1x1`[1] — 12/12 ô (khít)
 
-## afternoonbreak-a — "Farmhouse Apple Tea" ((ngoài lineup))
+## L121 · afternoonbreak-a — "Farmhouse Apple Tea" (Afternoon Break)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 5x4:** `vaiquatao_2x2`[4], `diacinnamonroll_1x2`[2], `diacinnamonscone_2x1`[2], `batcaramelmuoi_1x1`[1], `batbothonhop_1x1`[1], `khuonbanhtaodacolopbotduoi_2x2`[4], `lonuongvuong03_2x2`[4] (KHÓA), `daongan_1x2`[2]  → tổng 20 ô
 - **Công thức (4/4 dùng được):**
@@ -2298,7 +2298,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. #4: kéo `banhapplepiesong_2x2` lên `lonuongvuong03_2x2`
   → còn 4 món lên bảng: `banhapplepiedanuong_2x2`[4], `batcaramelmuoi_1x1`[1], `diacinnamonroll_1x2`[2], `diacinnamonscone_2x1`[2] — 9/12 ô (dư 3)
 
-## afternoonbreak-b — "Charcuterie Board" ((ngoài lineup))
+## L122 · afternoonbreak-b — "Charcuterie Board" (Afternoon Break)
 - **Bảng:** 16 ô — Grid_1 4x4
 - **Khay 5x4:** `duiheomuoi_3x2`[6], `banhphomaicatgoc_1x1`[1], `lomutdau01_1x1`[1], `battraicay_1x1`[1], `batduachuotcatlat_1x1`[1], `daongan_1x2`[2] (dùng 2 lần), `hopbanhscone_2x2`[4], `diabanhmadeline_1x2`[2], `diabanhmicatlat_1x2`[2]  → tổng 20 ô
 - **Công thức (3/3 dùng được):**
@@ -2310,7 +2310,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #2: kéo `daongan_1x2` lên `duiheomuoi_3x2` — daongan_1x2 hết lượt
   → còn 8 món lên bảng: `banhphomaicatgoc_1x1`[1], `batduachuotcatlat_1x1`[1], `battraicay_1x1`[1], `diabanhmadeline_1x2`[2], `diabanhmicatlat_1x2`[2], `diabanhsconemini_1x2`[2], `lomutdau01_1x1`[1], `nhieubonghoathitheomuoi_2x2`[4] — 14/16 ô (dư 2)
 
-## afternoonbreak-c — "Matcha, Cafe & Croissant" ((ngoài lineup))
+## L123 · afternoonbreak-c — "Matcha, Cafe & Croissant" (Afternoon Break)
 - **Bảng:** 4 ô — Grid_1 3x2 (4 ô)
 - **Khay 4x4:** `mayphacafe_2x2`[4] (KHÓA), `batbotcafe_1x1`[1], `batbotmatcha_1x1`[1], `amnuoc_2x2`[4], `hopsuaoatmilk_1x2`[2], `cocthuytinh01_1x1`[1], `maydanhcafecamtay_1x2`[2]  → tổng 15 ô
 - **Công thức (5/5 dùng được):**
@@ -2326,7 +2326,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. #4: kéo `maydanhcafecamtay_1x2` lên `cocnuoccobotmatcha_1x1`
   → còn 3 món lên bảng: `coccafe_1x1`[1], `cocmatcha_1x1`[1], `hopsuaoatmilk_1x2`[2] — 4/4 ô (khít)
 
-## afternoonbreak-d — "Mini S'Mores Board" ((ngoài lineup))
+## L124 · afternoonbreak-d — "Mini S'Mores Board" (Afternoon Break)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 4x4:** `keo03_1x2`[2] (dùng 2 lần), `hopbanhgrahamcrackers_2x2`[4], `tuikeomarshmellowlon_2x2`[4], `diabanhoreomixvi_1x2`[2], `diathanhsocola_2x1`[2]  → tổng 14 ô
 - **Công thức (2/2 dùng được):**
@@ -2337,7 +2337,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #2: kéo `keo03_1x2` lên `tuikeomarshmellowlon_2x2` — keo03_1x2 hết lượt
   → còn 4 món lên bảng: `diabanhoreomixvi_1x2`[2], `diabanhquygrahamcrackers_1x2`[2], `diakeomarshmellowlon_2x1`[2], `diathanhsocola_2x1`[2] — 8/9 ô (dư 1)
 
-## campcook-a — "Campfire Feast" ((ngoài lineup))
+## L125 · campcook-a — "Campfire Feast" (Camp Cook)
 - **Bảng:** 6 ô — Grid_1 3x2
 - **Khay 5x4:** `tocanhgasong_2x2`[4], `noidausoibepcamping_3x3`[9], `chaisotcay_1x2`[2]  → tổng 15 ô
 - **Công thức (2/2 dùng được):**
@@ -2347,7 +2347,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   1. #1: kéo `tocanhgasong_2x2` lên `noidausoibepcamping_3x3`
   → còn 2 món lên bảng: `chaisotcay_1x2`[2], `tocanhgachien_2x2`[4] — 6/6 ô (khít)
 
-## campcook-b — "Riverside BBQ" ((ngoài lineup))
+## L126 · campcook-b — "Riverside BBQ" (Camp Cook)
 - **Bảng:** 8 ô — Grid_1 4x2
 - **Khay 4x3:** `suonheo_2x1`[2], `sotbbqkemcayphet_1x1`[1], `vinuongbepthan_2x2`[4] (KHÓA, dùng 2 lần), `mangtaysong_2x1`[2]  → tổng 9 ô
 - **Công thức (3/3 dùng được):**
@@ -2360,7 +2360,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #3: kéo `mangtaysong_2x1` lên `vinuongbepthan_2x2` — vinuongbepthan_2x2 hết lượt
   → còn 2 món lên bảng: `mangtaynuong_2x1`[2], `suonheolonphetsotnuong_2x1`[2] — 4/8 ô (dư 4)
 
-## campcook-c — "Crispy Bites" ((ngoài lineup))
+## L127 · campcook-c — "Crispy Bites" (Camp Cook)
 - **Bảng:** 6 ô — Grid_1 3x2
 - **Khay 4x4:** `haicuhanhtay_2x1`[2], `daongan_2x1`[2], `batbotuotchien_2x2`[4] (dùng 1 lần), `noidausoibepcamping_2x2`[4] (KHÓA, dùng 1 lần), `batsottuongca_1x1`[1], `batsotmayo_1x1`[1]  → tổng 14 ô
 - **Công thức (3/3 dùng được):**
@@ -2373,7 +2373,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #3: kéo `nhieuhanhtaycatvongtambot_2x2` lên `noidausoibepcamping_2x2`
   → còn 3 món lên bảng: `batsotmayo_1x1`[1], `batsottuongca_1x1`[1], `roonionrings_2x2`[4] — 6/6 ô (khít)
 
-## campcook-d — "Cozy Stew" ((ngoài lineup))
+## L128 · campcook-d — "Cozy Stew" (Camp Cook)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 5x3:** `noigangnuocsoi_3x3`[9], `londaudomo_1x1`[1], `loncachuamo01_1x1`[1], `batotchuongxanhdo_2x1`[2], `diatthitbobam_2x1`[2]  → tổng 15 ô
 - **Công thức (32/32 dùng được):**
@@ -2416,7 +2416,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. #15: kéo `batotchuongxanhdo_2x1` lên `noithitdaucachua_3x3`
   → còn 1 món lên bảng: `noichilli_3x3`[9] — 9/9 ô (khít)
 
-## eventgift-a — "Event Gift A" ((ngoài lineup))
+## L129 · eventgift-a — "Event Gift A" (Event Gift)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 5x4:** `vayngucotag_3x2`[6], `lokemduongda_1x1`[1], `chainuochoa_1x2`[2], `hopquarong_1x1`[1], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2], `keo03_1x2`[2]  → tổng 15 ô
 - **Công thức (3/3 dùng được):**
@@ -2428,7 +2428,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #3: kéo `lokemduongda_1x1` lên `hopquarong_1x1`
   → còn 5 món lên bảng: `chainuochoa_1x2`[2], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2], `lokemduongdatronghopqua_1x1`[1], `vayngudacattag_3x2`[6] — 12/12 ô (khít)
 
-## eventgift-b — "Event Gift D" ((ngoài lineup))
+## L130 · eventgift-b — "Event Gift D" (Event Gift)
 - **Bảng:** 16 ô — Grid_1 4x4
 - **Khay 5x4:** `cuonlento_2x2`[4], `2quedanlen_1x2`[2], `photosheetco2tamanhdoc_1x2`[2], `keo02_1x2`[2], `bitmat_2x1`[2], `nenthom03_1x1`[1], `khung4anhcosan2anh_2x2`[4], `soiruybangbuockhan_2x1`[2]  → tổng 19 ô
 - **Công thức (7/7 dùng được):**
@@ -2444,7 +2444,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #4: kéo `tamanhroi02_1x1` lên `khung4anhcosan2anh_2x2`
   → còn 7 món lên bảng: `2quedanlen_1x2`[2], `bitmat_2x1`[2], `cuonlento_2x2`[4], `khung4anhcosan3anh01_2x2`[4], `nenthom03_1x1`[1], `soiruybangbuockhan_2x1`[2], `tamanhroi01_1x1`[1] — 16/16 ô (khít)
 
-## eventgift-c — "Event Gift C" ((ngoài lineup))
+## L131 · eventgift-c — "Event Gift C" (Event Gift)
 - **Bảng:** 24 ô — Grid_1 2x3; Grid_2 2x3; Grid_3 2x2; Grid_4 2x2; Grid_5 1x4
 - **Khay 6x5:** `bangphanthieu01_2x2`[4], `phanhong01_1x1`[1], `phando01_1x1`[1], `goimatna_2x2`[4], `luocgoto_1x2`[2], `chailankhumui01_1x2`[2], `damassage_1x2`[2], `bangdo_2x1`[2], `son02_1x2`[2], `kepmi_2x1`[2], `doimigia_1x1`[1], `khaydungmigiathieu_2x2`[4]  → tổng 27 ô
 - **Công thức (5/5 dùng được):**
@@ -2459,7 +2459,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #5: kéo `doimigia_1x1` lên `khaydungmigiathieu_2x2`
   → còn 9 món lên bảng: `bangdo_2x1`[2], `bangphandohong01_2x2`[4], `chailankhumui01_1x2`[2], `damassage_1x2`[2], `goimatna_2x2`[4], `kepmi_2x1`[2], `khaydungmigia_2x2`[4], `luocgoto_1x2`[2], `son02_1x2`[2] — 24/24 ô (khít)
 
-## eventgift-d — "Event Gift B" ((ngoài lineup))
+## L132 · eventgift-d — "Event Gift B" (Event Gift)
 - **Bảng:** 30 ô — Grid_1 3x5; Grid_2 3x5
 - **Khay 7x7:** `aokhoacbo01_2x2`[4], `quanbo02_2x2`[4], `vaybinhan01_2x3`[6], `banla01_2x2`[4], `tattrai_1x2`[2], `tattphai_1x2`[2], `nuochoaxitquancao01_1x2`[2], `hopdepmo01_2x2`[4], `naphopdep01_2x2`[4], `thobong_2x3`[6]  → tổng 38 ô
 - **Công thức (6/6 dùng được):**
@@ -2474,7 +2474,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #5: kéo `naphopdep01_2x2` lên `hopdepmo01_2x2`
   → còn 8 món lên bảng: `aoquanbo01_2x2`[4], `banla01_2x2`[4], `hopdepdong01_2x2`[4], `nuochoaxitquancao01_1x2`[2], `tattphai_1x2`[2], `tattrai_1x2`[2], `thobong_2x3`[6], `vaybinhan01_2x3`[6] — 30/30 ô (khít)
 
-## fastfood-e — "Crispy Nuggets" ((ngoài lineup))
+## L133 · fastfood-e — "Crispy Nuggets" (Fast Food)
 - **Bảng:** 8 ô — Grid_1 4x2
 - **Khay 5x5:** `tuiucgacatvuong_2x2`[4], `keothucpham_2x1`[2], `tobotuot_2x2`[4], `chaodausoi01_3x3`[9] (KHÓA), `banhcheeseburger_2x2`[4]  → tổng 23 ô
 - **Công thức (3/3 dùng được):**
@@ -2487,7 +2487,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #3: kéo `nhieumiengucgatambot_2x2` lên `chaodausoi01_3x3`
   → còn 2 món lên bảng: `banhcheeseburger_2x2`[4], `hopdungganugget_2x2`[4] — 8/8 ô (khít)
 
-## fastfood-f — "Cheesy Mac" ((ngoài lineup))
+## L134 · fastfood-f — "Cheesy Mac" (Fast Food)
 - **Bảng:** 6 ô — Grid_1 3x2
 - **Khay 5x5:** `batnuiluoc01_2x2`[4], `noibepkhong_2x2`[4] (KHÓA), `nhieuloaiphomainguyen_2x1`[2], `caybaophomai_1x2`[2], `chaikemsua_1x1`[1], `lonuongvuong02_3x3`[9] (KHÓA)  → tổng 22 ô
 - **Công thức (14/14 dùng được):**
@@ -2513,7 +2513,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   5. #7: kéo `khaynuisotphomai_3x2` lên `lonuongvuong02_3x3`
   → còn 1 món lên bảng: `khaymacncheese_3x2`[6] — 6/6 ô (khít)
 
-## fastfood-g — "Burrito Fiesta" ((ngoài lineup))
+## L135 · fastfood-g — "Burrito Fiesta" (Fast Food)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 6x5:** `tambanhtortilla_3x3`[9], `khaythitbonuongxesoi_2x1`[2], `khaysotguacamole_2x1`[2], `khaypicodegallo_2x1`[2], `losotsourcream_1x1`[1], `chaorankembep_3x3`[9] (KHÓA)  → tổng 25 ô
 - **Công thức (29/29 dùng được):**
@@ -2554,7 +2554,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   5. #29: kéo `cuonbanhburritos_3x2` lên `chaorankembep_3x3`
   → còn 1 món lên bảng: `cuonbanhburritosapchao_3x2`[6] — 6/9 ô (dư 3)
 
-## fastfood-h — "Nacho Fiesta" ((ngoài lineup))
+## L136 · fastfood-h — "Nacho Fiesta" (Fast Food)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 6x6:** `goibanhtortillachips_1x2`[2], `khaysotphomai_2x1`[2], `khaythitbobamsong_2x2`[4], `chaorankembepcodauan_3x3`[9] (KHÓA), `khayhanhtaycachuaotchuongcat_2x1`[2], `diasu_3x3`[9], `keocat_2x1`[2]  → tổng 30 ô
 - **Công thức (15/15 dùng được):**
@@ -2581,7 +2581,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   5. #7: kéo `khayhanhtaycachuaotchuongcat_2x1` lên `diachipbo_3x3`
   → còn 2 món lên bảng: `diatortillachipborau_3x3`[9], `khaysotphomai_2x1`[2] — 11/12 ô (dư 1)
 
-## festival-a — "Easter Joy" ((ngoài lineup))
+## L137 · festival-a — "Easter Joy" (Festival)
 - **Bảng:** 12 ô — Grid_1 6x2
 - **Khay 6x4:** `khaydungnhieucucbot_2x2`[4], `daocatbot_1x1`[1], `diakeohinhcucarot_2x2`[4], `lonuongvuong_2x2`[4] (KHÓA), `rotrungtrang_2x2`[4], `bangmauvabutmauve_2x2`[4]  → tổng 21 ô
 - **Công thức (3/3 dùng được):**
@@ -2594,7 +2594,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #3: kéo `bangmauvabutmauve_2x2` lên `rotrungtrang_2x2`
   → còn 3 món lên bảng: `diakeohinhcucarot_2x2`[4], `robanhnuonghinhcontho_2x2`[4], `rorungtrungeaster_2x2`[4] — 12/12 ô (khít)
 
-## festival-b — "Thanksgiving Dinner" ((ngoài lineup))
+## L138 · festival-b — "Thanksgiving Dinner" (Festival)
 - **Bảng:** 12 ô — Grid_1 3x4
 - **Khay 6x5:** `khaythitgataynguyencon_3x2`[6], `diaraucunhoiga_2x2`[4], `batsotga_1x1`[1], `cayphetga_1x2`[2], `lonuongvuong02_3x3`[9] (KHÓA), `diabanhbingo01_2x2`[4], `tuibatkemtrang02_2x1`[2]  → tổng 28 ô
 - **Công thức (7/7 dùng được):**
@@ -2612,7 +2612,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. #4: kéo `khaythitgatayphet_3x2` lên `lonuongvuong02_3x3`
   → còn 3 món lên bảng: `diabanhbingo01_2x2`[4], `diagataynuongnguyencon_3x2`[6], `tuibatkemtrang02_2x1`[2] — 12/12 ô (khít)
 
-## festival-c — "Christmas Magic" ((ngoài lineup))
+## L139 · festival-c — "Christmas Magic" (Festival)
 - **Bảng:** 16 ô — Grid_1 4x4
 - **Khay 6x4:** `khungnhabanhgung_2x2`[4], `mainhabanhgung_2x2`[4], `batduongkemcayrac_2x1`[2], `khaybotbanhcandet_2x2`[4], `khuonhinhgingerbreadman_1x1`[1], `khuonhinhcaythong_1x1`[1], `lonuongvuong02_2x2`[4] (KHÓA), `tuibatkemtrang_2x1`[2]  → tổng 22 ô
 - **Công thức (8/8 dùng được):**
@@ -2630,7 +2630,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #7: kéo `khaybanhgung_2x2` lên `lonuongvuong02_2x2`
   → còn 5 món lên bảng: `batduongkemcayrac_2x1`[2], `khaybanhgungnuong_2x2`[4], `khungnhabanhgung_2x2`[4], `mainhabanhgung_2x2`[4], `tuibatkemtrang_2x1`[2] — 16/16 ô (khít)
 
-## festival-d — "Spring Festival" ((ngoài lineup))
+## L140 · festival-d — "Spring Festival" (Festival)
 - **Bảng:** 12 ô — Grid_1 2x2; Grid_2 2x2; Grid_3 2x2
 - **Khay 6x6:** `noinuocsoilon_2x2`[4] (KHÓA), `ladongmo_2x2`[4] (KHÓA), `batgaonep_1x1`[1], `batdauxanh_1x1`[1], `batthitlon_1x1`[1], `noisoigacmo_2x2`[4], `khuonsoigac_2x2`[4], `daongan_1x2`[2], `chaorankembepcodau_2x2`[4] (KHÓA), `dianemchuaran_2x2`[4]  → tổng 29 ô
 - **Công thức (8/8 dùng được):**
@@ -2652,7 +2652,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   7. #8: kéo `dianemchuaran_2x2` lên `chaorankembepcodau_2x2`
   → còn 3 món lên bảng: `diabanhchungcat_2x2`[4], `dianemran_2x2`[4], `diasoigac_2x2`[4] — 12/12 ô (khít)
 
-## foodinthedish-b — "Brunch Taco Spread" ((ngoài lineup))
+## L141 · foodinthedish-b — "Brunch Taco Spread" (Food In The Dish)
 - **Bảng:** 20 ô — Grid_1 5x4
 - **Khay 6x6:** `banhtaco_2x1`[2], `banhtaco_2x1`[2], `banhtaco_2x1`[2], `dianhantaco_2x2`[4] (dùng 3 lần), `batsotsalsa_1x1`[1], `batsotguacamole_1x1`[1], `nhieuquacachuabi_2x1`[2], `rauxalach_2x2`[4], `daongan_2x1`[2] (dùng 3 lần, xoay 90°), `nhieumiengchanh_1x1`[1], `nhieumiengchanh_1x1`[1], `batotsung_1x1`[1], `battrong_1x1`[1], `battrong_1x1`[1], `miengbo_2x1`[2], `miengbo_2x1`[2], `cuhanhtay_2x2`[4], `battrong_1x1`[1]  → tổng 34 ô
 - **Công thức (9/9 dùng được):**
@@ -2676,7 +2676,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   8. #9: kéo `cuhanhtaycathatluu_2x2` lên `battrong_1x1`
   → còn 14 món lên bảng: `banhtacoconhan_2x1`[2], `banhtacoconhan_2x1`[2], `banhtacoconhan_2x1`[2], `bathanhtay_1x1`[1], `batotsung_1x1`[1], `batrauxalach_1x1`[1], `batsotguacamole_1x1`[1], `batsotsalsa_1x1`[1], `battrong_1x1`[1], `cachuabicathatluu_2x1`[2], `miengbo_2x1`[2], `miengbo_2x1`[2], `nhieumiengchanh_1x1`[1], `nhieumiengchanh_1x1`[1] — 20/20 ô (khít)
 
-## foodinthedish-c — "Sushi & Sashimi Platter" ((ngoài lineup))
+## L142 · foodinthedish-c — "Sushi & Sashimi Platter" (Food In The Dish)
 - **Bảng:** 21 ô — Grid_1 7x3
 - **Khay 6x6:** `batcom_2x2`[4] (dùng 2 lần), `miengcahoi_2x2`[4], `miengsushicangucocom_2x1`[2], `miengsushicangucocom_2x1`[2], `cuoncommaki_2x1`[2], `cuoncommuramaki_2x1`[2], `batgungngam_1x1`[1], `batnuoctuong_1x1`[1], `miengsushicatrichcocom_2x1`[2], `miengsushicatrichcocom_2x1`[2], `daobepnhat_1x3`[3]  → tổng 25 ô
 - **Công thức (4/4 dùng được):**
@@ -2690,7 +2690,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #2: kéo `miengsushicahoi_2x1` lên `batcom_2x2` — batcom_2x2 hết lượt
   → còn 11 món lên bảng: `batgungngam_1x1`[1], `batnuoctuong_1x1`[1], `cuoncommaki_2x1`[2], `cuoncommuramaki_2x1`[2], `daobepnhat_1x3`[3], `miengsushicahoicocom_2x1`[2], `miengsushicahoicocom_2x1`[2], `miengsushicangucocom_2x1`[2], `miengsushicangucocom_2x1`[2], `miengsushicatrichcocom_2x1`[2], `miengsushicatrichcocom_2x1`[2] — 21/21 ô (khít)
 
-## foodinthedish-d — "Hearty Steak Dinner" ((ngoài lineup))
+## L143 · foodinthedish-d — "Hearty Steak Dinner" (Food In The Dish)
 - **Bảng:** 28 ô — Grid_1 6x5 (28 ô)
 - **Khay 6x5:** `nhieumiengkhoaitaychien_2x1`[2], `jacketpotato_2x2`[4], `mangtay_2x1`[2], `nhieumiengnamapchao_3x2`[6], `miengthitbolon_3x2`[6], `daovania_2x1`[2], `chairuouvang_1x3`[3], `dungcumonapchairuou_1x1`[1], `lyruoutrong_1x2`[2]  → tổng 28 ô
 - **Công thức (2/2 dùng được):**
@@ -2699,7 +2699,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Lời giải (0 lần ghép, 3 trạng thái khả dĩ):**
   → còn 9 món lên bảng: `chairuouvang_1x3`[3], `daovania_2x1`[2], `dungcumonapchairuou_1x1`[1], `jacketpotato_2x2`[4], `lyruoutrong_1x2`[2], `mangtay_2x1`[2], `miengthitbolon_3x2`[6], `nhieumiengkhoaitaychien_2x1`[2], `nhieumiengnamapchao_3x2`[6] — 28/28 ô (khít)
 
-## journal-a — "Nature Specimen Journal" ((ngoài lineup))
+## L144 · journal-a — "Nature Specimen Journal" (Journal)
 - **Bảng:** 35 ô — Grid_1 7x5
 - **Khay 7x6:** `hoababykho_1x2`[2], `buomtieuban_2x2`[4], `anhphimdangdai_1x4`[4], `keo01_2x1`[2] (dùng 2 lần, xoay 90°), `anhlon_3x3`[9], `no_1x1`[1], `laphongkho_2x2`[4], `canhduongxi_1x2`[2], `phongbithunho_2x2`[4], `anhhoalon_2x2`[4]  → tổng 36 ô
 - **Công thức (3/3 dùng được):**
@@ -2710,7 +2710,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   1. #3: kéo `anhhoalon_2x2` lên `phongbithunho_2x2`
   → còn 9 món lên bảng: `anhlon_3x3`[9], `anhphimdangdai_1x4`[4], `buomtieuban_2x2`[4], `canhduongxi_1x2`[2], `hoababykho_1x2`[2], `keo01_2x1`[2], `laphongkho_2x2`[4], `no_1x1`[1], `phongbithunhocoanh_2x2`[4] — 32/35 ô (dư 3)
 
-## journal-b — "Sticker Book" ((ngoài lineup))
+## L145 · journal-b — "Sticker Book" (Journal)
 - **Bảng:** 30 ô — Grid_1 3x5; Grid_2 3x5
 - **Khay 6x5:** `stickercogai_2x3`[6], `stickervay_1x2`[2], `stickermu_1x1`[1], `stickerbutterfly_2x2`[4], `stickerbonghoa_1x2`[2], `stickerquyensach_1x1`[1], `stickerlycafe_1x1`[1], `stickerlacay_2x2`[4], `stickergaubong_2x2`[4], `stickertraitim_1x1`[1]  → tổng 26 ô
 - **Công thức (5/5 dùng được):**
@@ -2722,7 +2722,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Lời giải (0 lần ghép, 10 trạng thái khả dĩ):**
   → còn 10 món lên bảng: `stickerbonghoa_1x2`[2], `stickerbutterfly_2x2`[4], `stickercogai_2x3`[6], `stickergaubong_2x2`[4], `stickerlacay_2x2`[4], `stickerlycafe_1x1`[1], `stickermu_1x1`[1], `stickerquyensach_1x1`[1], `stickertraitim_1x1`[1], `stickervay_1x2`[2] — 26/30 ô (dư 4)
 
-## journal-c — "Handmade Kit" ((ngoài lineup))
+## L146 · journal-c — "Handmade Kit" (Journal)
 - **Bảng:** 28 ô — Grid_1 2x4; Grid_2 2x1; Grid_3 3x3; Grid_4 3x2; Grid_5 1x3
 - **Khay 7x6:** `cuonbangdinh_1x1`[1], `cuonruybang_2x2`[4], `lokeo_1x2`[2], `sungbankeonen_3x3`[5], `dungcubangdinh2mat_2x2`[4], `lokeokho_1x2`[2], `lokeokho_1x2`[2], `caykeonen_1x3`[3], `caykeonen_1x3`[3], `caykeonen_1x3`[3], `bonghoakho_2x1`[2], `nhieucanhcaykho_2x1`[2], `hopdungkeonen_1x3`[3]  → tổng 36 ô
 - **Công thức (5/5 dùng được):**
@@ -2737,7 +2737,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #5: kéo `bonghoakho_2x1` lên `nhieucanhcaykho_2x1`
   → còn 10 món lên bảng: `caykeonen_1x3`[3], `cuonbangdinh_1x1`[1], `cuonruybang_2x2`[4], `dungcubangdinh2mat_2x2`[4], `hopdung2caykeonen_1x3`[3], `lokeo_1x2`[2], `lokeokho_1x2`[2], `lokeokho_1x2`[2], `nhieucanhcaybonghoakho_2x1`[2], `sungbankeonen_3x3`[5] — 28/28 ô (khít)
 
-## lunch-a — "Fast-Food Combo" ((ngoài lineup))
+## L147 · lunch-a — "Fast-Food Combo" (Lunch)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 6x7:** `debanhamxalach_2x2`[4], `napbanhham_2x2`[4], `thitbobamsong_2x2`[4], `vinuong_2x2`[4], `miengphomai_2x2`[4], `miengcachua_2x2`[4], `noichien_2x2`[4], `nhieukhoaitaycat_2x2`[4], `batbotchien_2x2`[4], `hopthach_1x1`[1], `lonsoda_2x1`[2]  → tổng 39 ô
 - **Công thức (7/7 dùng được):**
@@ -2758,7 +2758,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   7. #7: kéo `nhieukhoaitaycatlanbot_2x2` lên `noichien_2x2`
   → còn 4 món lên bảng: `banhburger_2x2`[4], `hopthach_1x1`[1], `khoaitaycatchien_2x2`[4], `lonsoda_2x1`[2] — 11/12 ô (dư 1)
 
-## lunchbox-d — "Fried Rice Box" ((ngoài lineup))
+## L148 · lunchbox-d — "Fried Rice Box" (Lunchbox)
 - **Bảng:** 8 ô — Grid_1 4x2
 - **Khay 6x6:** `chaorangtokembep_2x2`[4] (KHÓA), `batcarotdauhanh_2x2`[4], `hopcomnguoi_2x2`[4], `battrungvunnho_2x2`[4], `noidauchiencu_2x2`[4] (KHÓA), `nuocsotthit_1x1`[1], `daocanngan_1x2`[2], `thitthantambot_2x2`[4]  → tổng 27 ô
 - **Công thức (30/30 dùng được):**
@@ -2801,7 +2801,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   6. #12: kéo `nuocsotthit_1x1` lên `thitchienxucat_2x2`
   → còn 2 món lên bảng: `khaycomrang_2x2`[4], `thitchienxusot_2x2`[4] — 8/8 ô (khít)
 
-## noodle-a — "Pasta Love" ((ngoài lineup))
+## L149 · noodle-a — "Pasta Love" (Noodle)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 6x6:** `noinuockhong_2x2`[4], `chaokhongkieuy_2x2`[4], `bepdien_2x2`[4] (KHÓA, dùng 2 lần), `tuimispaghettimo_1x2`[2], `cayvotmi_2x1`[2], `lonsotcachua_1x1`[1], `domolon_1x1`[1], `chaidauoliu_1x1`[1], `batthitbobam_2x2`[4], `cucphomaikemcaybao_2x1`[2], `batlabasil_1x1`[1]  → tổng 26 ô
 - **Công thức (13/13 dùng được):**
@@ -2832,7 +2832,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   11. #13: kéo `batlabasil_1x1` lên `diamiphomai_3x3`
   → còn 1 món lên bảng: `diamispaghetti_3x3`[9] — 9/9 ô (khít)
 
-## noodle-b — "Cozy Lasagna" ((ngoài lineup))
+## L150 · noodle-b — "Cozy Lasagna" (Noodle)
 - **Bảng:** 6 ô — Grid_1 3x2
 - **Khay 6x6:** `cucbotmi_1x1`[1], `daocatbot_1x1`[1], `caycanbot_2x1`[2], `noisotcachuathibokemmoi_2x2`[4] (dùng 2 lần), `batsottrangkemmoi_2x2`[4] (dùng 2 lần), `diaphomaimozzarellacatmieng_2x1`[2], `batmphomaiparmesan_1x1`[1], `lonuongvuong02_3x3`[9] (KHÓA), `tosuvuongtrong_3x2`[6], `cuongiaybac_2x1`[2]  → tổng 32 ô
 - **Công thức (12/12 dùng được):**
@@ -2863,7 +2863,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   12. #12: kéo `tolasagnaphomaihboc_3x2` lên `lonuongvuong02_3x3`
   → còn 1 món lên bảng: `tolasagna_3x2`[6] — 6/6 ô (khít)
 
-## noodle-c — "Cozy Ramen" ((ngoài lineup))
+## L151 · noodle-c — "Cozy Ramen" (Noodle)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 7x7:** `tokieunhat_3x3`[9], `noinuocsoi_4x4`[16] (KHÓA), `batgiavi_1x1`[1], `monggiolon_2x1`[2], `cuonthitheobaoroi_2x1`[2], `daongan_2x1`[2] (dùng 2 lần), `maykholua01_1x2`[3], `diamiramentuoi_2x1`[2], `batnarutomakivahanhla_2x1`[2], `diatrungngamtuongcatdoi_1x1`[1], `dialarongbienkho_1x1`[1]  → tổng 41 ô
 - **Công thức (40/41 dùng được):**
@@ -2922,7 +2922,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   11. #37: kéo `batnarutomakivahanhla_2x1` lên `tominuocthittrungrongbien_3x3`
   → còn 1 món lên bảng: `toramenhoanthien_3x3`[9] — 9/9 ô (khít)
 
-## noodle-d — "Spicy Noodles" ((ngoài lineup))
+## L152 · noodle-d — "Spicy Noodles" (Noodle)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 6x6:** `chaoganggkembep_3x3`[9] (KHÓA), `chautomtuoi_2x2`[4], `chaidauan01_1x1`[1], `khaytrunghaiqua_2x1`[2], `batgiadohe_2x1`[2], `sotpatthai_1x1`[1], `batlacnguyen_1x1`[1], `goisoipadthaikho_1x2`[2], `batnuocngam_2x2`[4], `keothucpham_2x1`[2]  → tổng 28 ô
 - **Công thức (37/37 dùng được):**
@@ -2974,7 +2974,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   8. #33: kéo `batgiadohe_2x1` lên `chaogangtomtrungsotmi_3x3`
   → còn 2 món lên bảng: `batlacnguyen_1x1`[1], `diapadthai_3x3`[9] — 10/12 ô (dư 2)
 
-## packagedelivery-a — "Farm Fresh Crate" ((ngoài lineup))
+## L153 · packagedelivery-a — "Farm Fresh Crate" (Package Delivery)
 - **Bảng:** 30 ô — Grid_1 6x5
 - **Khay 8x7:** `phomailon_2x2`[4], `giaybiaboc_2x2`[4], `nhieucarotconla_1x3`[3], `daongan_2x1`[2], `catim_1x2`[2], `naichuoi_2x2`[4], `thitbosong01_3x2`[6], `tuizip_3x2`[6], `miengcahoi_2x2`[4], `khayxop_2x2`[4], `bocthucpham_2x2`[4], `nhieuchanhvang_2x1`[2]  → tổng 45 ô
 - **Công thức (5/5 dùng được):**
@@ -2990,7 +2990,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. #5: kéo `bocthucpham_2x2` lên `miengcahoikhay_2x2`
   → còn 8 món lên bảng: `catim_1x2`[2], `giaybocphomai_2x2`[4], `miengcahoikhayboc_2x2`[4], `naichuoi_2x2`[4], `nhieucarot_1x2`[2], `nhieuchanhvang_2x1`[2], `thitbosong01_3x2`[6], `tuizip_3x2`[6] — 30/30 ô (khít)
 
-## packagedelivery-b — "Clothes Box" ((ngoài lineup))
+## L154 · packagedelivery-b — "Clothes Box" (Package Delivery)
 - **Bảng:** 30 ô — Grid_1 3x5; Grid_2 3x5
 - **Khay 8x6:** `aokhoacbo_2x2`[4], `quanbo_2x3`[6], `vaybinhan_2x3`[6], `banla_2x2`[4], `tattrai_1x2`[2], `tattphai_1x2`[2], `muluoitrai_2x1`[2], `nuochoaxitquancao_1x2`[2], `thucamon_1x2`[2], `hopdepmo_2x2`[4], `naphopdep_2x2`[4], `thobong_2x3`[6]  → tổng 44 ô
 - **Công thức (5/5 dùng được):**
@@ -3005,7 +3005,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #5: kéo `banla_2x2` lên `vaybinhan_2x3`
   → còn 9 món lên bảng: `aoquanbo_2x2`[4], `doitat_1x2`[2], `hopdepmo_2x2`[4], `muluoitrai_2x1`[2], `naphopdep_2x2`[4], `nuochoaxitquancao_1x2`[2], `thobong_2x3`[6], `thucamon_1x2`[2], `vayphanggap_2x2`[4] — 30/30 ô (khít)
 
-## packagedelivery-c — "Pink Vanity Box" ((ngoài lineup))
+## L155 · packagedelivery-c — "Pink Vanity Box" (Package Delivery)
 - **Bảng:** 25 ô — Grid_1 2x2; Grid_2 2x2; Grid_3 2x3; Grid_4 2x3; Grid_5 1x5
 - **Khay 6x5:** `bangphanthieu_2x2`[4], `phanhong_1x1`[1], `phando_1x1`[1], `goimatna_2x2`[4], `luocgoto_1x2`[2], `chailankhumui_1x2`[2], `damassage_1x2`[2], `bangdo_2x1`[2], `son01_1x2`[2], `kepmi_2x1`[2], `doimigia_2x1`[2], `khaydungmigiathieu_2x2`[4]  → tổng 28 ô
 - **Công thức (5/5 dùng được):**
@@ -3019,7 +3019,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #5: kéo `doimigia_2x1` lên `khaydungmigiathieu_2x2`
   → còn 10 món lên bảng: `bangdo_2x1`[2], `bangphanhong_2x2`[4], `chailankhumui_1x2`[2], `damassage_1x2`[2], `goimatna_2x2`[4], `kepmi_2x1`[2], `khaydungmigia_2x2`[4], `luocgoto_1x2`[2], `phando_1x1`[1], `son01_1x2`[2] — 25/25 ô (khít)
 
-## packagedelivery-d — "Food Delivery" ((ngoài lineup))
+## L156 · packagedelivery-d — "Food Delivery" (Package Delivery)
 - **Bảng:** 16 ô — Grid_1 4x4
 - **Khay 7x6:** `sandwich_2x2`[4], `hopdungtrong_2x2`[4], `napdungsandwich_2x2`[4], `batsalad_2x2`[4], `hopgiaydungsaladthieu_2x2`[4], `napdunghopsalad_2x2`[4], `mayxay_2x3`[6], `batduahaucatmieng_2x2`[4], `chaithuytinhtrongmo_1x2`[2], `napchaithuytinh_1x1`[1], `goisotsalad_1x1`[1], `tuigiaytrong_1x2`[2], `bodaonia_1x2`[2]  → tổng 42 ô
 - **Công thức (8/8 dùng được):**
@@ -3040,7 +3040,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   6. #6: kéo `mayxaynuocduahau_2x3` lên `chaithuytinhtrongmo_1x2`
   → còn 7 món lên bảng: `bodaonia_1x2`[2], `chainuocduahaumo_1x2`[2], `goisotsalad_1x1`[1], `hopdungsandwichdong_2x2`[4], `hopgiaydungsaladdong_2x2`[4], `napchaithuytinh_1x1`[1], `tuigiaytrong_1x2`[2] — 16/16 ô (khít)
 
-## packagedelivery-e — "Coffee Takeaway" ((ngoài lineup))
+## L157 · packagedelivery-e — "Coffee Takeaway" (Package Delivery)
 - **Bảng:** 12 ô — Grid_1 4x3
 - **Khay 6x5:** `chainhuakhong_1x2`[2], `coccaphepkemrayloc_2x3`[6], `batbotcaphe_1x1`[1], `amnuocsoi_2x2`[4], `cockemsua_1x2`[2], `goibanhsungbo_2x1`[2], `nhieugoiduong_1x2`[2], `batbanhqui_2x2`[4], `giaynilongboc_2x2`[4], `onghutnhua_2x1`[2]  → tổng 29 ô
 - **Công thức (5/5 dùng được):**
@@ -3057,7 +3057,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   5. #5: kéo `batbanhqui_2x2` lên `giaynilongboc_2x2`
   → còn 5 món lên bảng: `bocbanhqui_2x2`[4], `chaicaphe_1x2`[2], `goibanhsungbo_2x1`[2], `nhieugoiduong_1x2`[2], `onghutnhua_2x1`[2] — 12/12 ô (khít)
 
-## petspace-a — "Kitty Haven" ((ngoài lineup))
+## L158 · petspace-a — "Kitty Haven" (Pet Space)
 - **Bảng:** 20 ô — Grid_1 5x4
 - **Khay 5x5:** `conmeongu_2x1`[2], `giuongdemchomeo_2x2`[4], `ghesofacomeo_3x2`[6], `conmeodoi_1x2`[2], `khaydoanchomeotrong_1x1`[1], `tuidoanchomeo_1x1`[1], `conmeobeocuontron_2x2`[4], `cuonlen_1x1`[1]  → tổng 21 ô
 - **Công thức (4/4 dùng được):**
@@ -3069,7 +3069,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   1. #2: kéo `tuidoanchomeo_1x1` lên `khaydoanchomeotrong_1x1`
   → còn 7 món lên bảng: `conmeobeocuontron_2x2`[4], `conmeodoi_1x2`[2], `conmeongu_2x1`[2], `cuonlen_1x1`[1], `ghesofacomeo_3x2`[6], `giuongdemchomeo_2x2`[4], `khaydoanday_1x1`[1] — 20/20 ô (khít)
 
-## petspace-b — "Hamster Home" ((ngoài lineup))
+## L159 · petspace-b — "Hamster Home" (Pet Space)
 - **Bảng:** 20 ô — Grid_1 5x4
 - **Khay 6x5:** `vongchaychochuot_2x2`[4], `chuothamster_1x1`[1], `khungnhachochuot_1x1`[1], `sannhago_3x3`[9], `cauthanggo_1x2`[2], `binhnuochochuottrong_1x1`[1], `chainuoc01_1x2`[2], `chaudoanhamstertrong_2x2`[4], `tuidoanchochuot_2x2`[4]  → tổng 28 ô
 - **Công thức (7/7 dùng được):**
@@ -3086,7 +3086,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #7: kéo `tuidoanchochuot_2x2` lên `chaudoanhamstertrong_2x2`
   → còn 6 món lên bảng: `binhnuochochuotday_1x1`[1], `chaudoanchuotday_2x2`[4], `chuothamster_1x1`[1], `khungnhachochuot_1x1`[1], `sanvacauthang_3x3`[9], `vongchaychochuot_2x2`[4] — 20/20 ô (khít)
 
-## petspace-c — "Puppy Playground" ((ngoài lineup))
+## L160 · petspace-c — "Puppy Playground" (Pet Space)
 - **Bảng:** 15 ô — Grid_1 5x3
 - **Khay 5x5:** `nhieutamgo_3x3`[9], `bua_1x2`[2], `thungsondo_1x1`[1], `concholonngu_1x2`[2], `conchodoi_1x2`[2], `concorginamhinhchuL_2x2`[3], `conshibangoi_1x1`[1], `khanquangtamgiac_1x1`[1], `cucxuong_1x1`[1]  → tổng 22 ô
 - **Công thức (5/5 dùng được):**
@@ -3101,7 +3101,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   3. #4: kéo `khanquangtamgiac_1x1` lên `conshibangoi_1x1`
   → còn 6 món lên bảng: `chuongchogo_3x2`[6], `conchodoi_1x2`[2], `concholonngu_1x2`[2], `concorginamhinhchuL_2x2`[3], `conshibangoibuockhan_1x1`[1], `cucxuong_1x1`[1] — 15/15 ô (khít)
 
-## petspace-d — "Little Pond" ((ngoài lineup))
+## L161 · petspace-d — "Little Pond" (Pet Space)
 - **Bảng:** 15 ô — Grid_1 3x3; Grid_2 2x3
 - **Khay 6x4:** `chaudalonnuoica_3x3`[9] (KHÓA, đặt sẵn trên bảng), `tuicakoi_2x2`[4], `nhieusenmotla_2x2`[4], `nhieucaytieucanh_2x1`[2], `xodasoi_2x2`[4], `khungtochimbanggo_2x2`[4], `cotgo_1x2`[2], `chimse_1x1`[1]  → tổng 30 ô
 - **Công thức (16/16 dùng được):**
@@ -3130,7 +3130,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   6. #16: kéo `chimse_1x1` lên `tochim_2x3`
   → còn 2 món lên bảng: `chaudalonthacakoi_3x3`[9], `tochimse_2x3`[6] — 15/15 ô (khít)
 
-## picnic-a — "Garden Picnic" ((ngoài lineup))
+## L162 · picnic-a — "Garden Picnic" (Picnic)
 - **Bảng:** 4 ô — Grid_1 2x2
 - **Khay 3x2:** `diaxucxich_2x1`[2], `banhbun_2x1`[2], `hopsotcachua_1x1`[1], `khoaitaychien_1x1`[1]  → tổng 6 ô
 - **Công thức (1/1 dùng được):**
@@ -3139,7 +3139,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   1. #1: kéo `diaxucxich_2x1` lên `banhbun_2x1`
   → còn 3 món lên bảng: `hopsotcachua_1x1`[1], `hotdog_2x1`[2], `khoaitaychien_1x1`[1] — 4/4 ô (khít)
 
-## picnic-b — "Homemade Sandwich" ((ngoài lineup))
+## L163 · picnic-b — "Homemade Sandwich" (Picnic)
 - **Bảng:** 6 ô — Grid_1 3x2
 - **Khay 4x4:** `diaxalach_2x2`[4], `diathitnguoi_2x2`[4], `chainuocchanh_1x2`[2], `hailatsandwich_2x2`[4]  → tổng 14 ô
 - **Công thức (4/5 dùng được):**
@@ -3153,7 +3153,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #3: kéo `diathitnguoi_2x2` lên `sandwichxalach_2x2`
   → còn 2 món lên bảng: `chainuocchanh_1x2`[2], `sandwich_2x2`[4] — 6/6 ô (khít)
 
-## picnic-c — "Beach Brunch" ((ngoài lineup))
+## L164 · picnic-c — "Beach Brunch" (Picnic)
 - **Bảng:** 9 ô — Grid_1 3x3
 - **Khay 4x3:** `hopxoaiberrydau_2x2`[4], `sotmayonnaise_1x2`[2], `banhmixalachcachua_3x1`[3], `diajambon_2x1`[2], `diakiwicat_1x1`[1]  → tổng 12 ô
 - **Công thức (5/5 dùng được):**
@@ -3167,7 +3167,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #2: kéo `sotmayonnaise_1x2` lên `banhmixalachcachua_3x1`
   → còn 3 món lên bảng: `banhmiruoisot_3x1`[3], `diajambon_2x1`[2], `hopxoaiberrydaukiwi_2x2`[4] — 9/9 ô (khít)
 
-## picnic-d — "Sweet Sunset" ((ngoài lineup))
+## L165 · picnic-d — "Sweet Sunset" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3
 - **Khay 5x5:** `cucbotmi_1x1`[1], `canbot_2x1`[2], `daocatbot_2x1`[2], `lonuongvuong02_3x3`[9] (KHÓA), `nhieubanhmacaron_1x2`[2], `khaygiaytrong_1x2`[2], `banhngotdanmach_2x2`[4]  → tổng 22 ô
 - **Công thức (4/4 dùng được):**
@@ -3219,7 +3219,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   10. #21: kéo `daocatpizza_2x1` lên `banhpizzanuong_3x3`
   → còn 1 món lên bảng: `banhpizzacat_3x3`[9] — 9/9 ô (khít)
 
-## travel-a — "Makeup Box" ((ngoài lineup))
+## L166 · travel-a — "Makeup Box" (Travel)
 - **Bảng:** 21 ô — Grid_1 5x3; Grid_2 1x2; Grid_4 1x2; Grid_5 1x2
 - **Khay 6x4:** `luoc_1x2`[2], `binhxitkhoang_1x2`[2], `binhxitkhumui_1x2`[2], `chainuochoa_1x2`[2], `tuypkemnen_1x2`[2], `tuypkemtrangda_1x2`[2], `hopphanmo_1x2`[2], `bongdanhphan_1x1`[1], `bangphannhieumaudong_2x3`[6]  → tổng 21 ô
 - **Công thức (1/1 dùng được):**
@@ -3227,7 +3227,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Lời giải (0 lần ghép, 2 trạng thái khả dĩ):**
   → còn 9 món lên bảng: `bangphannhieumaudong_2x3`[6], `binhxitkhoang_1x2`[2], `binhxitkhumui_1x2`[2], `bongdanhphan_1x1`[1], `chainuochoa_1x2`[2], `hopphanmo_1x2`[2], `luoc_1x2`[2], `tuypkemnen_1x2`[2], `tuypkemtrangda_1x2`[2] — 21/21 ô (khít)
 
-## travel-b — "Duck Suitcase" ((ngoài lineup))
+## L167 · travel-b — "Duck Suitcase" (Travel)
 - **Bảng:** 16 ô — Grid_1 4x4
 - **Khay 6x4:** `tainghechuptai_2x2`[4], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `hopdungkinhmo_2x1`[2], `gimbal_1x2`[2], `vidamo_2x1`[2], `nhieutienle_2x1`[2], `mayanhchupngay_1x1`[1], `cucsacmagsafe_1x1`[1], `chonggiaytohochieu_1x1`[1]  → tổng 21 ô
 - **Công thức (3/3 dùng được):**
