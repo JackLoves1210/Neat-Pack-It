@@ -254,5 +254,20 @@ public static partial class GameBuilder
                 ["Decor_7"] = new Vector3(540f, -300f, 0.55f),
             },
         },
+        // hopquaembe 842x814: hộp quà chấm bi, lòng ~620x550 px → lưới 6x5 ô 100 px. Bảng khít 30 ô nên 3 đồ trang trí
+        // gác lên mép hộp, ngoài lưới.
+        ["eventbox-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 100f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-11f, 32f) },
+            decor =
+            {
+                ["Bag_62_02"] = new Vector3(-340f, 365f, 0.8f),
+                ["Decor_90"] = new Vector3(340f, 360f, 0.8f),
+                ["bag_62_01"] = new Vector3(390f, -330f, 0.8f),
+            },
+        },
     };
 }

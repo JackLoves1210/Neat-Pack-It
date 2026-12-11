@@ -1,0 +1,303 @@
+{
+  "stageId": "eventbox-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "hopsuatamnewborn_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungcombosuatamnewbornthieu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "numvugia_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "denngukhongcopin_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "2vienpinnho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dolienthan01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dolienthan02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dochoigamnuou_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tatembe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoptatembe_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "yemandamsilicon_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhsua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tronglac_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuonggiotreonoichuacoday_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "3daychuonggio_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungcombosuatamnewborndaydu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dolienthandagap_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoptatembecotat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuonggiotreonoico3day_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "denngucopin_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "hopsuatamnewborn_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "hopdungcombosuatamnewbornthieu_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "numvugia_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "denngukhongcopin_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "2vienpinnho_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "dolienthan01_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "def": "dolienthan02_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "dochoigamnuou_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "tatembe_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "hoptatembe_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "yemandamsilicon_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "binhsua_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "tronglac_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "chuonggiotreonoichuacoday_3x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "3daychuonggio_3x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "hopsuatamnewborn_1x2",
+        "hopdungcombosuatamnewbornthieu_2x2"
+      ],
+      "outputs": [
+        "hopdungcombosuatamnewborndaydu_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dolienthan01_2x2",
+        "dolienthan02_2x2"
+      ],
+      "outputs": [
+        "dolienthandagap_2x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tatembe_1x1",
+        "hoptatembe_2x1"
+      ],
+      "outputs": [
+        "hoptatembecotat_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chuonggiotreonoichuacoday_3x2",
+        "3daychuonggio_3x1"
+      ],
+      "outputs": [
+        "chuonggiotreonoico3day_3x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "2vienpinnho_1x1",
+        "denngukhongcopin_1x2"
+      ],
+      "outputs": [
+        "denngucopin_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
