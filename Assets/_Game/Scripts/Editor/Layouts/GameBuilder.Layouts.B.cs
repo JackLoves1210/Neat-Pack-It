@@ -375,5 +375,31 @@ public static partial class GameBuilder
             cellSize = 1.4f,
             grids = { ["Grid_1"] = new Vector2(0f, 33f) },
         },
+        // BG19_2 1759x1289: xe đẩy inox, mặt trên ~1534x831 px (tâm lệch +4, +200) → lưới 3x2 ô 330 px; dao thìa, khăn nĩa hai bên.
+        ["westernfood-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 330f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(4f, 200f) },
+            decor = { ["BG46_2"] = new Vector3(-635f, 200f, 1f), ["BG46_3"] = new Vector3(640f, 200f, 0.9f) },
+        },
+        // Cùng xe đẩy BG19_2 → lưới 4x4 ô 190 px; dao thìa trái, nĩa phải.
+        ["westernfood-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 190f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(4f, 200f) },
+            decor = { ["BG47_2"] = new Vector3(-570f, 200f, 1.3f), ["BG47_3_1"] = new Vector3(575f, 200f, 1.3f) },
+        },
+        // bangocaocap 1945x1105: khay gỗ lót giấy hoa, lòng giấy ~1658x826 px (tâm lệch +4, +80) → lưới 6x4 ô 195 px.
+        ["westernfood-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 195f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(4f, 80f) },
+        },
     };
 }
