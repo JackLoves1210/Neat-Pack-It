@@ -62,6 +62,9 @@ public class LevelArtSO : ScriptableObject
     public BlockArt[] blocks = new BlockArt[0];
     public Sprite winPhoto;
 
+    [Tooltip("Đồ trang trí bay vào quanh bàn lúc thắng (art 4_trang_tri_khi_thang). Vị trí do WinSequence tự xếp.")]
+    public Sprite[] winDecor = new Sprite[0];
+
     public Sprite GetBlockSprite(string defId)
     {
         foreach (var b in blocks) if (b.defId == defId) return b.sprite;

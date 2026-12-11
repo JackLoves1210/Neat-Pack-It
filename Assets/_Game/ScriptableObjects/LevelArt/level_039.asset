@@ -68,3 +68,9 @@ MonoBehaviour:
   - defId: chaituongosriracha_1x3
     sprite: {fileID: 21300000, guid: 10d1206db4c7a8e4fa80ba8ca33b3334, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 301348f25f37d7449a6c914ac1c48314, type: 3}
+  - {fileID: 21300000, guid: 901f91295daa53c4e8e224b1d2649515, type: 3}
+  - {fileID: 21300000, guid: 527ea36fb7d3fb44f84715b9eccb4889, type: 3}
+  - {fileID: 21300000, guid: 93752c23b2149c646b26425c1a9e891c, type: 3}
+  - {fileID: 21300000, guid: a6e6ce9f072bbb5428b01e565ccf96ba, type: 3}

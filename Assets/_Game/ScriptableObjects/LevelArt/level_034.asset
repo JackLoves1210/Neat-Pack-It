@@ -58,3 +58,9 @@ MonoBehaviour:
   - defId: tangphomaiparmesanlondongdau_2x2
     sprite: {fileID: 21300000, guid: f6bab1c48d402e143ab299570a75ffe0, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 24692f8ec789b7f44a40e3fbf778b10d, type: 3}
+  - {fileID: 21300000, guid: fc1af511028ed5f4db28bca5d569a4fd, type: 3}
+  - {fileID: 21300000, guid: 1c5732314d7445243b957b9667675e19, type: 3}
+  - {fileID: 21300000, guid: 88c588e0f49cb0042bb3ffbc00726c59, type: 3}
+  - {fileID: 21300000, guid: e9822ab53b288674aa0ee37dc9eb6928, type: 3}

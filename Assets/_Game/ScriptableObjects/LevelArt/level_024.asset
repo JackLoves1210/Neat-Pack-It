@@ -68,3 +68,11 @@ MonoBehaviour:
   - defId: hopyte_1x1
     sprite: {fileID: 21300000, guid: fa8877520ec3b3642869221bd0f1f0a2, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: cacc6850d25361643887255276c29a61, type: 3}
+  - {fileID: 21300000, guid: 7306a6bc0930e1048b7f870192e7b648, type: 3}
+  - {fileID: 21300000, guid: 06fadb629134fb9479789c3785115106, type: 3}
+  - {fileID: 21300000, guid: a49f077164664354786a3a30d8283d89, type: 3}
+  - {fileID: 21300000, guid: 1494e41d93e73e741a0f6b4af549773f, type: 3}
+  - {fileID: 21300000, guid: 99cc49ad90ba18948bd3fbe7140ffd31, type: 3}
+  - {fileID: 21300000, guid: 1a1d1432b90a8aa48ae50cc9e401f399, type: 3}

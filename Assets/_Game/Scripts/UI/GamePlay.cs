@@ -1,3 +1,4 @@
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -54,9 +55,25 @@ public class GamePlay : UICanvas
 
     public override void Open()
     {
+        // Màn thắng làm mờ HUD (HideForWin): huỷ tween đó TRƯỚC base.Open, base.Open tự fade lại từ 0.
+        if (canvasGroup != null)
+        {
+            canvasGroup.DOKill();
+            canvasGroup.blocksRaycasts = true;
+        }
         base.Open();
         cheatGroup.SetActive(LevelManager.CheatEnabled);
         Refresh();
+    }
+
+    /// <summary>Màn thắng: ẩn đồng hồ, nút, cheat (mở lại ở Open của level sau).</summary>
+    public void HideForWin(float duration)
+    {
+        if (canvasGroup == null) return;
+        CancelCanvasGroupFadeTween();
+        canvasGroup.DOKill();
+        canvasGroup.blocksRaycasts = false;
+        canvasGroup.DOFade(0f, duration).SetEase(Ease.OutSine);
     }
 
     void OnLevelStarted(int levelIndex) => Refresh();

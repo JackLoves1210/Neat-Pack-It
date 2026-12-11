@@ -64,3 +64,7 @@ MonoBehaviour:
   - defId: lodungghimbang_2x2
     sprite: {fileID: 21300000, guid: 5b4c2e2551ab2384da1afe11abfdab15, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a77f4a4053f9b6a4aad9fe8f2fad55e5, type: 3}
+  - {fileID: 21300000, guid: d3274f7fb5a024f4c97a61bb9eef0b5c, type: 3}
+  - {fileID: 21300000, guid: 7cc09cf8be09c2e4db52d615c92c0f63, type: 3}

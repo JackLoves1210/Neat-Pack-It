@@ -32,7 +32,7 @@
 ## 3. Quy trình làm 1 level (đã dùng cho L4–L48)
 
 Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
-`1_nen` (nền, có thể 2 mảnh), `2_khung_chua` (khung + `*_top`/`*_bottom` vẽ đè), `3_trang_tri` (đồ trang trí cố định), `5_mon_ban_dau` / `6_mon_trung_gian` / `7_mon_hoan_thanh` (sprite món, tên `ten_WxH`), `8_anh_thang_that` (ảnh thắng).
+`1_nen` (nền, có thể 2 mảnh), `2_khung_chua` (khung + `*_top`/`*_bottom` vẽ đè), `3_trang_tri` (đồ trang trí cố định), `5_mon_ban_dau` / `6_mon_trung_gian` / `7_mon_hoan_thanh` (sprite món, tên `ten_WxH`), `4_trang_tri_khi_thang` (đồ trang trí bay vào lúc thắng, không kèm vị trí: `WinSequence` tự xếp quanh hộp), `8_anh_thang_that` (ảnh thắng vẽ sẵn, giờ chỉ là dự phòng).
 
 1. **Đọc công thức** trong `Design/merge_book.md` (bảng, khay, món, rule, lời giải).
 2. **Xem art:** `python Tools/survey.py <thư mục level> L###` → liệt kê kích thước, ghép ảnh khung vào `Tools/out/L###_frame.png`.
@@ -102,7 +102,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 
 - [x] **L1–L48** chơi được, bot thắng trong Unity (đợt 1 gộp vào `main` ngày 2026-12-11).
 - [ ] **L49 trở đi** (đợt 2: L49–60 nhánh A, L61–72 nhánh B, xem `TASKS.md`). Cơ chế mới: **món đặt xoay sẵn** (L55, L58–60), **lineage "nuốt rồi trả"** (L58, GDD).
-- [ ] Ảnh thắng thật cho **L24–L48** (thiếu `8_anh_thang_that`, popup hiện khung trống).
+- [x] **Màn thắng mới** theo `Design/ref/win_sequence` (`GamePlay/WinSequence.cs`): ẩn HUD → đồ trang trí `4_trang_tri_khi_thang` bay vào chỗ trống quanh hộp → khung ngắm → chụp vùng khung (render camera vào RenderTexture, không dính UI; lưu `persistentDataPath/StageWins/<stage>.png`) → chớp trắng → PopupWin hiện ảnh vừa chụp, tim, lấp lánh. Mọi level đều có ảnh thắng; `8_anh_thang_that` chỉ dùng khi chụp lỗi. Bot thử L1, L21, L37. Cheat WIN cũng chạy màn này.
+- [ ] Màn thắng: còn thiếu âm thanh chụp ảnh (chưa có file SFX). Popup vẫn giữ nút Home và dòng Level/tên/+coins (video không có): chờ người dùng quyết. Vị trí trang trí là tự xếp, chưa đúng ý đồ art gốc.
 - [ ] L31, L36 thắng được mà không cần làm hết công thức (simfast thắng L31 với 0 lần ghép, L36 với 2): bảng dư chỗ. Cần duyệt có siết lại không.
 - [ ] Điểm tự quyết L29–32, L38–48: xem ghi chú từng level trên trang tiến độ.
 - [ ] **Hiệu ứng thắng "Cooked"** cho chapter Grill (GDD: `WinTransformRule`) — chưa có art món chín.

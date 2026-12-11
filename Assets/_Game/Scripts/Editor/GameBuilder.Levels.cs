@@ -443,6 +443,7 @@ public static partial class GameBuilder
         art.containerFront = fname == "" ? null : FirstSprite(dir, "2_khung_chua", n => fname != null ? n == fname : n.Contains("_top"));
         art.overlays = new LevelArtSO.Overlay[0];
         art.winPhoto = dir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/8_anh_thang_that/{model.stageId}.png") : null;
+        art.winDecor = AllSprites(dir, "4_trang_tri_khi_thang");
 
         var blocks = new List<LevelArtSO.BlockArt>();
         foreach (var def in model.defs)
@@ -551,6 +552,20 @@ public static partial class GameBuilder
         if (files.Length < 2) return null;
         System.Array.Sort(files, string.CompareOrdinal);
         return AssetDatabase.LoadAssetAtPath<Sprite>(files[1].Replace('\\', '/'));
+    }
+
+    static Sprite[] AllSprites(string dir, string sub)
+    {
+        if (dir == null || !Directory.Exists($"{dir}/{sub}")) return new Sprite[0];
+        var files = Directory.GetFiles($"{dir}/{sub}", "*.png");
+        System.Array.Sort(files, string.CompareOrdinal);
+        var list = new List<Sprite>();
+        foreach (var f in files)
+        {
+            var s = AssetDatabase.LoadAssetAtPath<Sprite>(f.Replace('\\', '/'));
+            if (s != null) list.Add(s);
+        }
+        return list.ToArray();
     }
 
     static Sprite FirstSprite(string dir, string sub, System.Func<string, bool> filter)

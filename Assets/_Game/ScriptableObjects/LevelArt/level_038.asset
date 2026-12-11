@@ -102,3 +102,8 @@ MonoBehaviour:
   - defId: boduagodu_2x1
     sprite: {fileID: 21300000, guid: 84e3bb196194a98439f58f234646cacd, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: ae4bc978425223c4d9322a597a9ff291, type: 3}
+  - {fileID: 21300000, guid: 1bd4dc676e305994298267369d067afd, type: 3}
+  - {fileID: 21300000, guid: acc0eec5f148b44499bfbe6d0faf5cc8, type: 3}
+  - {fileID: 21300000, guid: 42cea090e60c0814fb555525cf1709b2, type: 3}

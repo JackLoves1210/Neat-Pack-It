@@ -72,3 +72,9 @@ MonoBehaviour:
   - defId: vayphanggap_2x2
     sprite: {fileID: 21300000, guid: 83b827870afdbf64682ea56979e20137, type: 3}
   winPhoto: {fileID: 21300000, guid: 3fb08de3c06818045a1bb9899397d33d, type: 3}
+  winDecor:
+  - {fileID: 21300000, guid: 6560d6ad848c2064da205785c501d5e3, type: 3}
+  - {fileID: 21300000, guid: 56707cee909c9ec47954c34c3a4a675e, type: 3}
+  - {fileID: 21300000, guid: 4e3d1aeabcff35e48afb608ed5b972b5, type: 3}
+  - {fileID: 21300000, guid: a4be1d27addcc894cb3ff5d63eab3a9d, type: 3}
+  - {fileID: 21300000, guid: ffa7daaf0861ad8479065f1a34bcf38d, type: 3}

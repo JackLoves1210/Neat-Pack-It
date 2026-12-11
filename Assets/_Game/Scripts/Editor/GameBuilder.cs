@@ -353,6 +353,8 @@ public static partial class GameBuilder
         var core = new GameObject("--------GameCore----------");
         var controller = core.AddComponent<GameController>();
         controller.levelRoot = levelRoot;
+        controller.winSequence = core.AddComponent<WinSequence>();
+        controller.winSequence.focusSprite = Art("UI/16_UI_trong_level/3_khung_popup/ui_screenshot_1_cropped.png", null);
 
         BuildWorld(ctx, world, controller);   // GameBuilder.Game.cs
 

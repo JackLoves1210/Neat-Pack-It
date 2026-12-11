@@ -132,7 +132,8 @@ public class LevelManager : Singleton<LevelManager>
         LevelStarted?.Invoke(PlayingIndex);
     }
 
-    public void Win(int stars)
+    /// <param name="photo">Ảnh chụp bàn lúc thắng (WinSequence); null thì popup dùng ảnh thắng vẽ sẵn.</param>
+    public void Win(int stars, Texture2D photo = null)
     {
         if (!IsPlaying) return;
         IsPlaying = false;
@@ -148,7 +149,7 @@ public class LevelManager : Singleton<LevelManager>
 
         SoundManager.Play(SFXType.Win);
         LevelEnded?.Invoke(index, true);
-        UIManager.Ins.OpenUI<PopupWin>().OnInitt(index, GetInfo(index), stars, coin);
+        UIManager.Ins.OpenUI<PopupWin>().OnInitt(index, GetInfo(index), stars, coin, photo);
     }
 
     public void Lose(string reason = null)

@@ -74,3 +74,9 @@ MonoBehaviour:
   - defId: lothuytinhcodenvahoa_1x2
     sprite: {fileID: 21300000, guid: 35ef48cde26974c4c8de059f5c5ad933, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 0bf9ab32ff008764bbd08ed1929d332e, type: 3}
+  - {fileID: 21300000, guid: 7fa7a8bb024416343871fd8e9dd62f51, type: 3}
+  - {fileID: 21300000, guid: f0333c76334e4094a862023f9bde7cf1, type: 3}
+  - {fileID: 21300000, guid: 3c9a71bb0c5c40e44b55040dc4cfeef4, type: 3}
+  - {fileID: 21300000, guid: 40a2f38975894054cb71006464b3c102, type: 3}

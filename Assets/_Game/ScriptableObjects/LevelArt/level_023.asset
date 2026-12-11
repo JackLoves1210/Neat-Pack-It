@@ -58,3 +58,9 @@ MonoBehaviour:
   - defId: chongvayaogap_2x2
     sprite: {fileID: 21300000, guid: 02bf79c6e2189bc4fac42a4cd9901a2e, type: 3}
   winPhoto: {fileID: 21300000, guid: 9c78f235d594a15408593b15f79d4dcb, type: 3}
+  winDecor:
+  - {fileID: 21300000, guid: f18025426ac311343a7c4937bcde7b73, type: 3}
+  - {fileID: 21300000, guid: a61860d025c636b4a9ca2ffbbbc1a7ca, type: 3}
+  - {fileID: 21300000, guid: 38cb55b08f646f64d8251a21ff51f7fe, type: 3}
+  - {fileID: 21300000, guid: b138327407be08f4ea949f6fa58515ba, type: 3}
+  - {fileID: 21300000, guid: 50b233f3753138240af47328ea95f627, type: 3}

@@ -341,13 +341,17 @@ public class PuzzleBoardView : MonoBehaviour
     }
 
     /// <summary>Vùng nội dung để camera focus: mọi lưới (cả khay) + hình hộp/nắp/overlay (không tính nền).</summary>
-    public Bounds ContentBounds()
+    public Bounds ContentBounds() => ContentBounds(true);
+
+    /// <summary>Như ContentBounds nhưng có thể bỏ khay: phần "bức ảnh" (hộp + lưới) dùng cho màn thắng.</summary>
+    public Bounds ContentBounds(bool includeTray)
     {
         bool has = false;
         var result = new Bounds();
         void Add(Bounds b) { if (!has) { result = b; has = true; } else result.Encapsulate(b); }
         foreach (var g in Rules.Grids.Values)
         {
+            if (!includeTray && g.IsInventory) continue;
             var o = Origin(g.Id);
             if (o == null) continue;
             var size = new Vector3(g.Width * Pitch - cellGap, g.Height * Pitch - cellGap, 0f);

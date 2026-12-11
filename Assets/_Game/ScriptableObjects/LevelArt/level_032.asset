@@ -90,3 +90,7 @@ MonoBehaviour:
   - defId: lothuytinhcodendomdom_1x2
     sprite: {fileID: 21300000, guid: ca4a04fdac2ac704ab3b06ab491f2c20, type: 3}
   winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 3dbc095f6c5e18e40b7d59de4504882d, type: 3}
+  - {fileID: 21300000, guid: 0337c7ee0185cb9469d534a6d70e4481, type: 3}
+  - {fileID: 21300000, guid: d73284e7303be754faf1387789bfc4c2, type: 3}

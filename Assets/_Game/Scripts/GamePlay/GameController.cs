@@ -10,7 +10,8 @@ using UnityEngine.SceneManagement;
 ///                -> chạy đồng hồ. Chơi lại cùng level thì dùng lại scene đang mở; đổi level thì unload scene cũ.
 ///   Update     : đếm giờ (dừng khi có popup / đang animation); hết giờ -> LevelManager.Lose("out_of_time").
 ///   Input      : GameInput (EventSystem, nằm dưới nút HUD) -> đây -> board. Board tự lọc khi bận / bị khoá.
-///   Thắng      : board báo khay trống -> chờ animation -> LevelManager.Win(sao theo đồng hồ).
+///   Thắng      : board báo khay trống -> chờ animation -> WinSequence (ẩn HUD, trang trí, khung ngắm, chụp, chớp)
+///                -> LevelManager.Win(sao theo đồng hồ, ảnh chụp).
 /// Level chưa có dữ liệu JSON: bàn trống, đồng hồ đứng, báo "coming soon" (cheat WIN/LOSE vẫn dùng được).
 /// </summary>
 public class GameController : Singleton<GameController>
@@ -22,8 +23,11 @@ public class GameController : Singleton<GameController>
     public PuzzleBoardView Board { get; private set; }
     string loadedScene;
 
-    [Tooltip("Chờ sau khi đặt món cuối rồi mới mở popup Win (s)")]
-    public float winDelay = 0.6f;
+    [Tooltip("Chờ sau khi đặt món cuối rồi mới chạy màn thắng (s)")]
+    public float winDelay = 0.3f;
+
+    [Tooltip("Màn thắng: trang trí, khung ngắm, chụp ảnh (null = mở popup Win ngay như cũ)")]
+    public WinSequence winSequence;
 
     /// <summary>Đang chạy animation kết thúc: chặn input, dừng đồng hồ.</summary>
     public bool IsBusy { get; private set; }
@@ -62,6 +66,7 @@ public class GameController : Singleton<GameController>
         Clock.Reset(cfg != null ? cfg.timeToWin : 180f, cfg != null ? cfg.starMilestones : null);
 
         StopAllCoroutines();
+        if (winSequence != null) winSequence.Cleanup();
         if (Board != null) Board.Clear();
         HasBoard = false;
         if (levelJson == null)
@@ -159,23 +164,43 @@ public class GameController : Singleton<GameController>
     {
         if (LevelManager.Ins == null || !LevelManager.Ins.IsPlaying || IsBusy) return;
         IsBusy = true;
-        int stars = Clock.Stars;
-        DOVirtual.DelayedCall(winDelay, () =>
-        {
-            IsBusy = false;
-            LevelManager.Ins.Win(stars);
-        }).SetTarget(this);
+        StartCoroutine(WinRoutine(Clock.Stars));
     }
 
-    /// <summary>Cheat trên HUD: thắng ngay với số sao theo đồng hồ hiện tại.</summary>
+    IEnumerator WinRoutine(int stars)
+    {
+        while (Board != null && Board.IsBusy) yield return null;   // món cuối nảy xong
+        yield return new WaitForSeconds(winDelay);
+
+        Texture2D photo = null;
+        if (winSequence != null && Board != null)
+        {
+            int index = LevelManager.Ins.PlayingIndex;
+            var popup = UIManager.Ins.GetUI<PopupWin>();
+            yield return winSequence.Play(Board, Board.Art, popup.PhotoAspect, Info.stageId);
+            photo = winSequence.Photo;
+            if (LevelManager.Ins.PlayingIndex != index) yield break;
+        }
+        IsBusy = false;
+        LevelManager.Ins.Win(stars, photo);
+    }
+
+    /// <summary>Cheat trên HUD: thắng với số sao theo đồng hồ hiện tại (có bàn thì chạy cả màn thắng).</summary>
     public void CheatWin()
     {
-        if (LevelManager.Ins != null) LevelManager.Ins.Win(Clock.Stars);
+        if (LevelManager.Ins == null || !LevelManager.Ins.IsPlaying) return;
+        if (HasBoard && !IsBusy)
+        {
+            IsBusy = true;
+            StartCoroutine(WinRoutine(Clock.Stars));
+        }
+        else if (!HasBoard) LevelManager.Ins.Win(Clock.Stars);
     }
 
     void OnDisable()
     {
         DOTween.Kill(this);
+        if (winSequence != null) winSequence.Cleanup();
         if (Board != null) Board.Clear();   // trả block về pool trước khi scene bị huỷ
     }
 }

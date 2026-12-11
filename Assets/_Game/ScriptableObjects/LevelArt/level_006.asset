@@ -64,3 +64,9 @@ MonoBehaviour:
   - defId: nenthom03_1x1
     sprite: {fileID: 21300000, guid: dac36c04e903a1a4080dbb3babf17e03, type: 3}
   winPhoto: {fileID: 21300000, guid: 7fab4f6fdd9c7f442b3c99c7dc29eddb, type: 3}
+  winDecor:
+  - {fileID: 21300000, guid: 2af4c4dd9b3d89e479f4eacf3320bf1a, type: 3}
+  - {fileID: 21300000, guid: eec046bc3c6eace4487f38f645e35fc1, type: 3}
+  - {fileID: 21300000, guid: 9c0b593ab4504524e83ffcf520ac4f20, type: 3}
+  - {fileID: 21300000, guid: e6bab5d96684a12428536a015debfb3b, type: 3}
+  - {fileID: 21300000, guid: ba53b726d0ea65e439a83c349f788856, type: 3}

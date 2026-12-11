@@ -288,7 +288,8 @@ public static partial class GameBuilder
         ui.levelText = Txt(popup, "level", "Level 1", 46, ColText, new Vector2(0, 450), new Vector2(760, 60), FontStyles.Normal);
         ui.titleText = Txt(popup, "stage", "Weekend Escape", 56, ColText, new Vector2(0, 390), new Vector2(800, 80));
 
-        // Ảnh chụp bức tranh (CaptureScreenshotAsync — chưa làm, khung trống)
+        // Ảnh chụp bức tranh: WinSequence chụp bàn lúc thắng (không có thì ảnh vẽ sẵn của level)
+        ui.sparkleSprite = Art("UI/08_Thang_Win/6_hieu_ung/WinSparkle.png", null);
         var photoFrame = ArtImage(popup, "photo-frame", ctx.winPhoto, Center, new Vector2(0, 90), 0.72f);
         var photo = NewUI("photo", photoFrame.transform);
         Place(photo, Center, Center, Vector2.zero, photoFrame.rectTransform.sizeDelta - new Vector2(40, 40));
