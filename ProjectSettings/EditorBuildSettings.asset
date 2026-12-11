@@ -266,6 +266,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Game/Scenes/Levels/Level_088.unity
     guid: 58e509b553fb80449ae31c53341ad87c
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_089.unity
+    guid: dafbcdb27341ac5489a69c9f0b624d40
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_090.unity
+    guid: 375bb096e567b784b97407099c280a4e
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_091.unity
+    guid: 1a4a2b2164696bc4b8f29a46ce0d9517
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_092.unity
+    guid: 488265a7af816b14aa6ba63feedd8242
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

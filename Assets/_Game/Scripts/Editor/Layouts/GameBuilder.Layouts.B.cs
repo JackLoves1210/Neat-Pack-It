@@ -474,5 +474,44 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(6f, 115f) },
             frontPx = new Vector2(0f, 1076f),
         },
+        // banhoc 1647x1211: bàn học, mặt bàn ~1620x829 px (tâm lệch -1, +179) → lưới 6x3 ô 250 px; chậu sen đặt cạnh ngăn kéo.
+        ["desk-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 250f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 179f) },
+            decor = { ["chausendatrangtri_1x1"] = new Vector3(-330f, -380f, 1f) },
+        },
+        // bandocsach 1818x1722: bàn tròn trên thảm, mặt bàn ~1447x1311 px (tâm lệch -24, +206) → lưới 5x4 ô 205 px nằm trong mặt tròn.
+        ["desk-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 205f,
+            cellSize = 1.05f,
+            grids = { ["Grid_1"] = new Vector2(-24f, 206f) },
+        },
+        // bannho 1010x1162: tủ đầu giường, mặt ~995x768 px (tâm lệch -2, +188) → lưới 4x3 ô 230 px.
+        ["desk-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 230f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(-2f, 188f) },
+        },
+        // bankempadvakego 965x756: bàn có kệ trên + tấm lót xanh. Lót: Grid_1 2x2 + Grid_2 1x2; kệ: Grid_3, Grid_4 2x1. Ô 140 px.
+        ["desk-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 140f,
+            cellSize = 1.35f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-185f, 13f),
+                ["Grid_2"] = new Vector2(172f, 13f),
+                ["Grid_3"] = new Vector2(-190f, 295f),
+                ["Grid_4"] = new Vector2(190f, 295f),
+            },
+        },
     };
 }
