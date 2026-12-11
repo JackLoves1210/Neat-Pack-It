@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_038
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: roomcabinet-b
+  background: {fileID: 21300000, guid: 7e89e5475cff6da45b7a9e13da00720e, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: cd3122bd7169bec468a3a20d43e9d841, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 1.85}
+  containerWidth: 10.560804
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 8e64b8138ccfd9c429239ea332debb02, type: 3}
+    center: {x: -6.694866, y: 3.0101786}
+    sortingOrder: -70
+    scale: 1
+  - sprite: {fileID: 21300000, guid: a66412e996ddbc149b93cddbacd35f76, type: 3}
+    center: {x: 6.5915627, y: 3.0101786}
+    sortingOrder: -70
+    scale: 1
+  - sprite: {fileID: 21300000, guid: 67aa91d5239e1924b9356e63d377cb85, type: 3}
+    center: {x: 2.519018, y: 3.2684376}
+    sortingOrder: -45
+    scale: 0.75
+  - sprite: {fileID: 21300000, guid: 0bcc2e34ffbc6fc4f8410556a4257e0c, type: 3}
+    center: {x: -0.55625004, y: 4.2339287}
+    sortingOrder: -45
+    scale: 0.7
+  - sprite: {fileID: 21300000, guid: 603c5261a1e1bc04796d102cc67531e6, type: 3}
+    center: {x: 1.5892857, y: 4.1544642}
+    sortingOrder: -45
+    scale: 0.7
+  cellSize: 0.85
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -2.1534822, y: 3.2684376}
+  - gridId: Grid_2
+    center: {x: 0.4370536, y: 3.2684376}
+  - gridId: Grid_3
+    center: {x: -2.1534822, y: 1.7625893}
+  - gridId: Grid_4
+    center: {x: -0.011919644, y: 1.7625893}
+  - gridId: Grid_5
+    center: {x: -0.011919644, y: -0.6372322}
+  - gridId: Grid_6
+    center: {x: -2.6978126, y: -0.6372322}
+  - gridId: Grid_7
+    center: {x: -1.5694197, y: -0.6372322}
+  - gridId: Grid_8
+    center: {x: 2.0700448, y: 1.7625893}
+  - gridId: Grid_9
+    center: {x: 2.0700448, y: -0.21209824}
+  - gridId: inventory
+    center: {x: 0, y: -3.5}
+  blocks:
+  - defId: muongdongto_2x1
+    sprite: {fileID: 21300000, guid: b80a1ae00c4fd444a915a34bd8be6974, type: 3}
+  - defId: bomuongdongthieu_2x2
+    sprite: {fileID: 21300000, guid: 6eb9250e5427edf429d8fcb40c2ce3e4, type: 3}
+  - defId: daonho_2x1
+    sprite: {fileID: 21300000, guid: 263308719444f1148bee96edf9b0eeb2, type: 3}
+  - defId: baodaonho_2x1
+    sprite: {fileID: 21300000, guid: cb39c3a0455490941a0f9d9f2fb7af92, type: 3}
+  - defId: daototrongbao_3x1
+    sprite: {fileID: 21300000, guid: 399081cf14201e54e9914f98a899eb21, type: 3}
+  - defId: boduadenthieu_2x1
+    sprite: {fileID: 21300000, guid: e760d7b3ea966ab4eb2255d89c29f3cc, type: 3}
+  - defId: duaden_2x1
+    sprite: {fileID: 21300000, guid: e5df450318fd0984580b67716344654d, type: 3}
+  - defId: boduagothieu_2x1
+    sprite: {fileID: 21300000, guid: 1493aef0fd0c9074f8360af942b2e884, type: 3}
+  - defId: duago_2x1
+    sprite: {fileID: 21300000, guid: 4a90b1da8f8cbcd469adc466a87b6d29, type: 3}
+  - defId: muonggo_1x3
+    sprite: {fileID: 21300000, guid: d24255c7389575d4ab25cd8ac55b52c3, type: 3}
+  - defId: muongxao_1x3
+    sprite: {fileID: 21300000, guid: 5fbe5cf16eee6c54db29288b0131e883, type: 3}
+  - defId: thotgo_2x2
+    sprite: {fileID: 21300000, guid: 5f7e254e11de40d44ad3fc92fa7d1fe8, type: 3}
+  - defId: nhieuthia_2x2
+    sprite: {fileID: 21300000, guid: bee186b19f641274d8d2398ca62ddc35, type: 3}
+  - defId: nhieudia_2x2
+    sprite: {fileID: 21300000, guid: ee6bf1ee8c7e77045bfcdd67aba23e35, type: 3}
+  - defId: bomuongdongdu_2x2
+    sprite: {fileID: 21300000, guid: 6ae829434e1b4e64691fddbe83fdb02e, type: 3}
+  - defId: daonhotrongbao_2x1
+    sprite: {fileID: 21300000, guid: 2020e5efb9b274a41a2ce3332ced8861, type: 3}
+  - defId: boduadendu_2x1
+    sprite: {fileID: 21300000, guid: 732bf8c384790124dab65a367519ca10, type: 3}
+  - defId: boduagodu_2x1
+    sprite: {fileID: 21300000, guid: 84e3bb196194a98439f58f234646cacd, type: 3}
+  winPhoto: {fileID: 0}

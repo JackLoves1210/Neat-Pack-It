@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_044
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: roomcabinet-h
+  background: {fileID: 21300000, guid: 42de96b02225dee438fa1b2bd52d918a, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: bfa4ff54637244741b097c8b32974fbc, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 9.957188
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: d168b516c951f0a4b81310b688d7903c, type: 3}
+    center: {x: 4.0078125, y: 5.8390627}
+    sortingOrder: -45
+    scale: 0.8
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.21375, y: 2.9890625}
+  - gridId: inventory
+    center: {x: 0, y: -3.6}
+  blocks:
+  - defId: tamjigsawthieu_2x2
+    sprite: {fileID: 21300000, guid: c8cc9a86c1eed2d42a178798315d3322, type: 3}
+  - defId: miengjigsaw_1x1
+    sprite: {fileID: 21300000, guid: 25e60d3fe8d52514c8944603ab4f33d5, type: 3}
+  - defId: hopdochoivuongtrontamgiac_2x2
+    sprite: {fileID: 21300000, guid: a1fae88621c9b3e44a937ddbcaa49513, type: 3}
+  - defId: khoitron_1x1
+    sprite: {fileID: 21300000, guid: 7e277730aefca864ea9cddf835ec6ebf, type: 3}
+  - defId: khoitamgiac_1x1
+    sprite: {fileID: 21300000, guid: 4fcb312e9cbe1174d82dd59223b6b735, type: 3}
+  - defId: bupbethieu_1x2
+    sprite: {fileID: 21300000, guid: 258f5e79c8dec504bb1b4a23d942170a, type: 3}
+  - defId: vaybupbe_1x1
+    sprite: {fileID: 21300000, guid: 876230ea743f4ab478eedc9951c63f56, type: 3}
+  - defId: gaubong_2x2
+    sprite: {fileID: 21300000, guid: 994c28ea69c32924d85e6b552ebb810f, type: 3}
+  - defId: dochoithapvongthieu_1x3
+    sprite: {fileID: 21300000, guid: 68bc797d2bce0be4fb64aaca99a81b33, type: 3}
+  - defId: vongthap_1x1
+    sprite: {fileID: 21300000, guid: a9993274298161046b48e081a2321562, type: 3}
+  - defId: hopdunglego_3x2
+    sprite: {fileID: 21300000, guid: 324774e4110808447870b7cf64697528, type: 3}
+  - defId: tamjigsawdu_2x2
+    sprite: {fileID: 21300000, guid: c666342d04e4f584ebd5846d89e2ede8, type: 3}
+  - defId: bupbemacvay_1x2
+    sprite: {fileID: 21300000, guid: 92ea78ecaf457f44c907416011c7d6b4, type: 3}
+  - defId: dochoithapvong_1x3
+    sprite: {fileID: 21300000, guid: 7533afc2447de584b9927faeac06c4a4, type: 3}
+  winPhoto: {fileID: 0}

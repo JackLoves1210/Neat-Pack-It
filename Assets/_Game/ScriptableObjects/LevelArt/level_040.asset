@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_040
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: roomcabinet-d
+  background: {fileID: 21300000, guid: 0fbb69bd110c61f47b72358fed5e68c5, type: 3}
+  backgroundBottom: {fileID: 21300000, guid: fa87ae576bfdf9f4ead075d17cdfeac6, type: 3}
+  container: {fileID: 21300000, guid: 0bf5fa8dedd8dba41a0c858a176e27af, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 8.408571
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: e1ff27ef826dfb2439d12f168142319b, type: 3}
+    center: {x: -2.725, y: 0.3229289}
+    sortingOrder: -45
+    scale: 0.6
+  cellSize: 1.05
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -2.335714, y: 4.457143}
+  - gridId: Grid_2
+    center: {x: -0.0155714275, y: 4.457143}
+  - gridId: Grid_3
+    center: {x: -2.335714, y: 1.926786}
+  - gridId: Grid_4
+    center: {x: -0.0155714275, y: 1.926786}
+  - gridId: Grid_5
+    center: {x: 2.335714, y: 3.99}
+  - gridId: Grid_6
+    center: {x: 2.335714, y: 1.4362859}
+  - gridId: inventory
+    center: {x: 0, y: -3.6}
+  blocks:
+  - defId: nhieugoitratuiloc_2x1
+    sprite: {fileID: 21300000, guid: 286392308f289ca4fa97e5f9d930508a, type: 3}
+  - defId: nhieugoicaphe_2x1
+    sprite: {fileID: 21300000, guid: 24e740d203cf00e41a800fe7413b5483, type: 3}
+  - defId: hopgonhohaingan_2x2
+    sprite: {fileID: 21300000, guid: eaf3aa1f713312e419a9a625bdf542c9, type: 3}
+  - defId: goimatcha_1x2
+    sprite: {fileID: 21300000, guid: b07428596d2e7e8459faa927780d098b, type: 3}
+  - defId: goicacao_1x2
+    sprite: {fileID: 21300000, guid: c9b7fff7817697447aa20bf5310429cd, type: 3}
+  - defId: bolydiacaphe02_2x2
+    sprite: {fileID: 21300000, guid: c2e6501ddae07ec48a4ee8974328517f, type: 3}
+  - defId: lycaphe_2x2
+    sprite: {fileID: 21300000, guid: 1357126624e149b499d99712bf147411, type: 3}
+  - defId: dia_2x2
+    sprite: {fileID: 21300000, guid: 5ee9e2921cfb4d54889d826581a39696, type: 3}
+  - defId: batduongvien_1x1
+    sprite: {fileID: 21300000, guid: 4b97acce8d66c9b4781e171e29d63345, type: 3}
+  - defId: lothuytinhnho_1x2
+    sprite: {fileID: 21300000, guid: 760c8276c34df2e40b65b4d0a93362ea, type: 3}
+  - defId: hoptrakieuanh_2x1
+    sprite: {fileID: 21300000, guid: 8adc64280c4ca6342bc2a0e0ae0f6097, type: 3}
+  - defId: loduongnau_1x2
+    sprite: {fileID: 21300000, guid: 905f48be6fdd61345bae01802b814690, type: 3}
+  - defId: loduongvien_1x2
+    sprite: {fileID: 21300000, guid: 2d259bf0ff8d80a409151d340475c47b, type: 3}
+  - defId: bolydiacaphe_2x2
+    sprite: {fileID: 21300000, guid: 3192b983810151643ad9b5935f91de06, type: 3}
+  - defId: hopgodungcaphe_2x2
+    sprite: {fileID: 21300000, guid: 64ecb2e8322540d4e82a4e2b91a404dc, type: 3}
+  - defId: hopgodungtra_2x2
+    sprite: {fileID: 21300000, guid: ac189f47ad1a42b47811a9e2aae1d5ab, type: 3}
+  - defId: hopgodungday_2x2
+    sprite: {fileID: 21300000, guid: abffbb3c66f0c334fa65560cbbe06b35, type: 3}
+  winPhoto: {fileID: 0}
