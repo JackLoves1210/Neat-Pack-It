@@ -107,7 +107,7 @@ public class GameController : Singleton<GameController>
         var model = JsonUtility.FromJson<LevelModel>(levelJson.text);
         Board.Load(model, LevelManager.Ins.GetLevelArt(levelIndex));
         var fit = Camera.main != null ? Camera.main.GetComponent<CameraFit>() : null;
-        if (fit != null) fit.Focus(Board.ContentBounds());
+        if (fit != null) { fit.Focus(Board.ContentBounds()); Board.CoverView(Camera.main); }
         HasBoard = true;
         IsBusy = false;
     }

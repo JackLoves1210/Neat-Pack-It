@@ -363,6 +363,34 @@ public class PuzzleBoardView : MonoBehaviour
         return result;
     }
 
+    /// <summary>
+    /// Giãn nền (sortingOrder -100, 1 hoặc 2 mảnh) quanh tâm của nó cho phủ kín khung nhìn camera.
+    /// Cần khi CameraFit zoom ra vì khay to; nền vừa sẵn thì không đổi gì.
+    /// </summary>
+    public void CoverView(Camera camera)
+    {
+        if (camera == null) return;
+        var bgs = new List<SpriteRenderer>();
+        foreach (var sr in GetComponentsInChildren<SpriteRenderer>(false))
+            if (sr.sprite != null && sr.sortingOrder == -100) bgs.Add(sr);
+        if (bgs.Count == 0) return;
+        var u = bgs[0].bounds;
+        foreach (var sr in bgs) u.Encapsulate(sr.bounds);
+        float halfH = camera.orthographicSize, halfW = halfH * camera.aspect;
+        Vector2 c = u.center, v = camera.transform.position;
+        float s = 1f;
+        if (u.extents.x > 0f) s = Mathf.Max(s, (Mathf.Abs(v.x - c.x) + halfW) / u.extents.x);
+        if (u.extents.y > 0f) s = Mathf.Max(s, (Mathf.Abs(v.y - c.y) + halfH) / u.extents.y);
+        if (s <= 1.0001f) return;
+        foreach (var sr in bgs)
+        {
+            var t = sr.transform;
+            Vector2 p = t.position;
+            t.position = new Vector3(c.x + (p.x - c.x) * s, c.y + (p.y - c.y) * s, t.position.z);
+            t.localScale *= s;
+        }
+    }
+
     Transform Origin(string gridId) => origins.TryGetValue(gridId, out var t) ? t : null;
 
     Vector3 CellCenter(string gridId, Cell c)

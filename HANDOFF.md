@@ -18,7 +18,7 @@
 | Thiết kế | `Design/GDD.md` (luật), `Design/merge_book.md` (công thức + lời giải từng level), `Design/merge_book_check.md` |
 | Skill quy trình | `.claude/skills/unity-game-from-design/` (SKILL.md, starter, references, scripts) |
 
-**Trạng thái (2026-12-11):** `main` có đủ **L1–120**, bot thắng mọi lời giải (`simfast --check` 120/120) và đã chơi thử trong Unity; Build Game ra 120/120. Đợt 4 (**L121–167**, 47 level ngoài lineup) do máy ở nhà làm trên `levels/B`. Art reskin "Neat Pack" đã cài L1–25; L26–28 có bản nháp trong `_art_staging` (xem `_art_staging/HANDOFF_ART.md`). Các level chờ duyệt bố cục: xem trang tiến độ (mục "Bảng tiến độ chung" trong `TASKS.md`).
+**Trạng thái (2026-12-11):** `main` có đủ **L1–167**, bot thắng mọi lời giải (`simfast --check` 167/167) và đã chơi thử trong Unity; Build Game ra 167/167. Đợt 4 (**L121–167**, 47 level ngoài lineup trong merge_book) đã gộp vào `main`. Từ đây làm thẳng trên `main` (một máy). Art reskin "Neat Pack" đã cài L1–25; L26–28 có bản nháp trong `_art_staging` (xem `_art_staging/HANDOFF_ART.md`). Các level chờ duyệt bố cục: xem trang tiến độ (mục "Bảng tiến độ chung" trong `TASKS.md`).
 
 ## 2. Cách chạy
 
@@ -73,9 +73,10 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 | Khe có tag | `grids[].tag` + `defs[].tag` | hai chiều: lưới có tag chỉ nhận món cùng tag, món có tag chỉ vào lưới cùng tag (L16, L30) |
 | Rác | `defs[].trash: true` | không đặt lên bảng được; kéo món rác lên bảng thì hiện thùng rác giữa bảng, thả vào để bỏ (`TryDiscard`) (L31, L32, L36) |
 | Nhiều rule cùng cặp input + công cụ N lần | nhiều `rules[]` cùng `inputs`, công cụ có `usableTimes` (ở `blocks[]` hoặc `defs[]`, luật đếm theo `Block.MaxUses`) | lần dùng thứ k chọn rule thứ k theo thứ tự trong JSON (L26: bảng màu ra đen → vàng → xanh) |
-| Lineage "nuốt rồi trả" | công cụ có lượt giới hạn (`blocks[].usableTimes` hoặc `defs[].usableTimes`) bị tiêu vào output khác (không có trong `outputs`); rule sau ghi lại công cụ đó trong `outputs` | `Block.Carried` mang lượt còn lại qua các món; khi rule trả công cụ về, nó quay lại với lượt còn lại − 1, hết lượt thì không trả (L58 súng bắn len, L113 bếp từ dùng 2 lần) |
+| Lineage "nuốt rồi trả" | công cụ có lượt giới hạn (`blocks[].usableTimes` hoặc `defs[].usableTimes`) bị tiêu vào output khác (không có trong `outputs`); rule sau ghi lại công cụ đó trong `outputs` | `Block.Carried` mang lượt còn lại qua các món; khi rule trả công cụ về, nó quay lại với lượt còn lại − 1, hết lượt thì không trả (L58 súng bắn len, L113 bếp từ dùng 2 lần). Lineage đi cả qua thiết bị khoá đổi trạng thái (L149: bếp điện trong chảo/nồi khoá) |
 | Thiết bị khoá đổi trạng thái | merge_book ghi "(KHÓA)" ở món ra -> `defs[].locked` (mbparse tự ghi) | món ra đó vẫn khoá nếu sinh ra từ ghép lên món đang khoá (chảo L81, máy pha cà phê L82, nhiều nồi/chảo L120); món ra khác không khoá |
 | Món đặt xoay sẵn | merge_book ghi "(xoay 90°/270°)" | không cần luật: ảnh đã vẽ đúng chiều WxH trong tên (L32, L55, L58, L59), giữ nguyên WxH |
+| Khay tự xếp lại | không cần dữ liệu | món ra không có chỗ trong khay thì xếp lại cả khay: first-fit trước, kẹt thì quay lui (giới hạn 20000 bước). Bản cũ chỉ first-fit nên có lúc đặt đè món (L165) |
 | Thắng | khay trống | không bắt buộc lấp đầy bảng |
 
 ## 5. Công cụ
@@ -89,6 +90,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 | `Tools/packsol.py` | dự phòng: ghép theo dãy cho trước rồi xếp bảng bằng quay lui |
 | `Tools/mklevel.py`, `Tools/levels_b.py` | cách sinh JSON cũ (L1–25, L37–48), giữ làm bản ghi |
 | `Tools/survey.py`, `gridov.py`, `fastmatch.py` | xem và đo art |
+| `Tools/frontfit.py <khung.png> <khung_top.png>` | tính `frontPx` của mảnh trước (khớp ảnh với đáy khung, quy về cách game căn đáy-giữa) |
+| `Tools/fixdef.py <level.json> <defId> <W>x<H>` | sửa khung món khi tên `ten_WxH` sai so với hình, rồi đặt lại món vào chỗ trống trong khay |
 | `Tools/inner.py`, `Tools/gridtry.py` | đo lòng khung tự động (cellPx, tâm lưới); vẽ thử lưới lên khung để chỉnh bằng mắt |
 | `Tools/simfast --check <level.json> <sol.txt>` | phát lại lời giải đã lưu theo luật hiện tại, in OK/HỎNG (chạy hết L1–120 sau khi sửa luật hoặc gộp nhánh) |
 | `Tools/unity/winstate.cs` | sau khi bot chơi: PopupWin đã hiện chưa, còn đang chơi không |
@@ -110,8 +113,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 
 - [x] **L1–L48** chơi được, bot thắng trong Unity (đợt 1 gộp vào `main` ngày 2026-12-11).
 - [x] **L49–L120** chơi được, bot thắng trong Unity (đợt 2 và 3, gộp vào `main` ngày 2026-12-11). Cơ chế thêm: món đặt xoay sẵn, lineage "nuốt rồi trả", thiết bị khoá đổi trạng thái, rule thứ k theo lượt của chính món (`Block.MaxUses`).
-- [ ] **L121–L167** (đợt 4, máy ở nhà, `levels/B`).
-- [ ] Duyệt bố cục các level ghi "review" trên trang tiến độ (nhiều khung nhiều ngăn phải đoán lưới nào vào ngăn nào; L112 không có khung). Lỗi lặp ở nhiều level: khay đồ to tràn xuống đáy màn hình, chữ HUD khó đọc trên nền tối.
+- [x] **L121–L167** (đợt 4, 47 level "ngoài lineup" trong merge_book, đánh số theo thứ tự merge_book; art ở `Ingame/99_ngoai_lineup/L1xx_<stageId>`). Bot thắng trong Unity, gộp vào `main` ngày 2026-12-11. 29 level ghi "review" trên trang. L160, L161 không có ảnh khung: lưới đặt thẳng trên nền.
+- [ ] Duyệt bố cục các level ghi "review" trên trang tiến độ (nhiều khung nhiều ngăn phải đoán lưới nào vào ngăn nào; L112 không có khung). Lỗi lặp ở nhiều level: chữ HUD khó đọc trên nền tối. (Khay đồ to tràn đáy màn hình: đã sửa 2026-12-12, `CameraFit` zoom ra tới `maxZoomOut` 1.3 khi hộp + khay không vừa vùng chơi, `PuzzleBoardView.CoverView` giãn nền phủ khung nhìn. Dải nút WIN/LOSE/RESET chỉ có trong Editor/Development build, có thể che hàng cuối khay khi bot chơi.)
 - [ ] Món hình chữ L có tên lệch kích thước: L100 `binhmokalaphinhchuL_2x1` thật ra vẽ 2x2 (def đã sửa thành 2x2, 3 ô). Sau khi gộp nhánh, kiểm GameConfig không có ô `{fileID: 0}` (đã gặp ở đợt 2 và 3), có thì Build lại rồi commit.
 - [x] **Màn thắng mới** theo `Design/ref/win_sequence` (`GamePlay/WinSequence.cs`): ẩn HUD → đồ trang trí `4_trang_tri_khi_thang` bay vào chỗ trống quanh hộp → khung ngắm → chụp vùng khung (render camera vào RenderTexture, không dính UI; lưu `persistentDataPath/StageWins/<stage>.png`) → chớp trắng → PopupWin hiện ảnh vừa chụp, tim, lấp lánh. Mọi level đều có ảnh thắng; `8_anh_thang_that` chỉ dùng khi chụp lỗi. Bot thử L1, L21, L37. Cheat WIN cũng chạy màn này.
 - [ ] Màn thắng: còn thiếu âm thanh chụp ảnh (chưa có file SFX). Popup vẫn giữ nút Home và dòng Level/tên/+coins (video không có): chờ người dùng quyết. Vị trí trang trí là tự xếp, chưa đúng ý đồ art gốc.

@@ -172,7 +172,7 @@ static class Program
                 if (blk == null || r.Overlaps(blk.Uid, gid, c).Count > 0 || !r.TryPlace(blk.Uid, gid, c, null)) { Console.Error.WriteLine("Verify lỗi: " + step); return false; }
             }
         }
-        if (!r.IsWin) Console.Error.WriteLine("Chưa thắng, còn: " + string.Join(", ", r.Blocks.Values.Select(b => b.Def.Id + "@" + b.GridId + (b.Locked ? "(khoá)" : "") + "#" + b.Uses)));
+        if (!r.IsWin) Console.Error.WriteLine("Chưa thắng, còn: " + string.Join(", ", r.Blocks.Values.Select(b => b.Def.Id + "@" + b.GridId + "(" + b.Pos.x + "," + b.Pos.y + ")" + (b.Locked ? "(khoá)" : "") + "#" + b.Uses)));
         return r.IsWin;
     }
 }

@@ -927,7 +927,7 @@ public static partial class GameBuilder
             containerCenter = new Vector2(0f, 2.6f),
             frontName = "",
             cellPx = 175f,
-            cellSize = 1.3f,
+            cellSize = 1.6f,
             grids = { ["Grid_1"] = new Vector2(2f, 54f) },
         },
         // Cùng ảnh với suitcase-c (L3).

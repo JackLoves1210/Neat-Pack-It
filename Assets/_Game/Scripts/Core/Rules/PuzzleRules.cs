@@ -305,7 +305,8 @@ public class PuzzleRules
             var nb = AddBlock(outId, "__held", pos);
             if (outUses[si] > 0) { nb.Uses = outUses[si]; nb.MaxUses = System.Math.Max(nb.MaxUses, nb.Uses); }
             if (fromLocked && nb.Def.Locked) nb.Locked = true;
-            else if (!carriedGiven && carried.Count > 0) { nb.Carried = carried; carriedGiven = true; }
+            // Lineage đi cả qua thiết bị khoá đổi trạng thái (L149: bếp điện 2 lượt nằm trong chảo/nồi khoá rồi được trả).
+            if (!carriedGiven && carried.Count > 0) { nb.Carried = carried; carriedGiven = true; }
             if (IsFree(nb.Def, gridId, pos, nb.Uid))
             {
                 nb.GridId = gridId;
@@ -369,7 +370,10 @@ public class PuzzleRules
         return false;
     }
 
-    /// <summary>Xếp lại toàn bộ khay + block mới (lớn trước), first-fit. Thất bại thì giữ nguyên.</summary>
+    /// <summary>
+    /// Xếp lại toàn bộ khay + block mới (lớn trước). Thử first-fit trước (giống bản cũ), không vừa thì quay lui
+    /// qua mọi vị trí (giới hạn số bước). Thất bại thì giữ nguyên.
+    /// </summary>
     bool Repack(int newUid, List<RuleEvent> events, EventType newEvt)
     {
         var members = new List<Block>();
@@ -380,14 +384,11 @@ public class PuzzleRules
         var backup = new Dictionary<int, (string, Cell)>();
         foreach (var m in members) { backup[m.Uid] = (m.GridId, m.Pos); m.GridId = "__held"; }
 
-        foreach (var m in members)
+        int budget = RepackBudget;
+        if (!PackFrom(members, 0, ref budget))
         {
-            if (!FindFree(m.Def, InventoryId, m.Uid, out var p))
-            {
-                foreach (var kv in backup) { Blocks[kv.Key].GridId = kv.Value.Item1; Blocks[kv.Key].Pos = kv.Value.Item2; }
-                return false;
-            }
-            m.GridId = InventoryId; m.Pos = p;
+            foreach (var kv in backup) { Blocks[kv.Key].GridId = kv.Value.Item1; Blocks[kv.Key].Pos = kv.Value.Item2; }
+            return false;
         }
         foreach (var m in members)
         {
@@ -396,6 +397,28 @@ public class PuzzleRules
             else if (!old.Item2.Equals(m.Pos)) events?.Add(new RuleEvent { Type = EventType.Moved, Uid = m.Uid, GridId = InventoryId, Pos = m.Pos });
         }
         return true;
+    }
+
+    const int RepackBudget = 20000;
+
+    /// <summary>Đặt members[i..] vào khay: thử các chỗ trống theo thứ tự quét của FindFree, quay lui khi kẹt.</summary>
+    bool PackFrom(List<Block> members, int i, ref int budget)
+    {
+        if (i == members.Count) return true;
+        var m = members[i];
+        var g = Grids[InventoryId];
+        for (int y = g.Height - m.Def.Height; y >= 0; y--)
+        for (int x = 0; x + m.Def.Width <= g.Width; x++)
+        {
+            if (--budget < 0) return false;
+            var p = new Cell(x, y);
+            if (!IsFree(m.Def, InventoryId, p, m.Uid)) continue;
+            m.GridId = InventoryId; m.Pos = p;
+            if (PackFrom(members, i + 1, ref budget)) return true;
+            m.GridId = "__held";
+            if (budget < 0) return false;
+        }
+        return false;
     }
 
     #endregion
