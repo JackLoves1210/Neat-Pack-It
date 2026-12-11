@@ -1,0 +1,747 @@
+{
+  "stageId": "noodle-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 7,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "tokieunhat_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noinuocsoi_4x4",
+      "width": 4,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batgiavi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "monggiolon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonthitheobaoroi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "maykholua01_1x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,1",
+        "1,1",
+        "1,0"
+      ],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamiramentuoi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnarutomakivahanhla_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatrungngamtuongcatdoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dialarongbienkho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "monggiocat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noinuocmonggio_4x4",
+      "width": 4,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "noinuocgiavi_4x4",
+      "width": 4,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "noinuocdungramen_4x4",
+      "width": 4,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tovatmi_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuoc_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diathitheocat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diathitheokholua_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthit_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuoctrung_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocrongbien_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuochanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthittrung_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthitrongbien_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthithanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuoctrungrongbien_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuoctrunghanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocrongbienhanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthittrungrongbien_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthittrunghanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuocthitrongbienhanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tominuoctrungrongbienhanhmaki_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "toramenhoanthien_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "tokieunhat_3x3",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "noinuocsoi_4x4",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3,
+      "locked": true
+    },
+    {
+      "def": "batgiavi_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "monggiolon_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "cuonthitheobaoroi_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "daongan_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "maykholua01_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "def": "diamiramentuoi_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "batnarutomakivahanhla_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "diatrungngamtuongcatdoi_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "dialarongbienkho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_2x1",
+        "monggiolon_2x1"
+      ],
+      "outputs": [
+        "monggiocat_2x1",
+        "daongan_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "monggiocat_2x1",
+        "noinuocsoi_4x4"
+      ],
+      "outputs": [
+        "noinuocmonggio_4x4"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batgiavi_1x1",
+        "noinuocmonggio_4x4"
+      ],
+      "outputs": [
+        "noinuocgiavi_4x4"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "monggiocat_2x1",
+        "noinuocgiavi_4x4"
+      ],
+      "outputs": [
+        "noinuocdungramen_4x4"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diamiramentuoi_2x1",
+        "tokieunhat_3x3"
+      ],
+      "outputs": [
+        "tovatmi_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tovatmi_3x3",
+        "noinuocgiavi_4x4"
+      ],
+      "outputs": [
+        "tominuoc_3x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "daongan_2x1",
+        "cuonthitheobaoroi_2x1"
+      ],
+      "outputs": [
+        "diathitheocat_2x1",
+        "daongan_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "maykholua01_1x2",
+        "diathitheocat_2x1"
+      ],
+      "outputs": [
+        "diathitheokholua_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuoc_3x3"
+      ],
+      "outputs": [
+        "tominuocthit_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuoc_3x3"
+      ],
+      "outputs": [
+        "tominuoctrung_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuoc_3x3"
+      ],
+      "outputs": [
+        "tominuocrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuoc_3x3"
+      ],
+      "outputs": [
+        "tominuochanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocthit_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrung_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuocthit_3x3"
+      ],
+      "outputs": [
+        "tominuocthitrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuocthit_3x3"
+      ],
+      "outputs": [
+        "tominuocthithanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuoctrung_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrung_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuoctrung_3x3"
+      ],
+      "outputs": [
+        "tominuoctrungrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuoctrung_3x3"
+      ],
+      "outputs": [
+        "tominuoctrunghanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuocrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuocthitrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuoctrungrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuocrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuocrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuochanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocthithanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuochanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuoctrunghanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuochanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuocthittrung_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrungrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuocthittrung_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrunghanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocthitrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrungrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuocthitrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuocthitrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocthithanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrunghanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuocthithanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocthitrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuoctrungrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrungrongbien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuoctrungrongbien_3x3"
+      ],
+      "outputs": [
+        "tominuoctrungrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuoctrunghanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocthittrunghanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuoctrunghanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuoctrungrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuocrongbienhanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuocthitrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocrongbienhanhmaki_3x3"
+      ],
+      "outputs": [
+        "tominuoctrungrongbienhanhmaki_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batnarutomakivahanhla_2x1",
+        "tominuocthittrungrongbien_3x3"
+      ],
+      "outputs": [
+        "toramenhoanthien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dialarongbienkho_1x1",
+        "tominuocthittrunghanhmaki_3x3"
+      ],
+      "outputs": [
+        "toramenhoanthien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatrungngamtuongcatdoi_1x1",
+        "tominuocthitrongbienhanhmaki_3x3"
+      ],
+      "outputs": [
+        "toramenhoanthien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitheokholua_2x1",
+        "tominuoctrungrongbienhanhmaki_3x3"
+      ],
+      "outputs": [
+        "toramenhoanthien_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batgiavi_1x1",
+        "noinuocmonggio_4x4"
+      ],
+      "outputs": [
+        "noinuocdungramen_4x4"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

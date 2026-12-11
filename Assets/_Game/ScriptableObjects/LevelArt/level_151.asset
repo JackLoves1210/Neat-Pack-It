@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_151
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: noodle-c
+  background: {fileID: 21300000, guid: b2e1620a580490743a02581e1a368532, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: a8e5f4316187d5d408d01cf3a524886f, type: 3}
+  containerFront: {fileID: 21300000, guid: 90f239fdbe2da25459b36cde0864b82d, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.204454
+  containerFrontOffset: {x: -0.008818181, y: 0.9347272}
+  overlays: []
+  cellSize: 1.9
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.017636362, y: 2.952727}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tokieunhat_3x3
+    sprite: {fileID: 21300000, guid: 0173c538a244bd249baf34e0edc6e860, type: 3}
+  - defId: noinuocsoi_4x4
+    sprite: {fileID: 21300000, guid: 40815760d80ef9540aece0feee25b359, type: 3}
+  - defId: batgiavi_1x1
+    sprite: {fileID: 21300000, guid: 84a06ab50b25b084289f1ed9a1b5f972, type: 3}
+  - defId: monggiolon_2x1
+    sprite: {fileID: 21300000, guid: 9ddb2a0e8bcca5547870e01f0aaa4b51, type: 3}
+  - defId: cuonthitheobaoroi_2x1
+    sprite: {fileID: 21300000, guid: acdf0d2a9226cbc44b49b3bc4b822be5, type: 3}
+  - defId: daongan_2x1
+    sprite: {fileID: 21300000, guid: 501ca0356a9106c41b3c9579da048cfd, type: 3}
+  - defId: maykholua01_1x2
+    sprite: {fileID: 21300000, guid: 02a615a9916b9f84784a1f9f5c30a0b1, type: 3}
+  - defId: diamiramentuoi_2x1
+    sprite: {fileID: 21300000, guid: 8977e3bc7267b1641bff68f7f79ce0c9, type: 3}
+  - defId: batnarutomakivahanhla_2x1
+    sprite: {fileID: 21300000, guid: 94d74442878ab4547a93477cc472834b, type: 3}
+  - defId: diatrungngamtuongcatdoi_1x1
+    sprite: {fileID: 21300000, guid: f4f5094005d83a340ae44aa5610d4b8f, type: 3}
+  - defId: dialarongbienkho_1x1
+    sprite: {fileID: 21300000, guid: 1842a76cb87299c40b756af9a2e076f8, type: 3}
+  - defId: monggiocat_2x1
+    sprite: {fileID: 21300000, guid: 7051bd1016f530a40933a2080f63197d, type: 3}
+  - defId: noinuocmonggio_4x4
+    sprite: {fileID: 21300000, guid: 39c7858678639dd4a95c1ce2c3a2a900, type: 3}
+  - defId: noinuocgiavi_4x4
+    sprite: {fileID: 21300000, guid: b508612d9e80d5c47a97906a5a4986ac, type: 3}
+  - defId: noinuocdungramen_4x4
+    sprite: {fileID: 21300000, guid: b16400c3201281a408d2da5ad414bf31, type: 3}
+  - defId: tovatmi_3x3
+    sprite: {fileID: 21300000, guid: 4c33b48124251da448a7875d76dde679, type: 3}
+  - defId: tominuoc_3x3
+    sprite: {fileID: 21300000, guid: b763969b4128ee24da8144ed2d1afc14, type: 3}
+  - defId: diathitheocat_2x1
+    sprite: {fileID: 21300000, guid: 88d5ddbd95a1ba446899745bf5bcb4b9, type: 3}
+  - defId: diathitheokholua_2x1
+    sprite: {fileID: 21300000, guid: b0b514bec45bc13499423b58f034b2f2, type: 3}
+  - defId: tominuocthit_3x3
+    sprite: {fileID: 21300000, guid: a1e5534ac130df34796b357f1c0ea477, type: 3}
+  - defId: tominuoctrung_3x3
+    sprite: {fileID: 21300000, guid: 327eef7e2add80f40b4556adb6197cc9, type: 3}
+  - defId: tominuocrongbien_3x3
+    sprite: {fileID: 21300000, guid: 77f9c1f11c75ef64aa06120c0f7916b7, type: 3}
+  - defId: tominuochanhmaki_3x3
+    sprite: {fileID: 21300000, guid: 5c324e427eaf5e444a53ccc25a7c2ec6, type: 3}
+  - defId: tominuocthittrung_3x3
+    sprite: {fileID: 21300000, guid: af4e5845cfe3d274ca3154f97b6186f4, type: 3}
+  - defId: tominuocthitrongbien_3x3
+    sprite: {fileID: 21300000, guid: 7ce9849a23bb6a848b29c4ebae2daa19, type: 3}
+  - defId: tominuocthithanhmaki_3x3
+    sprite: {fileID: 21300000, guid: 44b49c99ca4d4ec498c4bd909b972658, type: 3}
+  - defId: tominuoctrungrongbien_3x3
+    sprite: {fileID: 21300000, guid: 3e2ef0d64c08f684685344c02bcdfd9e, type: 3}
+  - defId: tominuoctrunghanhmaki_3x3
+    sprite: {fileID: 21300000, guid: cf236105a11a94644b6e0f97dd0fbd60, type: 3}
+  - defId: tominuocrongbienhanhmaki_3x3
+    sprite: {fileID: 21300000, guid: 6bdbcd7c847549f49bf5d3fb72a088fa, type: 3}
+  - defId: tominuocthittrungrongbien_3x3
+    sprite: {fileID: 21300000, guid: 71d11f6dce38fe646a7b11d70d96b590, type: 3}
+  - defId: tominuocthittrunghanhmaki_3x3
+    sprite: {fileID: 21300000, guid: dd98ab221413d6444a19205035d16e48, type: 3}
+  - defId: tominuocthitrongbienhanhmaki_3x3
+    sprite: {fileID: 21300000, guid: de99c415bbaaa56488a53e30f4bd5d9f, type: 3}
+  - defId: tominuoctrungrongbienhanhmaki_3x3
+    sprite: {fileID: 21300000, guid: 09065ea9074b86049b0a2de2482d12be, type: 3}
+  - defId: toramenhoanthien_3x3
+    sprite: {fileID: 21300000, guid: 83e70e9c433990148b34ae72aa691438, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 3971d5ce24bf5294a8ead8c424c6ccaf, type: 3}
+  - {fileID: 21300000, guid: 03cc9635ceb205341a204558c7d63305, type: 3}
+  - {fileID: 21300000, guid: 98d5fe8189c51994d88d4f7de791409d, type: 3}
+  - {fileID: 21300000, guid: e380b50dbcd797d44933f24fd1a29c68, type: 3}
+  - {fileID: 21300000, guid: 50c56777b441adc46a5d3822c264ba4b, type: 3}
+  - {fileID: 21300000, guid: b38a0a6b383f6224b9356f66282e4048, type: 3}
+  - {fileID: 21300000, guid: 84a4bc4012cd8a04cbef1cbbc5e5a63e, type: 3}
+  - {fileID: 21300000, guid: 83188b9be9e6b8248bda3db8597dada1, type: 3}
