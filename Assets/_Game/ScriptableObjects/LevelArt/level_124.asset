@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_124
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: afternoonbreak-d
+  background: {fileID: 21300000, guid: 02a83dbdbc4419149b61478be2b86730, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: c08eea65d5bb9814ba43cad3fd8eb907, type: 3}
+  containerFront: {fileID: 21300000, guid: 227b43ffd7ba01544a9406a792dd78f5, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.4184
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.5
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0352, y: 2.7055998}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: keo03_1x2
+    sprite: {fileID: 21300000, guid: 9afc6cd0180f5a149bdc04a21ab5b8c0, type: 3}
+  - defId: hopbanhgrahamcrackers_2x2
+    sprite: {fileID: 21300000, guid: 5c306915728ff8e40addd0c220d5a01e, type: 3}
+  - defId: tuikeomarshmellowlon_2x2
+    sprite: {fileID: 21300000, guid: ba6370173ccd6584c8d63098378b35ca, type: 3}
+  - defId: diabanhoreomixvi_1x2
+    sprite: {fileID: 21300000, guid: d573fb1e23e35734797bd68612f0dcec, type: 3}
+  - defId: diathanhsocola_2x1
+    sprite: {fileID: 21300000, guid: a414eda1611cae74db1e3fd9c506c238, type: 3}
+  - defId: diabanhquygrahamcrackers_1x2
+    sprite: {fileID: 21300000, guid: 8f25e9b0892ae5a4891efe3d01b312d2, type: 3}
+  - defId: diakeomarshmellowlon_2x1
+    sprite: {fileID: 21300000, guid: cccc700c33a70b5468dde199387f8f3d, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: dcadd939b77635846b2aa433355b66d5, type: 3}
+  - {fileID: 21300000, guid: ffa2fd5c63af6db468f76db6399659bf, type: 3}
+  - {fileID: 21300000, guid: fb0f1827c8e7d5d438eebc265f1e60c7, type: 3}
+  - {fileID: 21300000, guid: d3fd1666cdba50e49894c95b8ca72a22, type: 3}
+  - {fileID: 21300000, guid: 41cbdfd29ff68c9449c3b919b90593c3, type: 3}
+  - {fileID: 21300000, guid: 4bd5d45fbe0ebbb4b881c13af81b3a8d, type: 3}
+  - {fileID: 21300000, guid: 77169572e32e7f24d96ae6831f8e70c1, type: 3}
+  - {fileID: 21300000, guid: 98d7392a3aad1154ba5072b4a17b2382, type: 3}
