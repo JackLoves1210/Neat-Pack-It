@@ -18,7 +18,7 @@
 | Thiết kế | `Design/GDD.md` (luật), `Design/merge_book.md` (công thức + lời giải từng level), `Design/merge_book_check.md` |
 | Skill quy trình | `.claude/skills/unity-game-from-design/` (SKILL.md, starter, references, scripts) |
 
-**Trạng thái:** level **1–25** chơi được. Cả 25 level đều đã có bot chơi thắng trong Unity thật (Play mode) kèm ảnh chụp; console sạch. Level 1–10 đã dùng art reskin "Neat Pack" mới, level 11–25 vẫn là art gốc.
+**Trạng thái (2026-12-11):** `main` có đủ **L1–120**, bot thắng mọi lời giải (`simfast --check` 120/120) và đã chơi thử trong Unity; Build Game ra 120/120. Đợt 4 (**L121–167**, 47 level ngoài lineup) do máy ở nhà làm trên `levels/B`. Art reskin "Neat Pack" đã cài L1–25; L26–28 có bản nháp trong `_art_staging` (xem `_art_staging/HANDOFF_ART.md`). Các level chờ duyệt bố cục: xem trang tiến độ (mục "Bảng tiến độ chung" trong `TASKS.md`).
 
 ## 2. Cách chạy
 
@@ -89,7 +89,10 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 | `Tools/packsol.py` | dự phòng: ghép theo dãy cho trước rồi xếp bảng bằng quay lui |
 | `Tools/mklevel.py`, `Tools/levels_b.py` | cách sinh JSON cũ (L1–25, L37–48), giữ làm bản ghi |
 | `Tools/survey.py`, `gridov.py`, `fastmatch.py` | xem và đo art |
-| `Tools/solutions/sol_###.txt` | lời giải L1–L48 (playsol hiểu `ghép`, `rác: bỏ`, `đặt`) |
+| `Tools/inner.py`, `Tools/gridtry.py` | đo lòng khung tự động (cellPx, tâm lưới); vẽ thử lưới lên khung để chỉnh bằng mắt |
+| `Tools/simfast --check <level.json> <sol.txt>` | phát lại lời giải đã lưu theo luật hiện tại, in OK/HỎNG (chạy hết L1–120 sau khi sửa luật hoặc gộp nhánh) |
+| `Tools/unity/winstate.cs` | sau khi bot chơi: PopupWin đã hiện chưa, còn đang chơi không |
+| `Tools/solutions/sol_###.txt` | lời giải L1–L120 (playsol hiểu `ghép`, `rác: bỏ`, `đặt`) |
 | `.claude/skills/unity-game-from-design/scripts/unity_mcp.py` | điều khiển Unity Editor (MCP server `http://127.0.0.1:8080`, package `com.coplaydev.unity-mcp`) |
 
 ## 6. Gotcha đã gặp
@@ -106,14 +109,17 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 ## 7. Việc còn lại
 
 - [x] **L1–L48** chơi được, bot thắng trong Unity (đợt 1 gộp vào `main` ngày 2026-12-11).
-- [ ] **L49 trở đi** (đợt 2: L49–60 nhánh A, L61–72 nhánh B, xem `TASKS.md`). Cơ chế mới: **món đặt xoay sẵn** (L55, L58–60), **lineage "nuốt rồi trả"** (L58, GDD).
+- [x] **L49–L120** chơi được, bot thắng trong Unity (đợt 2 và 3, gộp vào `main` ngày 2026-12-11). Cơ chế thêm: món đặt xoay sẵn, lineage "nuốt rồi trả", thiết bị khoá đổi trạng thái, rule thứ k theo lượt của chính món (`Block.MaxUses`).
+- [ ] **L121–L167** (đợt 4, máy ở nhà, `levels/B`).
+- [ ] Duyệt bố cục các level ghi "review" trên trang tiến độ (nhiều khung nhiều ngăn phải đoán lưới nào vào ngăn nào; L112 không có khung). Lỗi lặp ở nhiều level: khay đồ to tràn xuống đáy màn hình, chữ HUD khó đọc trên nền tối.
+- [ ] Món hình chữ L có tên lệch kích thước: L100 `binhmokalaphinhchuL_2x1` thật ra vẽ 2x2 (def đã sửa thành 2x2, 3 ô). Sau khi gộp nhánh, kiểm GameConfig không có ô `{fileID: 0}` (đã gặp ở đợt 2 và 3), có thì Build lại rồi commit.
 - [x] **Màn thắng mới** theo `Design/ref/win_sequence` (`GamePlay/WinSequence.cs`): ẩn HUD → đồ trang trí `4_trang_tri_khi_thang` bay vào chỗ trống quanh hộp → khung ngắm → chụp vùng khung (render camera vào RenderTexture, không dính UI; lưu `persistentDataPath/StageWins/<stage>.png`) → chớp trắng → PopupWin hiện ảnh vừa chụp, tim, lấp lánh. Mọi level đều có ảnh thắng; `8_anh_thang_that` chỉ dùng khi chụp lỗi. Bot thử L1, L21, L37. Cheat WIN cũng chạy màn này.
 - [ ] Màn thắng: còn thiếu âm thanh chụp ảnh (chưa có file SFX). Popup vẫn giữ nút Home và dòng Level/tên/+coins (video không có): chờ người dùng quyết. Vị trí trang trí là tự xếp, chưa đúng ý đồ art gốc.
 - [ ] L31, L36 thắng được mà không cần làm hết công thức (simfast thắng L31 với 0 lần ghép, L36 với 2): bảng dư chỗ. Cần duyệt có siết lại không.
 - [ ] Điểm tự quyết L29–32, L38–48: xem ghi chú từng level trên trang tiến độ.
 - [ ] **Hiệu ứng thắng "Cooked"** cho chapter Grill (GDD: `WinTransformRule`) — chưa có art món chín.
 - [ ] Decor bàn trang điểm L3 (cọ, son), file SFX.
-- [ ] Reskin art "Neat Pack" cho level 21 trở đi (L1–20 đã xong và commit, artis đang làm L21–25, xem mục 8).
+- [ ] Reskin art "Neat Pack" cho level 26 trở đi (L1–25 đã cài; L26–28 nháp trong `_art_staging`, hướng dẫn ở `_art_staging/HANDOFF_ART.md`, xem mục 8).
 - [ ] Các điểm tự quyết cần người duyệt: tag khe L16 (theo ảnh thắng), hình chữ L của máy sấy L18/L24 (bỏ trống góc dưới-trái), ô trống bảng L11/L14/L15, kích thước khay một số level, bút lông L25 giữ 1x3 dọc.
 
 ## 8. Reskin art (Neat Pack)

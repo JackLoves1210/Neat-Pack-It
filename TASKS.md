@@ -56,6 +56,8 @@ https://claude.ai/artifact/XtNGWjUjTaC5Zrir87ayaM ("Neat Pack tiến độ", slu
 
 ## Tiến độ
 
+**Cập nhật 2026-12-11 tối:** `main` có đủ L1–120 (đợt 1–3 đã gộp). Đợt 4 L121–167: máy ở nhà làm hết trên `levels/B`; máy công ty không làm level đợt này. Art: L1–25 đã cài, L26–28 nháp trong `_art_staging` (giao art ở nhà, đọc `_art_staging/HANDOFF_ART.md`). Bảng dưới là tiến độ đợt 1, giữ làm bản ghi.
+
 | Nhánh | Đã xong (bot thắng trong Unity) | Đang làm | Ghi chú |
 |---|---|---|---|
 | `levels/A` | 26–36 (bot thắng trong Unity) | – | Luật mới (gộp vào HANDOFF §4 khi merge): **rác** `defs[].trash` + thùng rác (L31, L32, L36); **nhiều rule cùng cặp input + công cụ N lần** = lần dùng thứ k chọn rule thứ k (L26); món có tag chỉ vào khe cùng tag. Công cụ mới: `Tools/mbparse.py` (JSON từ merge_book), `Tools/packsol.py` (lời giải khi bot Sim quá tải), playsol hỗ trợ `rác: bỏ X`. Món `keo02_1x2 (xoay 270°)` L32: ảnh đã vẽ dọc, không cần xoay. |
