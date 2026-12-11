@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_063
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: foodinthedish-a
+  background: {fileID: 21300000, guid: efd6aff8c0b2e6f4182a9effafeb1e58, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 2dccea73568ed8840ab260968ad959d5, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.7}
+  containerWidth: 9.333793
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 5f23c71a1a0b59c49a2ebef6a71da0eb, type: 3}
+    center: {x: -3.6965516, y: 5.749655}
+    sortingOrder: -45
+    scale: 0.55
+  - sprite: {fileID: 21300000, guid: 08d7ca81bc3babc48ba20186aa99d780, type: 3}
+    center: {x: 3.7889652, y: 5.888276}
+    sortingOrder: -45
+    scale: 0.55
+  - sprite: {fileID: 21300000, guid: b1c44c52b79d85f48b0d6b405ef23da2, type: 3}
+    center: {x: 4.066207, y: -0.25724125}
+    sortingOrder: -45
+    scale: 0.6
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.027724136, y: 2.8108966}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: banhpancake_2x2
+    sprite: {fileID: 21300000, guid: 885f8e4a6486f004183cc007162af277, type: 3}
+  - defId: losotmatong_1x2
+    sprite: {fileID: 21300000, guid: 9e1e244f39c60e246b5e0f77153be698, type: 3}
+  - defId: nhieuquadautay_2x2
+    sprite: {fileID: 21300000, guid: 9508c37e705b01e4e912a7e505dd5de3, type: 3}
+  - defId: nhieuquavietquat_2x2
+    sprite: {fileID: 21300000, guid: d86d9f8833a34394da495cfe8945d2f9, type: 3}
+  - defId: battrong_2x2
+    sprite: {fileID: 21300000, guid: aa3fd7759058dc748bf31363c48c529d, type: 3}
+  - defId: nhieumiengthitxongkhoi_2x1
+    sprite: {fileID: 21300000, guid: 600cdd42c953fb9438c9d1683676d312, type: 3}
+  - defId: nia_1x2
+    sprite: {fileID: 21300000, guid: dcd81b6dacce6c943b5d614b505dd658, type: 3}
+  - defId: banhpancakesotmatong_2x2
+    sprite: {fileID: 21300000, guid: d255957aaa1abb345b8d9df8f4b36adb, type: 3}
+  - defId: batdautay_2x2
+    sprite: {fileID: 21300000, guid: c123be2f7444b9248a23498c0fb40f03, type: 3}
+  - defId: batvietquat_2x2
+    sprite: {fileID: 21300000, guid: 214941ad82c994e479fa534c2a968f2b, type: 3}
+  - defId: batdautayvietquat_2x2
+    sprite: {fileID: 21300000, guid: 2d31d323089674b43b7314956e214fdf, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: ea60ff2065b98c84c86d50c562ceb39d, type: 3}
+  - {fileID: 21300000, guid: 72a041c8c5432e149b7bb3b47a27cfa9, type: 3}
+  - {fileID: 21300000, guid: a5a25c0472c436f41862d7678a0db1eb, type: 3}
+  - {fileID: 21300000, guid: f0587eae58696e04796cc46b1654aab4, type: 3}
+  - {fileID: 21300000, guid: 877d8e1d36e3a8247b22fd879f38f0d3, type: 3}

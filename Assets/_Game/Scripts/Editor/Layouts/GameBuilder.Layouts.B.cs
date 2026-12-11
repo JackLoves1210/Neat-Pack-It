@@ -224,5 +224,20 @@ public static partial class GameBuilder
             },
             decor = { ["Bag_35_1"] = new Vector3(-300f, 385f, 0.7f) },
         },
+        // khaygo02 1010x747: khay gỗ có quai, lòng ~847x590 px → lưới 5x4 ô 145 px. Bảng khít 20 ô nên 3 đồ trang trí
+        // (đĩa dâu, chùm nho, hũ mứt) gác lên mép khay, ngoài lưới.
+        ["foodinthedish-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.7f),
+            cellPx = 145f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(3f, 12f) },
+            decor =
+            {
+                ["Decor_1_0"] = new Vector3(-400f, 330f, 0.55f),
+                ["Decor_4"] = new Vector3(410f, 345f, 0.55f),
+                ["Decor_10"] = new Vector3(440f, -320f, 0.6f),
+            },
+        },
     };
 }
