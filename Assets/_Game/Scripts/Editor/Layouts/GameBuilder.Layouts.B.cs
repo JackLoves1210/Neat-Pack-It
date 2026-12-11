@@ -269,5 +269,20 @@ public static partial class GameBuilder
                 ["bag_62_01"] = new Vector3(390f, -330f, 0.8f),
             },
         },
+        // hopquachucmung 1072x1082: hộp quà hồng có nơ, lòng ~866x685 px → lưới 5x4 ô 170 px. Bảng khít 20 ô:
+        // bó hoa (bohoa_1x2, chỉ là trang trí) và 2 đồ Bag_63 đặt ngoài hộp.
+        ["eventbox-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 170f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 102.5f) },
+            decor =
+            {
+                ["Bag_63_3"] = new Vector3(-455f, 520f, 0.6f),
+                ["Bag_63_2"] = new Vector3(470f, 500f, 0.55f),
+                ["bohoa_1x2"] = new Vector3(-430f, -420f, 0.5f),
+            },
+        },
     };
 }
