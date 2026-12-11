@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_082
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: breakfastfam-b
+  background: {fileID: 21300000, guid: 585f43967f66c11499586e39699ae14c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 2ad21bac843addf4a8030629637997c2, type: 3}
+  containerFront: {fileID: 21300000, guid: 6f650a32ef644fe42a27faa847b1b9db, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.6431956
+  containerFrontOffset: {x: 0, y: 0.3798969}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0034536081, y: 2.6141238}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: lohatcaphe_1x1
+    sprite: {fileID: 21300000, guid: 119272cac669a8d4280b8f2282d089f0, type: 3}
+  - defId: mayxaycaphemo_2x2
+    sprite: {fileID: 21300000, guid: 18d1e048fe059604d8f973a7f839eecb, type: 3}
+  - defId: cocinoxkemsua_1x1
+    sprite: {fileID: 21300000, guid: 8050d553880fd874d81fb4f6e102817e, type: 3}
+  - defId: taycamcafetrong_2x1
+    sprite: {fileID: 21300000, guid: d76dd23bd922edd488932319df3b0584, type: 3}
+  - defId: caynencaphe_1x1
+    sprite: {fileID: 21300000, guid: c4a1eb5abdd287148992fcf4b996578a, type: 3}
+  - defId: mayphacaphe_3x3
+    sprite: {fileID: 21300000, guid: e6929258b22b3ae4a9bccf0db8f3c9e5, type: 3}
+  - defId: lycaphekemdia_1x1
+    sprite: {fileID: 21300000, guid: 7d7605df4c1b02e41aeb69a0b7e0e26e, type: 3}
+  - defId: lomutdau_1x1
+    sprite: {fileID: 21300000, guid: 972d81eddcb442b42864400e3e01d888, type: 3}
+  - defId: batborcaphexay_1x1
+    sprite: {fileID: 21300000, guid: 74bcccd881b194d46bd62df266d7f4bc, type: 3}
+  - defId: taycamdungcapheday_1x2
+    sprite: {fileID: 21300000, guid: a220e286e72acef44a4c618aee1c1052, type: 3}
+  - defId: taycamdungcaphenen_1x2
+    sprite: {fileID: 21300000, guid: abd1f7237816f7042952db9e05063fff, type: 3}
+  - defId: mayphacaphecolykemdia_3x3
+    sprite: {fileID: 21300000, guid: 2497579bfde013f48b34c363d1578513, type: 3}
+  - defId: lycapheespressokemdia_1x1
+    sprite: {fileID: 21300000, guid: 85cc6c0410e1d9a49b7d64f0ef797755, type: 3}
+  - defId: lycaphelattekemdia_1x1
+    sprite: {fileID: 21300000, guid: 26e1893f55249d44caa5a9ef0d9bc37f, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: dacdd7fadec811249b51a6b0cc6a1aeb, type: 3}
+  - {fileID: 21300000, guid: b291797c769a4394795ed8b1f6a9c9c0, type: 3}
+  - {fileID: 21300000, guid: 35ec9767464bd1a4c8bf0969bc0d844f, type: 3}
+  - {fileID: 21300000, guid: 1c102715d07d7fc48b187aea90543de0, type: 3}
+  - {fileID: 21300000, guid: 57873aebccba1404dba017a71723d934, type: 3}
+  - {fileID: 21300000, guid: fdd69ae9da1dd664991d0c6e0ca4819e, type: 3}
+  - {fileID: 21300000, guid: 92400133acdd52241b5be60cf8345137, type: 3}

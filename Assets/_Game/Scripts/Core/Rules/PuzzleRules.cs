@@ -33,6 +33,8 @@ public class PuzzleRules
         public Cell Pos;
         /// <summary>Lượt dùng còn lại khi là công cụ giữ lại; 0 = không giới hạn.</summary>
         public int Uses;
+        /// <summary>Lượt ban đầu của chính món này (blocks[].usableTimes hoặc defs[].usableTimes); dùng để biết đã dùng mấy lần.</summary>
+        public int MaxUses;
         public bool Locked;
         /// <summary>Lineage (GDD 2.3): công cụ có giới hạn lượt đã bị "nuốt" vào món này — defId và lượt còn lại. null = không có.</summary>
         public List<KeyValuePair<string, int>> Carried;
@@ -85,7 +87,7 @@ public class PuzzleRules
         foreach (var b in level.blocks)
         {
             var nb = AddBlock(b.def, b.grid, new Cell(b.x, b.y));
-            if (b.usableTimes > 0) nb.Uses = b.usableTimes;
+            if (b.usableTimes > 0) nb.Uses = nb.MaxUses = b.usableTimes;
             nb.Locked = b.locked;
         }
         if (level.rules != null) rules.AddRange(level.rules);
@@ -94,7 +96,7 @@ public class PuzzleRules
     Block AddBlock(string defId, string gridId, Cell pos)
     {
         if (!Defs.TryGetValue(defId, out var def)) throw new Exception("Không có định nghĩa block " + defId);
-        var b = new Block { Uid = nextUid++, Def = def, GridId = gridId, Pos = pos, Uses = def.Uses };
+        var b = new Block { Uid = nextUid++, Def = def, GridId = gridId, Pos = pos, Uses = def.Uses, MaxUses = def.Uses };
         Blocks[b.Uid] = b;
         return b;
     }
@@ -104,7 +106,7 @@ public class PuzzleRules
         var c = new PuzzleRules();
         foreach (var kv in Grids) c.Grids[kv.Key] = kv.Value;   // lưới không đổi -> dùng chung
         foreach (var kv in Defs) c.Defs[kv.Key] = kv.Value;
-        foreach (var b in Blocks.Values) c.Blocks[b.Uid] = new Block { Uid = b.Uid, Def = b.Def, GridId = b.GridId, Pos = b.Pos, Uses = b.Uses, Locked = b.Locked, Carried = b.Carried == null ? null : new List<KeyValuePair<string, int>>(b.Carried) };
+        foreach (var b in Blocks.Values) c.Blocks[b.Uid] = new Block { Uid = b.Uid, Def = b.Def, GridId = b.GridId, Pos = b.Pos, Uses = b.Uses, MaxUses = b.MaxUses, Locked = b.Locked, Carried = b.Carried == null ? null : new List<KeyValuePair<string, int>>(b.Carried) };
         c.rules.AddRange(rules);
         c.nextUid = nextUid;
         return c;
@@ -199,8 +201,8 @@ public class PuzzleRules
         {
             foreach (var blk in new[] { Blocks[targetUid], Blocks[dragUid] })
             {
-                if (blk.Def.Uses <= 0 || System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0) continue;
-                int used = blk.Def.Uses - blk.Uses;
+                if (blk.MaxUses <= 0 || System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0) continue;
+                int used = blk.MaxUses - blk.Uses;
                 rule = hits[System.Math.Max(0, System.Math.Min(used, hits.Count - 1))];
                 break;
             }
@@ -270,7 +272,7 @@ public class PuzzleRules
         {
             if (kept) continue;   // công cụ giữ lại thì giữ luôn lineage của nó
             if (blk.Carried != null) carried.AddRange(blk.Carried);
-            if (blk.Def.Uses > 0 && blk.Uses > 0 && rule.outputs.Length > 0 && System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0)
+            if (blk.Uses > 0 && rule.outputs.Length > 0 && System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0)
                 carried.Add(new KeyValuePair<string, int>(blk.Def.Id, blk.Uses));
         }
         var outs = new List<string>(); var outUses = new List<int>();   // outUses: lượt còn lại nếu là công cụ được trả, 0 = món mới
@@ -294,12 +296,15 @@ public class PuzzleRules
             events?.Add(new RuleEvent { Type = EventType.Removed, Uid = targetUid, GridId = gridId, Pos = pos });
         }
 
+        // Thiết bị khoá đổi trạng thái (VD chảo L81): món ra có def.Locked thì khoá tiếp nếu món đích/món kéo vốn đang khoá.
+        bool fromLocked = target.Locked || drag.Locked;
         bool carriedGiven = false;
         for (int si = 0; si < outs.Count; si++)
         {
             string outId = outs[si];
             var nb = AddBlock(outId, "__held", pos);
-            if (outUses[si] > 0) nb.Uses = outUses[si];
+            if (outUses[si] > 0) { nb.Uses = outUses[si]; nb.MaxUses = System.Math.Max(nb.MaxUses, nb.Uses); }
+            if (fromLocked && nb.Def.Locked) nb.Locked = true;
             else if (!carriedGiven && carried.Count > 0) { nb.Carried = carried; carriedGiven = true; }
             if (IsFree(nb.Def, gridId, pos, nb.Uid))
             {

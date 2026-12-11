@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_111
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: asiahotpot-c
+  background: {fileID: 21300000, guid: ea291f9be4e02df4f95f2bfbf2c395d2, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: d6def6aae7b7b9f4fa919c857460f3df, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2}
+  containerWidth: 9.6744995
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 0.95
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.363, y: 3.3309999}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tuibaduigadonglanh_2x2
+    sprite: {fileID: 21300000, guid: 0c5f158bd9c55fb49b8b6a7cc60f56ca, type: 3}
+  - defId: daocanngan_1x2
+    sprite: {fileID: 21300000, guid: d154bb84e6960a6469f40f218e53e149, type: 3}
+  - defId: diarauxanh_2x1
+    sprite: {fileID: 21300000, guid: 7bf4543b599c93243a73175cc7962a38, type: 3}
+  - defId: sotottieucay_1x1
+    sprite: {fileID: 21300000, guid: 1fab0555a469e534fb06dbc76c92bab0, type: 3}
+  - defId: diabovien_2x1
+    sprite: {fileID: 21300000, guid: a751fe3ea5fa34b428c61672dbf7d50b, type: 3}
+  - defId: diathanhcua_2x1
+    sprite: {fileID: 21300000, guid: edbef76f785b5564bbe7234bc2fe9e60, type: 3}
+  - defId: diabapbothailat_1x2
+    sprite: {fileID: 21300000, guid: b1bc5ed10e5ab034e8142d8f18078468, type: 3}
+  - defId: rohauchuatachvo_2x2
+    sprite: {fileID: 21300000, guid: e0673db628da8e34880ccb9d3896c32f, type: 3}
+  - defId: diabaduiga_2x1
+    sprite: {fileID: 21300000, guid: 5a8be4155c2b93b40ac86c3bcadcbd21, type: 3}
+  - defId: votuiga_1x1
+    sprite: {fileID: 21300000, guid: fff66539769a1cd47bc556e0dc0050fa, type: 3}
+  - defId: diahautachvotren1_1x2
+    sprite: {fileID: 21300000, guid: df67b78f7b9f41445b49781659b3b611, type: 3}
+  - defId: nhieuvohau_1x1
+    sprite: {fileID: 21300000, guid: 79a6420f1d608de4a8b5fe4f72b6f2c9, type: 3}
+  - defId: diabapbouopsotcay_1x2
+    sprite: {fileID: 21300000, guid: 6bf9531f540271c478b7f137376ed2bb, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 1beb961ccb733514b9188a2fd53c17ca, type: 3}
+  - {fileID: 21300000, guid: 8128cb65f729ddb4785aa16228e4b76e, type: 3}
+  - {fileID: 21300000, guid: 420dd1e63b3b2204aa9aeaf17f56c9f5, type: 3}

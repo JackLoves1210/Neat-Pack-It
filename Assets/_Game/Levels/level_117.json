@@ -1,0 +1,220 @@
+{
+  "stageId": "brunch-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "miengphilecattuyetcat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieukhoaitaynguyenvo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daonaovo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotuotchien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidauchien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chanhvangcat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieukhoaitaygotvo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieukhoaitaycatdoc_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "catambot_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiayboccachienbot_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaybockhoaitaycat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiayboccachanhvang_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "miengphilecattuyetcat_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "nhieukhoaitaynguyenvo_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "daonaovo_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "batbotuotchien_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "noidauchien_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "chanhvangcat_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daonaovo_1x2",
+        "nhieukhoaitaynguyenvo_2x1"
+      ],
+      "outputs": [
+        "nhieukhoaitaygotvo_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongan_1x2",
+        "nhieukhoaitaygotvo_2x1"
+      ],
+      "outputs": [
+        "nhieukhoaitaycatdoc_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "miengphilecattuyetcat_2x1",
+        "batbotuotchien_2x2"
+      ],
+      "outputs": [
+        "catambot_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "catambot_2x1",
+        "noidauchien_2x2"
+      ],
+      "outputs": [
+        "hopgiayboccachienbot_2x1",
+        "noidauchien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieukhoaitaycatdoc_2x1",
+        "noidauchien_2x2"
+      ],
+      "outputs": [
+        "hopgiaybockhoaitaycat_2x1",
+        "noidauchien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chanhvangcat_1x1",
+        "hopgiayboccachienbot_2x1"
+      ],
+      "outputs": [
+        "hopgiayboccachanhvang_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

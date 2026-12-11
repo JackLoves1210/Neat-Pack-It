@@ -261,5 +261,202 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-13f, 48f) },
         },
+        // ===== Đợt 3: L81–84, L101–120. Thứ tự Grid_n trong khung nhiều ngăn là đoán (cần duyệt). L112 không có khung: dùng bố cục ước lượng. =====
+        // khaygosoi 1149x1053: lòng 924x680 -> 3x2 ô 300 px.
+        ["breakfastfam-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 300f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-9f, 37f) },
+        },
+        // khaygocokhantrai 817x586: khăn trải trong khay 647x389 -> 3x2 ô 194 px.
+        ["breakfastfam-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 194f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0.5f, 31f) },
+            frontPx = new Vector2(0f, 55f),
+        },
+        // khantraibannho 861x525: khăn trải cả ảnh -> 4x3 ô 165 px.
+        ["breakfastfam-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 165f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 6f) },
+        },
+        // batmiramen01 1048x874: lòng bát (mì) ~800x560 -> 4x4 ô 140 px. Decor_63/64 chưa dùng.
+        ["breakfastfam-d"] = new LayoutOverride
+        {
+            containerName = "batmiramen01",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 140f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-22f, -19f) },
+            frontName = "",
+        },
+        // hopquachucmungtotnghiep01 897x924: lòng hộp (giấy rơm) 706x686 -> 5x4 ô 140 px.
+        ["gift-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 140f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(15f, 0f) },
+        },
+        // hopquabanbe02 884x964: 2 ngăn dọc; Grid_1 3x5 ngăn trái (rộng hơn), Grid_2 2x5 ngăn phải, ô 136 px.
+        ["gift-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 136f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-150f, 39f), ["Grid_2"] = new Vector2(233f, 39f) },
+        },
+        // hopquatotinh03 829x938: ngăn trên 731x320 = Grid_1 5x2, ngăn dưới 731x477 = Grid_2 5x3, ô 146 px.
+        ["gift-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 146f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-3.5f, 267f), ["Grid_2"] = new Vector2(-3.5f, -179f) },
+        },
+        // hopquasinhnhat05 1032x909: 2 ngăn bằng nhau 3x5, ô 123 px.
+        ["gift-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 123f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-216.5f, 22.5f), ["Grid_2"] = new Vector2(215.5f, 23f) },
+        },
+        // tulanhdotuoi01 1488x2048 (tủ chiếm y348-1592): Grid_3 4x1 ngăn trên, Grid_1 4x2 giữa, Grid_2 4x2 dưới (đoán), ô 160 px.
+        ["thefridge-a"] = new LayoutOverride
+        {
+            containerName = "tulanhdotuoi01",
+            containerCenter = new Vector2(0f, 2.1f),
+            cellPx = 160f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-94f, 195f), ["Grid_2"] = new Vector2(-94f, -174f), ["Grid_3"] = new Vector2(-94f, 470f) },
+        },
+        // canhcuatulanhcovua01 1844x1530: 6 lưới xếp trong cánh cửa phải (2 cột x 3 hàng), vị trí tự chọn, ô 170 px.
+        ["thefridge-b"] = new LayoutOverride
+        {
+            containerName = "canhcuatulanhcovua01",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 170f,
+            cellSize = 0.9f,
+            grids = { ["Grid_1"] = new Vector2(259f, 406f), ["Grid_2"] = new Vector2(629f, 406f), ["Grid_3"] = new Vector2(259f, 56f), ["Grid_4"] = new Vector2(629f, 56f), ["Grid_5"] = new Vector2(259f, -244f), ["Grid_6"] = new Vector2(629f, -244f) },
+        },
+        // tudong01 1080x1241: lòng tủ đông 728x673 -> 5x4 ô 145 px.
+        ["thefridge-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 145f,
+            cellSize = 0.85f,
+            grids = { ["Grid_1"] = new Vector2(7.5f, -104.5f) },
+        },
+        // tulanh2ngancaocap01 1004x1142: Grid_1 5x2 ngăn dưới; Grid_2/3/4 5x1 ba ngăn trên (đoán), ô 150 px.
+        ["thefridge-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 150f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-4f, -337f), ["Grid_2"] = new Vector2(-4f, 260f), ["Grid_3"] = new Vector2(-4f, 101f), ["Grid_4"] = new Vector2(-4f, -82f) },
+        },
+        // lautuxuyen 909x897: lòng 737x702 -> 4x4 ô 175 px.
+        ["asiahotpot-a"] = new LayoutOverride
+        {
+            containerName = "lautuxuyen",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 175f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 4f) },
+            frontPx = new Vector2(-2.5f, 31f),
+        },
+        // lauhaingan 956x682: lòng 836x535 -> 6x4 ô 134 px; ô tắt (5,3) góc trên-phải đặt đĩa hành.
+        ["asiahotpot-b"] = new LayoutOverride
+        {
+            containerName = "lauhaingan",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 134f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(0.5f, 2f) },
+            frontPx = new Vector2(0f, 21f),
+            decor = { ["diahanhtaycat_1x1"] = new Vector3(336f, 203f, 0.6f) },
+        },
+        // BG19_2 1759x1289: xe đẩy inox, mặt kính trên ~1467x710 -> 4x4 ô 180 px.
+        ["asiahotpot-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.0f),
+            cellPx = 180f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-66f, 242f) },
+        },
+        // thamtraiban 1080x762: khăn trải cả ảnh -> 5x2 ô 200 px.
+        ["lunch-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 200f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 10f) },
+        },
+        // hopbentotruyenthong 877x703: 4 ngăn; Grid_1/2 2x2 hai ngăn lớn trên, Grid_3/4 2x1 hai ngăn nhỏ dưới, ô 180 px.
+        ["lunch-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 180f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-222f, 135f), ["Grid_2"] = new Vector2(182.5f, 135f), ["Grid_3"] = new Vector2(-222f, -191.5f), ["Grid_4"] = new Vector2(182.5f, -191.5f) },
+        },
+        // khaynuongngoaitroi 1050x793: vỉ nướng ~712x698 -> 6x5 ô 118 px.
+        ["lunch-d"] = new LayoutOverride
+        {
+            containerName = "khaynuongngoaitroi",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 118f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-131f, 18.5f) },
+        },
+        // khaydunggo 915x849: lòng 612x550 -> 4x4 ô 137 px.
+        ["lunch-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 137f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-4f, 29f) },
+        },
+        // hopgiay 1141x896: lòng 836x533 -> 3x2 ô 260 px.
+        ["brunch-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 260f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(3f, -26f) },
+            frontPx = new Vector2(0f, 0f),
+        },
+        // khaygosoi 1149x1053: lòng 924x680 -> 4x3 ô 225 px.
+        ["brunch-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 225f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-9f, 37f) },
+        },
+        // diasu 1180x1191: đĩa tròn, 4x4 ô 200 px (vuông nội tiếp, món có thể chờm vành).
+        ["brunch-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 200f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(-16f, 40.5f) },
+        },
+        // khaygodungdoan 1201x883: lòng 915x679 -> 4x3 ô 225 px.
+        ["brunch-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 225f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-17.5f, 35.5f) },
+        },
     };
 }

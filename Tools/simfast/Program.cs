@@ -20,6 +20,15 @@ static class Program
         Console.OutputEncoding = new UTF8Encoding(false);
         var opt = new JsonSerializerOptions { IncludeFields = true, PropertyNameCaseInsensitive = true };
         int fail = 0;
+        // Kiểm lời giải đã lưu: SimFast --check level_###.json sol_###.txt  (chạy lại từng bước bằng PuzzleRules)
+        if (args.Length == 3 && args[0] == "--check")
+        {
+            var lv = JsonSerializer.Deserialize<LevelModel>(File.ReadAllText(args[1]), opt);
+            var steps = File.ReadAllLines(args[2]).Skip(1).Select(l => l.Trim()).Where(l => l.Length > 0).ToList();
+            bool good = Verify(lv, steps);
+            Console.WriteLine($"{Path.GetFileName(args[2])}: " + (good ? "OK" : "HỎNG"));
+            return good ? 0 : 1;
+        }
         foreach (var f in args)
         {
             var level = JsonSerializer.Deserialize<LevelModel>(File.ReadAllText(f), opt);

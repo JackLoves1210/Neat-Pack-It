@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_114
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunch-c
+  background: {fileID: 21300000, guid: 93398d8e911582446b57397866a064e2, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: f647be4cd752b4c4d92abb1a654c686b, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.5287776
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.6526666, y: 3.4050002}
+  - gridId: Grid_2
+    center: {x: 1.3586111, y: 3.4050002}
+  - gridId: Grid_3
+    center: {x: -1.6526666, y: 0.9743891}
+  - gridId: Grid_4
+    center: {x: 1.3586111, y: 0.9743891}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: batcom_2x2
+    sprite: {fileID: 21300000, guid: 5b47f77934e6db04097e1874d12df598, type: 3}
+  - defId: khaydung_2x2
+    sprite: {fileID: 21300000, guid: 1d943126f16900a40a31cf850fec54c5, type: 3}
+  - defId: khaydungnho_2x1
+    sprite: {fileID: 21300000, guid: 6822150383b6fc14f91b341631d64332, type: 3}
+  - defId: batvungden_1x1
+    sprite: {fileID: 21300000, guid: 8ed23098ace555541a007b0c15baaf4d, type: 3}
+  - defId: chaovuongvabep_2x2
+    sprite: {fileID: 21300000, guid: dddc2364af375644c8eecffb1e84883c, type: 3}
+  - defId: baquatrung_2x1
+    sprite: {fileID: 21300000, guid: f2f4fb7cbf11b8041a59619a8444cdea, type: 3}
+  - defId: batkhong_2x2
+    sprite: {fileID: 21300000, guid: c6d8cb3d7ece68f4fb379985ca1f0b0f, type: 3}
+  - defId: caydanhtrung_1x2
+    sprite: {fileID: 21300000, guid: 3dbf2780a9f93934bb826d66054297a0, type: 3}
+  - defId: daobepnhat_1x3
+    sprite: {fileID: 21300000, guid: 3a0e8942e0008ce45a27e677f194e961, type: 3}
+  - defId: miengthittonkatsu_3x2
+    sprite: {fileID: 21300000, guid: 145e4e64eb5122648925b38c167b398b, type: 3}
+  - defId: chaisotsosu_1x1
+    sprite: {fileID: 21300000, guid: 24f2a7d5ae12b404ba1c7c2f76ffcd56, type: 3}
+  - defId: bapcainho_2x1
+    sprite: {fileID: 21300000, guid: 5677e916db53b1d4489e691ef0ed3837, type: 3}
+  - defId: khaydungcom_2x2
+    sprite: {fileID: 21300000, guid: 973d151b2010c3341b47a18e21df2632, type: 3}
+  - defId: khaydungcomvung_2x2
+    sprite: {fileID: 21300000, guid: 741905e2403ee2946a7b4127c7a8ac86, type: 3}
+  - defId: miengthitcat_2x2
+    sprite: {fileID: 21300000, guid: f2d88519f8de5734eb9f63e4d16297ba, type: 3}
+  - defId: khaydungthit_2x2
+    sprite: {fileID: 21300000, guid: 89721ceed6f38a54689358198bdda64c, type: 3}
+  - defId: khaydungthitsot_2x2
+    sprite: {fileID: 21300000, guid: 0d171024abc1a4044b903389b49f849e, type: 3}
+  - defId: batdungtrung_2x2
+    sprite: {fileID: 21300000, guid: 4c0952a10ca201f4780fc3f83d24b891, type: 3}
+  - defId: batdungtrungdanh_2x2
+    sprite: {fileID: 21300000, guid: 38df799e10caa9d4fa35ae3be0f0b8da, type: 3}
+  - defId: trungcuon_2x1
+    sprite: {fileID: 21300000, guid: ca6aba0bc4164904ab1eebb082304961, type: 3}
+  - defId: trungcuoncat_2x1
+    sprite: {fileID: 21300000, guid: 71c6f9509c4f9304c8e50040decf6aad, type: 3}
+  - defId: khaydungtrung_2x1
+    sprite: {fileID: 21300000, guid: 575002cf8372ab0498ffc22a09751e7b, type: 3}
+  - defId: bapcaithaisoi_2x1
+    sprite: {fileID: 21300000, guid: 5028a9bdea0a5b84da981792f190cd88, type: 3}
+  - defId: khaydungbapcai_2x1
+    sprite: {fileID: 21300000, guid: 30cf7da09cc67974d8220639796c3d13, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 0291a9d543f367a4397353b9a446344f, type: 3}
+  - {fileID: 21300000, guid: ddab221263ef9034cb404d260cd09013, type: 3}
+  - {fileID: 21300000, guid: 008d65802b7e663418111e8ec8b47dd9, type: 3}
+  - {fileID: 21300000, guid: 330fb2097f1cd5a4aa4cc893cbb87641, type: 3}
+  - {fileID: 21300000, guid: f2a0ccfe7004d5c49a1eab0ee7b2dac0, type: 3}
+  - {fileID: 21300000, guid: 6d5b351307561654396208cf534906ab, type: 3}
+  - {fileID: 21300000, guid: 86d39226f592fc04888fb927a7c7d75b, type: 3}
+  - {fileID: 21300000, guid: 3149d68d5ca4c154e85068d0caf690fb, type: 3}
+  - {fileID: 21300000, guid: 03a50689b32d3a343bc59d26cc8c9aeb, type: 3}
+  - {fileID: 21300000, guid: 9f0f1d8c42b6bb543a914bea5886cf48, type: 3}

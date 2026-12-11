@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_101
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: gift-d
+  background: {fileID: 21300000, guid: 84c303c4a9d5f7c419b8bf4cd1bdbae2, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: f797117d558c0514fb97407efdae2fd4, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.6634283
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.11142857, y: 2.4}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cocnuoc_2x2
+    sprite: {fileID: 21300000, guid: 1d58c22ce7a14904db2cbbd04fe9b6d4, type: 3}
+  - defId: gaubong_2x3
+    sprite: {fileID: 21300000, guid: cc7f437d299f123478484e3f6eb3027a, type: 3}
+  - defId: mugaubongtotnghiep_2x1
+    sprite: {fileID: 21300000, guid: db405195669126643abfd8a8b1734ab3, type: 3}
+  - defId: sotay01_2x2
+    sprite: {fileID: 21300000, guid: b13b7d1cccc90d045920b7dc6c5bc432, type: 3}
+  - defId: hopdungbutmo01_2x2
+    sprite: {fileID: 21300000, guid: 8ffd6dafeb7aef248af768d63d37cd47, type: 3}
+  - defId: butmuc_2x1
+    sprite: {fileID: 21300000, guid: 329d73de6bdd82349bad832586d7a37a, type: 3}
+  - defId: tagchucmung_1x2
+    sprite: {fileID: 21300000, guid: 6b71616e212320e4087c0cdef563b897, type: 3}
+  - defId: lodungsaomo01_1x2
+    sprite: {fileID: 21300000, guid: f05bff94d9b71a348a0bb5a33df935dc, type: 3}
+  - defId: naplodungsao01_1x1
+    sprite: {fileID: 21300000, guid: cce1a4c2b0c1b4142be9fd0554c65cc3, type: 3}
+  - defId: nhieusaogap_2x2
+    sprite: {fileID: 21300000, guid: 6055fdd6d0bd6304eb6ce5a33d1a6489, type: 3}
+  - defId: gaubongtotnghiep_2x3
+    sprite: {fileID: 21300000, guid: 67ae0a9b9f78e4f4dbc736caff77ba6c, type: 3}
+  - defId: hopdungbutdong01_2x1
+    sprite: {fileID: 21300000, guid: 82fe12cc13b2e144abb208acdc8d3699, type: 3}
+  - defId: lodungsaokhong01_1x2
+    sprite: {fileID: 21300000, guid: 29d029f01bb1a9c4cb5d28c884872003, type: 3}
+  - defId: lodungsao01_1x2
+    sprite: {fileID: 21300000, guid: 7d1498aa1c0b9394ebb4fe3e68ad17c6, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: e5d79061f632d2e4c8b77bceee7cbf4e, type: 3}
+  - {fileID: 21300000, guid: 407b027c0c1de2b4c9c59d910d7bd165, type: 3}

@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_116
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunch-e
+  background: {fileID: 21300000, guid: 87a57c9466c12d14ba62fd0cfbad561c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e20db168ef406254baf7f6f2bf9965d8, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.6138687
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.03328467, y: 2.641314}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: noinuocsoi02_2x2
+    sprite: {fileID: 21300000, guid: a272806f38e787c44906c0271c78db80, type: 3}
+  - defId: keo_1x2
+    sprite: {fileID: 21300000, guid: 765027c16ee4aab4d8486f264e077f32, type: 3}
+  - defId: goimidong_2x2
+    sprite: {fileID: 21300000, guid: 8b7f4f6f2e53ac34fa39b684385dba02, type: 3}
+  - defId: chaodausoi_2x2
+    sprite: {fileID: 21300000, guid: 81f522c312c21d84887bba07f076f0cb, type: 3}
+  - defId: mienggacatnho_2x2
+    sprite: {fileID: 21300000, guid: 47ea2fe944ea6ab478ac9ccc534a6549, type: 3}
+  - defId: diabotchien_2x2
+    sprite: {fileID: 21300000, guid: 94a174088ce061a4194449a673a1e4b3, type: 3}
+  - defId: batsothanquoc_1x1
+    sprite: {fileID: 21300000, guid: bd435d3d14e8a644995ebc633cfa8ce3, type: 3}
+  - defId: trungoplongdao_1x1
+    sprite: {fileID: 21300000, guid: b0e8bb5185e7a3f45ac0d0586628699c, type: 3}
+  - defId: diarau_2x2
+    sprite: {fileID: 21300000, guid: 5a865c70f1fc92d4e8d754207439f1e5, type: 3}
+  - defId: diakimchi_2x2
+    sprite: {fileID: 21300000, guid: c58c32743a3535b40a90e1ef7a17be40, type: 3}
+  - defId: vatmi_2x2
+    sprite: {fileID: 21300000, guid: ff30b88e57c623940ba8bf34a36a0129, type: 3}
+  - defId: nhieugoigiavitron_1x1
+    sprite: {fileID: 21300000, guid: a93d19f453c961b439f21afe0b80ae41, type: 3}
+  - defId: diamikhong_2x2
+    sprite: {fileID: 21300000, guid: 3cd6e83ade48019459bfb7847a1f3b53, type: 3}
+  - defId: diamitrongiavi_2x2
+    sprite: {fileID: 21300000, guid: 6f2a1f1700ee66a45963b07a846ba825, type: 3}
+  - defId: mienggalanbot_2x2
+    sprite: {fileID: 21300000, guid: ce32cb568c87a7543b6a43067cdaaad3, type: 3}
+  - defId: diagaran_2x2
+    sprite: {fileID: 21300000, guid: f1775937f2e1ffc45ba479e87aaa29df, type: 3}
+  - defId: diagaransothanquoc_2x2
+    sprite: {fileID: 21300000, guid: 55f07e9cdc1bac34d87760c63bd4229c, type: 3}
+  - defId: diamitrongiavitrung_2x2
+    sprite: {fileID: 21300000, guid: a9ba084b8f39a214aa0bc9dabbcf8954, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 45327be7f3a52a1439ac5f12a8eb9526, type: 3}
+  - {fileID: 21300000, guid: 5413f28aa1c16334ab5b611e61fbdae9, type: 3}
+  - {fileID: 21300000, guid: 75e818c00febce646b0a4e5cdeb5f2d5, type: 3}
+  - {fileID: 21300000, guid: b92f61cb30b4adc4d9a11862aebe1216, type: 3}
+  - {fileID: 21300000, guid: bf958778129931146b1053a6ef72812d, type: 3}
+  - {fileID: 21300000, guid: a0e2077eb58266848aa70e85d603f87c, type: 3}
+  - {fileID: 21300000, guid: 3184a2d3d840a0c4a9674a1969c0f1a5, type: 3}
+  - {fileID: 21300000, guid: e59c3a20efa303945a932d840bca9af5, type: 3}
+  - {fileID: 21300000, guid: e0ed81739aa5eed42874cd4c77fe58e9, type: 3}
+  - {fileID: 21300000, guid: 3ef97da241f11724fbc811eb63b8f7f0, type: 3}
+  - {fileID: 21300000, guid: 447de87a8e6733a4a95996043265d876, type: 3}
+  - {fileID: 21300000, guid: 20572321338713c428be48bfea59a44e, type: 3}

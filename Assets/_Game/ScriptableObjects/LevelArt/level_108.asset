@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_108
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: thefridge-d
+  background: {fileID: 21300000, guid: 390fde0095439cf418da5770743e4de5, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: c40904ed34e80324d8418f8e167af292, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.9610662
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.027733332, y: 0.063467026}
+  - gridId: Grid_2
+    center: {x: -0.027733332, y: 4.2026668}
+  - gridId: Grid_3
+    center: {x: -0.027733332, y: 3.1002667}
+  - gridId: Grid_4
+    center: {x: -0.027733332, y: 1.8314668}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: nhieudautay_2x1
+    sprite: {fileID: 21300000, guid: 8aa476d71b982d44bbf3754d58506985, type: 3}
+  - defId: hopdungvietquat_2x1
+    sprite: {fileID: 21300000, guid: 18dc5309f5fdc03449cf0d126b490f63, type: 3}
+  - defId: nhieumiengkiwi_2x1
+    sprite: {fileID: 21300000, guid: d24ba315980e90c4dbc3f3ab1a72e7e6, type: 3}
+  - defId: hopdungmamxoi_2x1
+    sprite: {fileID: 21300000, guid: d44c37f51b05a3a48b42700c94e5ad01, type: 3}
+  - defId: hopnhua01_2x1
+    sprite: {fileID: 21300000, guid: 676414160204aff4fbb700d2cded947d, type: 3}
+  - defId: hopbanhgatotrong_2x2
+    sprite: {fileID: 21300000, guid: 3aa52bcec847cb543ba1eee75cd0d422, type: 3}
+  - defId: diabanhgato_2x2
+    sprite: {fileID: 21300000, guid: 30eb24f0d14b6c7478182dbc4469c177, type: 3}
+  - defId: diaphomailon_3x1
+    sprite: {fileID: 21300000, guid: 809c3a4d1018a574aad3255a7bb502e8, type: 3}
+  - defId: hopdungcatom_3x2
+    sprite: {fileID: 21300000, guid: aa0b69a041a75894a9a63ef6e5499062, type: 3}
+  - defId: thitbohutchankhong_3x1
+    sprite: {fileID: 21300000, guid: 60c280af17a00a141b9a0e5cb94c76e4, type: 3}
+  - defId: hopdungdautay_2x1
+    sprite: {fileID: 21300000, guid: ce52a7fd17fa5f343b67f6315a79b105, type: 3}
+  - defId: hopdungkiwi_2x1
+    sprite: {fileID: 21300000, guid: 356cddf00758411468e30da91ae1abd3, type: 3}
+  - defId: hopbanhgato_2x2
+    sprite: {fileID: 21300000, guid: ed0f33f8bd5779b48960523c410a51aa, type: 3}
+  - defId: hopdungcatomthit_3x2
+    sprite: {fileID: 21300000, guid: fd839ebd45fb8314caec29e4dd7a0203, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: b3fdcea9fc2802b43836778e093a533e, type: 3}
+  - {fileID: 21300000, guid: f56642b5f91c84e48b39c9cf68b539ab, type: 3}
+  - {fileID: 21300000, guid: b5f3bd292411350419fdcb6251939fb9, type: 3}
+  - {fileID: 21300000, guid: 462a26531e0141f40be1d26be60cae8c, type: 3}

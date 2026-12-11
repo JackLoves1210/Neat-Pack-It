@@ -1,0 +1,413 @@
+{
+  "stageId": "breakfastfam-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "chaorankhongdau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tobotbanhkep_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhxitdauan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xenglatbanh_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaimatong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "latbo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatraicaycatnho_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diasu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaoranxitdau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "chaoranbot01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "batbotconnua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatraicay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "latbanhpancake02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabpancake01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatraicaypancake01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaoranbot02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "diabanhpancake_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhpancakehoaqua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhpancakematong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhpancakehoaquamatong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhpancakematongbo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhpancakehoanthien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "chaorankhongdau_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4,
+      "locked": true
+    },
+    {
+      "def": "tobotbanhkep_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "binhxitdauan_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "xenglatbanh_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "chaimatong_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "latbo_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "diatraicaycatnho_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "diasu_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "binhxitdauan_1x2",
+        "chaorankhongdau_2x2"
+      ],
+      "outputs": [
+        "chaoranxitdau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tobotbanhkep_2x2",
+        "chaoranxitdau_2x2"
+      ],
+      "outputs": [
+        "chaoranbot01_2x2",
+        "batbotconnua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatraicaycatnho_2x2",
+        "diasu_2x2"
+      ],
+      "outputs": [
+        "diatraicay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xenglatbanh_2x1",
+        "chaoranbot01_2x2"
+      ],
+      "outputs": [
+        "chaoranxitdau_2x2",
+        "latbanhpancake02_2x2",
+        "xenglatbanh_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbanhpancake02_2x2",
+        "diasu_2x2"
+      ],
+      "outputs": [
+        "diabpancake01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatraicaycatnho_2x2",
+        "diabpancake01_2x2"
+      ],
+      "outputs": [
+        "diatraicaypancake01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batbotconnua_2x2",
+        "chaoranxitdau_2x2"
+      ],
+      "outputs": [
+        "chaoranbot02_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xenglatbanh_2x1",
+        "chaoranbot02_2x2"
+      ],
+      "outputs": [
+        "latbanhpancake02_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbanhpancake02_2x2",
+        "diabpancake01_2x2"
+      ],
+      "outputs": [
+        "diabanhpancake_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbanhpancake02_2x2",
+        "diatraicaypancake01_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoaqua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatraicaycatnho_2x2",
+        "diabanhpancake_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoaqua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaimatong_1x1",
+        "diabanhpancake_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakematong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaimatong_1x1",
+        "diabanhpancakehoaqua_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoaquamatong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatraicaycatnho_2x2",
+        "diabanhpancakematong_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoaquamatong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbo_1x1",
+        "diabanhpancakematong_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakematongbo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbo_1x1",
+        "diabanhpancakehoaquamatong_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatraicaycatnho_2x2",
+        "diabanhpancakematongbo_2x2"
+      ],
+      "outputs": [
+        "diabanhpancakehoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latbanhpancake02_2x2",
+        "diatraicay_2x2"
+      ],
+      "outputs": [
+        "diatraicaypancake01_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

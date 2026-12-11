@@ -41,6 +41,8 @@ public class BlockDefModel
     public string tag;
     /// <summary>Món rác (GDD isTrash): không đặt lên bảng được, phải kéo vào thùng rác để bỏ.</summary>
     public bool trash;
+    /// <summary>Trạng thái mới của thiết bị khoá (merge_book ghi "(KHÓA)" ở món ra): sinh ra từ ghép lên món khoá thì vẫn khoá.</summary>
+    public bool locked;
 }
 
 [Serializable]
@@ -92,11 +94,12 @@ public class BlockDef
     public int Uses;
     public string Tag;
     public bool Trash;
+    public bool Locked;
     public int Size => Cells.Length;
 
     public static BlockDef From(BlockDefModel m)
     {
-        var def = new BlockDef { Id = m.id, Width = m.width, Height = m.height, Uses = m.usableTimes, Tag = string.IsNullOrEmpty(m.tag) ? null : m.tag, Trash = m.trash };
+        var def = new BlockDef { Id = m.id, Width = m.width, Height = m.height, Uses = m.usableTimes, Tag = string.IsNullOrEmpty(m.tag) ? null : m.tag, Trash = m.trash, Locked = m.locked };
         if (m.cells != null && m.cells.Length > 0)
         {
             def.Cells = Array.ConvertAll(m.cells, Cell.Parse);

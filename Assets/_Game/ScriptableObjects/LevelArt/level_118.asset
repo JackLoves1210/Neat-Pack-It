@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_118
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: brunch-b
+  background: {fileID: 21300000, guid: 39dae24befef2254f9f8753765402ffe, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 179d8386da65fb248bdef38a060f3025, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.8429327
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.053599995, y: 2.6203556}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tosulon_3x3
+    sprite: {fileID: 21300000, guid: 33b017607b31e8942962a2ac3138d4ab, type: 3}
+  - defId: goiyenmachanlien_2x2
+    sprite: {fileID: 21300000, guid: 23f38f538e9c1124594740b71a7d9cd3, type: 3}
+  - defId: quachuoiconvo_1x2
+    sprite: {fileID: 21300000, guid: 90ebb5be073f4494cb4f68f8fd2862a0, type: 3}
+  - defId: nhieuquablueberry_1x1
+    sprite: {fileID: 21300000, guid: b71e03765f9ce1241bd3cc230712a36c, type: 3}
+  - defId: nhieuquadautaycatdoi_1x1
+    sprite: {fileID: 21300000, guid: ff120050836a0594188d201d61ae1f49, type: 3}
+  - defId: hopsuachuhylap_2x1
+    sprite: {fileID: 21300000, guid: 51c3258dc7066cd4c8f74cb816090f5c, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 909f490385fb15d468b35109b410433e, type: 3}
+  - defId: nhieuchuoicat_1x2
+    sprite: {fileID: 21300000, guid: 5e46b98bfc0b98a4f9846e3db86d8ad3, type: 3}
+  - defId: toyenmach_3x3
+    sprite: {fileID: 21300000, guid: 54f69ef539e973642b481a188b2d723f, type: 3}
+  - defId: tosuachua_3x3
+    sprite: {fileID: 21300000, guid: b91a38cd238c3574b9a5556b22b4d8fa, type: 3}
+  - defId: toyenmachsuachua_3x3
+    sprite: {fileID: 21300000, guid: fb257b45c6d0a1f4a8686be75196b0b6, type: 3}
+  - defId: toyenmachsuachuoi_3x3
+    sprite: {fileID: 21300000, guid: 69b65bb148c025e45aff4973a4915858, type: 3}
+  - defId: toyenmachsuaberry_3x3
+    sprite: {fileID: 21300000, guid: 56ee2baad54e0d644979ec8c61cf61fc, type: 3}
+  - defId: toyenmachsuadautay_3x3
+    sprite: {fileID: 21300000, guid: c53169ec4083a7240b4dec1059264cb0, type: 3}
+  - defId: toyenmachsuachuoiberry_3x3
+    sprite: {fileID: 21300000, guid: f9616ed6a0d3684499eed4f3d50a53d8, type: 3}
+  - defId: toyenmachsuachuoidau_3x3
+    sprite: {fileID: 21300000, guid: ef8d8165723ad23449069727254d9d85, type: 3}
+  - defId: toyenmachsuadauberry_3x3
+    sprite: {fileID: 21300000, guid: a76aa1e289f5c204db4b13bf8256f385, type: 3}
+  - defId: toyenmachhoanthien_3x3
+    sprite: {fileID: 21300000, guid: 84ab5d7a84adf61468ae0bca28fa147d, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 391cf5db3469d6342a92a4704c5d2a32, type: 3}
+  - {fileID: 21300000, guid: 298bfe842d083814ca8d0031905d0870, type: 3}
+  - {fileID: 21300000, guid: 4ee9771273a158943af10c7037ee99e6, type: 3}
+  - {fileID: 21300000, guid: 375eb0a95e9b3ab4fb9b83f890a548fc, type: 3}
+  - {fileID: 21300000, guid: 6ea014dcdc59421429816e538557359d, type: 3}
+  - {fileID: 21300000, guid: bfbb63b52788c3a45a2d3739e90f8296, type: 3}
+  - {fileID: 21300000, guid: 73f3dcea14437714083fb848e52200cf, type: 3}
+  - {fileID: 21300000, guid: a280dee812472d644a914da57bcd08f3, type: 3}
+  - {fileID: 21300000, guid: 0e874dec6fb1d774988fa164b9c000c5, type: 3}
+  - {fileID: 21300000, guid: 49d22530e4068cd4e9e16fa0a33c51a9, type: 3}
+  - {fileID: 21300000, guid: 6c29fa494d3b50345a3e1c79e4f03419, type: 3}
+  - {fileID: 21300000, guid: 0c3a2f27e7f41bd4f87ab72385ec5d20, type: 3}
+  - {fileID: 21300000, guid: c67fa3fd6c74a0547be82447a86d2c34, type: 3}
+  - {fileID: 21300000, guid: 4a4e30eadc6134641bdb2335ed327037, type: 3}
