@@ -350,5 +350,22 @@ public static partial class GameBuilder
             cellSize = 1.5f,
             grids = { ["Grid_1"] = new Vector2(0f, 30.5f) },
         },
+        // thuyensushi 1716x759: thuyền gỗ đựng đá, lòng đá ~1325x477 px (tâm lệch +42, +46) → 3 lưới 1x2 ô 210 px
+        // xếp ngang cách 400 px. Lót dưới: khăn BG44_1. Grid_white (đĩa trắng 219 px) không dùng.
+        ["sushi-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 210f,
+            cellSize = 1.05f,
+            containerName = "thuyensushi",
+            frontName = "",
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-358f, 46f),
+                ["Grid_2"] = new Vector2(42f, 46f),
+                ["Grid_3"] = new Vector2(442f, 46f),
+            },
+            underlays = { ["BG44_1"] = new Vector3(0f, -20f, 1.05f) },
+        },
     };
 }

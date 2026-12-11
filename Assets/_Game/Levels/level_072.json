@@ -1,0 +1,200 @@
+{
+  "stageId": "sushi-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "phancomlamsushi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengluonnuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengtrungnhimbien_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duoibachtuoclon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daonhatngan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengluoncat_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sushiluon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sushitrungnhimbien_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bachtuocrach_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sushibachtuoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "phancomlamsushi_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "phancomlamsushi_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "phancomlamsushi_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "miengluonnuong_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "miengtrungnhimbien_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "duoibachtuoclon_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "daonhatngan_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2,
+      "usableTimes": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daonhatngan_1x2",
+        "miengluonnuong_2x2"
+      ],
+      "outputs": [
+        "miengluoncat_1x2",
+        "daonhatngan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "miengluoncat_1x2",
+        "phancomlamsushi_1x2"
+      ],
+      "outputs": [
+        "sushiluon_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "miengtrungnhimbien_2x1",
+        "phancomlamsushi_1x2"
+      ],
+      "outputs": [
+        "sushitrungnhimbien_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daonhatngan_1x2",
+        "duoibachtuoclon_2x1"
+      ],
+      "outputs": [
+        "bachtuocrach_1x2",
+        "daonhatngan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bachtuocrach_1x2",
+        "phancomlamsushi_1x2"
+      ],
+      "outputs": [
+        "sushibachtuoc_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

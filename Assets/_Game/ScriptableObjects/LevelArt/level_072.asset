@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_072
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sushi-d
+  background: {fileID: 21300000, guid: 68f8b674a647c674283c23f96b2d9b87, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 91d805edbf265884a9b71514b36e3109, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.906857
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: b2ede19a1841d5f45a9fadd9a1342ccb, type: 3}
+    center: {x: 0, y: 2.4961903}
+    sortingOrder: -70
+    scale: 1.05
+  cellSize: 1.05
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.8581903, y: 2.8387618}
+  - gridId: Grid_2
+    center: {x: 0.21799998, y: 2.8387618}
+  - gridId: Grid_3
+    center: {x: 2.2941904, y: 2.8387618}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: phancomlamsushi_1x2
+    sprite: {fileID: 21300000, guid: bd039b62829ff034b938eeccbd1515f1, type: 3}
+  - defId: miengluonnuong_2x2
+    sprite: {fileID: 21300000, guid: 751fe186f39ac4f43b21cb1d002338f5, type: 3}
+  - defId: miengtrungnhimbien_2x1
+    sprite: {fileID: 21300000, guid: 84f96c760d2d9d14c80a80c762443fd8, type: 3}
+  - defId: duoibachtuoclon_2x1
+    sprite: {fileID: 21300000, guid: 3a1d0716f3cb14e4da872065c1f26ae8, type: 3}
+  - defId: daonhatngan_1x2
+    sprite: {fileID: 21300000, guid: 8b1f14154d36d3445bf4b7ba9f533903, type: 3}
+  - defId: miengluoncat_1x2
+    sprite: {fileID: 21300000, guid: 743ea73227858f24f95b9f8e96af2d15, type: 3}
+  - defId: sushiluon_1x2
+    sprite: {fileID: 21300000, guid: 0d035c691d5713a42a08561c38c5bd27, type: 3}
+  - defId: sushitrungnhimbien_1x2
+    sprite: {fileID: 21300000, guid: 0d43e27c292c95a4ca7a0ed5501b7498, type: 3}
+  - defId: bachtuocrach_1x2
+    sprite: {fileID: 21300000, guid: 090fa327bc4de434a997ba80c5d6db01, type: 3}
+  - defId: sushibachtuoc_1x2
+    sprite: {fileID: 21300000, guid: 521370bb737111e4ab1f111c8ddfe222, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 34c2b6199671b2e42b72e9b0fc0f50d0, type: 3}
+  - {fileID: 21300000, guid: 75df5c634386907488f1a000475ab90d, type: 3}
+  - {fileID: 21300000, guid: 656a8a935fcbd4d449be59597cb42e58, type: 3}
+  - {fileID: 21300000, guid: 0d0421773c130d3449966dd61918ca8e, type: 3}
+  - {fileID: 21300000, guid: 74f5a862433347048bf975dbcc2976d4, type: 3}
+  - {fileID: 21300000, guid: 5c49c3b26c23b5b4b9e1927d38fcd1db, type: 3}
+  - {fileID: 21300000, guid: 60cc2dea91b6a694bb461e77807f4141, type: 3}
+  - {fileID: 21300000, guid: 60a3fbc8744b7a446a506ae0f728ac30, type: 3}
+  - {fileID: 21300000, guid: b00c6178cb35bd8449022fb52486bdc2, type: 3}
+  - {fileID: 21300000, guid: ea62b8c2bfccdaa42b33de0f3b2946ab, type: 3}
