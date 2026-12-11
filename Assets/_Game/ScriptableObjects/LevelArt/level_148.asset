@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_148
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunchbox-d
+  background: {fileID: 21300000, guid: 0b6471b68f0726e488cd803d961e45a1, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 1f70057d0bb4202438433dc76cfd5f26, type: 3}
+  containerFront: {fileID: 21300000, guid: 1bf56e9ff3e3efd468abc10daa0c0695, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.592221
+  containerFrontOffset: {x: -0.021555554, y: 0.35566664}
+  overlays: []
+  cellSize: 1.9
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.0849998}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: chaorangtokembep_2x2
+    sprite: {fileID: 21300000, guid: cdef045e704fbc341a0a9374431022aa, type: 3}
+  - defId: batcarotdauhanh_2x2
+    sprite: {fileID: 21300000, guid: bda26c79eb7ff6646919fd8e7a7949c4, type: 3}
+  - defId: hopcomnguoi_2x2
+    sprite: {fileID: 21300000, guid: eb6c84987ec55f741ac902843bb7c002, type: 3}
+  - defId: battrungvunnho_2x2
+    sprite: {fileID: 21300000, guid: 228c14e1ce137d94c9d4dce7eb4a2218, type: 3}
+  - defId: noidauchiencu_2x2
+    sprite: {fileID: 21300000, guid: af24f2d7558e431419bb325b8ade6883, type: 3}
+  - defId: nuocsotthit_1x1
+    sprite: {fileID: 21300000, guid: cd40fb98ab7d97b4491a36cfd5f35e6a, type: 3}
+  - defId: daocanngan_1x2
+    sprite: {fileID: 21300000, guid: 9acaaad34d06fbe4d8d6e569a120bc8f, type: 3}
+  - defId: thitthantambot_2x2
+    sprite: {fileID: 21300000, guid: 311fff701779b734e8e50e142fa58ec2, type: 3}
+  - defId: chaorangrau_2x2
+    sprite: {fileID: 21300000, guid: b2e3a19c759a8e3418970e0b054798e8, type: 3}
+  - defId: chaorangraucom_2x2
+    sprite: {fileID: 21300000, guid: d90dbad4fc5f72747a12ddd172e5bfb3, type: 3}
+  - defId: khaycomrang_2x2
+    sprite: {fileID: 21300000, guid: 3dd5c55d5611fb9478a124c26025320c, type: 3}
+  - defId: chaorangtrung_2x2
+    sprite: {fileID: 21300000, guid: 7ee0ac6ceb86ac34196de439dc1ece13, type: 3}
+  - defId: chaorangcom_2x2
+    sprite: {fileID: 21300000, guid: e45d1dd6580dd2f4a87bc1d0cd9f7234, type: 3}
+  - defId: chaorangrautrung_2x2
+    sprite: {fileID: 21300000, guid: afb63e545d14d4047a22933c7a2e1465, type: 3}
+  - defId: chaorangcomtrung_2x2
+    sprite: {fileID: 21300000, guid: 24264a9e6bacad448a38ded0abb26093, type: 3}
+  - defId: thitchienxu_2x2
+    sprite: {fileID: 21300000, guid: dbcf9ac82d612eb478f1bfe2008f1964, type: 3}
+  - defId: thitchienxucat_2x2
+    sprite: {fileID: 21300000, guid: 5caf7878a3a92f242bb8b86fb584376a, type: 3}
+  - defId: thitchienxusot_2x2
+    sprite: {fileID: 21300000, guid: 94ab7dbed12565240a82a2a1bd086ab8, type: 3}
+  - defId: batcomrau_2x2
+    sprite: {fileID: 21300000, guid: 62220bbfb312c244e91cf54e3d14c69a, type: 3}
+  - defId: batcomtrung_2x2
+    sprite: {fileID: 21300000, guid: 7a8499b1d10670a46b2de0236c34c597, type: 3}
+  - defId: batrautrung_2x2
+    sprite: {fileID: 21300000, guid: 9f46abd5fc5b15c4c8347e8833e866ef, type: 3}
+  - defId: batcomrautrung_2x2
+    sprite: {fileID: 21300000, guid: 1c212693324d51648b5ea51f091212c8, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 908c1cc7d845dc04cb25bf0d5d08d79c, type: 3}
+  - {fileID: 21300000, guid: 7ed0b61677cd480418d2a999ef8e5623, type: 3}
+  - {fileID: 21300000, guid: c13892f5d5f1b1144acddf4763734759, type: 3}
+  - {fileID: 21300000, guid: 6686ac06f52aab948b0ebd9c5f31ef9d, type: 3}
+  - {fileID: 21300000, guid: 13c799ddaf3171d46bcb7f4fbc7a914a, type: 3}
+  - {fileID: 21300000, guid: d1b54aa2f6074b349addbc02dcf80edd, type: 3}
+  - {fileID: 21300000, guid: 21b947316e6f6e34d8e595a3391608f7, type: 3}

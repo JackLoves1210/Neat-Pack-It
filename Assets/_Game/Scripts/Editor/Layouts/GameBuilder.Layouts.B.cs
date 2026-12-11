@@ -778,5 +778,183 @@ public static partial class GameBuilder
             cellSize = 1.5f,
             grids = { ["Grid_1"] = new Vector2(-8f, -9f) },
         },
+        ["lunchbox-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 180f,
+            cellSize = 1.9f,
+            frontPx = new Vector2(-2f, 33f),
+            grids = { ["Grid_1"] = new Vector2(0f, 45f) },
+        },
+        ["noodle-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 230f,
+            cellSize = 1.8f,
+            grids = { ["Grid_1"] = new Vector2(20f, -10f) },
+        },
+        ["noodle-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 160f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(0f, 8f) },
+        },
+        ["noodle-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 220f,
+            cellSize = 1.9f,
+            frontPx = new Vector2(-1f, 106f),
+            grids = { ["Grid_1"] = new Vector2(-2f, 40f) },
+        },
+        ["noodle-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 210f,
+            cellSize = 1.8f,
+            frontPx = new Vector2(3f, 46f),
+            grids = { ["Grid_1"] = new Vector2(0f, 28f) },
+        },
+        ["packagedelivery-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 125f,
+            cellSize = 0.85f,
+            grids = { ["Grid_1"] = new Vector2(-4f, -135f) },
+        },
+        ["packagedelivery-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 120f,
+            cellSize = 0.85f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-238f, -104f),
+                ["Grid_2"] = new Vector2(162f, -104f),
+            },
+        },
+        ["packagedelivery-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 130f,
+            cellSize = 0.88f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-251f, 258f),
+                ["Grid_2"] = new Vector2(48f, 258f),
+                ["Grid_3"] = new Vector2(-251f, -99f),
+                ["Grid_4"] = new Vector2(48f, -99f),
+                ["Grid_5"] = new Vector2(285f, 58f),
+            },
+        },
+        ["packagedelivery-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.25f,
+            grids = { ["Grid_1"] = new Vector2(12f, 66f) },
+        },
+        ["packagedelivery-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 170f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-6f, 79f) },
+        },
+        ["petspace-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 220f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(0f, 7f) },
+        },
+        ["petspace-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 205f,
+            cellSize = 1.25f,
+            frontPx = new Vector2(0f, 52f),
+            grids = { ["Grid_1"] = new Vector2(-2f, 55f) },
+        },
+        // Không có khung: lưới đặt thẳng lên bãi cỏ của nền.
+        ["petspace-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 100f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
+        },
+        // Không có khung. Bể cá (khoá, đặt sẵn) chiếm Grid_1.
+        ["petspace-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 100f,
+            cellSize = 1.5f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-130f, 0f),
+                ["Grid_2"] = new Vector2(180f, 0f),
+            },
+        },
+        ["picnic-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 280f,
+            cellSize = 2.2f,
+            frontPx = new Vector2(12f, 57f),
+            grids = { ["Grid_1"] = new Vector2(10f, 81f) },
+        },
+        ["picnic-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 230f,
+            cellSize = 2.3f,
+            frontPx = new Vector2(1f, 23f),
+            grids = { ["Grid_1"] = new Vector2(0f, 62f) },
+        },
+        ["picnic-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 235f,
+            cellSize = 1.75f,
+            frontPx = new Vector2(0f, 25f),
+            grids = { ["Grid_1"] = new Vector2(0f, 96f) },
+        },
+        // Bag04_top rộng hơn khung -> bỏ, viền trước đã có sẵn trong ảnh khung.
+        ["picnic-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            frontName = "",
+            cellPx = 175f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(2f, 54f) },
+        },
+        // Cùng ảnh với suitcase-c (L3).
+        ["travel-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 228f,
+            cellSize = 1.12f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(0f, -330f),
+                ["Grid_2"] = new Vector2(35f, 487f),
+                ["Grid_4"] = new Vector2(261f, 487f),
+                ["Grid_5"] = new Vector2(487f, 487f),
+            },
+            overlays = { ["hoptrangdiem_top_2"] = new Vector3(35f, 338f, 0f) },
+        },
+        // Cùng ảnh với suitcase-d (L4): vali chữ L, lưới 4x4 bỏ góc trên-trái.
+        ["travel-b"] = new LayoutOverride
+        {
+            containerName = "valiconvit",
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 202f,
+            grids = { ["Grid_1"] = new Vector2(0f, 86f) },
+            frontPx = new Vector2(0f, 28f),
+            underlays = { ["BG22_2"] = new Vector3(-40f, -60f, 0f) },
+        },
     };
 }
