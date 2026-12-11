@@ -1,0 +1,130 @@
+{
+  "stageId": "campcook-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "suonheo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sotbbqkemcayphet_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vinuongbepthan_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mangtaysong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "suonheolonphetsot_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "suonheolonphetsotnuong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mangtaynuong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "suonheo_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "sotbbqkemcayphet_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "vinuongbepthan_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2,
+      "locked": true
+    },
+    {
+      "def": "mangtaysong_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "sotbbqkemcayphet_1x1",
+        "suonheo_2x1"
+      ],
+      "outputs": [
+        "suonheolonphetsot_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "suonheolonphetsot_2x1",
+        "vinuongbepthan_2x2"
+      ],
+      "outputs": [
+        "vinuongbepthan_2x2",
+        "suonheolonphetsotnuong_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "mangtaysong_2x1",
+        "vinuongbepthan_2x2"
+      ],
+      "outputs": [
+        "vinuongbepthan_2x2",
+        "mangtaynuong_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
