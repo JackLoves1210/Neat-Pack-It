@@ -401,5 +401,38 @@ public static partial class GameBuilder
             cellSize = 0.95f,
             grids = { ["Grid_1"] = new Vector2(4f, 80f) },
         },
+        // hopgiaopizza 900x1255: hộp pizza mở nắp, đáy giấy ~676x668 px (tâm lệch -15, -207) → lưới 3x3 ô 200 px; _top là mép trước hộp.
+        ["fastfood-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 200f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(-15f, -207f) },
+            frontPx = new Vector2(0f, 0f),
+        },
+        // khaynhuadoan 1076x848: khay nhựa đỏ, lòng khay ~896x678 px (tâm lệch 0, +10) → lưới 4x3 ô 210 px.
+        ["fastfood-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 210f,
+            cellSize = 1.7f,
+            grids = { ["Grid_1"] = new Vector2(0f, 10f) },
+        },
+        // diasutrang 1474x1183: đĩa sứ tròn trên khăn caro, lòng đĩa ~1140 px (tâm lệch -27, +13) → lưới 4x3 ô 215 px nằm trong đĩa.
+        ["fastfood-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 215f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-27f, 13f) },
+        },
+        // diataco 808x594: khay đỏ lót giấy hoa văn, lòng giấy ~661x447 px (tâm lệch -29, +23) → lưới 3x2 ô 200 px.
+        ["fastfood-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 200f,
+            cellSize = 2.0f,
+            grids = { ["Grid_1"] = new Vector2(-29f, 23f) },
+        },
     };
 }

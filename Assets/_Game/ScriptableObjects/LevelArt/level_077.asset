@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_077
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: fastfood-a
+  background: {fileID: 21300000, guid: 6ed64302d42fcd843be0523f9ccffa6c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: da35735b5257d674e83cdce46c1188ff, type: 3}
+  containerFront: {fileID: 21300000, guid: 52ad4df9763717b44b0b1e8dba535eca, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.58
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.2
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.093, y: 1.1166}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tobotmi_2x2
+    sprite: {fileID: 21300000, guid: b26d42bf5107da548b4848481284b8db, type: 3}
+  - defId: batnuocmen_1x1
+    sprite: {fileID: 21300000, guid: efee72b22892b274e85b657795dd57b2, type: 3}
+  - defId: chaidauoliunho_1x2
+    sprite: {fileID: 21300000, guid: 079a033fdce8b3a47bba29c51f0bb03e, type: 3}
+  - defId: batmuoi01_1x1
+    sprite: {fileID: 21300000, guid: b6fe39a7c7b7cef4d90200ee031da05c, type: 3}
+  - defId: caylanbot_3x1
+    sprite: {fileID: 21300000, guid: ff027d2f268cc4b4bbb9a9aedb45a011, type: 3}
+  - defId: khaykimloaisotcachua_1x2
+    sprite: {fileID: 21300000, guid: 39cc72aa8f6b3a9479ada5dff56dff12, type: 3}
+  - defId: khaydungphomaibaosoi_1x2
+    sprite: {fileID: 21300000, guid: 107b0c615fd7d0e4f8e8872de9d699e3, type: 3}
+  - defId: batxucxichcat_1x1
+    sprite: {fileID: 21300000, guid: 5ec660760d903cf4aa1574edd2d71b52, type: 3}
+  - defId: batlathomkho_1x1
+    sprite: {fileID: 21300000, guid: 88007f9ad6c89d84686c668cf3b30f88, type: 3}
+  - defId: lonuonggachkieuy_4x3
+    sprite: {fileID: 21300000, guid: f7761d03d9cd16547ba7e360b0810d07, type: 3}
+  - defId: daocatpizza_2x1
+    sprite: {fileID: 21300000, guid: 4e99123d794fd6840aa0c9bbe43e5215, type: 3}
+  - defId: tobotmen_2x2
+    sprite: {fileID: 21300000, guid: 3cad80a98c67d8d42b2ac46a6de43ada, type: 3}
+  - defId: tobotmuoi_2x2
+    sprite: {fileID: 21300000, guid: 8daa2f43737112a459351d65af3e3dec, type: 3}
+  - defId: tobotdauoliu_2x2
+    sprite: {fileID: 21300000, guid: 60b06b23866fb7a428ae329710fd9470, type: 3}
+  - defId: tobotmenmuoi_2x2
+    sprite: {fileID: 21300000, guid: 42d13b0a619f20b4bb19cbe4b08832d6, type: 3}
+  - defId: tobotmenoliu_2x2
+    sprite: {fileID: 21300000, guid: 73585eddaba519f4f8b2980e3c038481, type: 3}
+  - defId: tobotmuoioliu_2x2
+    sprite: {fileID: 21300000, guid: a0ad381f8e66cca4a90158a4915b884a, type: 3}
+  - defId: cucbotpizza_2x2
+    sprite: {fileID: 21300000, guid: f04ff17e3e1a0e445a2fa77d00f3650d, type: 3}
+  - defId: debanhpizza_3x3
+    sprite: {fileID: 21300000, guid: 5953031df229be84f9551534b4735634, type: 3}
+  - defId: pizzasotcachua_3x3
+    sprite: {fileID: 21300000, guid: 3a3dbccc34f2e5d41b53c24868d8c9c3, type: 3}
+  - defId: pizzasotcachuaphomai_3x3
+    sprite: {fileID: 21300000, guid: 1eb1fe746492e96419d75bb8f5c2a9f0, type: 3}
+  - defId: pizzasotcachuaxucxich_3x3
+    sprite: {fileID: 21300000, guid: 0934dce0eda87cd408fbf3e415727f54, type: 3}
+  - defId: pizzasotcachuaxucxichphomai_3x3
+    sprite: {fileID: 21300000, guid: f52d0eea51671e244b6e0093e498e09b, type: 3}
+  - defId: banhpizzachuanuong_3x3
+    sprite: {fileID: 21300000, guid: aa25953af1696564484e5fab689898ae, type: 3}
+  - defId: banhpizzanuong_3x3
+    sprite: {fileID: 21300000, guid: d7b3283323865dd408afdefa57a44bf7, type: 3}
+  - defId: banhpizzacat_3x3
+    sprite: {fileID: 21300000, guid: 7c1e40adbad24d14e937705dfd70b25a, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 1d7f55fdfc8f6364e8f74c3baa14f525, type: 3}
+  - {fileID: 21300000, guid: ecab10b5cf059354c8c08e6229662fe0, type: 3}
+  - {fileID: 21300000, guid: b2c94e6d1eab655469d557c1d64f97f0, type: 3}
+  - {fileID: 21300000, guid: 2596692eb89c7d246a9a379ee407f53e, type: 3}
+  - {fileID: 21300000, guid: f19e51cc3dc94444197a000752a1eb61, type: 3}
+  - {fileID: 21300000, guid: 1d07957d16800954fbb2bed96f26e863, type: 3}
+  - {fileID: 21300000, guid: a221580af0691754c9f71d5e32006d2f, type: 3}
+  - {fileID: 21300000, guid: 7ef1d8f70f550b649b8871445eff6d56, type: 3}
+  - {fileID: 21300000, guid: 1765f5dc6542e80429fcf7eabd911a28, type: 3}
+  - {fileID: 21300000, guid: 2956ed70b0f582846a0f49860f104665, type: 3}
