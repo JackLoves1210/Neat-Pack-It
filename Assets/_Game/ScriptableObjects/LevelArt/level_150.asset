@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_150
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: noodle-b
+  background: {fileID: 21300000, guid: 84063969502225f4b9d9212b240d0276, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e96e11adae040114796ea46c678fb239, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 10.373
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.6
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.682}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cucbotmi_1x1
+    sprite: {fileID: 21300000, guid: 9a4d89aa6485a5a4491832a973402f67, type: 3}
+  - defId: daocatbot_1x1
+    sprite: {fileID: 21300000, guid: d12cda7aaee83db4eacd35701d3f7fa8, type: 3}
+  - defId: caycanbot_2x1
+    sprite: {fileID: 21300000, guid: 4e47aa47494849f4daae3baa8737d1e0, type: 3}
+  - defId: noisotcachuathibokemmoi_2x2
+    sprite: {fileID: 21300000, guid: 51b2b8bac12bd6746ba58a772e8e2b50, type: 3}
+  - defId: batsottrangkemmoi_2x2
+    sprite: {fileID: 21300000, guid: 44700bf7d24e1d146903c685571a4460, type: 3}
+  - defId: diaphomaimozzarellacatmieng_2x1
+    sprite: {fileID: 21300000, guid: b1dedfc3798362d46879abd0b2adca18, type: 3}
+  - defId: batmphomaiparmesan_1x1
+    sprite: {fileID: 21300000, guid: a6662183e4ef85e4f8e43534cde9c3f7, type: 3}
+  - defId: lonuongvuong02_3x3
+    sprite: {fileID: 21300000, guid: 3d3cd5fe80216a240b22a738383cc311, type: 3}
+  - defId: tosuvuongtrong_3x2
+    sprite: {fileID: 21300000, guid: 13c63dfb5928a064aaa53b159e859431, type: 3}
+  - defId: cuongiaybac_2x1
+    sprite: {fileID: 21300000, guid: 90aed146391499544a2ea0a9edbe6f7e, type: 3}
+  - defId: botmicandetlon_2x2
+    sprite: {fileID: 21300000, guid: 5b4e6548332a8ba4b97e901c0d4bf6ef, type: 3}
+  - defId: dianhieumilasagnacat_2x2
+    sprite: {fileID: 21300000, guid: 8df9b9f20d96ba247b21dd865a34860c, type: 3}
+  - defId: tomi_3x2
+    sprite: {fileID: 21300000, guid: 06f8f2870e8d2ec45a4145dc56a52701, type: 3}
+  - defId: tomitrang_3x2
+    sprite: {fileID: 21300000, guid: 48456c659fc5ca149a7f8b22983898a1, type: 3}
+  - defId: tomitrangcachua1_3x2
+    sprite: {fileID: 21300000, guid: 41ab5a3d7b195d04fa5a6e3624423d62, type: 3}
+  - defId: tomitrangcachua1mi_3x2
+    sprite: {fileID: 21300000, guid: ae8853af1e8303649b5fa365219090a1, type: 3}
+  - defId: tomitrangcachua1mitrang_3x2
+    sprite: {fileID: 21300000, guid: 7439dd443501d794d99830b5444e250a, type: 3}
+  - defId: tomitrangcachua1mitrangcachua2_3x2
+    sprite: {fileID: 21300000, guid: 37b3e872b26e3e349b81531faff37f1e, type: 3}
+  - defId: tolasagnaphomaimieng_3x2
+    sprite: {fileID: 21300000, guid: efa81c40fb6315342bce66c6653d0631, type: 3}
+  - defId: tolasagnaphomaimiengrac_3x2
+    sprite: {fileID: 21300000, guid: b6263495a1dac91459622ab9864214f0, type: 3}
+  - defId: tolasagnaphomaihboc_3x2
+    sprite: {fileID: 21300000, guid: bb69c25cd576eea4faab1896b30b87de, type: 3}
+  - defId: tolasagna_3x2
+    sprite: {fileID: 21300000, guid: 9c0c5c83f379cbf4b92124a0ed89f0b6, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 8db5d435e1f15084e93e2e1f6fcd3554, type: 3}
+  - {fileID: 21300000, guid: 78c821099e1f38f45bbe8c2aa5507024, type: 3}
+  - {fileID: 21300000, guid: 454d73d542362ca4d9251e33301661ee, type: 3}
+  - {fileID: 21300000, guid: 6a54b6a4f09db7e41839a79b5c805975, type: 3}
+  - {fileID: 21300000, guid: 8a7600c8649785f4ab44c85f9ba2aced, type: 3}
+  - {fileID: 21300000, guid: 8768d4171c4a6544897281225c001a39, type: 3}
+  - {fileID: 21300000, guid: 08cdcd6f7ced40547b56be6d20fd35bb, type: 3}
+  - {fileID: 21300000, guid: 6638e2fdd2b886549af20e92f403f6ca, type: 3}
+  - {fileID: 21300000, guid: 57fadd9fbc66dc643adf6a234d1d3a34, type: 3}
