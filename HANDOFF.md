@@ -100,6 +100,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 
 ## 8. Reskin art (Neat Pack)
 
+**Quy trình đầy đủ: `Design/ART_PIPELINE.md`** (prompt ChatGPT, cắt, khớp kích thước, cài art giữ `.meta`), style guide `Design/ArtStyle_NeatPack.md`, script ở `Tools/art/`.
+
 - Làm bằng ChatGPT trong một phiên Claude riêng; bản nháp/nguồn ở `_art_staging/` (ui_neatpack, level_neatpack).
 - Art gốc trước reskin sao lưu ở `_art_backup/` (UI_2026-12-10, Ingame_2026-12-10).
 - Quy tắc: giữ nguyên kích thước canvas và GUID `.meta` khi thay art, để `LayoutOverride` và prefab không phải sửa. Sau khi thay art: Build Game rồi chạy lại bot L1–L10 để kiểm.
