@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_139
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: festival-c
+  background: {fileID: 21300000, guid: 789a43ffddea6d440958645516c4eab0, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 9a1f837505bbd6849a48da8acf1bf6a8, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.9032383
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.6
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: khungnhabanhgung_2x2
+    sprite: {fileID: 21300000, guid: 764e9a8e69f103748a2bfb64ff5168ff, type: 3}
+  - defId: mainhabanhgung_2x2
+    sprite: {fileID: 21300000, guid: 2879c7f1bd31eae44b1b0a615ad989c3, type: 3}
+  - defId: batduongkemcayrac_2x1
+    sprite: {fileID: 21300000, guid: f7d46f23a815986408a119a9806c71f0, type: 3}
+  - defId: khaybotbanhcandet_2x2
+    sprite: {fileID: 21300000, guid: fcc019201317eb649815db1d6477a849, type: 3}
+  - defId: khuonhinhgingerbreadman_1x1
+    sprite: {fileID: 21300000, guid: b18091acf0ae69f41a146679919af7a9, type: 3}
+  - defId: khuonhinhcaythong_1x1
+    sprite: {fileID: 21300000, guid: 5cc553d987df9bf459550a28cd58501a, type: 3}
+  - defId: lonuongvuong02_2x2
+    sprite: {fileID: 21300000, guid: 49fc158f726ddaf4abd4a96b262fdae8, type: 3}
+  - defId: tuibatkemtrang_2x1
+    sprite: {fileID: 21300000, guid: ba561bd17d6b09b4cb34e632f363656a, type: 3}
+  - defId: nhabanhgung_2x2
+    sprite: {fileID: 21300000, guid: 887e669f04d576e45af97a1d9cc7d1a8, type: 3}
+  - defId: nhabanhgungracduong_2x2
+    sprite: {fileID: 21300000, guid: 58c6c2ac4658f7445a5b7dc882fc375c, type: 3}
+  - defId: khaybanhhinhgingerbreadman_2x2
+    sprite: {fileID: 21300000, guid: a1ce4744debbe9743ab0c33526ac7cea, type: 3}
+  - defId: khaybanhhinhcaythong_2x2
+    sprite: {fileID: 21300000, guid: 2d985b805811d1c4aaabd7b7382902cb, type: 3}
+  - defId: khaybanhgung_2x2
+    sprite: {fileID: 21300000, guid: 2e88e28ba4398584da5379411953eaa0, type: 3}
+  - defId: khaybanhgungnuong_2x2
+    sprite: {fileID: 21300000, guid: e1624fcc2b3679948a86922980d4d737, type: 3}
+  - defId: diabanhgungkemve_2x2
+    sprite: {fileID: 21300000, guid: 9b49e0d584d59594c929a4a68a668634, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 4dbe18a1d40cab0438270721c3a0d186, type: 3}
+  - {fileID: 21300000, guid: 7daea06888c848c488178ffafada0493, type: 3}
+  - {fileID: 21300000, guid: cb2c4ac296e3ebc40b1ad3f9b6e79008, type: 3}
+  - {fileID: 21300000, guid: f9b25a02cb5131e41ae028077d4919c8, type: 3}
+  - {fileID: 21300000, guid: df6913b069b00b6489c8841bf2ae35d4, type: 3}
+  - {fileID: 21300000, guid: b9dc820422bc3584685fac50cd6d5346, type: 3}
+  - {fileID: 21300000, guid: cdfc84a9f20f79c43a1077fd46f313c9, type: 3}
+  - {fileID: 21300000, guid: 00abbdc773240e44b8d986fe6feaa0b2, type: 3}
+  - {fileID: 21300000, guid: b9972559d45cf6f44bfa0ef0bc0beb04, type: 3}
+  - {fileID: 21300000, guid: b28151101f24be749902e539956e6bdf, type: 3}
+  - {fileID: 21300000, guid: e07e7aa717c519043a4b15fc30a92657, type: 3}
+  - {fileID: 21300000, guid: 14efc8f8354d89c4ca6904eeb84fc9ad, type: 3}
+  - {fileID: 21300000, guid: df9fcf336005602488dc930f56fd58d9, type: 3}
+  - {fileID: 21300000, guid: 80932f88b20841b429bc96abf01e7196, type: 3}
+  - {fileID: 21300000, guid: 6ae57aee2ed25394b9ceaad169a102c7, type: 3}
+  - {fileID: 21300000, guid: 14e52b40ff358754281756f6955e8c61, type: 3}
