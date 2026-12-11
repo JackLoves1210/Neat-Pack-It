@@ -3,7 +3,7 @@
 #            pwarp lên 1024x2048: y "0:0,500:500,1150:1662,1536:2048" (giãn phần tường giữa)
 # page     : trang scrapbook kem + washi tape -> page2: bỏ hoa/sao góc dưới (đè tên level)
 # cards    : 3 khung thẻ (polaroid/mint phát sáng/phong bì kraft), gridsplit 3x1; polaroid: lật góc trái-dưới sang phải để bỏ sticker sao (đè hàng sao)
-# btns     : khung thanh loading da + ruột sọc kẹo (ruột đặt vừa rãnh: 603x37 tại (34,6) trong canvas 671x49); nút Play mới giống bản cũ -> giữ bản cũ
+# btns     : khung thanh loading da + ruột sọc kẹo (ruột phủ kín rãnh: 596x41 tại (37,5) trong canvas 671x49; rãnh khung x 53..645, y 24..63); nút Play mới giống bản cũ -> giữ bản cũ
 # mock.py  : dựng thử Loading + Home theo GameBuilder (không phải ảnh chụp Unity)
 # home_only_bg  : nền riêng cho Home (tường sọc mint, kệ đồ du lịch) -> kệ bị nút sao/cài đặt đè -> home_only_bg2: bỏ kệ, 2 đèn lồng giấy 2 bên + dây lá trên cùng
 #                 pwarp 1024x2048 y "0:0,60:120,450:720,1150:1662,1536:2048" (kéo đèn lồng xuống dưới hàng nút trên)
