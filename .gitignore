@@ -146,3 +146,6 @@ __pycache__/
 *.pyc
 .claude/settings.local.json
 .claude/worktrees/
+
+# Graphify: đồ thị dựng lại trên từng máy bằng `graphify update .`
+graphify-out/

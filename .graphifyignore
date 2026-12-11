@@ -1,0 +1,35 @@
+# Graphify: chỉ dựng đồ thị từ code + tài liệu thiết kế, bỏ art, thư viện bên thứ ba và file Unity sinh ra
+Library/
+Temp/
+Logs/
+obj/
+bin/
+Build*/
+UserSettings/
+Packages/
+ProjectSettings/
+_art_backup/
+_art_staging/
+Assets/_Game/Art/
+Assets/_Game/Scenes/
+Assets/_Game/Prefabs/
+Assets/_Game/ScriptableObjects/
+Assets/_Game/Levels/
+Assets/Resources/
+Assets/Plugins/
+Assets/TextMesh Pro/
+Assets/Sirenix/
+Assets/**/*.prefab
+Assets/**/*.unity
+Assets/**/*.asset
+*.meta
+*.png
+*.jpg
+*.psd
+*.wav
+*.mp3
+*.csproj
+*.sln
+Tools/out/
+Tools/solutions/
+graphify-out/
