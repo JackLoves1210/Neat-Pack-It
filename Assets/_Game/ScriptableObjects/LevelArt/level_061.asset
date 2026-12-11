@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_061
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunch-f
+  background: {fileID: 21300000, guid: 1cbfdc69139f2e647bb3f9d33e2dbb66, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e02702215d4ca044ca0cc0833a12c28b, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.863143
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 192e75a60d70b58468dd9d7432646cc1, type: 3}
+    center: {x: 2.68, y: 3.3274283}
+    sortingOrder: -45
+    scale: 0.85
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6574285}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: mayepbanhwaffle_2x3
+    sprite: {fileID: 21300000, guid: a66a5ebd29e965f4f8df27cf6373a2fb, type: 3}
+  - defId: batbottrungsua_2x2
+    sprite: {fileID: 21300000, guid: cac85ec0545113b438b033b89824f447, type: 3}
+  - defId: caydanhtrung_1x2
+    sprite: {fileID: 21300000, guid: 6c5671f1174007f4da5bf7aa9ca2ae88, type: 3}
+  - defId: batdautay_1x1
+    sprite: {fileID: 21300000, guid: 206bbe0728ba6b9429642eb78d5fdbd8, type: 3}
+  - defId: batchuoicatlat_1x1
+    sprite: {fileID: 21300000, guid: c7e7e279371f7bb4aaa0d1476d5e478f, type: 3}
+  - defId: batsotsocola_1x1
+    sprite: {fileID: 21300000, guid: 1454392bf9def824e9cd5024a8fedc02, type: 3}
+  - defId: batsotmatcha_1x1
+    sprite: {fileID: 21300000, guid: b2ad38e7a6870d94f88c9d38d034ec80, type: 3}
+  - defId: binhxitkem_1x2
+    sprite: {fileID: 21300000, guid: f3b2101059d56fd48918038bc4065cb3, type: 3}
+  - defId: lytratrong_1x1
+    sprite: {fileID: 21300000, guid: 2981374d87645d94e81dfaeaea6d355c, type: 3}
+  - defId: amtra_2x2
+    sprite: {fileID: 21300000, guid: 982c55f447a286b468aba250ee60d2bd, type: 3}
+  - defId: batbotbanhwaffle_2x2
+    sprite: {fileID: 21300000, guid: 7835f37845b062f4b981d1a3ceaf5f8e, type: 3}
+  - defId: diabanhwaffle_2x2
+    sprite: {fileID: 21300000, guid: 12a623e52d18f3749886b717c4e9f3fa, type: 3}
+  - defId: lytra_1x1
+    sprite: {fileID: 21300000, guid: 14c2f2e026fe33e449ba895c83ff51ee, type: 3}
+  - defId: banhwafflexitkem_2x2
+    sprite: {fileID: 21300000, guid: 9e92a52dc8bb0b8448aa15c57e28fce2, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 79b8688a8ddea8b4489e4c80e6031b7f, type: 3}
+  - {fileID: 21300000, guid: 5681ed514c8bb31419b81b2d47b61912, type: 3}
+  - {fileID: 21300000, guid: 2dc92589e4618644aa9b046746d820db, type: 3}
+  - {fileID: 21300000, guid: c849cd7d09c72e7479334772f0464e6f, type: 3}
+  - {fileID: 21300000, guid: 9814dc4ba0d13ca478d462e1ba96d432, type: 3}
+  - {fileID: 21300000, guid: 4a4dbf1ab6cebc9409c24c6da07122bd, type: 3}
+  - {fileID: 21300000, guid: c8c50714e15af194bac0797839c42d65, type: 3}
+  - {fileID: 21300000, guid: c63c5a399c5368a48bb6dee4b7580a58, type: 3}
+  - {fileID: 21300000, guid: 5132be5400b61574586c2c3709476add, type: 3}
+  - {fileID: 21300000, guid: 4fd18726c52e0a74f87b2b43b2db8390, type: 3}
+  - {fileID: 21300000, guid: 840163c7aac04914e9e1487ef624ae4f, type: 3}
+  - {fileID: 21300000, guid: 779249611284a494c8daa1fe7b83ced1, type: 3}
+  - {fileID: 21300000, guid: 42d62a2a58ed8ec41b0630d6d0db77e5, type: 3}
+  - {fileID: 21300000, guid: fcccbb4f8fe750b45b8799222571fc85, type: 3}
+  - {fileID: 21300000, guid: 376a9bdd10e4c6e45b23616f1a4a4a87, type: 3}
+  - {fileID: 21300000, guid: defc582fcd5bfc040899090a3fb6757b, type: 3}

@@ -199,5 +199,15 @@ public static partial class GameBuilder
             },
             decor = { ["Bag_47_1"] = new Vector3(310.5f, 339.5f, 1f) },
         },
+        // khaydiasu 926x445: khay sứ, lòng khay ~735x278 px → lưới 5x2 ô 140 px.
+        // Bảng 10 ô, món chỉ lấp 9: ô (4,1) tắt, đặt bình sữa (bag_61_01) lên đó.
+        ["lunch-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 6f) },
+            decor = { ["bag_61_01"] = new Vector3(280f, 76f, 0.85f) },
+        },
     };
 }
