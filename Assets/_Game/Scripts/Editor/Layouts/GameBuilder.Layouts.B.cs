@@ -311,5 +311,19 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(5.5f, 122f) },
             decor = { ["Bag_65_1"] = new Vector3(-400f, -390f, 0.8f) },
         },
+        // khaygochuanbi1 842x661: khay gỗ, lòng ~710x475 px → lưới 4x3 ô 155 px. Bảng 12 ô, đồ dùng 11 ô:
+        // ô (3,2) tắt, đặt tấm rong biển; mành tre cuốn cơm đặt dưới khay.
+        ["sushi-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 155f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(4f, 13.5f) },
+            decor =
+            {
+                ["saplarongbien_2x2"] = new Vector3(236.5f, 168.5f, 0.3f),
+                ["cuontrecuoncomcuon_2x1"] = new Vector3(200f, -400f, 0.45f),
+            },
+        },
     };
 }
