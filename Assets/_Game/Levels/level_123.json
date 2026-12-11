@@ -1,0 +1,203 @@
+{
+  "stageId": "afternoonbreak-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": [
+        "0,1",
+        "2,1"
+      ]
+    },
+    {
+      "id": "inventory",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "mayphacafe_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotcafe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotmatcha_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "amnuoc_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopsuaoatmilk_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocthuytinh01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "maydanhcafecamtay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coccafe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocthuytinhconuoc_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocnuoccobotmatcha_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocmatcha_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coccafecosua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "mayphacafe_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "locked": true
+    },
+    {
+      "def": "batbotcafe_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "batbotmatcha_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "amnuoc_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "hopsuaoatmilk_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "cocthuytinh01_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "maydanhcafecamtay_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "batbotcafe_1x1",
+        "mayphacafe_2x2"
+      ],
+      "outputs": [
+        "coccafe_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "amnuoc_2x2",
+        "cocthuytinh01_1x1"
+      ],
+      "outputs": [
+        "cocthuytinhconuoc_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "batbotmatcha_1x1",
+        "cocthuytinhconuoc_1x1"
+      ],
+      "outputs": [
+        "cocnuoccobotmatcha_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "maydanhcafecamtay_1x2",
+        "cocnuoccobotmatcha_1x1"
+      ],
+      "outputs": [
+        "cocmatcha_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hopsuaoatmilk_1x2",
+        "coccafe_1x1"
+      ],
+      "outputs": [
+        "coccafecosua_1x1"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}
