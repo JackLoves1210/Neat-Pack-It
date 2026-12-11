@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_122
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: afternoonbreak-b
+  background: {fileID: 21300000, guid: b0086a5e809931240aeeab3c9b0057fa, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: a7ad3cf4e640345489b758517d49babe, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.865143
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.4
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.537143}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: duiheomuoi_3x2
+    sprite: {fileID: 21300000, guid: 55c2cf2dbd76daa4eaddb67b2055f6b6, type: 3}
+  - defId: banhphomaicatgoc_1x1
+    sprite: {fileID: 21300000, guid: 8269e8b09a839b84e96002bfad341dc7, type: 3}
+  - defId: lomutdau01_1x1
+    sprite: {fileID: 21300000, guid: 43f1d4d1c23005348bd27ff8113e985a, type: 3}
+  - defId: battraicay_1x1
+    sprite: {fileID: 21300000, guid: 24038f27ad77464449649ccda130454d, type: 3}
+  - defId: batduachuotcatlat_1x1
+    sprite: {fileID: 21300000, guid: 59965a51d435ce148999740cc5343314, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 5a8a150f916e24e48a36891dced934cc, type: 3}
+  - defId: hopbanhscone_2x2
+    sprite: {fileID: 21300000, guid: 3f2ed9b58ba39954c89f960ad81462c6, type: 3}
+  - defId: diabanhmadeline_1x2
+    sprite: {fileID: 21300000, guid: 211ab7fdf57c8a446aa8dfa606a39a4f, type: 3}
+  - defId: diabanhmicatlat_1x2
+    sprite: {fileID: 21300000, guid: 2ef0c00188051b44ab9acd46bfe172dd, type: 3}
+  - defId: diabanhsconemini_1x2
+    sprite: {fileID: 21300000, guid: c5aca290ba98681489788fed21a621d2, type: 3}
+  - defId: nhieubonghoathitheomuoi_2x2
+    sprite: {fileID: 21300000, guid: 2f2b898c179a9264b83f27af16a07451, type: 3}
+  - defId: diafingersandwich_1x2
+    sprite: {fileID: 21300000, guid: e8b72973590567f4aaa253bcc74442f8, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 83b9c2a0302f9b54cb6aa0b2060cc52d, type: 3}
+  - {fileID: 21300000, guid: b2e2f30e0d4270240967410d73c778a9, type: 3}
+  - {fileID: 21300000, guid: 986bce563410f944fb126fa781fcc207, type: 3}
+  - {fileID: 21300000, guid: 8bac7838ffb166244981febfc98de194, type: 3}
+  - {fileID: 21300000, guid: 0214d9bb43befc94595556ce1a7c7898, type: 3}
+  - {fileID: 21300000, guid: 970cbd7c7ceff5842ad6fda26c7fab77, type: 3}
+  - {fileID: 21300000, guid: 1750b3f3a9ead8e4a9da7775c1f538c0, type: 3}
+  - {fileID: 21300000, guid: f71cdf58fc91253479ece7f79d15032f, type: 3}
+  - {fileID: 21300000, guid: 077fcb4fd5570cd45a3632d266bcb119, type: 3}
+  - {fileID: 21300000, guid: affbe7675f14ac841a2c22692b2fd9a6, type: 3}
