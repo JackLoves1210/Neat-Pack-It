@@ -1,0 +1,224 @@
+{
+  "stageId": "lunch-f",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 2,
+      "inactive": [
+        "4,1"
+      ]
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "mayepbanhwaffle_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbottrungsua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caydanhtrung_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batdautay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batchuoicatlat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsotsocola_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsotmatcha_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhxitkem_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lytratrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "amtra_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbotbanhwaffle_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhwaffle_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lytra_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhwafflexitkem_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "mayepbanhwaffle_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "batbottrungsua_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "caydanhtrung_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1,
+      "usableTimes": 3
+    },
+    {
+      "def": "batdautay_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "batchuoicatlat_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "batsotsocola_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "batsotmatcha_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "binhxitkem_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "lytratrong_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "amtra_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "caydanhtrung_1x2",
+        "batbottrungsua_2x2"
+      ],
+      "outputs": [
+        "batbotbanhwaffle_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "batbotbanhwaffle_2x2",
+        "mayepbanhwaffle_2x3"
+      ],
+      "outputs": [
+        "diabanhwaffle_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "amtra_2x2",
+        "lytratrong_1x1"
+      ],
+      "outputs": [
+        "lytra_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "binhxitkem_1x2",
+        "diabanhwaffle_2x2"
+      ],
+      "outputs": [
+        "banhwafflexitkem_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

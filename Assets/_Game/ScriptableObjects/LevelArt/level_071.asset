@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_071
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sushi-c
+  background: {fileID: 21300000, guid: 2c83c9a71243a914c9d4de068c0f256c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 07be593a8d02bbc45ad043db57b51633, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.8}
+  containerWidth: 7.5311403
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.5
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.0060086}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: nhieunhimbienconnap_2x1
+    sprite: {fileID: 21300000, guid: 0c0971ca60f2e8840ac0a20ce6e04a76, type: 3}
+  - defId: hopgodungdalanh_2x2
+    sprite: {fileID: 21300000, guid: 30485be21c6dab34fb9dd72a34d4697d, type: 3}
+  - defId: miengluonsong_2x2
+    sprite: {fileID: 21300000, guid: 19ba4db6129704e4bbb28909b31d1d9e, type: 3}
+  - defId: beplothan_2x2
+    sprite: {fileID: 21300000, guid: 51e400546cf3f3541a8e5e6f0a9dde91, type: 3}
+  - defId: bachtuoclon_2x2
+    sprite: {fileID: 21300000, guid: e67b78639983648478be0057fa961428, type: 3}
+  - defId: daonhatngan_1x2
+    sprite: {fileID: 21300000, guid: e0036ea27a4dbc84cbfd762f0a6560f6, type: 3}
+  - defId: hoptrungcaalmascaviarvang_1x1
+    sprite: {fileID: 21300000, guid: 06453bdb4fcf48f419f9cfb9d70ecc05, type: 3}
+  - defId: nhieunhimbiencontrung_2x1
+    sprite: {fileID: 21300000, guid: f3a73e632abdfcd4cb2f1e8f8dd36d23, type: 3}
+  - defId: hopdungtrungnhimbien_2x2
+    sprite: {fileID: 21300000, guid: ee4a4a001465b8b4c9e4d90e217a8736, type: 3}
+  - defId: miengluonnuong_2x2
+    sprite: {fileID: 21300000, guid: ec38c44c77c4a304b910f2d8b11b6ccf, type: 3}
+  - defId: duoibachtuoclon_2x1
+    sprite: {fileID: 21300000, guid: 56416dad28619154bac1540ff9d991b9, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 606ce8b71bd30604c84797198c9c66bf, type: 3}
+  - {fileID: 21300000, guid: 08ee4abddaa4c05499a828526ff58b9d, type: 3}
+  - {fileID: 21300000, guid: ecdb0397be0d3bf469b17fd93cd87c38, type: 3}
+  - {fileID: 21300000, guid: b0d9414ed238faf41a3c8199c4cfb3da, type: 3}
+  - {fileID: 21300000, guid: c94d7fc2e8694ff44b1a412826fe60b7, type: 3}
+  - {fileID: 21300000, guid: e8f2c8b94851bf34c846c63e6f0c24fc, type: 3}
+  - {fileID: 21300000, guid: e8ab6b0e02115fe42939709dd67b17dc, type: 3}
+  - {fileID: 21300000, guid: 85d7bfe774852b24a8bfa8f10cd07308, type: 3}
+  - {fileID: 21300000, guid: 9e1ba1e4aefe0ab4d8c92a37dcd6548b, type: 3}
+  - {fileID: 21300000, guid: 4390bff32df79fe44b93f02d7b456073, type: 3}
+  - {fileID: 21300000, guid: dca7978801425e94f8b4ae6103852293, type: 3}

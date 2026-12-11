@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_062
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: foodinthedish-f
+  background: {fileID: 21300000, guid: 7cac7787f78b03149b173a1099ca7d31, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 3b1b35cdcb27d954085c562d859f32cb, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 9.72
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 7b79467cd43dc204aaf9cb6ea3b5bf86, type: 3}
+    center: {x: -2.7, y: 6.3650002}
+    sortingOrder: -45
+    scale: 0.7
+  cellSize: 0.95
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -3.051, y: 3.134}
+  - gridId: Grid_2
+    center: {x: 0.45900002, y: 3.134}
+  - gridId: Grid_3
+    center: {x: 3.5100002, y: 3.134}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: banhsinhnhat_3x3
+    sprite: {fileID: 21300000, guid: 904e32ca1d4ca7f49a76c447b121709b, type: 3}
+  - defId: tuypkem_1x2
+    sprite: {fileID: 21300000, guid: 0b8d4186bc65f0c4388eaec85d3ea898, type: 3}
+  - defId: nhieuquadautay_1x1
+    sprite: {fileID: 21300000, guid: 1759903761d794b40a30826171cbe7f1, type: 3}
+  - defId: nhieuquavietquat_1x1
+    sprite: {fileID: 21300000, guid: d8f18d6039e61a24093b61df9c4b1cde, type: 3}
+  - defId: giaygoihoa_2x2
+    sprite: {fileID: 21300000, guid: 5beb9664caa02f548a55aeb609cb45a3, type: 3}
+  - defId: gaubong_2x2
+    sprite: {fileID: 21300000, guid: 435f16866825f414b86011034fcacf10, type: 3}
+  - defId: hopqua_2x2
+    sprite: {fileID: 21300000, guid: 5350412928098c140b7d31815206dee8, type: 3}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 2d259e9f7b7dbe649a2947d6b87fe5ab, type: 3}
+  - defId: nencay_1x2
+    sprite: {fileID: 21300000, guid: 7f0e41846d70cb74c9910a975a7090cb, type: 3}
+  - defId: nenthom_1x1
+    sprite: {fileID: 21300000, guid: 54f658130b4fbb040bb350646ccaaf91, type: 3}
+  - defId: losaogap_1x2
+    sprite: {fileID: 21300000, guid: 4592678c11bfeb9429184f3d777c1c48, type: 3}
+  - defId: bohoa_2x2
+    sprite: {fileID: 21300000, guid: 54db74f481db2fc40903ed05d9d455c7, type: 3}
+  - defId: banhsinhnhatcokem_3x3
+    sprite: {fileID: 21300000, guid: 6d050a0565a840447ba85cc184e1f3f3, type: 3}
+  - defId: banhsinhnhatcokemcoquadautay_3x3
+    sprite: {fileID: 21300000, guid: c43038bde64d7b14591b09e6fecd6d88, type: 3}
+  - defId: banhsinhnhatcokemcoquavietquat_3x3
+    sprite: {fileID: 21300000, guid: 6e009d7e6792b8f409f91d98ebcb3b45, type: 3}
+  - defId: banhsinhnhatcokemcodautayvietquat_3x3
+    sprite: {fileID: 21300000, guid: 9456c84657b988f48bfc8430de83152b, type: 3}
+  - defId: banhsinhnhatcoquavietquat_3x3
+    sprite: {fileID: 21300000, guid: 045cf9058fc8f1445bb1de95f811e42d, type: 3}
+  - defId: banhsinhnhatcoquadautay_3x3
+    sprite: {fileID: 21300000, guid: f0d863986781c8d478b34b0a89f8ce0f, type: 3}
+  - defId: banhsinhnhatcoquavietquatdautay_3x3
+    sprite: {fileID: 21300000, guid: 00284acbfb31ec046b973c7260f4636d, type: 3}
+  - defId: hopquagaubong_2x2
+    sprite: {fileID: 21300000, guid: ab231419600576f47ab2fc6f6fd24e07, type: 3}
+  - defId: hopquagaubongcoruybang_2x2
+    sprite: {fileID: 21300000, guid: 0a057f001884d204a9d75661a3d17de8, type: 3}
+  - defId: bohoadagoi_2x2
+    sprite: {fileID: 21300000, guid: 3ff07e0b7f5849e4997bea6857df3187, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 943005f5a25e802448eba6d8b549e217, type: 3}
+  - {fileID: 21300000, guid: 9ecfbb3e7ef40a74eb7869caf9805724, type: 3}
+  - {fileID: 21300000, guid: 4a4535d51ca55be40a938c60566dd013, type: 3}
+  - {fileID: 21300000, guid: ec417380b26b82b4aa3a6af091c5bfd1, type: 3}
+  - {fileID: 21300000, guid: 86d9fd0ff9cc33b42b2884b9641b7c79, type: 3}
+  - {fileID: 21300000, guid: f9ce620f5db198442ba8e36590ba1915, type: 3}
+  - {fileID: 21300000, guid: 307b9983c25001b4a87c57806cef3605, type: 3}
+  - {fileID: 21300000, guid: 1981643eb9948d04288cdcc1a88552fb, type: 3}
+  - {fileID: 21300000, guid: 3c4956dcacebb59438dd8ab7e412c7ab, type: 3}

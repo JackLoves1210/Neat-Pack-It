@@ -1,0 +1,168 @@
+{
+  "stageId": "sweetdesert-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": [
+        "3,2"
+      ]
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "ruouvangtrong_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "napchairuou_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhsungbo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengbanhmi01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomutdaumo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daophet_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "suadau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ruouvangdong_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daophetmut_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengbanhmiphetmut01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "ruouvangtrong_1x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "napchairuou_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "banhsungbo_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "miengbanhmi01_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "lomutdaumo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "daophet_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "suadau_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "napchairuou_1x1",
+        "ruouvangtrong_1x3"
+      ],
+      "outputs": [
+        "ruouvangdong_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daophet_1x2",
+        "lomutdaumo_1x1"
+      ],
+      "outputs": [
+        "daophetmut_1x2",
+        "lomutdaumo_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daophetmut_1x2",
+        "miengbanhmi01_1x1"
+      ],
+      "outputs": [
+        "miengbanhmiphetmut01_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

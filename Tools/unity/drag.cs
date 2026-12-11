@@ -6,7 +6,11 @@ int src = uidOf("SRC");
 UnityEngine.Vector2 from = centerOf(src), to;
 string tgt = "TGT";
 if (tgt.StartsWith("Grid")) { var d = r.Blocks[src].Def; to = (UnityEngine.Vector3)typeof(PuzzleBoardView).GetMethod("BlockCenter", F).Invoke(bv, new object[]{ tgt, new Cell(XX, YY), d }); }
-else if (tgt != "TRASH") to = centerOf(uidOf(tgt));
+else if (tgt != "TRASH") {
+  // Ghép 2 món cùng loại (vd khăn lên khăn): đích phải là món khác nguồn.
+  int tu = uidOf(tgt);
+  if (tu == src) { tu = -1; foreach (var b in r.Blocks.Values) if (b.Def.Id == tgt && b.Uid != src) { tu = b.Uid; if (b.GridId == PuzzleRules.InventoryId) break; } }
+  to = centerOf(tu); }
 else to = from;
 // Món không chữ nhật: tâm khung có thể là ô trống -> bấm vào tâm ô đầu tiên của hình (giữ nguyên độ lệch khi thả).
 { var sb = r.Blocks[src]; var d0 = sb.Def; var c0 = d0.Cells[0];

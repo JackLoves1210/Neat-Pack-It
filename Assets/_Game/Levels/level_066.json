@@ -1,0 +1,265 @@
+{
+  "stageId": "eventbox-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "thiepchucmung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khungthiepbanggo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocinchu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "champagnemini_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucaynho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caynho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "notebook_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "but_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungsobut_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thiepchucmungcokhung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucaynhocodat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaycaynhocodatcocay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungsobutcoso_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungsobutcobut_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungsobutcosocobut_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "thiepchucmung_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "khungthiepbanggo_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "cocinchu_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "champagnemini_1x3",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "chaucaynho_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "caynho_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "dat_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "notebook_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "but_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "hopdungsobut_3x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "thiepchucmung_2x2",
+        "khungthiepbanggo_2x2"
+      ],
+      "outputs": [
+        "thiepchucmungcokhung_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dat_1x1",
+        "chaucaynho_1x1"
+      ],
+      "outputs": [
+        "chaucaynhocodat_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "caynho_1x1",
+        "chaucaynhocodat_1x1"
+      ],
+      "outputs": [
+        "chaycaynhocodatcocay_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "notebook_2x2",
+        "hopdungsobut_3x2"
+      ],
+      "outputs": [
+        "hopdungsobutcoso_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "but_1x2",
+        "hopdungsobut_3x2"
+      ],
+      "outputs": [
+        "hopdungsobutcobut_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "notebook_2x2",
+        "hopdungsobutcobut_3x2"
+      ],
+      "outputs": [
+        "hopdungsobutcosocobut_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "but_1x2",
+        "hopdungsobutcoso_3x2"
+      ],
+      "outputs": [
+        "hopdungsobutcosocobut_3x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

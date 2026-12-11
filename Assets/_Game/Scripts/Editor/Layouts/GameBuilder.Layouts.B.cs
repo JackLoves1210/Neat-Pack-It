@@ -199,5 +199,173 @@ public static partial class GameBuilder
             },
             decor = { ["Bag_47_1"] = new Vector3(310.5f, 339.5f, 1f) },
         },
+        // khaydiasu 926x445: khay sứ, lòng khay ~735x278 px → lưới 5x2 ô 140 px.
+        // Bảng 10 ô, món chỉ lấp 9: ô (4,1) tắt, đặt bình sữa (bag_61_01) lên đó.
+        ["lunch-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 6f) },
+            decor = { ["bag_61_01"] = new Vector3(280f, 76f, 0.85f) },
+        },
+        // khaygodungbanh01 1080x712: khay gỗ 3 ngăn cao 564 px → ô 110 px. Ngăn trái 2x5 (Grid_1, ô (1,4) tắt),
+        // giữa 3x5 (Grid_2), phải 1x5 (Grid_3). Hộp sô-cô-la (Bag_35_1) gác lên mép trên khay, phía trên ô tắt.
+        ["foodinthedish-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 110f,
+            cellSize = 0.95f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-339f, 26f),
+                ["Grid_2"] = new Vector2(51f, 26f),
+                ["Grid_3"] = new Vector2(390f, 26f),
+            },
+            decor = { ["Bag_35_1"] = new Vector3(-300f, 385f, 0.7f) },
+        },
+        // khaygo02 1010x747: khay gỗ có quai, lòng ~847x590 px → lưới 5x4 ô 145 px. Bảng khít 20 ô nên 3 đồ trang trí
+        // (đĩa dâu, chùm nho, hũ mứt) gác lên mép khay, ngoài lưới.
+        ["foodinthedish-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.7f),
+            cellPx = 145f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(3f, 12f) },
+            decor =
+            {
+                ["Decor_1_0"] = new Vector3(-400f, 330f, 0.55f),
+                ["Decor_4"] = new Vector3(410f, 345f, 0.55f),
+                ["Decor_10"] = new Vector3(440f, -320f, 0.6f),
+            },
+        },
+        // Gio01 1241x954: giỏ mây lót khăn, lòng ~765x579 px → lưới 4x3 ô 175 px. Món lấp 11/12 ô: ô (3,2) tắt,
+        // đặt hũ mứt (Decor_10) lên đó; giỏ bánh quy và 2 chai nước cam gác ngoài giỏ.
+        ["sweetdesert-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 175f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-10f, 49.5f) },
+            decor =
+            {
+                ["Decor_10"] = new Vector3(252.5f, 224.5f, 0.9f),
+                ["Decor_5"] = new Vector3(-470f, 370f, 0.6f),
+                ["Decor_7"] = new Vector3(540f, -300f, 0.55f),
+            },
+        },
+        // hopquaembe 842x814: hộp quà chấm bi, lòng ~620x550 px → lưới 6x5 ô 100 px. Bảng khít 30 ô nên 3 đồ trang trí
+        // gác lên mép hộp, ngoài lưới.
+        ["eventbox-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 100f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-11f, 32f) },
+            decor =
+            {
+                ["Bag_62_02"] = new Vector3(-340f, 365f, 0.8f),
+                ["Decor_90"] = new Vector3(340f, 360f, 0.8f),
+                ["bag_62_01"] = new Vector3(390f, -330f, 0.8f),
+            },
+        },
+        // hopquachucmung 1072x1082: hộp quà hồng có nơ, lòng ~866x685 px → lưới 5x4 ô 170 px. Bảng khít 20 ô:
+        // bó hoa (bohoa_1x2, chỉ là trang trí) và 2 đồ Bag_63 đặt ngoài hộp.
+        ["eventbox-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 170f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 102.5f) },
+            decor =
+            {
+                ["Bag_63_3"] = new Vector3(-455f, 520f, 0.6f),
+                ["Bag_63_2"] = new Vector3(470f, 500f, 0.55f),
+                ["bohoa_1x2"] = new Vector3(-430f, -420f, 0.5f),
+            },
+        },
+        // hopquanoel 837x1025: hộp Noel mở nắp (nắp dựng phía trên), đáy ~650x507 px → lưới 6x5 ô 100 px.
+        // Bảng khít 30 ô: 5 đồ trang trí nhỏ đặt trên nắp.
+        ["eventbox-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 100f,
+            cellSize = 0.85f,
+            grids = { ["Grid_1"] = new Vector2(8.5f, -105f) },
+            decor =
+            {
+                ["decor_64_1"] = new Vector3(-240f, 380f, 0.9f),
+                ["decor_64_2"] = new Vector3(-90f, 420f, 0.9f),
+                ["decor_64_3"] = new Vector3(40f, 400f, 0.9f),
+                ["decor_64_4"] = new Vector3(170f, 420f, 0.9f),
+                ["decor_64_5"] = new Vector3(290f, 380f, 0.9f),
+            },
+        },
+        // hopquahalloween 1052x1146: hộp Halloween có nơ, lòng ~873x800 px → lưới 5x5 ô 160 px. Bảng khít 25 ô:
+        // Bag_65_1 đặt trên mặt trước hộp, ngoài lưới.
+        ["eventbox-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 160f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(5.5f, 122f) },
+            decor = { ["Bag_65_1"] = new Vector3(-400f, -390f, 0.8f) },
+        },
+        // khaygochuanbi1 842x661: khay gỗ, lòng ~710x475 px → lưới 4x3 ô 155 px. Bảng 12 ô, đồ dùng 11 ô:
+        // ô (3,2) tắt, đặt tấm rong biển; mành tre cuốn cơm đặt dưới khay.
+        ["sushi-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 155f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(4f, 13.5f) },
+            decor =
+            {
+                ["saplarongbien_2x2"] = new Vector3(236.5f, 168.5f, 0.3f),
+                ["cuontrecuoncomcuon_2x1"] = new Vector3(200f, -400f, 0.45f),
+            },
+        },
+        // 2_khung_chua có 4 ảnh: khung = bangosushi 989x610 (mặt bàn ~967x533 px, tâm lệch lên 33.5) → lưới 3x2 ô 240 px.
+        // Lót dưới: chiếu tatami BG42_1 và lá trúc bangosushi_1 ló ra góc trên-trái. Ending_42_03 (bàn gỗ tối) không dùng.
+        ["sushi-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 240f,
+            cellSize = 1.6f,
+            containerName = "bangosushi",
+            frontName = "",
+            grids = { ["Grid_1"] = new Vector2(0f, 33.5f) },
+            underlays =
+            {
+                ["BG42_1"] = new Vector3(0f, -120f, 0.62f),
+                ["bangosushi_1"] = new Vector3(-430f, 250f, 0.9f),
+            },
+        },
+        // khaygochuanbi2 1115x950: khay gỗ đỏ, lòng ~941x685 px (tâm lệch lên 30.5) → lưới 4x3 ô 228 px.
+        // Đồ dùng 11/12 ô, không có 3_trang_tri: để trống 1 ô (thắng khi khay hết đồ).
+        ["sushi-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 228f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(0f, 30.5f) },
+        },
+        // thuyensushi 1716x759: thuyền gỗ đựng đá, lòng đá ~1325x477 px (tâm lệch +42, +46) → 3 lưới 1x2 ô 210 px
+        // xếp ngang cách 400 px. Lót dưới: khăn BG44_1. Grid_white (đĩa trắng 219 px) không dùng.
+        ["sushi-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 210f,
+            cellSize = 1.05f,
+            containerName = "thuyensushi",
+            frontName = "",
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-358f, 46f),
+                ["Grid_2"] = new Vector2(42f, 46f),
+                ["Grid_3"] = new Vector2(442f, 46f),
+            },
+            underlays = { ["BG44_1"] = new Vector3(0f, -20f, 1.05f) },
+        },
     };
 }
