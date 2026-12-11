@@ -209,5 +209,20 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(0f, 6f) },
             decor = { ["bag_61_01"] = new Vector3(280f, 76f, 0.85f) },
         },
+        // khaygodungbanh01 1080x712: khay gỗ 3 ngăn cao 564 px → ô 110 px. Ngăn trái 2x5 (Grid_1, ô (1,4) tắt),
+        // giữa 3x5 (Grid_2), phải 1x5 (Grid_3). Hộp sô-cô-la (Bag_35_1) gác lên mép trên khay, phía trên ô tắt.
+        ["foodinthedish-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 110f,
+            cellSize = 0.95f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-339f, 26f),
+                ["Grid_2"] = new Vector2(51f, 26f),
+                ["Grid_3"] = new Vector2(390f, 26f),
+            },
+            decor = { ["Bag_35_1"] = new Vector3(-300f, 385f, 0.7f) },
+        },
     };
 }
