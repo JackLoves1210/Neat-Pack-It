@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_134
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: fastfood-f
+  background: {fileID: 21300000, guid: 41e96595f7e8e38469e66f6c73dff76a, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: c5ae4fd5c1dcacd40bf18ff2c7ac9b9f, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.027047
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.8
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: batnuiluoc01_2x2
+    sprite: {fileID: 21300000, guid: 4a08ae492b3a0e841a70dd7694fa752b, type: 3}
+  - defId: noibepkhong_2x2
+    sprite: {fileID: 21300000, guid: 6d5ded1821cd732418c3d2f0c620edf9, type: 3}
+  - defId: nhieuloaiphomainguyen_2x1
+    sprite: {fileID: 21300000, guid: 2df6f4c7a61f70849a9437acbb6d5e32, type: 3}
+  - defId: caybaophomai_1x2
+    sprite: {fileID: 21300000, guid: d9339d74b3157e449b59e50f587702ba, type: 3}
+  - defId: chaikemsua_1x1
+    sprite: {fileID: 21300000, guid: 6f3b40d3298f27449b1dbb54805dc128, type: 3}
+  - defId: lonuongvuong02_3x3
+    sprite: {fileID: 21300000, guid: b5fa0d4152efe2f429c2d81883a783dd, type: 3}
+  - defId: dianhieuloaiphomaibaosoi_2x1
+    sprite: {fileID: 21300000, guid: e7e63ab335612564ab9985db4ab2296e, type: 3}
+  - defId: noiphomai01_2x2
+    sprite: {fileID: 21300000, guid: bf4669e20556abc46b054adf31457558, type: 3}
+  - defId: noikemsua_2x2
+    sprite: {fileID: 21300000, guid: 9be2053648a67914fa85d0b78d38aad3, type: 3}
+  - defId: noisotphomaichay_2x2
+    sprite: {fileID: 21300000, guid: dd6cb581e6700414cb7123fdc56b33f4, type: 3}
+  - defId: khaynuisotphomai_3x2
+    sprite: {fileID: 21300000, guid: 2fb182715abc0ac45949bb0ddb65489d, type: 3}
+  - defId: khaymacncheese_3x2
+    sprite: {fileID: 21300000, guid: 52e6109b136d2d848ba8cc81ef803f9b, type: 3}
+  - defId: noinui_2x2
+    sprite: {fileID: 21300000, guid: b14b2b16352ba624fa7befa963cd4066, type: 3}
+  - defId: noinuisua_2x2
+    sprite: {fileID: 21300000, guid: 250e54f79b88c374b8c79ea7a7ff782b, type: 3}
+  - defId: noinuiphomai_2x2
+    sprite: {fileID: 21300000, guid: 7867803dc6ef1e547bf3b7074f5ebd3e, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 15559ac3a2fee4b4998ed4a68c14560f, type: 3}
+  - {fileID: 21300000, guid: 8ef0c8c84be8c7c4ab4d204491b08ccf, type: 3}
+  - {fileID: 21300000, guid: 1e17b049a3ab5824486ec796ab0dadf8, type: 3}
+  - {fileID: 21300000, guid: 7f36d475eb8e7c54e88c93a4782b317d, type: 3}
+  - {fileID: 21300000, guid: 3d33824b60e995c4f938afdb0287943e, type: 3}
+  - {fileID: 21300000, guid: 4b029b27f55c4cf489106a66fbd60786, type: 3}
+  - {fileID: 21300000, guid: 1ec0c2e7eccd229488a111401bf3137a, type: 3}
