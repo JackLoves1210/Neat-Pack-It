@@ -33,3 +33,6 @@ Assets/**/*.asset
 Tools/out/
 Tools/solutions/
 graphify-out/
+# Bản mẫu starter của skill (trùng tên class với code game) và plugin bên thứ ba
+.claude/skills/*/starter/
+Assets/Imported/
