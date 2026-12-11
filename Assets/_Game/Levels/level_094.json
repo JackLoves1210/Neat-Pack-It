@@ -1,0 +1,230 @@
+{
+  "stageId": "garden-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "ghegodai_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangonhococonmeongu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ghegonho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaytradaydu_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cayvonmeo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauhoalonhinhchuLramrap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,0",
+        "1,0",
+        "1,1"
+      ],
+      "usableTimes": 0
+    },
+    {
+      "id": "keotiacay_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucaycanhnhoheo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhtuoicay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangonho_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conmeonho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangonhotra_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauhoalonhinhchuL_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,0",
+        "1,0",
+        "1,1"
+      ],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucaycanhnho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "ghegodai_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "bangonhococonmeongu_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "ghegonho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "ghegonho_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "khaytradaydu_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "cayvonmeo_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "chauhoalonhinhchuLramrap_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "keotiacay_2x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "chaucaycanhnhoheo_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "binhtuoicay_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "cayvonmeo_1x2",
+        "bangonhococonmeongu_2x2"
+      ],
+      "outputs": [
+        "bangonho_2x2",
+        "conmeonho_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaytradaydu_2x1",
+        "bangonho_2x2"
+      ],
+      "outputs": [
+        "bangonhotra_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keotiacay_2x1",
+        "chauhoalonhinhchuLramrap_2x2"
+      ],
+      "outputs": [
+        "chauhoalonhinhchuL_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "binhtuoicay_1x1",
+        "chaucaycanhnhoheo_1x2"
+      ],
+      "outputs": [
+        "chaucaycanhnho_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
