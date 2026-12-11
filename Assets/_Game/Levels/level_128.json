@@ -1,0 +1,513 @@
+{
+  "stageId": "campcook-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "noigangnuocsoi_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "londaudomo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "loncachuamo01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batotchuongxanhdo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatthitbobam_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithit_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidau_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noicachua_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noiot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitdau_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitcachua_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitdaucachua_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitdauot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noichilli_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidaucachuaot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidaucachua_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noidauot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noicachuaot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noithitcachuaot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "noigangnuocsoi_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "londaudomo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "loncachuamo01_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "batotchuongxanhdo_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "diatthitbobam_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noigangnuocsoi_3x3"
+      ],
+      "outputs": [
+        "noithit_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noigangnuocsoi_3x3"
+      ],
+      "outputs": [
+        "noidau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noigangnuocsoi_3x3"
+      ],
+      "outputs": [
+        "noicachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noigangnuocsoi_3x3"
+      ],
+      "outputs": [
+        "noiot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noithit_3x3"
+      ],
+      "outputs": [
+        "noithitdau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noithit_3x3"
+      ],
+      "outputs": [
+        "noithitcachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noithit_3x3"
+      ],
+      "outputs": [
+        "noithitot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noidau_3x3"
+      ],
+      "outputs": [
+        "noithitdau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noicachua_3x3"
+      ],
+      "outputs": [
+        "noithitcachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noiot_3x3"
+      ],
+      "outputs": [
+        "noithitot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noithitdau_3x3"
+      ],
+      "outputs": [
+        "noithitdaucachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noithitdau_3x3"
+      ],
+      "outputs": [
+        "noithitdauot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noithitcachua_3x3"
+      ],
+      "outputs": [
+        "noithitdaucachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noithitot_3x3"
+      ],
+      "outputs": [
+        "noithitdauot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noithitdaucachua_3x3"
+      ],
+      "outputs": [
+        "noichilli_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noithitdauot_3x3"
+      ],
+      "outputs": [
+        "noichilli_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noidaucachuaot_3x3"
+      ],
+      "outputs": [
+        "noichilli_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noidau_3x3"
+      ],
+      "outputs": [
+        "noidaucachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noidau_3x3"
+      ],
+      "outputs": [
+        "noidauot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noicachua_3x3"
+      ],
+      "outputs": [
+        "noidaucachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noicachua_3x3"
+      ],
+      "outputs": [
+        "noicachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noiot_3x3"
+      ],
+      "outputs": [
+        "noidauot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noiot_3x3"
+      ],
+      "outputs": [
+        "noicachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noithitcachua_3x3"
+      ],
+      "outputs": [
+        "noithitcachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noithitot_3x3"
+      ],
+      "outputs": [
+        "noithitcachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noidaucachua_3x3"
+      ],
+      "outputs": [
+        "noithitdaucachua_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batotchuongxanhdo_2x1",
+        "noidaucachua_3x3"
+      ],
+      "outputs": [
+        "noidaucachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noidauot_3x3"
+      ],
+      "outputs": [
+        "noithitdauot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "loncachuamo01_1x1",
+        "noidauot_3x3"
+      ],
+      "outputs": [
+        "noidaucachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diatthitbobam_2x1",
+        "noicachuaot_3x3"
+      ],
+      "outputs": [
+        "noithitcachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noicachuaot_3x3"
+      ],
+      "outputs": [
+        "noidaucachuaot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "londaudomo_1x1",
+        "noithitcachuaot_3x3"
+      ],
+      "outputs": [
+        "noichilli_3x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

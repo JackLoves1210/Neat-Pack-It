@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_128
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: campcook-d
+  background: {fileID: 21300000, guid: 0a845f1427526d943b834593dda28c6f, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 08a7b54cd8ac4574195302f5ec64dc62, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.3904
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 4abba813e05064340829d05f0461e073, type: 3}
+    center: {x: 0, y: 2.6}
+    sortingOrder: -70
+    scale: 0.62
+  cellSize: 1.4
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.21119998, y: 3.3776}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: noigangnuocsoi_3x3
+    sprite: {fileID: 21300000, guid: faa19f06b4145eb438f8b66a36a52636, type: 3}
+  - defId: londaudomo_1x1
+    sprite: {fileID: 21300000, guid: 54cef01b8e948d44d8e4f8bfdd3d109e, type: 3}
+  - defId: loncachuamo01_1x1
+    sprite: {fileID: 21300000, guid: f199597632c03094b96848efeb90be10, type: 3}
+  - defId: batotchuongxanhdo_2x1
+    sprite: {fileID: 21300000, guid: d6d5b54b463b5c944965bfdf8e99d4b8, type: 3}
+  - defId: diatthitbobam_2x1
+    sprite: {fileID: 21300000, guid: 714be5284f3290c4193cd506f2f4c188, type: 3}
+  - defId: noithit_3x3
+    sprite: {fileID: 21300000, guid: 4f542b5ee1e18a24da4619a98dc0ed3a, type: 3}
+  - defId: noidau_3x3
+    sprite: {fileID: 21300000, guid: 556b9afef4a59904281167351ac97396, type: 3}
+  - defId: noicachua_3x3
+    sprite: {fileID: 21300000, guid: 695827eced42ee84c916eec3e87a3693, type: 3}
+  - defId: noiot_3x3
+    sprite: {fileID: 21300000, guid: 7f92f68a968172943b4b2ce4d0f31f4b, type: 3}
+  - defId: noithitdau_3x3
+    sprite: {fileID: 21300000, guid: fc882087adaed2e4e85780ffdc5bbac1, type: 3}
+  - defId: noithitcachua_3x3
+    sprite: {fileID: 21300000, guid: 292eb13f874b0414db54aaeb7f2ff7b3, type: 3}
+  - defId: noithitot_3x3
+    sprite: {fileID: 21300000, guid: e2d7cae19d866f84f8cf2ffb11963b4c, type: 3}
+  - defId: noithitdaucachua_3x3
+    sprite: {fileID: 21300000, guid: 48295513597910044bc26e7e95f098e8, type: 3}
+  - defId: noithitdauot_3x3
+    sprite: {fileID: 21300000, guid: 252f7aef7794639479b66aa90f157c1e, type: 3}
+  - defId: noichilli_3x3
+    sprite: {fileID: 21300000, guid: b026e0c8984b7814b8b87a637c21ace9, type: 3}
+  - defId: noidaucachuaot_3x3
+    sprite: {fileID: 21300000, guid: 0073c396a5181944d8d6d058702d20bd, type: 3}
+  - defId: noidaucachua_3x3
+    sprite: {fileID: 21300000, guid: 359d8783d79485548944ce7f27bb1a0c, type: 3}
+  - defId: noidauot_3x3
+    sprite: {fileID: 21300000, guid: fdeb444483fb9724ca84e82ed2b3e707, type: 3}
+  - defId: noicachuaot_3x3
+    sprite: {fileID: 21300000, guid: 671ab847d0458854ba4de5675a341144, type: 3}
+  - defId: noithitcachuaot_3x3
+    sprite: {fileID: 21300000, guid: e8c3cc6277041f24aa46e075afd1930d, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 76021e6ce60c8064792d7923de86bccb, type: 3}
+  - {fileID: 21300000, guid: 02760314978478046b3fc86f0d6c4bb6, type: 3}
+  - {fileID: 21300000, guid: 9bd7f106c75dcdd4aa4f790be21355fe, type: 3}
+  - {fileID: 21300000, guid: 8ac3f3d1dfe6e2f47ae1160d7d6a04c4, type: 3}
+  - {fileID: 21300000, guid: 095103ffda577dd4287e422915d2005b, type: 3}
+  - {fileID: 21300000, guid: 678f5cd2a5e911145afbde714fb8ada0, type: 3}
