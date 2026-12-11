@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_125
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: campcook-a
+  background: {fileID: 21300000, guid: f0650f05183776e4682549780e03eb73, type: 3}
+  backgroundBottom: {fileID: 21300000, guid: 85171f0bdeda9f94c911524fd58c4cee, type: 3}
+  container: {fileID: 21300000, guid: 8b9fe9051fd3ea248913b75f06083016, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.598333
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.9
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.053888887, y: 2.837111}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tocanhgasong_2x2
+    sprite: {fileID: 21300000, guid: 3650acf5458e7cf4baeab6d1005bfe9c, type: 3}
+  - defId: noidausoibepcamping_3x3
+    sprite: {fileID: 21300000, guid: b95e5edbafd51514b84ac2cf77891e14, type: 3}
+  - defId: chaisotcay_1x2
+    sprite: {fileID: 21300000, guid: 73eab3eeb14faa64380f1dea619f340f, type: 3}
+  - defId: tocanhgachien_2x2
+    sprite: {fileID: 21300000, guid: 93af8cdf01099c042900a0323a6bba9a, type: 3}
+  - defId: diabuffalowings_2x2
+    sprite: {fileID: 21300000, guid: e9234ec7eb9ba034d8697ddc28075cbb, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 99cc883a2658a50439cb3fefba386c61, type: 3}
+  - {fileID: 21300000, guid: 08d6b543aa26b7649988a0e23c0e7a1e, type: 3}
+  - {fileID: 21300000, guid: 1b395ae79e7420643b1538796239a612, type: 3}
+  - {fileID: 21300000, guid: 8c7a455857185964891ca5a900ba9087, type: 3}
+  - {fileID: 21300000, guid: 9203b317a25e7c847808db3dade51dd5, type: 3}
+  - {fileID: 21300000, guid: 2bd30be6f8b4f0a44a923192cb219f41, type: 3}
+  - {fileID: 21300000, guid: 8dda02731abbfb94e8783784b8807ac7, type: 3}
+  - {fileID: 21300000, guid: 9e5b9121aafb4724a8c84936ee023e61, type: 3}
+  - {fileID: 21300000, guid: 29c0c31fec0b3c043aff43a5596503dc, type: 3}
+  - {fileID: 21300000, guid: 5486305daa5932f4f9dd1b92d54ae6b1, type: 3}
+  - {fileID: 21300000, guid: b0593a0a774829349b87c4302352cb1f, type: 3}
+  - {fileID: 21300000, guid: e600b14b313bc4144b2f3f07ca40849b, type: 3}
+  - {fileID: 21300000, guid: 5decfa80f9c27424185f5a0097426e7c, type: 3}
+  - {fileID: 21300000, guid: f47e0daa45f26dd45bee9e860439be4b, type: 3}
+  - {fileID: 21300000, guid: 4d059c965f2af3d45aa0de1e57dec93f, type: 3}
+  - {fileID: 21300000, guid: 05628e8cadd77794b972760f9da91e3c, type: 3}
