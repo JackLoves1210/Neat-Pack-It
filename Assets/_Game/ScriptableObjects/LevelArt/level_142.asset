@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_142
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: foodinthedish-c
+  background: {fileID: 21300000, guid: 15b5413cce44abd43b44676a94a6d926, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 445b789a2ec2e8e45b5f67c28dd5b84c, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 10.624286
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.067, y: 2.915857}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: batcom_2x2
+    sprite: {fileID: 21300000, guid: 5e0105aa7c0fcda43aa99ec06f034b8c, type: 3}
+  - defId: miengcahoi_2x2
+    sprite: {fileID: 21300000, guid: a095e0524831b43468bb9554bae868de, type: 3}
+  - defId: miengsushicangucocom_2x1
+    sprite: {fileID: 21300000, guid: b9607e73800014442862c93d2733538b, type: 3}
+  - defId: cuoncommaki_2x1
+    sprite: {fileID: 21300000, guid: ca9c776fa34bd44479164222271cb9dd, type: 3}
+  - defId: cuoncommuramaki_2x1
+    sprite: {fileID: 21300000, guid: 4625d6090e810b645b251872914c5be3, type: 3}
+  - defId: batgungngam_1x1
+    sprite: {fileID: 21300000, guid: 4fceadcbd44be2f41942de02982dd09e, type: 3}
+  - defId: batnuoctuong_1x1
+    sprite: {fileID: 21300000, guid: 43cae7d4173995a42a2e9ab9b56bc316, type: 3}
+  - defId: miengsushicatrichcocom_2x1
+    sprite: {fileID: 21300000, guid: 099e3653305066244b1e89347ecfe6a9, type: 3}
+  - defId: daobepnhat_1x3
+    sprite: {fileID: 21300000, guid: 038297f971d6d1548b262e5429d30fd4, type: 3}
+  - defId: miengsushicahoi_2x1
+    sprite: {fileID: 21300000, guid: 9f5c7473285ca554fbfd7b0f5beff516, type: 3}
+  - defId: miengsushicahoicocom_2x1
+    sprite: {fileID: 21300000, guid: 230869d971fcb564b9132ccb8dd4f95d, type: 3}
+  - defId: nhieumiengcommaki_1x1
+    sprite: {fileID: 21300000, guid: 4974da0265ead4544bd1f9614548ebf4, type: 3}
+  - defId: nhieumiengcommuramaki_1x1
+    sprite: {fileID: 21300000, guid: 0e089e7c258a57049ab9e834ed59babc, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 446b450bcdf88844c96d517d970f2744, type: 3}
+  - {fileID: 21300000, guid: 946b7d9eb77983e4186128369910315d, type: 3}
+  - {fileID: 21300000, guid: fafb3e49c5f567d47955544c8f2c8e86, type: 3}
+  - {fileID: 21300000, guid: 8a57f4fcc69e23d45bed0322ef6cb3cc, type: 3}
+  - {fileID: 21300000, guid: dbe7c3fe9f0970344ac3740953e0db73, type: 3}
+  - {fileID: 21300000, guid: dca203e2daa6fa54292f453952522564, type: 3}
+  - {fileID: 21300000, guid: aabe41d52930cbb47a8d9f41957a3a00, type: 3}
+  - {fileID: 21300000, guid: 072076cdd952a9147addcc5cf3d606e6, type: 3}
+  - {fileID: 21300000, guid: 0a76a2d7a28b0ec4598729277e8e9430, type: 3}
+  - {fileID: 21300000, guid: c158f405924025c4489b63a309d7e7b8, type: 3}

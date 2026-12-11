@@ -1,0 +1,228 @@
+{
+  "stageId": "foodinthedish-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 7,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "batcom_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengcahoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsushicangucocom_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuoncommaki_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuoncommuramaki_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batgungngam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnuoctuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsushicatrichcocom_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daobepnhat_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsushicahoi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsushicahoicocom_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieumiengcommaki_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieumiengcommuramaki_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "batcom_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4,
+      "usableTimes": 2
+    },
+    {
+      "def": "miengcahoi_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "miengsushicangucocom_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "miengsushicangucocom_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "cuoncommaki_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "cuoncommuramaki_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "batgungngam_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "def": "batnuoctuong_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "def": "miengsushicatrichcocom_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "miengsushicatrichcocom_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "daobepnhat_1x3",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daobepnhat_1x3",
+        "miengcahoi_2x2"
+      ],
+      "outputs": [
+        "miengsushicahoi_2x1",
+        "miengsushicahoi_2x1",
+        "daobepnhat_1x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "miengsushicahoi_2x1",
+        "batcom_2x2"
+      ],
+      "outputs": [
+        "miengsushicahoicocom_2x1",
+        "batcom_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "daobepnhat_1x3",
+        "cuoncommaki_2x1"
+      ],
+      "outputs": [
+        "nhieumiengcommaki_1x1",
+        "nhieumiengcommaki_1x1",
+        "daobepnhat_1x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "daobepnhat_1x3",
+        "cuoncommuramaki_2x1"
+      ],
+      "outputs": [
+        "nhieumiengcommuramaki_1x1",
+        "nhieumiengcommuramaki_1x1",
+        "daobepnhat_1x3"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}
