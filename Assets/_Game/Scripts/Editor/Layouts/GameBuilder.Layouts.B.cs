@@ -552,5 +552,66 @@ public static partial class GameBuilder
             frontName = "",
             grids = { ["Grid_1"] = new Vector2(-12f, 304f), ["Grid_2"] = new Vector2(-12f, -115f) },
         },
+
+        // ---- Đợt 4: ngoài lineup ----
+        ["afternoonbreak-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(8f, 27f) },
+        },
+        ["afternoonbreak-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 210f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(0f, 20f) },
+        },
+        ["afternoonbreak-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(8f, 27f) },
+        },
+        ["afternoonbreak-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 175f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(4f, 12f) },
+        },
+        ["campcook-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 180f,
+            cellSize = 1.9f,
+            grids = { ["Grid_1"] = new Vector2(5f, 22f) },
+        },
+        ["campcook-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0.5f, 2.6f),
+            cellPx = 235f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-88f, 33f) },
+        },
+        ["campcook-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 210f,
+            cellSize = 1.8f,
+            grids = { ["Grid_1"] = new Vector2(0f, 15f) },
+        },
+        ["campcook-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 150f,
+            cellSize = 1.4f,
+            containerName = "bepluacamping_4",
+            frontName = "",
+            grids = { ["Grid_1"] = new Vector2(-22f, 81f) },
+            underlays = { ["bepluacamping_glow"] = new Vector3(0f, 0f, 0.62f) },
+        },
     };
 }

@@ -1,0 +1,196 @@
+{
+  "stageId": "afternoonbreak-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "vaiquatao_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diacinnamonroll_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diacinnamonscone_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batcaramelmuoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbothonhop_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonbanhtaodacolopbotduoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonuongvuong03_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "battaodacatlat_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnhanbanhtao_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhapplepiesong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhapplepiedanuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "vaiquatao_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "diacinnamonroll_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "diacinnamonscone_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "batcaramelmuoi_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "batbothonhop_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "khuonbanhtaodacolopbotduoi_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "lonuongvuong03_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0,
+      "locked": true
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_1x2",
+        "vaiquatao_2x2"
+      ],
+      "outputs": [
+        "battaodacatlat_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batbothonhop_1x1",
+        "battaodacatlat_2x2"
+      ],
+      "outputs": [
+        "batnhanbanhtao_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "batnhanbanhtao_2x2",
+        "khuonbanhtaodacolopbotduoi_2x2"
+      ],
+      "outputs": [
+        "banhapplepiesong_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "banhapplepiesong_2x2",
+        "lonuongvuong03_2x2"
+      ],
+      "outputs": [
+        "banhapplepiedanuong_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
