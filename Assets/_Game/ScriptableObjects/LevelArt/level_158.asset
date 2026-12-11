@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_158
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: petspace-a
+  background: {fileID: 21300000, guid: 3a43f3b4d2d628c4da11049d56196296, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 84e1f7f333789bc4a88771d456574d28, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.280909
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.6
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6521816}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: conmeongu_2x1
+    sprite: {fileID: 21300000, guid: dbf512b02e5c96e47bec8bc01e871716, type: 3}
+  - defId: giuongdemchomeo_2x2
+    sprite: {fileID: 21300000, guid: 673d2179632d4da449f02e638a9686b0, type: 3}
+  - defId: ghesofacomeo_3x2
+    sprite: {fileID: 21300000, guid: cd61174d9406e9f47bdfc4f45088cd36, type: 3}
+  - defId: conmeodoi_1x2
+    sprite: {fileID: 21300000, guid: 0ac15074fbdd402488bf299313eda48b, type: 3}
+  - defId: khaydoanchomeotrong_1x1
+    sprite: {fileID: 21300000, guid: b5b0f8572d7b4334396b8b7d24e58e7c, type: 3}
+  - defId: tuidoanchomeo_1x1
+    sprite: {fileID: 21300000, guid: c1a407f2bc87fdb48b8f4fac2fb06f27, type: 3}
+  - defId: conmeobeocuontron_2x2
+    sprite: {fileID: 21300000, guid: ea4465d9101aeb149839007c7d0874e8, type: 3}
+  - defId: cuonlen_1x1
+    sprite: {fileID: 21300000, guid: 1602b735edf825145a85c0d5fd24214a, type: 3}
+  - defId: giuongdemmeongu_2x2
+    sprite: {fileID: 21300000, guid: 2760a0edcd46c9440b10d32f68c05217, type: 3}
+  - defId: khaydoanday_1x1
+    sprite: {fileID: 21300000, guid: 499423d2420afbd408119d82259c9af9, type: 3}
+  - defId: conmeoan_1x2
+    sprite: {fileID: 21300000, guid: 3fa9a0e8c7fdc7e4d94233e58fba3a45, type: 3}
+  - defId: conmeocuonlen_2x2
+    sprite: {fileID: 21300000, guid: a1320859536d87d4b95f0b4dbe7f2577, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 5267f4d1b1db69747af4e7651fb0e2c8, type: 3}
+  - {fileID: 21300000, guid: 0950bb35e5cbe4d4b8804a0873d7111a, type: 3}
+  - {fileID: 21300000, guid: 632e0d32527039949b4a1bc2b52d3efe, type: 3}
+  - {fileID: 21300000, guid: 93a811829a451f243bbcb47269f0e3c6, type: 3}
+  - {fileID: 21300000, guid: dc4b2b89efa31ad48a4ed5aeeee3513d, type: 3}
+  - {fileID: 21300000, guid: 1e1eb2d1abf35b84ea68a93ae3563912, type: 3}
+  - {fileID: 21300000, guid: 0854e4ac4db96884ba3cbc06bfffdeca, type: 3}
+  - {fileID: 21300000, guid: 405a13792a583fd499cd44ea1ec0ee1b, type: 3}
+  - {fileID: 21300000, guid: e9501beae756d2247bb8dd00c965e039, type: 3}
+  - {fileID: 21300000, guid: c025d82e84d1b4344a43828be4a1df43, type: 3}
+  - {fileID: 21300000, guid: 3aacd52fc460fb34295039b554ef3b3e, type: 3}
+  - {fileID: 21300000, guid: 7ed23e387f1f6944c9f1eded4f0a1092, type: 3}
