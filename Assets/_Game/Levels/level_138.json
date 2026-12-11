@@ -1,0 +1,227 @@
+{
+  "stageId": "festival-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "khaythitgataynguyencon_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diaraucunhoiga_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsotga_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cayphetga_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonuongvuong02_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhbingo01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuibatkemtrang02_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaythitgataynhoi_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cayphetsotga_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaythitgatayphet_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diagataynuongnguyencon_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhbingokem_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaythitgataynguyenconphet_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "khaythitgataynguyencon_3x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "diaraucunhoiga_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "batsotga_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "cayphetga_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "lonuongvuong02_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "locked": true
+    },
+    {
+      "def": "diabanhbingo01_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "tuibatkemtrang02_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "diaraucunhoiga_2x2",
+        "khaythitgataynguyencon_3x2"
+      ],
+      "outputs": [
+        "khaythitgataynhoi_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batsotga_1x1",
+        "cayphetga_1x2"
+      ],
+      "outputs": [
+        "cayphetsotga_1x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "cayphetsotga_1x2",
+        "khaythitgataynhoi_3x2"
+      ],
+      "outputs": [
+        "khaythitgatayphet_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitgatayphet_3x2",
+        "lonuongvuong02_3x3"
+      ],
+      "outputs": [
+        "diagataynuongnguyencon_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatkemtrang02_2x1",
+        "diabanhbingo01_2x2"
+      ],
+      "outputs": [
+        "diabanhbingokem_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cayphetsotga_1x2",
+        "khaythitgataynguyencon_3x2"
+      ],
+      "outputs": [
+        "khaythitgataynguyenconphet_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diaraucunhoiga_2x2",
+        "khaythitgataynguyenconphet_3x2"
+      ],
+      "outputs": [
+        "khaythitgatayphet_3x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

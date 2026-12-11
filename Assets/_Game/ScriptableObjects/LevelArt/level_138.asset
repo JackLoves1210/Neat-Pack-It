@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_138
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: festival-b
+  background: {fileID: 21300000, guid: eaca993756209d14bb8e45fa72a21d3c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: b1abed4a629978046bc29a301c904518, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.262079
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 26d3eb0e3d7d8b84a9cdabe035b5ec08, type: 3}
+    center: {x: 0, y: 3.0953598}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 1.4
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.0953598}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: khaythitgataynguyencon_3x2
+    sprite: {fileID: 21300000, guid: 51596f9c460ce6e4c9046f51df1c6b6d, type: 3}
+  - defId: diaraucunhoiga_2x2
+    sprite: {fileID: 21300000, guid: 2bf1ae43e5fecf64cb24c13232420457, type: 3}
+  - defId: batsotga_1x1
+    sprite: {fileID: 21300000, guid: f61f2ae39bbc8ae4aaadcd77b69d9a4b, type: 3}
+  - defId: cayphetga_1x2
+    sprite: {fileID: 21300000, guid: 919ff390dcafdd94f8f1aa9c4feec901, type: 3}
+  - defId: lonuongvuong02_3x3
+    sprite: {fileID: 21300000, guid: f67f3df747402b843803a7c77be17afa, type: 3}
+  - defId: diabanhbingo01_2x2
+    sprite: {fileID: 21300000, guid: fc94435d4c861104cbc4ce01fa464f8b, type: 3}
+  - defId: tuibatkemtrang02_2x1
+    sprite: {fileID: 21300000, guid: f93d2b4df627acd4ebecaaed82180723, type: 3}
+  - defId: khaythitgataynhoi_3x2
+    sprite: {fileID: 21300000, guid: 2d6a7bce8cfa03d41b0b2aeebf8d1b83, type: 3}
+  - defId: cayphetsotga_1x2
+    sprite: {fileID: 21300000, guid: 60c72e7b9e2b93441889be76f0c8b2c2, type: 3}
+  - defId: khaythitgatayphet_3x2
+    sprite: {fileID: 21300000, guid: 5deb1e76000fd6e42a882504d81452bf, type: 3}
+  - defId: diagataynuongnguyencon_3x2
+    sprite: {fileID: 21300000, guid: ac13abc08f926a647b0bc1ce17db7b32, type: 3}
+  - defId: diabanhbingokem_2x2
+    sprite: {fileID: 21300000, guid: 542fd1524d43aa9499b90b965ce0d055, type: 3}
+  - defId: khaythitgataynguyenconphet_3x2
+    sprite: {fileID: 21300000, guid: 6ddf9c654f3bf7244b65af0a10a35060, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a023ab877711ce243866aefc193b264c, type: 3}
+  - {fileID: 21300000, guid: 24eb246929e4cc144b6384ba61cb75a9, type: 3}
+  - {fileID: 21300000, guid: d478f08ebc78632468ab0a7d15cf9f8c, type: 3}
+  - {fileID: 21300000, guid: 4a528f6658c8cce4f91a20067cea91c7, type: 3}
+  - {fileID: 21300000, guid: b73d837cc4c078d4a913134a550d58b4, type: 3}
+  - {fileID: 21300000, guid: 4992ea9bfb13d8c438750e07341429a6, type: 3}
+  - {fileID: 21300000, guid: 4ae70ff8fd4ab814aace5537553e5795, type: 3}
+  - {fileID: 21300000, guid: 5b9f35a3308fcc34785a6a72b752e25e, type: 3}
+  - {fileID: 21300000, guid: 3f451ee9ce68dd34498a11e7afac2331, type: 3}
+  - {fileID: 21300000, guid: 95ad1c9174101f04b9141240ab04785d, type: 3}
+  - {fileID: 21300000, guid: 59ffa23a9f94d964e9ea60a5be50602f, type: 3}
