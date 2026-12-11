@@ -35,7 +35,7 @@ Hai máy làm song song trên hai nhánh, gộp về `main` khi xong một đợ
 
 | Nhánh | Đã xong (bot thắng trong Unity) | Đang làm | Ghi chú |
 |---|---|---|---|
-| `levels/A` | – | – | |
+| `levels/A` | 26–36 (bot thắng trong Unity) | – | Luật mới (gộp vào HANDOFF §4 khi merge): **rác** `defs[].trash` + thùng rác (L31, L32, L36); **nhiều rule cùng cặp input + công cụ N lần** = lần dùng thứ k chọn rule thứ k (L26); món có tag chỉ vào khe cùng tag. Công cụ mới: `Tools/mbparse.py` (JSON từ merge_book), `Tools/packsol.py` (lời giải khi bot Sim quá tải), playsol hỗ trợ `rác: bỏ X`. Món `keo02_1x2 (xoay 270°)` L32: ảnh đã vẽ dọc, không cần xoay. |
 | `levels/B` | – | – | |
 
 ## Câu giao việc cho agent

@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_030
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: cozycorners-d
+  background: {fileID: 21300000, guid: a2f72a39ad146ef418f91dd087b5d6ca, type: 3}
+  backgroundBottom: {fileID: 21300000, guid: b3fdbde93d3cbf94ca0e2f64a2a432d3, type: 3}
+  container: {fileID: 21300000, guid: 69e9a17a6df97634ebb1d5b502b815c8, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: -0.55, y: 3.9}
+  containerWidth: 5.529333
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: ff40740c7ccc0314d9c8cc29d249a3e4, type: 3}
+    center: {x: -0.55, y: 1.2480001}
+    sortingOrder: -70
+    scale: 1
+  - sprite: {fileID: 21300000, guid: 7cf79379250f197449067a5a771da957, type: 3}
+    center: {x: 2.83, y: 4.636667}
+    sortingOrder: -70
+    scale: 1
+  - sprite: {fileID: 21300000, guid: db61fb3970c61c04cafcd935ebaf1a16, type: 3}
+    center: {x: 2.83, y: 4.636667}
+    sortingOrder: 40
+    scale: 1
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.55, y: 4.487167}
+  - gridId: Grid_2
+    center: {x: -0.55, y: 2.355167}
+  - gridId: Grid_3
+    center: {x: 2.83, y: 4.3333335}
+  - gridId: inventory
+    center: {x: 0, y: -4.9}
+  blocks:
+  - defId: 2caibatconchong_2x1
+    sprite: {fileID: 21300000, guid: 64f5a2443a64e6a45991293cd7e1cf67, type: 3}
+  - defId: 2caibattochong_2x2
+    sprite: {fileID: 21300000, guid: 4154d5df64cfb9944810dbd0b0afb167, type: 3}
+  - defId: 1caibatcon_1x1
+    sprite: {fileID: 21300000, guid: 97cceab017dce834eab7aa2884212b09, type: 3}
+  - defId: 1caithottreo_1x2
+    sprite: {fileID: 21300000, guid: 1237bde04e5922b4da149ebd1e0bfdd8, type: 3}
+  - defId: lothuytinhrongcoden_1x2
+    sprite: {fileID: 21300000, guid: 74193a29b3f0d934391895dc848266d4, type: 3}
+  - defId: bohoagia_2x2
+    sprite: {fileID: 21300000, guid: eeb31562b941dce489c2b5f9dc6b8ecb, type: 3}
+  - defId: caicoctrangtri01_1x1
+    sprite: {fileID: 21300000, guid: 1ed3a4f0ec61f654ead2dd0623f9f42f, type: 3}
+  - defId: caicoctrangtri02_1x1
+    sprite: {fileID: 21300000, guid: c271639cc57cac74eaf33023a3b2a510, type: 3}
+  - defId: caicoctrangtri03_1x1
+    sprite: {fileID: 21300000, guid: d02bae4cd77381f4bbb50f96a09622fc, type: 3}
+  - defId: caicoctrangtri04_1x1
+    sprite: {fileID: 21300000, guid: f27f374d03d5b2c418719e39c3340f4e, type: 3}
+  - defId: 4caibatchong_2x2
+    sprite: {fileID: 21300000, guid: 8d35fca632aada1489af2dbe8c4bf354, type: 3}
+  - defId: 3caibatconchong_2x1
+    sprite: {fileID: 21300000, guid: e16b8d6e1cd0ce94aa613ae7e7d1c7d8, type: 3}
+  - defId: chongbatdaydu_2x2
+    sprite: {fileID: 21300000, guid: 5a1e2d36f23a96740b802d474882b492, type: 3}
+  - defId: lothuytinhcodenvahoa_1x2
+    sprite: {fileID: 21300000, guid: 35ef48cde26974c4c8de059f5c5ad933, type: 3}
+  winPhoto: {fileID: 0}

@@ -1,0 +1,12 @@
+level_036.json (farmproduct-d): THẮNG sau 11 bước (packsol: ghép theo dãy cho trước + xếp bảng)
+    ghép: kéo lothuytinhtronkhong_1x1 lên toongtudong_3x4
+    ghép: kéo vaibocnap_2x1 lên lothuytinhdungmatong_2x2
+    ghép: kéo buadap_1x2 lên nhieuhatocchonguyenvo_2x1
+    rác: bỏ vunvohatoccho_1x1
+    ghép: kéo hatochodap_2x1 lên tuigiaykhonggap_2x2
+    đặt hopdungmiengtoongnguyenchat_2x2 vào Grid_1(0,0)
+    đặt lomatongdongboc_2x2 vào Grid_1(2,0)
+    đặt tuidunghatoccho_2x2 vào Grid_1(0,2)
+    đặt lothuytinhdunghatdieu_1x1 vào Grid_1(2,2)
+    đặt lothuytinhdunghatmacca_1x1 vào Grid_1(3,2)
+    đặt lothuytinhdunghatdieu_1x1 vào Grid_1(2,3)

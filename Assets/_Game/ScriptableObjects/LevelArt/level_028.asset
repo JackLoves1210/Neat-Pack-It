@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_028
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: drawingspace-d
+  background: {fileID: 21300000, guid: b225b6f63375efe4ea87f2e2834b7578, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 9947de3e9a404084ab460e4131ad2f58, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 5.013561
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.0032682924, y: 2.6522925}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: khunggotranhvaitrang_3x2
+    sprite: {fileID: 21300000, guid: 37f80d4b7d406ff4988ebd7aff3ec338, type: 3}
+  - defId: lokeodinh_1x2
+    sprite: {fileID: 21300000, guid: b867968c508d7a54b8c91174deb41779, type: 3}
+  - defId: nhieumohinhcaydua_1x1
+    sprite: {fileID: 21300000, guid: 4e1d5d4eeeb7e68439c75d362a6d0d53, type: 3}
+  - defId: nhieumohinhdabien_1x1
+    sprite: {fileID: 21300000, guid: 479038f10d8652d4dbf5acf1f5b4c869, type: 3}
+  - defId: nhieumohinhbuicay_2x1
+    sprite: {fileID: 21300000, guid: 54b7569b49b2d8c47a2be84beca86759, type: 3}
+  - defId: batcatbien_1x1
+    sprite: {fileID: 21300000, guid: 76b4e6b098180024fae4b0606a9eb0b3, type: 3}
+  - defId: lomauxanhduongnhatpharesin_1x1
+    sprite: {fileID: 21300000, guid: 31f16540dd10fcf4ebe23b7dd8bb9bbb, type: 3}
+  - defId: lomauanhduongdampharesin_1x1
+    sprite: {fileID: 21300000, guid: 081565908640d1f45898461706e2dff1, type: 3}
+  - defId: lomauanhtrangpharesin_1x1
+    sprite: {fileID: 21300000, guid: 1240bef7cb2927d46b852f1b88672959, type: 3}
+  - defId: maysay_2x2
+    sprite: {fileID: 21300000, guid: ba754b0701bd7f6498ad320fbc3f7ca1, type: 3}
+  - defId: khunggodokeo_3x2
+    sprite: {fileID: 21300000, guid: 30144a18acb30714cbd00c1f3068b6f2, type: 3}
+  - defId: khunggodocat_3x2
+    sprite: {fileID: 21300000, guid: 05bc19b39bc20da44ab2c2b8614ab74b, type: 3}
+  - defId: khunggoxanhnhat_3x2
+    sprite: {fileID: 21300000, guid: 334311006430a784f8d15e4579f000b6, type: 3}
+  - defId: khunggoxanhdam_3x2
+    sprite: {fileID: 21300000, guid: 623fd3557b6c2be41a24e0f1a5e628a0, type: 3}
+  - defId: khunggoxanhnhatdam_3x2
+    sprite: {fileID: 21300000, guid: 4b8d9fa04132c76499fec7acfc094b6c, type: 3}
+  - defId: khunggoxanhtrang_3x2
+    sprite: {fileID: 21300000, guid: 047cfa40b3b1ef1479bb5f88cc566e12, type: 3}
+  - defId: khunggobienresin_3x2
+    sprite: {fileID: 21300000, guid: d28d34f56004b4a4cb12b27f47c4b1da, type: 3}
+  - defId: khunggobiencay_3x2
+    sprite: {fileID: 21300000, guid: f86e8912c5d8c4c4f99b4ee177996918, type: 3}
+  - defId: khunggobienda_3x2
+    sprite: {fileID: 21300000, guid: e0e265702d0fb654fa702408c0738bcb, type: 3}
+  - defId: khunggobienco_3x2
+    sprite: {fileID: 21300000, guid: 80a3e6ecf4af5e142abd9efa406ae213, type: 3}
+  - defId: khunggobiencoda_3x2
+    sprite: {fileID: 21300000, guid: eb17ec94caaf14a4abd0d0728713d5e0, type: 3}
+  - defId: khunggobiencocay_3x2
+    sprite: {fileID: 21300000, guid: 4d5c6c56a03706841bfb63dfde2bde99, type: 3}
+  - defId: khunggobiendacay_3x2
+    sprite: {fileID: 21300000, guid: e3c9f9e2db5e50646ba3e4ca385f4bd9, type: 3}
+  - defId: khungtranhresinhoanthien_3x2
+    sprite: {fileID: 21300000, guid: 309c29c2d27ac05438c78eb3a86a228b, type: 3}
+  winPhoto: {fileID: 0}

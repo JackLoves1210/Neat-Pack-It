@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_029
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: cozycorners-a
+  background: {fileID: 21300000, guid: c57b4a5ddf0bcea45a99a7d9c2dd9241, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 47b0d33a947ea4e42bbd1311b24b77bc, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 1.3}
+  containerWidth: 7.8584995
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 1.7907499, y: 1.4104999}
+  - gridId: Grid_2
+    center: {x: -2.3042498, y: -0.04549992}
+  - gridId: Grid_3
+    center: {x: -1.0205, y: 5.3234997}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: bangtrungbaybosuutapco2slottrong_2x2
+    sprite: {fileID: 21300000, guid: 92e9df544ac23634796b1c51c7e18013, type: 3}
+  - defId: canhcuacoixaygio_1x1
+    sprite: {fileID: 21300000, guid: 4078abf20fe76914cad3a2c960b1dcf9, type: 3}
+  - defId: thancuacoixaygio_1x2
+    sprite: {fileID: 21300000, guid: cb1c090ed3e91744e813db8b308254d0, type: 3}
+  - defId: chaithuytinhrong_2x1
+    sprite: {fileID: 21300000, guid: 17cf229303a039741aa54dc89a86c8c1, type: 3}
+  - defId: huoucaocodochoi_2x2
+    sprite: {fileID: 21300000, guid: 81771aa7a2af4c14d85bf5f880bff8d0, type: 3}
+  - defId: snowglobe_1x1
+    sprite: {fileID: 21300000, guid: b5dea1bbbcc9b1d4099a2792c343f5a0, type: 3}
+  - defId: huyhieuluuniem01_1x1
+    sprite: {fileID: 21300000, guid: 394640606e39fb04cbca19e560413221, type: 3}
+  - defId: huyhieuluuniem02_1x1
+    sprite: {fileID: 21300000, guid: 1df8cc3aad85b0b4591a0cc183736879, type: 3}
+  - defId: hopgodungbutmausap_2x1
+    sprite: {fileID: 21300000, guid: 708864640d45535478651a730b3af054, type: 3}
+  - defId: thuyenmohinh_2x1
+    sprite: {fileID: 21300000, guid: 32bc57e43e41bd746a1465be13f2d7c1, type: 3}
+  - defId: bangtrungbaybosuutapco1slottrong01_2x2
+    sprite: {fileID: 21300000, guid: 8e18bd1ad79b5b74eb2fba52b79a184a, type: 3}
+  - defId: bangtrungbaybosuutapco1slottrong02_2x2
+    sprite: {fileID: 21300000, guid: 21ccfeafdfd4cd74182e2d691ce3bca6, type: 3}
+  - defId: bangtrungbaybosuutapdaydu_2x2
+    sprite: {fileID: 21300000, guid: ae0352e7d38e3fd4faaa32be443e46e2, type: 3}
+  - defId: coixaygiohoanthien_1x2
+    sprite: {fileID: 21300000, guid: fb20ffc1afc4f6e4683b9e3e6f50b243, type: 3}
+  - defId: thuyenmohinhtrongchai_2x1
+    sprite: {fileID: 21300000, guid: 5eb008915f0719c49aa1e04f6544de25, type: 3}
+  winPhoto: {fileID: 0}

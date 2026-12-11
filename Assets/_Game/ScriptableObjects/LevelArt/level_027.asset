@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_027
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: drawingspace-c
+  background: {fileID: 21300000, guid: a04e9e921d97f5148b5112cb23c76ee3, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 675de85e0204ad444ad258d4cee15596, type: 3}
+  containerFront: {fileID: 21300000, guid: 5a930c2be0b08284d99d8c60bf6af945, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 4.9662385
+  containerFrontOffset: {x: 0, y: 0.028623853}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.016697247, y: 2.3785322}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: daorocgiay_1x2
+    sprite: {fileID: 21300000, guid: 62d62cbca57ef7e40828e9a6eacadc89, type: 3}
+  - defId: hopgiaohangto_4x4
+    sprite: {fileID: 21300000, guid: f83c3fae4dc41604282b8843b008e396, type: 3}
+  - defId: hopgiaygiaohang_2x2
+    sprite: {fileID: 21300000, guid: 83ab82f9cfef0f742a8632f090f027d0, type: 3}
+  - defId: chaiepoxyresin_1x2
+    sprite: {fileID: 21300000, guid: 2a1618acb488cbc4da23fd2fe7575bd0, type: 3}
+  - defId: chaihardener_1x2
+    sprite: {fileID: 21300000, guid: 1209b9af5fc23314f8f17a40886a4650, type: 3}
+  - defId: napdunglomau_1x1
+    sprite: {fileID: 21300000, guid: 96e48a4b0b5c9f544bb23cc7ad1a2776, type: 3}
+  - defId: lomauacrylixtimmo_1x1
+    sprite: {fileID: 21300000, guid: 6f805f074bdc23a4780e9d04f46f7441, type: 3}
+  - defId: lomauacrylixtim_1x1
+    sprite: {fileID: 21300000, guid: e4387987b18c3814991cf2f71768c26f, type: 3}
+  - defId: daycuon_1x1
+    sprite: {fileID: 21300000, guid: f5fd9811076b8bd4e906b5fe83a27978, type: 3}
+  - defId: quegokhuaymaulungtung_2x2
+    sprite: {fileID: 21300000, guid: bf1bcb89e5bc38f498b5125f09276369, type: 3}
+  - defId: cuonquegokhuaymau_2x1
+    sprite: {fileID: 21300000, guid: 6cd8f6ab17dda2d4397933a28f3d4cb2, type: 3}
+  - defId: lomauacrylicxanhduong_1x1
+    sprite: {fileID: 21300000, guid: e20bb2a66aade64488d58e69eecbdbc3, type: 3}
+  - defId: lomauacrylicxanhla_1x1
+    sprite: {fileID: 21300000, guid: e9eedfdb1e1853f42ae6846859b055a8, type: 3}
+  - defId: lomauacryliccam_1x1
+    sprite: {fileID: 21300000, guid: 5a0437696ba435e459fd5c192d9379d0, type: 3}
+  - defId: hopdunggangtay_2x1
+    sprite: {fileID: 21300000, guid: 73bf099a0e8a29e48a9930dea334836d, type: 3}
+  winPhoto: {fileID: 0}

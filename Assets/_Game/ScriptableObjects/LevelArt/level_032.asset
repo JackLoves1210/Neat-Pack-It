@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_032
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: cozycorners-b
+  background: {fileID: 21300000, guid: a20939a038e1a85469e429b6f985d766, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e383db5ba88a9b943a14365b6643d077, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.2}
+  containerWidth: 6.694686
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: e32ee65b4f184464a84ec5cd0c8b0b5e, type: 3}
+    center: {x: -0.47851428, y: 4.299143}
+    sortingOrder: -45
+    scale: 0.7
+  - sprite: {fileID: 21300000, guid: da2fcffa10cd439488f4d3be40c4e869, type: 3}
+    center: {x: 0.97057146, y: 4.2765713}
+    sortingOrder: -45
+    scale: 0.7
+  - sprite: {fileID: 21300000, guid: f5f80f305ac89944fbc27d8bf97c7a49, type: 3}
+    center: {x: 2.336143, y: 4.2856}
+    sortingOrder: -45
+    scale: 0.7
+  - sprite: {fileID: 21300000, guid: f2ebcab9654a08f4cb1049fa981f56fb, type: 3}
+    center: {x: 0.66585714, y: 2.1368}
+    sortingOrder: -45
+    scale: 0.72
+  - sprite: {fileID: 21300000, guid: b1f243ab03de77e4ca3ededbbd71ee1b, type: 3}
+    center: {x: -1.9704858, y: -0.0481143}
+    sortingOrder: -45
+    scale: 0.66
+  cellSize: 0.75
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_2
+    center: {x: -0.2956857, y: -0.3528285}
+  - gridId: Grid_3
+    center: {x: -1.4897143, y: 2.1232572}
+  - gridId: Grid_5
+    center: {x: 1.8418286, y: 0.04217148}
+  - gridId: Grid_6
+    center: {x: -1.975, y: 4.3533144}
+  - gridId: Grid_9
+    center: {x: 2.3338857, y: 2.1232572}
+  - gridId: inventory
+    center: {x: 0, y: -4.9}
+  blocks:
+  - defId: daicassettemo_2x1
+    sprite: {fileID: 21300000, guid: deddd99de95b1144f9f493b8301f2dcc, type: 3}
+  - defId: denmattrangkhongsang_2x2
+    sprite: {fileID: 21300000, guid: 5d83bb7b33365b34b9a40493d5d24bff, type: 3}
+  - defId: dedenmattrang_2x1
+    sprite: {fileID: 21300000, guid: 7abcb8830865ce643a4837bec7d526de, type: 3}
+  - defId: binhhoatrong_1x1
+    sprite: {fileID: 21300000, guid: e582592bcc1e486469184470c63191a6, type: 3}
+  - defId: bohoatulip_2x2
+    sprite: {fileID: 21300000, guid: 51a483b726b24f8469ad485291a5477a, type: 3}
+  - defId: keo02_1x2
+    sprite: {fileID: 21300000, guid: f21d941507d70bf46822b4dcb575d468, type: 3}
+  - defId: lothuytinhrong_1x2
+    sprite: {fileID: 21300000, guid: c13b4db95adfb4c49aad96622e180c4d, type: 3}
+  - defId: daydenleddomdom_1x1
+    sprite: {fileID: 21300000, guid: 52352b5303627964892c828ded2ea3b1, type: 3}
+  - defId: hopthudecorsu_1x2
+    sprite: {fileID: 21300000, guid: c0a821282c2c1cc4695742eccd53ed95, type: 3}
+  - defId: bangcassette_1x1
+    sprite: {fileID: 21300000, guid: 7b21a96f9d80a1c498e71a3f3ca35be7, type: 3}
+  - defId: denmattranghoanthien_2x2
+    sprite: {fileID: 21300000, guid: ba090585455747b42ad88aa2826d2c6a, type: 3}
+  - defId: daicassette_2x1
+    sprite: {fileID: 21300000, guid: e381dad2ffacf804f87e490d8ec34951, type: 3}
+  - defId: bohoatulipdatia_2x2
+    sprite: {fileID: 21300000, guid: 82b6d3899ac9a1f45b4065baaf71f8eb, type: 3}
+  - defId: vogiaybochoa_1x1
+    sprite: {fileID: 21300000, guid: b7e9f42246b1b364f97700a184286ca4, type: 3}
+  - defId: binhhoatulip_2x2
+    sprite: {fileID: 21300000, guid: ac206e88fe3d7514aba21d942f2b482e, type: 3}
+  - defId: lothuytinhcodendomdom_1x2
+    sprite: {fileID: 21300000, guid: ca4a04fdac2ac704ab3b06ab491f2c20, type: 3}
+  winPhoto: {fileID: 0}

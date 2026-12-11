@@ -1,0 +1,444 @@
+{
+  "stageId": "drawingspace-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 2,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "tuypmauxanhduong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuypmauvang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangmauve5mautrong2_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butchicun_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcove_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangvekemgiaytrang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gotbutchicam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangvemauve5mauxanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangvemauve5mauvang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangve5mau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 3
+    },
+    {
+      "id": "butchi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvesketchmonalisa_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauden_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauden_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauvang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauvang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauxanhduong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauxanh_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauxanhden_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauxanhvang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemauvangden_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvehoanthien_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "tuypmauxanhduong_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "tuypmauvang_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "bangmauve5mautrong2_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "butchicun_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "butcove_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "butcove_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "butcove_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "bangvekemgiaytrang_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "gotbutchicam_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "tuypmauxanhduong_1x2",
+        "bangmauve5mautrong2_2x2"
+      ],
+      "outputs": [
+        "bangvemauve5mauxanh_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuypmauvang_1x2",
+        "bangmauve5mautrong2_2x2"
+      ],
+      "outputs": [
+        "bangvemauve5mauvang_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuypmauxanhduong_1x2",
+        "bangvemauve5mauvang_2x2"
+      ],
+      "outputs": [
+        "bangve5mau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuypmauvang_1x2",
+        "bangvemauve5mauxanh_2x2"
+      ],
+      "outputs": [
+        "bangve5mau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchicun_1x2",
+        "gotbutchicam_1x1"
+      ],
+      "outputs": [
+        "butchi_1x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "butchi_1x2",
+        "bangvekemgiaytrang_2x3"
+      ],
+      "outputs": [
+        "bucvesketchmonalisa_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangve5mau_2x2"
+      ],
+      "outputs": [
+        "bangve5mau_2x2",
+        "butcovemauden_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauden_1x2",
+        "bucvesketchmonalisa_2x3"
+      ],
+      "outputs": [
+        "bucvemauden_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangve5mau_2x2"
+      ],
+      "outputs": [
+        "bangve5mau_2x2",
+        "butcovemauvang_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvesketchmonalisa_2x3"
+      ],
+      "outputs": [
+        "bucvemauvang_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangve5mau_2x2"
+      ],
+      "outputs": [
+        "bangve5mau_2x2",
+        "butcovemauxanhduong_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvesketchmonalisa_2x3"
+      ],
+      "outputs": [
+        "bucvemauxanh_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvemauden_2x3"
+      ],
+      "outputs": [
+        "bucvemauxanhden_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauden_1x2",
+        "bucvemauxanh_2x3"
+      ],
+      "outputs": [
+        "bucvemauxanhden_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvemauvang_2x3"
+      ],
+      "outputs": [
+        "bucvemauxanhvang_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvemauxanh_2x3"
+      ],
+      "outputs": [
+        "bucvemauxanhvang_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauden_1x2",
+        "bucvemauvang_2x3"
+      ],
+      "outputs": [
+        "bucvemauvangden_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvemauden_2x3"
+      ],
+      "outputs": [
+        "bucvemauvangden_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvemauxanhden_2x3"
+      ],
+      "outputs": [
+        "bucvehoanthien_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauden_1x2",
+        "bucvemauxanhvang_2x3"
+      ],
+      "outputs": [
+        "bucvehoanthien_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvemauvangden_2x3"
+      ],
+      "outputs": [
+        "bucvehoanthien_2x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

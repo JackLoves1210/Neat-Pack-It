@@ -1,0 +1,11 @@
+level_031.json (cozycorners-c): THẮNG sau 10 bước (packsol: ghép theo dãy cho trước + xếp bảng)
+    ghép: kéo keo03_1x2 lên tuihatgiongtobanggiay_1x1
+    rác: bỏ votuihatgiong_1x1
+    ghép: kéo tuihatgiong_1x1 lên chaucaycodat_1x1
+    ghép: kéo binhtuoinuoccamtay_2x2 lên chaucaycohatgiong_1x1
+    ghép: kéo baodiem_1x1 lên nenthom_1x1
+    đặt chaucaytuoi_2x2 vào Grid_1(0,0)
+    đặt chaucaydano_2x2 vào Grid_2(0,0)
+    đặt dautuongdeokinh_1x2 vào Grid_2(2,0)
+    đặt chaucaysenda_1x1 vào Grid_2(3,0)
+    đặt nenthomdathapsang_1x1 vào Grid_2(4,0)

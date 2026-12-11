@@ -7,7 +7,7 @@ Dùng (từ gốc project, Unity đang mở + MCP server http://127.0.0.1:8080):
   python .claude/skills/unity-game-from-design/scripts/unity_mcp.py code Tools/unity/hide_win.cs   # đóng PopupWin trước level kế
 
 File lời giải = output của bot Sim (`cd Sim && dotnet run -- ../Assets/_Game/Levels/level_###.json > ...`):
-dòng 1 tiêu đề, mỗi dòng sau "ghép: kéo A lên B" hoặc "đặt A vào Grid_X(x,y)".
+dòng 1 tiêu đề, mỗi dòng sau "ghép: kéo A lên B", "rác: bỏ A" (kéo vào thùng rác) hoặc "đặt A vào Grid_X(x,y)".
 Ảnh: l<n>_start / _merged (sau lần ghép cuối) / _before_last / _win.png
 """
 import os,re,subprocess,sys,tempfile,time
@@ -31,6 +31,7 @@ nm=sum(1 for l in steps if l.startswith('ghép'))
 for i,l in enumerate(steps):
     m=re.match(r'ghép: kéo (\S+) lên (\S+)',l)
     if m: src,tgt,x,y=m[1],m[2],0,0
+    elif l.startswith('rác: bỏ '): src,tgt,x,y=l.split()[-1],'TRASH',0,0
     else:
         m=re.match(r'đặt (\S+) vào (Grid_\w+)\((-?\d+), ?(-?\d+)\)',l); src,tgt,x,y=m[1],m[2],m[3],m[4]
     s=tpl.replace('SRC',src).replace('TGT',tgt).replace('XX',str(x)).replace('YY',str(y))

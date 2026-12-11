@@ -637,6 +637,7 @@ public static partial class GameBuilder
         board.wrongMarkSprite = Art("UI/04_Man_choi_Gameplay/2_icon/ui_mergesai.png", ctx.circle);
         board.fxGlowSprite = Art("UI/07_Ket_qua_Result/6_hieu_ung/glow1.png", ctx.circle);
         board.fxSparkleSprite = Art("UI/00_Khoi_dong_Loading/6_hieu_ung/sparkle3.png", ctx.circle);
+        board.trashBinSprite = Art("UI/04_Man_choi_Gameplay/2_icon/ui_trashcan.png", ctx.circle);
         return board;
     }
 

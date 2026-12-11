@@ -107,6 +107,16 @@ static class Program
             yield return new Node { R = n, Skipped = s.Skipped, Path = new List<string>(s.Path) { $"ghép: kéo {r.Blocks[a].Def.Id} lên {r.Blocks[b].Def.Id}" } };
         }
 
+        // Bỏ rác vào thùng (luôn làm được, thử 1 món rác là đủ vì thứ tự không quan trọng)
+        foreach (int u in uids)
+        {
+            if (!r.Blocks[u].Def.Trash) continue;
+            var n = r.Clone();
+            n.TryDiscard(u, null);
+            yield return new Node { R = n, Skipped = s.Skipped, Path = new List<string>(s.Path) { $"rác: bỏ {r.Blocks[u].Def.Id}" } };
+            yield break;
+        }
+
         if (!FirstOpenCell(s, out var gid, out var target, out int open)) yield break;
 
         // Lấp ô trống đầu tiên bằng một block trong khay (mọi ô của hình có thể là ô phủ lên target)
@@ -115,7 +125,7 @@ static class Program
         foreach (int u in uids)
         {
             var blk = r.Blocks[u];
-            if (blk.GridId != PuzzleRules.InventoryId || blk.Locked) continue;
+            if (blk.GridId != PuzzleRules.InventoryId || blk.Locked || blk.Def.Trash) continue;
             trayCells += blk.Def.Cells.Count();
             if (!tried.Add(Kind(blk.Def) + "#" + blk.Uses)) continue;   // cùng loại: thử 1 cái là đủ
             foreach (var c in blk.Def.Cells)

@@ -45,6 +45,11 @@ public class PuzzleBoardView : MonoBehaviour
     public Color validColor = new Color(0.45f, 0.9f, 0.45f, 0.55f);
     public Color invalidColor = new Color(0.95f, 0.35f, 0.35f, 0.55f);
 
+    [Header("Thùng rác (GDD isTrash)")]
+    [Tooltip("ui_trashcan: chỉ hiện khi đang cầm món rác, đặt giữa vùng bảng")]
+    public Sprite trashBinSprite;
+    public float trashBinSize = 1.8f;
+
     [Header("FX ghép")]
     [Tooltip("Quầng sáng mềm (glow1)")]
     public Sprite fxGlowSprite;
@@ -148,6 +153,7 @@ public class PuzzleBoardView : MonoBehaviour
         origins.Clear();
         HidePreview();
         HideHoverGlow();
+        if (trashBin != null) { trashBin.transform.DOKill(); trashBin.gameObject.SetActive(false); }
         foreach (var fx in fxPool) if (fx != null) { fx.transform.DOKill(); fx.DOKill(); fx.gameObject.SetActive(false); }
         if (wrongMark != null) wrongMark.gameObject.SetActive(false);
         held = null; hoverTarget = null; pressed = dragging = false; busyCount = 0;
@@ -443,6 +449,7 @@ public class PuzzleBoardView : MonoBehaviour
             held.SetOrder(60);
             held.transform.DOScale(held.BaseScale * liftScale, 0.12f);
             OnPicked?.Invoke();
+            if (held.Def.Trash) ShowTrashBin();
         }
 
         Vector3 target = world + grabOffset + Vector2.up * liftHeight;
@@ -456,6 +463,12 @@ public class PuzzleBoardView : MonoBehaviour
 
         UpdateHover();
         if (hoverTarget == null) UpdatePreview(); else HidePreview();
+        if (held.Def.Trash && trashBin != null && trashBin.gameObject.activeSelf)
+        {
+            bool over = OverTrashBin(held);
+            float k = ScaleFor(trashBinSprite, trashBinSize) * (over ? 1.18f : 1f);
+            trashBin.transform.localScale = Vector3.Lerp(trashBin.transform.localScale, Vector3.one * k, 0.35f);
+        }
     }
 
     public void PointerUp(Vector2 world)
@@ -479,6 +492,14 @@ public class PuzzleBoardView : MonoBehaviour
         SetHover(null);
         // Món chạy theo tay có độ trễ (lerp): tính chỗ thả theo vị trí NGÓN TAY, không theo vị trí đang trễ.
         v.transform.position = (Vector3)(world + grabOffset + Vector2.up * liftHeight) + Vector3.forward * v.transform.position.z;
+
+        // 0) Rác thả vào thùng: bỏ đi
+        if (v.Def.Trash && OverTrashBin(v))
+        {
+            events.Clear();
+            if (Rules.TryDiscard(v.Uid, events)) { PlayDiscard(v); return; }
+        }
+        HideTrashBin();
 
         // 1) Ghép nếu đang trỏ vào món khác
         var target = FindCombineTarget(v);
@@ -633,6 +654,68 @@ public class PuzzleBoardView : MonoBehaviour
     {
         foreach (var c in previewCells) c.gameObject.SetActive(false);
     }
+
+    #region Thùng rác
+
+    SpriteRenderer trashBin;
+
+    /// <summary>Hiện thùng rác ở giữa vùng các lưới bảng (rác không đặt lên bảng được nên vùng này luôn trống để thả).</summary>
+    void ShowTrashBin()
+    {
+        if (trashBinSprite == null) return;
+        if (trashBin == null) trashBin = NewFxRenderer("TrashBin");
+        trashBin.sprite = trashBinSprite;
+        trashBin.sortingOrder = 58;
+        trashBin.color = Color.white;
+        var b = new Bounds(); bool has = false;
+        foreach (var g in Rules.Grids.Values)
+        {
+            if (g.IsInventory || Origin(g.Id) == null) continue;
+            var size = new Vector3(g.Width * Pitch - cellGap, g.Height * Pitch - cellGap, 0f);
+            var gb = new Bounds(Origin(g.Id).position + size * 0.5f, size);
+            if (!has) { b = gb; has = true; } else b.Encapsulate(gb);
+        }
+        trashBin.transform.position = has ? b.center : Vector3.zero;
+        trashBin.transform.DOKill();
+        trashBin.gameObject.SetActive(true);
+        trashBin.transform.localScale = Vector3.zero;
+        trashBin.transform.DOScale(ScaleFor(trashBinSprite, trashBinSize), 0.2f).SetEase(Ease.OutBack);
+    }
+
+    void HideTrashBin()
+    {
+        if (trashBin == null || !trashBin.gameObject.activeSelf) return;
+        trashBin.transform.DOKill();
+        trashBin.transform.DOScale(0f, 0.15f).SetEase(Ease.InBack).OnComplete(() => trashBin.gameObject.SetActive(false));
+    }
+
+    bool OverTrashBin(BlockView v) => trashBin != null && trashBin.gameObject.activeSelf
+        && Vector2.Distance(v.transform.position, trashBin.transform.position) <= trashBinSize * 0.75f;
+
+    /// <summary>Món rác bay vào thùng, thu nhỏ rồi biến mất; thùng nảy lên rồi ẩn.</summary>
+    void PlayDiscard(BlockView v)
+    {
+        views.Remove(v.Uid);
+        busyCount++;
+        v.transform.DOKill();
+        float k = ScaleFor(trashBinSprite, trashBinSize);
+        var seq = DOTween.Sequence().SetTarget(this);
+        seq.Append(v.transform.DOMove(trashBin.transform.position, 0.18f).SetEase(Ease.InQuad));
+        seq.Join(v.transform.DOScale(0f, 0.22f).SetEase(Ease.InBack));
+        seq.Append(trashBin.transform.DOScale(k * 1.25f, 0.08f));
+        seq.Append(trashBin.transform.DOScale(k, 0.15f).SetEase(Ease.OutBack));
+        seq.AppendInterval(0.1f);
+        seq.OnComplete(() =>
+        {
+            Release(v);
+            HideTrashBin();
+            busyCount--;
+            OnPlaced?.Invoke();
+            if (Rules.IsWin) OnWin?.Invoke();
+        });
+    }
+
+    #endregion
 
     void ShowWrongMark(Vector3 at)
     {

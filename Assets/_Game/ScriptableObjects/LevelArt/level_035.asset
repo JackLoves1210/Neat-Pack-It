@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_035
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: farmproduct-c
+  background: {fileID: 21300000, guid: 7d45947f506e28f4e8460dc795288304, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 038ccfc5976ebe5428c85aa6dc48b738, type: 3}
+  containerFront: {fileID: 21300000, guid: 3728d5359532d0141a7e316f220f1e8b, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.4574547
+  containerFrontOffset: {x: -0.021272728, y: 0.47272727}
+  overlays: []
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6836364}
+  - gridId: inventory
+    center: {x: 0, y: -4.6}
+  blocks:
+  - defId: naichuoi01_2x2
+    sprite: {fileID: 21300000, guid: b641f89977c1f3e4d9f91e69fd8c1b25, type: 3}
+  - defId: caycam_2x3
+    sprite: {fileID: 21300000, guid: 86678b7255b5f494caf22bb8941e33a9, type: 3}
+  - defId: khaygo_2x2
+    sprite: {fileID: 21300000, guid: 542a499918d9bd84ba6d2310d3320848, type: 3}
+  - defId: quadua_1x2
+    sprite: {fileID: 21300000, guid: b26cfe7dc493fc143a9a8895c41f5e03, type: 3}
+  - defId: hopboccherry_2x1
+    sprite: {fileID: 21300000, guid: d72cb0d25e866984bbc07527d7483d43, type: 3}
+  - defId: huthuytinhlon_1x1
+    sprite: {fileID: 21300000, guid: 4eefd43f338f7ad4a88d38fd5dd67141, type: 3}
+  - defId: noikembep01_2x2
+    sprite: {fileID: 21300000, guid: d1513504b2498024bb47ff9734654cdd, type: 3}
+  - defId: tuiduongtrang_2x1
+    sprite: {fileID: 21300000, guid: d283c372da71d214fbe59f8a6e623dd5, type: 3}
+  - defId: temdanmutdau_1x1
+    sprite: {fileID: 21300000, guid: d8db497f940002a428a3805f2e3f9340, type: 3}
+  - defId: nhieudautaycat_1x1
+    sprite: {fileID: 21300000, guid: 6b77597292da1be4190e039ea47c99a0, type: 3}
+  - defId: khaycam_2x2
+    sprite: {fileID: 21300000, guid: 9728e26d0c2806649bfcea5e02a17c9b, type: 3}
+  - defId: noiduongkembep_2x2
+    sprite: {fileID: 21300000, guid: 8303d9934544d9a4f926cfd755410827, type: 3}
+  - defId: noidautaykembep_2x2
+    sprite: {fileID: 21300000, guid: 16d23eed98216c948a6d8bf93c3b6415, type: 3}
+  - defId: noimutdautay_2x2
+    sprite: {fileID: 21300000, guid: 26093d62bd731c24caa309aceace5d51, type: 3}
+  - defId: lothuytinhdannhan_1x1
+    sprite: {fileID: 21300000, guid: c5d0fc917ce9a204bba147485fb9a655, type: 3}
+  - defId: lomutdautay_1x1
+    sprite: {fileID: 21300000, guid: 977436ef417093744acf835d37f83da6, type: 3}
+  - defId: lomudautaydannhan_1x1
+    sprite: {fileID: 21300000, guid: 33c88a1bad1c8c9409a36fc33fc8da4c, type: 3}
+  winPhoto: {fileID: 0}

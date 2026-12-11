@@ -1,0 +1,191 @@
+{
+  "stageId": "drawingspace-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "daorocgiay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaohangto_4x4",
+      "width": 4,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgiaygiaohang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaiepoxyresin_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaihardener_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "napdunglomau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauacrylixtimmo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauacrylixtim_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daycuon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quegokhuaymaulungtung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonquegokhuaymau_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauacrylicxanhduong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauacrylicxanhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauacryliccam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdunggangtay_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "daorocgiay_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "hopgiaohangto_4x4",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daorocgiay_1x2",
+        "hopgiaygiaohang_2x2"
+      ],
+      "outputs": [
+        "chaiepoxyresin_1x2",
+        "chaihardener_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "napdunglomau_1x1",
+        "lomauacrylixtimmo_1x1"
+      ],
+      "outputs": [
+        "lomauacrylixtim_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "daycuon_1x1",
+        "quegokhuaymaulungtung_2x2"
+      ],
+      "outputs": [
+        "cuonquegokhuaymau_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daorocgiay_1x2",
+        "hopgiaohangto_4x4"
+      ],
+      "outputs": [
+        "lomauacrylicxanhduong_1x1",
+        "lomauacrylicxanhla_1x1",
+        "lomauacryliccam_1x1",
+        "lomauacrylixtimmo_1x1",
+        "napdunglomau_1x1",
+        "hopgiaygiaohang_2x2",
+        "quegokhuaymaulungtung_2x2",
+        "hopdunggangtay_2x1",
+        "daorocgiay_1x2",
+        "daycuon_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

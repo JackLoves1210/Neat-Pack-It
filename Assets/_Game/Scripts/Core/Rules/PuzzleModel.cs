@@ -39,6 +39,8 @@ public class BlockDefModel
     public int usableTimes;
     /// <summary>Tag của món, để vào khe có tag tương ứng.</summary>
     public string tag;
+    /// <summary>Món rác (GDD isTrash): không đặt lên bảng được, phải kéo vào thùng rác để bỏ.</summary>
+    public bool trash;
 }
 
 [Serializable]
@@ -89,11 +91,12 @@ public class BlockDef
     public Cell[] Cells;
     public int Uses;
     public string Tag;
+    public bool Trash;
     public int Size => Cells.Length;
 
     public static BlockDef From(BlockDefModel m)
     {
-        var def = new BlockDef { Id = m.id, Width = m.width, Height = m.height, Uses = m.usableTimes, Tag = string.IsNullOrEmpty(m.tag) ? null : m.tag };
+        var def = new BlockDef { Id = m.id, Width = m.width, Height = m.height, Uses = m.usableTimes, Tag = string.IsNullOrEmpty(m.tag) ? null : m.tag, Trash = m.trash };
         if (m.cells != null && m.cells.Length > 0)
         {
             def.Cells = Array.ConvertAll(m.cells, Cell.Parse);

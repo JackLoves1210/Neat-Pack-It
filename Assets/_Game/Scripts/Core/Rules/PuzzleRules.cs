@@ -124,7 +124,8 @@ public class PuzzleRules
     /// <summary>Mọi ô của block đặt tại pos đều nằm trong ô bật của lưới.</summary>
     public bool FitsShape(BlockDef def, Grid grid, Cell pos)
     {
-        if (grid.Tag != null && def.Tag != grid.Tag) return false;
+        if (!grid.IsInventory && def.Tag != grid.Tag) return false;   // khe có tag chỉ nhận món cùng tag, món có tag chỉ vào khe của nó
+        if (def.Trash && !grid.IsInventory) return false;   // rác chỉ nằm trong khay, bỏ bằng thùng rác
         foreach (var c in def.Cells) if (!grid.IsActive(pos + c)) return false;
         return true;
     }
@@ -176,17 +177,31 @@ public class PuzzleRules
         if (Blocks[dragUid].Locked) return CombineResult.None;
         string a = Blocks[dragUid].Def.Id, b = Blocks[targetUid].Def.Id;
         bool wrong = false;
+        List<CombineRuleModel> hits = null;
         foreach (var r in rules)
         {
             if (r.inputs.Length != 2) continue;
-            if (r.inputs[0] == a && r.inputs[1] == b) { rule = r; return CombineResult.Combined; }
-            if (r.inputs[0] == b && r.inputs[1] == a)
+            bool hit = r.inputs[0] == a && r.inputs[1] == b;
+            if (!hit && r.inputs[0] == b && r.inputs[1] == a)
             {
-                if (r.isBidirectional) { rule = r; return CombineResult.Combined; }
-                wrong = true;
+                if (r.isBidirectional) hit = true; else wrong = true;
+            }
+            if (hit) (hits ??= new List<CombineRuleModel>()).Add(r);
+        }
+        if (hits == null) return wrong ? CombineResult.WrongDirection : CombineResult.None;
+        rule = hits[0];
+        // Nhiều rule cùng cặp input + công cụ dùng N lần: lần dùng thứ k chọn rule thứ k (VD bảng màu L26 lần lượt ra bút đen, vàng, xanh).
+        if (hits.Count > 1)
+        {
+            foreach (var blk in new[] { Blocks[targetUid], Blocks[dragUid] })
+            {
+                if (blk.Def.Uses <= 0 || System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0) continue;
+                int used = blk.Def.Uses - blk.Uses;
+                rule = hits[System.Math.Max(0, System.Math.Min(used, hits.Count - 1))];
+                break;
             }
         }
-        return wrong ? CombineResult.WrongDirection : CombineResult.None;
+        return CombineResult.Combined;
     }
 
     #endregion
@@ -204,6 +219,15 @@ public class PuzzleRules
         events?.Add(new RuleEvent { Type = EventType.Moved, Uid = uid, GridId = gridId, Pos = pos });
         foreach (int d in displaced) Blocks[d].GridId = "__held";
         foreach (int d in displaced) TryPutInInventory(d, events);
+        return true;
+    }
+
+    /// <summary>Bỏ món rác vào thùng rác (GDD 2.3). false nếu không phải rác.</summary>
+    public bool TryDiscard(int uid, List<RuleEvent> events)
+    {
+        if (!Blocks.TryGetValue(uid, out var b) || !b.Def.Trash) return false;
+        Blocks.Remove(uid);
+        events?.Add(new RuleEvent { Type = EventType.Removed, Uid = uid, GridId = b.GridId, Pos = b.Pos });
         return true;
     }
 
