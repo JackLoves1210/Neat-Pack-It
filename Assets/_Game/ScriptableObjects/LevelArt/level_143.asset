@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_143
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: foodinthedish-d
+  background: {fileID: 21300000, guid: 65fe9d99412b57a46b88669bd7a9bdc1, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 0e22a5bffa0ece448943239a52f70cbb, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 10.523827
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.2
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.6}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: nhieumiengkhoaitaychien_2x1
+    sprite: {fileID: 21300000, guid: 7df80b9bf2a3be243b3ff52dd14f8ee8, type: 3}
+  - defId: jacketpotato_2x2
+    sprite: {fileID: 21300000, guid: c34c423de810ffd499dff1e4ff22ceb2, type: 3}
+  - defId: mangtay_2x1
+    sprite: {fileID: 21300000, guid: 3190b92b5e419fd46817018e395ff9ab, type: 3}
+  - defId: nhieumiengnamapchao_3x2
+    sprite: {fileID: 21300000, guid: ef257684b4629cd41bd30e9bab707a17, type: 3}
+  - defId: miengthitbolon_3x2
+    sprite: {fileID: 21300000, guid: 99faad0be60c2c74a9de74043a7fd9b2, type: 3}
+  - defId: daovania_2x1
+    sprite: {fileID: 21300000, guid: 669aa071458e4054c83a80f51ee931d6, type: 3}
+  - defId: chairuouvang_1x3
+    sprite: {fileID: 21300000, guid: cd6e4f13ad82852459ff15cfac63b268, type: 3}
+  - defId: dungcumonapchairuou_1x1
+    sprite: {fileID: 21300000, guid: b4a8d99cc8e6c1446b0bb069ef1f14eb, type: 3}
+  - defId: lyruoutrong_1x2
+    sprite: {fileID: 21300000, guid: dcf44820bfad32348899d7460a9cc3ee, type: 3}
+  - defId: chairuouvangmo_1x3
+    sprite: {fileID: 21300000, guid: da226c6b13f5a9c489e162f8faf66f4d, type: 3}
+  - defId: lyruoucoruou_1x2
+    sprite: {fileID: 21300000, guid: a3e0a32424ca2d240975f061494fabfc, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: c5555c14d1bc9dc47abf994617001a50, type: 3}
+  - {fileID: 21300000, guid: 942fef69724dc5b4cbfac1d29027fa6f, type: 3}
+  - {fileID: 21300000, guid: 58d4f0a1219f4484ca288d404c1cb755, type: 3}
+  - {fileID: 21300000, guid: e6689ca562a7f774d87083734ff405d1, type: 3}
+  - {fileID: 21300000, guid: 498718b749248484c86725cb79ecebfa, type: 3}
+  - {fileID: 21300000, guid: 3276bfd58083c724cab3940da01375ee, type: 3}
+  - {fileID: 21300000, guid: 1ce02f0fb82f5fb4b94ab065259bb039, type: 3}
+  - {fileID: 21300000, guid: 79f7f427141278f4e965b47f8a415f0b, type: 3}
+  - {fileID: 21300000, guid: 121e47e34738724499e453341b32768b, type: 3}
