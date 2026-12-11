@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_132
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: eventgift-d
+  background: {fileID: 21300000, guid: 2925b68ace7ef814cb07a3b264c29fdf, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 1a13cb5545f161d458aa308a6ee2aef9, type: 3}
+  containerFront: {fileID: 21300000, guid: e1e0280711818f844b8e756972283fa1, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 6.71126
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 0.85
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.5294816, y: 1.7034073}
+  - gridId: Grid_2
+    center: {x: 1.4635557, y: 1.7034073}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: aokhoacbo01_2x2
+    sprite: {fileID: 21300000, guid: d1f78270c3d9cdc4aa83b8337e50aa43, type: 3}
+  - defId: quanbo02_2x2
+    sprite: {fileID: 21300000, guid: 13984a924c0e72143998c26e3a06bead, type: 3}
+  - defId: vaybinhan01_2x3
+    sprite: {fileID: 21300000, guid: d18ac9ab52e182b4da28449c1a947c3a, type: 3}
+  - defId: banla01_2x2
+    sprite: {fileID: 21300000, guid: 18b0e652acab64942af9d9d235285114, type: 3}
+  - defId: tattrai_1x2
+    sprite: {fileID: 21300000, guid: 4b0139819c88772468b0afdaad37b033, type: 3}
+  - defId: tattphai_1x2
+    sprite: {fileID: 21300000, guid: 377f7fe790fc5344a8d64cb732958569, type: 3}
+  - defId: nuochoaxitquancao01_1x2
+    sprite: {fileID: 21300000, guid: ce7817da00ef15a4c9c3c12cbe3098f1, type: 3}
+  - defId: hopdepmo01_2x2
+    sprite: {fileID: 21300000, guid: 99e82338bbe64f5469dce7283d152ccc, type: 3}
+  - defId: naphopdep01_2x2
+    sprite: {fileID: 21300000, guid: d7ab94fa3d5275541b2132ff29b16f63, type: 3}
+  - defId: thobong_2x3
+    sprite: {fileID: 21300000, guid: 97373dbf201dffe4e94fd1a1bfd5f6f8, type: 3}
+  - defId: aoquanbo01_2x2
+    sprite: {fileID: 21300000, guid: fbd7b37dad0b6a941a8dc07314523af2, type: 3}
+  - defId: doitat_1x2
+    sprite: {fileID: 21300000, guid: 7db393341f7207d4aa6641206d050b5e, type: 3}
+  - defId: hopdepdong01_2x2
+    sprite: {fileID: 21300000, guid: c69eedb33b9bf6d45b92c656efb27e39, type: 3}
+  - defId: vayphanggap_2x2
+    sprite: {fileID: 21300000, guid: f6da8e845aaef684ba050409c3c55441, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: c532ecd44b9356340b2b278b625bc7f5, type: 3}
+  - {fileID: 21300000, guid: eca39d8bb96fa9746a6f58276dc88162, type: 3}
+  - {fileID: 21300000, guid: 17106098c8f38cc4ea0705bce54c45ee, type: 3}
+  - {fileID: 21300000, guid: b8f9bfdb3f7abac4ea6c04fd623861e0, type: 3}
+  - {fileID: 21300000, guid: 767f22ef4317e1d4681eb8a164ecab64, type: 3}

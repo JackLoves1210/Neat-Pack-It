@@ -1,0 +1,247 @@
+{
+  "stageId": "eventgift-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 7,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "aokhoacbo01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quanbo02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vaybinhan01_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banla01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tattrai_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tattphai_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nuochoaxitquancao01_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdepmo01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "naphopdep01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thobong_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "aoquanbo01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "doitat_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdepdong01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vayphanggap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "aokhoacbo01_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 5
+    },
+    {
+      "def": "quanbo02_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "vaybinhan01_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "banla01_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "tattrai_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 5
+    },
+    {
+      "def": "tattphai_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 3
+    },
+    {
+      "def": "nuochoaxitquancao01_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "hopdepmo01_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "naphopdep01_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "thobong_2x3",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "aokhoacbo01_2x2",
+        "quanbo02_2x2"
+      ],
+      "outputs": [
+        "aoquanbo01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "quanbo02_2x2",
+        "aokhoacbo01_2x2"
+      ],
+      "outputs": [
+        "aoquanbo01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tattrai_1x2",
+        "tattphai_1x2"
+      ],
+      "outputs": [
+        "doitat_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tattphai_1x2",
+        "tattrai_1x2"
+      ],
+      "outputs": [
+        "doitat_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "naphopdep01_2x2",
+        "hopdepmo01_2x2"
+      ],
+      "outputs": [
+        "hopdepdong01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banla01_2x2",
+        "vaybinhan01_2x3"
+      ],
+      "outputs": [
+        "vayphanggap_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
