@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_054
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunchbox-b
+  background: {fileID: 21300000, guid: e061f21936db6414b90c5110462e9a40, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: ef74619a645322743aea1503c6e3c66a, type: 3}
+  containerFront: {fileID: 21300000, guid: 60f73282b2ce4284aa14af167b6d2ee7, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.1729403
+  containerFrontOffset: {x: 0, y: 0.43352935}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.07882352, y: 2.5064118}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: comnamdau_2x2
+    sprite: {fileID: 21300000, guid: 5152ca11a99ba0942803bac0015242e4, type: 3}
+  - defId: comnamtai_1x1
+    sprite: {fileID: 21300000, guid: d30ec9b764511c5449ec25ba6ae3e80f, type: 3}
+  - defId: rongbientrangtri_2x1
+    sprite: {fileID: 21300000, guid: 2d7b37742dd63b44dbdc9e404ae5470c, type: 3}
+  - defId: nhieutomtambot_2x2
+    sprite: {fileID: 21300000, guid: 76086609fd23f5c4a8a6dc4e318c044b, type: 3}
+  - defId: noidauchien_2x2
+    sprite: {fileID: 21300000, guid: f25fb76eed6d8e44bb3fae2b473e1c52, type: 3}
+  - defId: nhieudaubap_1x1
+    sprite: {fileID: 21300000, guid: 143a2fd802c91804eb6ae7b89e91a8ac, type: 3}
+  - defId: nuaquatrungluoclongdao_1x1
+    sprite: {fileID: 21300000, guid: 2f6477c7b0a9a864c9f687fdfb7a608a, type: 3}
+  - defId: comnamrongbienmeo_2x2
+    sprite: {fileID: 21300000, guid: d00b3403ce9c1964b93ad59fe586c617, type: 3}
+  - defId: comnamhinhmeo_2x2
+    sprite: {fileID: 21300000, guid: 16df5c71f0264084fb733d50aa470767, type: 3}
+  - defId: nhieutomchientempura_1x2
+    sprite: {fileID: 21300000, guid: 4c1cb2b34cafb4540bec1a3cdc58572f, type: 3}
+  - defId: comnamgantai_2x2
+    sprite: {fileID: 21300000, guid: 56df7a6c9bd06244cbae4de7115fc905, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 0661d7522a09e88498f301905e59396f, type: 3}
+  - {fileID: 21300000, guid: d5c491db023d16440a3ae012c431a61d, type: 3}
+  - {fileID: 21300000, guid: bbb563102a2ca57409126d50ff31060c, type: 3}
+  - {fileID: 21300000, guid: ff64ec1af80a62841af340dc8e391783, type: 3}
+  - {fileID: 21300000, guid: 2eb5e6b987cb5374e80cdf9321d68b94, type: 3}
+  - {fileID: 21300000, guid: 15bf575b98522fc4ab5df19fbbf2c76e, type: 3}

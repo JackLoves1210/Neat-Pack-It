@@ -154,5 +154,112 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(0f, 95f) },
             frontPx = new Vector2(4f, 109f),
         },
+        // ===== Đợt 2: L49–60 (Tea Break, Lunchbox, Workshop Space). Lòng hộp đo bằng mask màu; cần duyệt khi chưa có ảnh thắng vẽ sẵn. =====
+        // hopgodangoai 1224x1267: hộp 2 ngăn, lòng 1096x754 tâm y -78; lưới 2x3 ở ngăn trái (x64-600) ô 245 px.
+        ["teabreak-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 245f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-280f, -78f) },
+            frontPx = new Vector2(-1f, 63f),
+        },
+        // BG50_1 2048x1545: xe đẩy trà, mặt bàn x193-1626 y41-896 (tâm -114, 304). 2x2 | 2x2 | 1x1/1x1 xếp 5 cột, ô 260 px.
+        ["teabreak-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.2f),
+            cellPx = 260f,
+            cellSize = 1.1f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-543f, 304f),
+                ["Grid_2"] = new Vector2(16f, 304f),
+                ["Grid_3"] = new Vector2(445f, 434f),
+                ["Grid_4"] = new Vector2(445f, 174f),
+            },
+        },
+        // khaygochaua 843x616: lòng ~692x480 (vân gỗ cắt mask, đo theo tường) -> 3x2 ô 228 px.
+        ["teabreak-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 228f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(0f, 18f) },
+            frontPx = new Vector2(0f, 60f),
+        },
+        // bangotrunghoa 1775x1336: khay 5 ngăn (1 dọc trái + 4 vuông). Grid_1 ngăn trên-giữa, Grid_4 ngăn dưới-phải (đoán theo thứ tự đọc), ô 215 px.
+        ["teabreak-d"] = new LayoutOverride
+        {
+            containerName = "bangotrunghoa",
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 215f,
+            cellSize = 1.05f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-15.5f, 329f),
+                ["Grid_4"] = new Vector2(493f, -184f),
+            },
+            frontName = "",
+        },
+        // Bag05 1155x925 (khay đỏ trên khăn): lòng 780x543 -> 4x3 ô 180 px.
+        ["lunchbox-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 180f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-40f, -10.5f) },
+            frontPx = new Vector2(-0.5f, 8f),
+        },
+        // Bag06 910x810: lòng 733x508 -> 4x3 ô 170 px.
+        ["lunchbox-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 170f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(10f, 13.5f) },
+            frontPx = new Vector2(0f, 55f),
+        },
+        // hopnhua2 872x875: lòng 715x518 -> 4x3 ô 172 px.
+        ["lunchbox-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 172f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(1f, 22f) },
+            frontPx = new Vector2(0f, 36f),
+        },
+        // khaygiaydoan 848x663: lòng 696x429 -> 3x2 ô 214 px.
+        ["lunchbox-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 214f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 10.5f) },
+            frontPx = new Vector2(0.5f, 40f),
+        },
+        // bangodetrungbay 911x1044: tấm lót viền lượn ~877x805 tâm y 114 -> 3x3 ô 220 px (vuông nội tiếp).
+        ["workshopspace-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 220f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 114f) },
+        },
+        // bangotrongvuon 750x768: lòng 652x632 -> 3x3 ô 205 px.
+        ["workshopspace-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 205f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-3.5f, 2.5f) },
+        },
+        // khaygom 682x697: lòng ~518x518 tâm (-13, 48) -> 1 ô 250 px.
+        ["workshopspace-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 250f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-13f, 48f) },
+        },
     };
 }

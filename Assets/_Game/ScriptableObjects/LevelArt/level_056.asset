@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_056
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunchbox-e
+  background: {fileID: 21300000, guid: dcab6e7b74c39a44f88532840db76344, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 92139a654df8734489dcd2425732085f, type: 3}
+  containerFront: {fileID: 21300000, guid: 43ab78ad87c269b4d98c0ffbc41e2eb7, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.309906
+  containerFrontOffset: {x: 0.0031308408, y: 0.25046727}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.009392522, y: 2.4657478}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: khayhaicaiduigasong_2x2
+    sprite: {fileID: 21300000, guid: bc7784291bf739a498117eed0497b335, type: 3}
+  - defId: nhieukhoaitaygotvo_1x1
+    sprite: {fileID: 21300000, guid: 8936aa786e7fca24ab6974c1b4030e0b, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 3de00d0552bd3fc46af5e3350da32f29, type: 3}
+  - defId: batbotuotchien_2x2
+    sprite: {fileID: 21300000, guid: 1e6f822a52dee434da6f4eff235a132d, type: 3}
+  - defId: chaodaukembep_2x2
+    sprite: {fileID: 21300000, guid: 878c85e03d9611c4ba53324ba3173fb4, type: 3}
+  - defId: khayduigatambot_2x2
+    sprite: {fileID: 21300000, guid: b36442d617ea3bf4080835f80352e04b, type: 3}
+  - defId: nhieukhoaitaycatlat_2x1
+    sprite: {fileID: 21300000, guid: 5e882a8105bb6514db3c5c91e59ce1a9, type: 3}
+  - defId: goikhoaitaychien_1x2
+    sprite: {fileID: 21300000, guid: 0a31a79fb3042bb41a4802f94a605f95, type: 3}
+  - defId: goihaiduigachien_2x2
+    sprite: {fileID: 21300000, guid: 49b918ecf843fea4a857d4b6b49ff321, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: c88fcc4e1f150e84ea7749dd44061780, type: 3}
+  - {fileID: 21300000, guid: 5d8c868ffcaccf44888242fb3bf478e0, type: 3}
+  - {fileID: 21300000, guid: c17054f28cf421441ab24528cc9d1ea0, type: 3}
+  - {fileID: 21300000, guid: cc7f8f3834c331c40b18d6fb3a94e780, type: 3}
+  - {fileID: 21300000, guid: c3ce89d2123a86a449635bed0bdfc457, type: 3}
+  - {fileID: 21300000, guid: 5731be5bd28294d41a67c6067477744e, type: 3}
+  - {fileID: 21300000, guid: 33a2c3ff05cafec4fa83d1afe71810b6, type: 3}

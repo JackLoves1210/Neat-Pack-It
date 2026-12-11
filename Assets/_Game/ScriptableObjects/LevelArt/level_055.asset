@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_055
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: lunchbox-c
+  background: {fileID: 21300000, guid: 821b8a65acaf4e449960f6f055c1ed01, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 8d09003a3cf938143a3045226c7c9654, type: 3}
+  containerFront: {fileID: 21300000, guid: 489a5f9124d180845af387451f5db4b8, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 6.793488
+  containerFrontOffset: {x: 0, y: 0.2804651}
+  overlays: []
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0077906973, y: 2.5713954}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: larongbiencom_3x3
+    sprite: {fileID: 21300000, guid: c7666ce44e3f03a46a7d3ea9b9e76866, type: 3}
+  - defId: nhieuduachuotcarotsoi_1x2
+    sprite: {fileID: 21300000, guid: 45d4d89ff62de934ab21f193994e8cb2, type: 3}
+  - defId: nhieubothaisoi_1x2
+    sprite: {fileID: 21300000, guid: 9704e63c7fd8e22448094fbbdf4c9d2e, type: 3}
+  - defId: nhieucalatnho_1x2
+    sprite: {fileID: 21300000, guid: cf128f0929f025f429fad4f14d01d0e3, type: 3}
+  - defId: nhieubongcailuoc_1x1
+    sprite: {fileID: 21300000, guid: 866c9140e4212234998da1fcffe8af7a, type: 3}
+  - defId: daodai02_1x3
+    sprite: {fileID: 21300000, guid: 91899eb893b808b43b52faa90884d619, type: 3}
+  - defId: larongbiencomduachuotcarot_3x3
+    sprite: {fileID: 21300000, guid: 622dab40c1e467a44b740800fc0a7dbe, type: 3}
+  - defId: comcuonchay_1x3
+    sprite: {fileID: 21300000, guid: e3b508b11ef6dd947b3c8ab2817020ef, type: 3}
+  - defId: comcuonca_1x3
+    sprite: {fileID: 21300000, guid: f88cd22e8955c0f43b8cb161b3090899, type: 3}
+  - defId: larongbiencuonca_3x3
+    sprite: {fileID: 21300000, guid: 700cbe2fec0b9a6479442fdf6cd753ac, type: 3}
+  - defId: larongbiencuonbo_3x3
+    sprite: {fileID: 21300000, guid: 5756409044602e54c8807712adfbcaca, type: 3}
+  - defId: nhieumiengcomcuonchay_1x3
+    sprite: {fileID: 21300000, guid: a7ab5c4c149cc6b4388cc086f2de0070, type: 3}
+  - defId: nhieumiengcomcuonca_1x3
+    sprite: {fileID: 21300000, guid: 8f64e1112f01c804ab2a74219adc0ca4, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 92c873c09ec3a854799010031fdd43c0, type: 3}
+  - {fileID: 21300000, guid: 110a719cc70653b4c9513968025290c1, type: 3}
+  - {fileID: 21300000, guid: 4b4969f301f47054e9bd3003d0db45fe, type: 3}
+  - {fileID: 21300000, guid: 7ed0e819874525a448f61182aa3af71c, type: 3}
+  - {fileID: 21300000, guid: 39bd09999c2269b4a864c7e4a972f1b9, type: 3}
+  - {fileID: 21300000, guid: b75a0af4e5356ba458d5e322a5d52544, type: 3}
+  - {fileID: 21300000, guid: 87232b3b632b75642a93b9c7bbaadf10, type: 3}
+  - {fileID: 21300000, guid: d215f5a479e0c3043a096e5a762b06bf, type: 3}
+  - {fileID: 21300000, guid: 532bc160bab438f4cbdaa8054d9ff935, type: 3}

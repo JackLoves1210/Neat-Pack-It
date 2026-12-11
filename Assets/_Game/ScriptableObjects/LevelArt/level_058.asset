@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_058
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: workshopspace-b
+  background: {fileID: 21300000, guid: 24d88dfe4dd57284ea5d66156c9c5b85, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 0}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.7212481}
+  containerWidth: 5.7344
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.18}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: khunggolon_4x4
+    sprite: {fileID: 21300000, guid: 979974c364720e841853abdbe5d0838a, type: 3}
+  - defId: cuonvaitrang_4x1
+    sprite: {fileID: 21300000, guid: c1cebc39062b875498ec2c9109d0ed19, type: 3}
+  - defId: sungbanlen_2x2
+    sprite: {fileID: 21300000, guid: 1ca8cb859f2285f43a76051643d4319f, type: 3}
+  - defId: keo02_1x2
+    sprite: {fileID: 21300000, guid: aee62fef1e6c82c48ab81a5c1f7cc755, type: 3}
+  - defId: butchivevai_1x2
+    sprite: {fileID: 21300000, guid: 330c0b1839b37e343a0f24a0ecc8d793, type: 3}
+  - defId: tongdo_1x2
+    sprite: {fileID: 21300000, guid: 28de983ca17f77a4490f5ebca6f85b58, type: 3}
+  - defId: cuonlentrang_1x1
+    sprite: {fileID: 21300000, guid: d73f57d2c4ca0a84785bcb96c503dae2, type: 3}
+  - defId: cuonlencam_1x1
+    sprite: {fileID: 21300000, guid: 92b4355aa32f54e4dac8cca06c51f289, type: 3}
+  - defId: cuonlennau_1x1
+    sprite: {fileID: 21300000, guid: eb6d1c6aaa7640c45ac52eb1fe65d685, type: 3}
+  - defId: cuonlenbe_1x1
+    sprite: {fileID: 21300000, guid: a440878705f57294fb360b71067f894b, type: 3}
+  - defId: khunggovai_4x4
+    sprite: {fileID: 21300000, guid: 3a1a0752a92464342a936050883710aa, type: 3}
+  - defId: khungvaiveconmeo_4x4
+    sprite: {fileID: 21300000, guid: 27958aab362e67d4ba81ccce9f40244b, type: 3}
+  - defId: sungbanlentrang_2x2
+    sprite: {fileID: 21300000, guid: 0c8fb1b4a0eb8774091c8c58a753d5b2, type: 3}
+  - defId: sungbanlencam_2x2
+    sprite: {fileID: 21300000, guid: b18a43c85d0e26f43a7722c826672cfc, type: 3}
+  - defId: sungbanlennau_2x2
+    sprite: {fileID: 21300000, guid: fe47429dd55a4614394def3de05f8c16, type: 3}
+  - defId: sungbanlenbe_2x2
+    sprite: {fileID: 21300000, guid: 8e1395b12429f0d488432a9f5e3bfb78, type: 3}
+  - defId: khungvaitrang_4x4
+    sprite: {fileID: 21300000, guid: f1ac04fc383bc7842b92b4e1a5f3fac9, type: 3}
+  - defId: khungvaicam_4x4
+    sprite: {fileID: 21300000, guid: 75bd5fd9324445d408fc7d9a31b8515c, type: 3}
+  - defId: khungvaibe_4x4
+    sprite: {fileID: 21300000, guid: 858b88dcc04170b468990f75b9210f49, type: 3}
+  - defId: khungvainau_4x4
+    sprite: {fileID: 21300000, guid: 8e5276c32497da54aa2786d6804b8f0d, type: 3}
+  - defId: khungvaitrangcam_4x4
+    sprite: {fileID: 21300000, guid: 536c196feec586648b9e879a935d4143, type: 3}
+  - defId: khungvaitrangbe_4x4
+    sprite: {fileID: 21300000, guid: e0eb6701f3b646541acff60624056142, type: 3}
+  - defId: khungvaitrangnau_4x4
+    sprite: {fileID: 21300000, guid: ab9bb1527e5c4e649950a3946bf29f6d, type: 3}
+  - defId: khungvainaube_4x4
+    sprite: {fileID: 21300000, guid: 55ffcf2d5ec53a74db8b81a98fe0254d, type: 3}
+  - defId: khungvaitrangnaube_4x4
+    sprite: {fileID: 21300000, guid: a2c34cdd6c47aef4184234fbfa803c63, type: 3}
+  - defId: khungvaicambe_4x4
+    sprite: {fileID: 21300000, guid: 92c4f8a79f767434eb31ab400ae92b3c, type: 3}
+  - defId: khungvaitrangcambe_4x4
+    sprite: {fileID: 21300000, guid: 289c920196c33fa4a8400a887c836608, type: 3}
+  - defId: khungvainaucam_4x4
+    sprite: {fileID: 21300000, guid: 31be93a6ca4e2914d988f0b7e1811ccb, type: 3}
+  - defId: khungvaitrangcamnau_4x4
+    sprite: {fileID: 21300000, guid: 58f64159322847c4c934c9c32518aa57, type: 3}
+  - defId: khungvainaucambe_4x4
+    sprite: {fileID: 21300000, guid: 4897e5f021bc28a409ff8c4aec631c8f, type: 3}
+  - defId: khungvaixongvun_4x4
+    sprite: {fileID: 21300000, guid: 5c78b7ddaf5b47248b700a507de7dd40, type: 3}
+  - defId: tamthamcattronvun_4x4
+    sprite: {fileID: 21300000, guid: f09842ab881f8384087634aa8e493537, type: 3}
+  - defId: tamthamhoanthien_4x4
+    sprite: {fileID: 21300000, guid: 49de62a050ea991408bb748a5475e94d, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a52a3d0329cb85c4695ef15be3987a72, type: 3}
+  - {fileID: 21300000, guid: 298573b7965b81846bea187227f5a9f1, type: 3}
+  - {fileID: 21300000, guid: f7f2992ad9955eb41b9115777f022bfa, type: 3}
+  - {fileID: 21300000, guid: a53060d6c912f6744a04f4a935a88dd8, type: 3}
+  - {fileID: 21300000, guid: 6a3ef998951c2464e9662601863a6187, type: 3}
+  - {fileID: 21300000, guid: 1293b02339cd4544189ad9f48e94283d, type: 3}
+  - {fileID: 21300000, guid: 3ee7d062a5ea2874b89ec79c37556d7c, type: 3}
+  - {fileID: 21300000, guid: 7eed12042c5d81045bc60351ca358464, type: 3}
+  - {fileID: 21300000, guid: 98c1e64e875384a469855058c4882906, type: 3}
