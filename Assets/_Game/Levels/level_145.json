@@ -1,0 +1,237 @@
+{
+  "stageId": "journal-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "stickercogai_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickervay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickermu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickerbutterfly_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickerbonghoa_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickerquyensach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickerlycafe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickerlacay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickergaubong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickertraitim_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickercogaimacvay_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickercogaidoimu_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickercogaimacvaydoimu_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickergaubongtraitim_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "stickercogai_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "stickervay_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "stickermu_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "stickerbutterfly_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "stickerbonghoa_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "stickerquyensach_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "stickerlycafe_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "stickerlacay_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "stickergaubong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "stickertraitim_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "stickervay_1x2",
+        "stickercogai_2x3"
+      ],
+      "outputs": [
+        "stickercogaimacvay_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "stickermu_1x1",
+        "stickercogai_2x3"
+      ],
+      "outputs": [
+        "stickercogaidoimu_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "stickermu_1x1",
+        "stickercogaimacvay_2x3"
+      ],
+      "outputs": [
+        "stickercogaimacvaydoimu_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "stickervay_1x2",
+        "stickercogaidoimu_2x3"
+      ],
+      "outputs": [
+        "stickercogaimacvaydoimu_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "stickertraitim_1x1",
+        "stickergaubong_2x2"
+      ],
+      "outputs": [
+        "stickergaubongtraitim_2x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}
