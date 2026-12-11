@@ -239,5 +239,20 @@ public static partial class GameBuilder
                 ["Decor_10"] = new Vector3(440f, -320f, 0.6f),
             },
         },
+        // Gio01 1241x954: giỏ mây lót khăn, lòng ~765x579 px → lưới 4x3 ô 175 px. Món lấp 11/12 ô: ô (3,2) tắt,
+        // đặt hũ mứt (Decor_10) lên đó; giỏ bánh quy và 2 chai nước cam gác ngoài giỏ.
+        ["sweetdesert-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 175f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-10f, 49.5f) },
+            decor =
+            {
+                ["Decor_10"] = new Vector3(252.5f, 224.5f, 0.9f),
+                ["Decor_5"] = new Vector3(-470f, 370f, 0.6f),
+                ["Decor_7"] = new Vector3(540f, -300f, 0.55f),
+            },
+        },
     };
 }

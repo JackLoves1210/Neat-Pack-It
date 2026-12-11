@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_064
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: sweetdesert-a
+  background: {fileID: 21300000, guid: d837faf8943949644b72844a69060848, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 301fe901cb20092459c237b13101f6e6, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.502514
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 25894c3467f897f4487739e77c53b0e2, type: 3}
+    center: {x: 1.9334284, y: 4.3190284}
+    sortingOrder: -45
+    scale: 0.9
+  - sprite: {fileID: 21300000, guid: f0e6ac4e449d79a4eac9cdf66cb92423, type: 3}
+    center: {x: -3.598857, y: 5.4331427}
+    sortingOrder: -45
+    scale: 0.6
+  - sprite: {fileID: 21300000, guid: 1470804eed65e3e459fdcb59bc59023b, type: 3}
+    center: {x: 4.1348567, y: 0.30285716}
+    sortingOrder: -45
+    scale: 0.55
+  cellSize: 1.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.07657142, y: 2.9790285}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: ruouvangtrong_1x3
+    sprite: {fileID: 21300000, guid: 1f50d4423e7cd264ca1baf30168fa716, type: 3}
+  - defId: napchairuou_1x1
+    sprite: {fileID: 21300000, guid: bf040acea76954041b51d8a8c7aa0458, type: 3}
+  - defId: banhsungbo_1x2
+    sprite: {fileID: 21300000, guid: ba9456eb8af7f4e488c2c8af6850430b, type: 3}
+  - defId: miengbanhmi01_1x1
+    sprite: {fileID: 21300000, guid: a9f75fe193140ed4995b55af6b9adf94, type: 3}
+  - defId: lomutdaumo_1x1
+    sprite: {fileID: 21300000, guid: 81988e9a767c15f4e90d35114ba11ac3, type: 3}
+  - defId: daophet_1x2
+    sprite: {fileID: 21300000, guid: ff70bf31e850fb84c950ff261fb0490a, type: 3}
+  - defId: suadau_1x1
+    sprite: {fileID: 21300000, guid: ed98481664d9ca04e9939f6f404ac95a, type: 3}
+  - defId: ruouvangdong_1x3
+    sprite: {fileID: 21300000, guid: 6d6f426a2ef48614ab2d2c47e3dc37e1, type: 3}
+  - defId: daophetmut_1x2
+    sprite: {fileID: 21300000, guid: 47294cb157e099f4792fceea06b92bd6, type: 3}
+  - defId: miengbanhmiphetmut01_1x1
+    sprite: {fileID: 21300000, guid: 54c48b0e34ee1a145a86b138f1485146, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a918b0f4455b7844989b81db262950ee, type: 3}
+  - {fileID: 21300000, guid: 0d77032853da0184abbd4e0ec81a7d83, type: 3}
+  - {fileID: 21300000, guid: af1dfa52904225145a405a25dafe818f, type: 3}
+  - {fileID: 21300000, guid: 2207bc61eb3173d439b8355bc935cd5e, type: 3}
+  - {fileID: 21300000, guid: 7f93d4cf40cbd04469d8f6b7c57de56f, type: 3}
+  - {fileID: 21300000, guid: c96f74890c0000d49942934c9f54e6a2, type: 3}
