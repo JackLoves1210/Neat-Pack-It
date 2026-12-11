@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_087
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: painting-c
+  background: {fileID: 21300000, guid: a16f8e8551088ea42adbf3b57103f29b, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 559d595c56aa73c44b148036b46af4fc, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 0.6}
+  containerWidth: 6.7971764
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.8
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0757647, y: 2.992}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: buchinhadamchuacomaucamxanhtim_3x2
+    sprite: {fileID: 21300000, guid: 6216dcc69bf918e47b19414fca995887, type: 3}
+  - defId: tuypmauvang_1x2
+    sprite: {fileID: 21300000, guid: 26e6e25d28376964e8389ceb35b5797c, type: 3}
+  - defId: tuypmauxanhduong_1x2
+    sprite: {fileID: 21300000, guid: 67eede59115abae47a5c7a5e966baf46, type: 3}
+  - defId: bangphamauhaichomaudomotmauxanh_2x2
+    sprite: {fileID: 21300000, guid: b6ab7c501a12a6b419a1445ec3854945, type: 3}
+  - defId: butlong_1x2
+    sprite: {fileID: 21300000, guid: 08411816385c7d942a91eeea7f75405f, type: 3}
+  - defId: bangphamaucam_2x2
+    sprite: {fileID: 21300000, guid: 49edeba890b34594a90e976fbbf89a51, type: 3}
+  - defId: bangphamautim_2x2
+    sprite: {fileID: 21300000, guid: 3b3b04ef90bf5a947880a70be8efe219, type: 3}
+  - defId: bangphamaudaydu_2x2
+    sprite: {fileID: 21300000, guid: 59e274b54c42b504dbf961e7a640b1a0, type: 3}
+  - defId: butlongmautim_2x1
+    sprite: {fileID: 21300000, guid: 9a986b035cf577f43a1e583f309d1fc8, type: 3}
+  - defId: butlongmauxanhla_2x1
+    sprite: {fileID: 21300000, guid: caa2a53930c131d4fba19826314680a5, type: 3}
+  - defId: butlongmaucam_2x1
+    sprite: {fileID: 21300000, guid: 3fcadb1348b347148ac85c0e933a35a6, type: 3}
+  - defId: buctranhmautim_3x2
+    sprite: {fileID: 21300000, guid: 7064f4f8cc05e2749916012c3a9af5e2, type: 3}
+  - defId: buctranhmauxanhla_3x2
+    sprite: {fileID: 21300000, guid: c85a71f91c572ac45af673db40a8d2d6, type: 3}
+  - defId: buctranhmaucam_3x2
+    sprite: {fileID: 21300000, guid: 4cdc6262aa666d04c8696f271733ffd5, type: 3}
+  - defId: buctranhmautimxanh_3x2
+    sprite: {fileID: 21300000, guid: edb0ac34ae6f1364e9bc57af96bb880c, type: 3}
+  - defId: buctranhmautimcam_3x2
+    sprite: {fileID: 21300000, guid: 54a4c600b72008348ae5b278ff65d1dd, type: 3}
+  - defId: buctranhmauxanhcam_3x2
+    sprite: {fileID: 21300000, guid: 8892886384d92a3468b30ebc51c4d6e2, type: 3}
+  - defId: buctranhhoanthienadam_3x2
+    sprite: {fileID: 21300000, guid: 7f5085c2d96dd474792ba43638769dc1, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 058b73fa17bd06a40b69d17a0bf73d76, type: 3}
+  - {fileID: 21300000, guid: 5eeb3feb70de639478a1b6cdf5f60f39, type: 3}
+  - {fileID: 21300000, guid: 4c5e4090df9cb154f96ada9ba60c42f9, type: 3}
+  - {fileID: 21300000, guid: aa0fa1e356a81ef4c867d760ee16b42f, type: 3}
+  - {fileID: 21300000, guid: d385a2a064e23474e87ec5e7d5665832, type: 3}
+  - {fileID: 21300000, guid: 815da6b79481ab0469238154a67218ac, type: 3}
+  - {fileID: 21300000, guid: bd65e8c03b597844e8044c2bc9b1b1cd, type: 3}
+  - {fileID: 21300000, guid: fbbada9cbdb28d14d88372530d590171, type: 3}
+  - {fileID: 21300000, guid: ff30082947be9044583f5d977934b91a, type: 3}
+  - {fileID: 21300000, guid: 9c6d1fba8c3392e4b81173d94f9bc362, type: 3}
