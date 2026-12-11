@@ -1,0 +1,229 @@
+{
+  "stageId": "petspace-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "nhieutamgo_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thungsondo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "concholonngu_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conchodoi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "concorginamhinhchuL_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,1",
+        "1,1",
+        "1,0"
+      ],
+      "usableTimes": 0
+    },
+    {
+      "id": "conshibangoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khanquangtamgiac_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cucxuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuongsonvang_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuongchogo_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuongchongu_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conshibangoibuockhan_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conchogapxuong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "nhieutamgo_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "bua_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "thungsondo_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "concholonngu_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "conchodoi_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "concorginamhinhchuL_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "conshibangoi_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khanquangtamgiac_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "cucxuong_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "bua_1x2",
+        "nhieutamgo_3x3"
+      ],
+      "outputs": [
+        "chuongsonvang_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thungsondo_1x1",
+        "chuongsonvang_3x2"
+      ],
+      "outputs": [
+        "chuongchogo_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "concholonngu_1x2",
+        "chuongchogo_3x2"
+      ],
+      "outputs": [
+        "chuongchongu_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khanquangtamgiac_1x1",
+        "conshibangoi_1x1"
+      ],
+      "outputs": [
+        "conshibangoibuockhan_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cucxuong_1x1",
+        "conchodoi_1x2"
+      ],
+      "outputs": [
+        "conchogapxuong_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
