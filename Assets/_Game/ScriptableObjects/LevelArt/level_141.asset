@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_141
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: foodinthedish-b
+  background: {fileID: 21300000, guid: 64bf6e07bd2cfeb4d8df5fa1fc6f65e1, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 94eedce081b0a8e41953d0e2fd849e0b, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 8.787467
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.2
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.8232}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: banhtaco_2x1
+    sprite: {fileID: 21300000, guid: 1339b5e590dac20419c003e36633dce9, type: 3}
+  - defId: dianhantaco_2x2
+    sprite: {fileID: 21300000, guid: b233013d6eec9cc4a9bfdc1951a276ee, type: 3}
+  - defId: batsotsalsa_1x1
+    sprite: {fileID: 21300000, guid: 5594e359c8d9a0e4ea232f621af26adf, type: 3}
+  - defId: batsotguacamole_1x1
+    sprite: {fileID: 21300000, guid: f2525d9093613144e80629263f242666, type: 3}
+  - defId: nhieuquacachuabi_2x1
+    sprite: {fileID: 21300000, guid: 1cdd4d5ee134d8045a7025ff0273b4af, type: 3}
+  - defId: rauxalach_2x2
+    sprite: {fileID: 21300000, guid: ee93bc22661b7f94b984515ca95ae492, type: 3}
+  - defId: daongan_2x1
+    sprite: {fileID: 21300000, guid: 65a8fc006fed20f4190a5dab974d8610, type: 3}
+  - defId: nhieumiengchanh_1x1
+    sprite: {fileID: 21300000, guid: a628b5c20d06e0540bb09d58d9e56862, type: 3}
+  - defId: batotsung_1x1
+    sprite: {fileID: 21300000, guid: a8bb1e17b115b904d91316bd7ee47e4b, type: 3}
+  - defId: battrong_1x1
+    sprite: {fileID: 21300000, guid: 203803bc1b2b1ff4fb083fd6b4b87d66, type: 3}
+  - defId: miengbo_2x1
+    sprite: {fileID: 21300000, guid: a12909f78ce7fc04aa5141320b342655, type: 3}
+  - defId: cuhanhtay_2x2
+    sprite: {fileID: 21300000, guid: 1bb28be5ddd37594483482f2b3661cb6, type: 3}
+  - defId: banhtacoconhan_2x1
+    sprite: {fileID: 21300000, guid: b577a72ed1a1e024084edb45dcd089e6, type: 3}
+  - defId: cachuabicathatluu_2x1
+    sprite: {fileID: 21300000, guid: 77c20769c5f66c04390cd4b99b62f6a8, type: 3}
+  - defId: rauxalachcat_2x2
+    sprite: {fileID: 21300000, guid: ffa01a698e066ae49bf0edec2f580188, type: 3}
+  - defId: batcachuabi_1x1
+    sprite: {fileID: 21300000, guid: 3ddad3d445e05964d83a5cd90c46d0cd, type: 3}
+  - defId: batrauxalach_1x1
+    sprite: {fileID: 21300000, guid: 843b3393bc7fec64ca0021f30f5097df, type: 3}
+  - defId: batcachuaxalach_1x1
+    sprite: {fileID: 21300000, guid: de19c3357d38f9e46a0cb8942d5981ef, type: 3}
+  - defId: cuhanhtaycathatluu_2x2
+    sprite: {fileID: 21300000, guid: 22292b1b90bc37542b965e8829e0aba3, type: 3}
+  - defId: bathanhtay_1x1
+    sprite: {fileID: 21300000, guid: f485dfed224c6a9458e54024e15126bb, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: f6561eac6b1830f42bc6e305f0d448e6, type: 3}
+  - {fileID: 21300000, guid: 0ee3ad1f9f51d5c49b7df5609134d4a8, type: 3}
+  - {fileID: 21300000, guid: 64e133de1471220418f26a8c8a517727, type: 3}
+  - {fileID: 21300000, guid: 5d26308eb4539f846bb23b28087cc041, type: 3}
+  - {fileID: 21300000, guid: 738e99d14a48f6042aba524099916b18, type: 3}
