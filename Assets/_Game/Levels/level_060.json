@@ -1,0 +1,222 @@
+{
+  "stageId": "workshopspace-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 1,
+      "height": 1,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "cucdatsettranglon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giaynham_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quaidatsetmautrang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banxoay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaynung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xodungmenxanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocgommautrangnham_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocgommautrang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocgomganquai_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocgomphumenxanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungbinh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocgom_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [
+        "0,0"
+      ],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "cucdatsettranglon_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "giaynham_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0,
+      "usableTimes": 1
+    },
+    {
+      "def": "quaidatsetmautrang_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "banxoay_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3,
+      "usableTimes": 2,
+      "locked": true
+    },
+    {
+      "def": "lonung_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3,
+      "locked": true
+    },
+    {
+      "def": "khaynung_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "xodungmenxanh_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "cucdatsettranglon_1x2",
+        "banxoay_2x2"
+      ],
+      "outputs": [
+        "binhnuocgommautrangnham_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "giaynham_1x1",
+        "binhnuocgommautrangnham_2x2"
+      ],
+      "outputs": [
+        "binhnuocgommautrang_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "quaidatsetmautrang_1x2",
+        "binhnuocgommautrang_2x2"
+      ],
+      "outputs": [
+        "binhnuocgomganquai_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "binhnuocgomganquai_2x2",
+        "xodungmenxanh_2x2"
+      ],
+      "outputs": [
+        "binhnuocgomphumenxanh_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "binhnuocgomphumenxanh_2x2",
+        "khaynung_2x2"
+      ],
+      "outputs": [
+        "khaydungbinh_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungbinh_2x2",
+        "lonung_2x2"
+      ],
+      "outputs": [
+        "binhnuocgom_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "stageId": "workshopspace-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "lothuyvuong_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidat_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keo02_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungcoreu_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungsoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungthanhoattinh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuloaicay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhago_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banghego_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhxitnuoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tudatmo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhsoi_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhthan_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhsoithan_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhsoithandat_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatcoreu_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatcocay_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatconha_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatcobanghe_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatcocaynha_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatcocayghe_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuytinhdatconhaghe_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lothuydecorxong_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "loterrarium_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "lothuyvuong_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "tuidat_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "keo02_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "khaydungcoreu_2x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "khaydungsoi_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khaydungthanhoattinh_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "nhieuloaicay_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "nhago_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "banghego_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "binhxitnuoc_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "keo02_1x2",
+        "tuidat_2x2"
+      ],
+      "outputs": [
+        "tudatmo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungsoi_1x1",
+        "lothuyvuong_3x3"
+      ],
+      "outputs": [
+        "lothuytinhsoi_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungthanhoattinh_1x1",
+        "lothuyvuong_3x3"
+      ],
+      "outputs": [
+        "lothuytinhthan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungthanhoattinh_1x1",
+        "lothuytinhsoi_3x3"
+      ],
+      "outputs": [
+        "lothuytinhsoithan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungsoi_1x1",
+        "lothuytinhthan_3x3"
+      ],
+      "outputs": [
+        "lothuytinhsoithan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tudatmo_2x2",
+        "lothuytinhsoithan_3x3"
+      ],
+      "outputs": [
+        "lothuytinhsoithandat_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaydungcoreu_2x1",
+        "lothuytinhsoithandat_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcoreu_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuloaicay_2x2",
+        "lothuytinhdatcoreu_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcocay_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhago_1x1",
+        "lothuytinhdatcoreu_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatconha_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banghego_1x1",
+        "lothuytinhdatcoreu_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcobanghe_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuloaicay_2x2",
+        "lothuytinhdatconha_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcocaynha_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuloaicay_2x2",
+        "lothuytinhdatcobanghe_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcocayghe_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhago_1x1",
+        "lothuytinhdatcocay_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcocaynha_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhago_1x1",
+        "lothuytinhdatcobanghe_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatconhaghe_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banghego_1x1",
+        "lothuytinhdatcocay_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatcocayghe_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banghego_1x1",
+        "lothuytinhdatconha_3x3"
+      ],
+      "outputs": [
+        "lothuytinhdatconhaghe_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banghego_1x1",
+        "lothuytinhdatcocaynha_3x3"
+      ],
+      "outputs": [
+        "lothuydecorxong_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhago_1x1",
+        "lothuytinhdatcocayghe_3x3"
+      ],
+      "outputs": [
+        "lothuydecorxong_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuloaicay_2x2",
+        "lothuytinhdatconhaghe_3x3"
+      ],
+      "outputs": [
+        "lothuydecorxong_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "binhxitnuoc_1x2",
+        "lothuydecorxong_3x3"
+      ],
+      "outputs": [
+        "loterrarium_3x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

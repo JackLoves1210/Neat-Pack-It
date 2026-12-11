@@ -34,6 +34,10 @@ public class PuzzleRules
         /// <summary>Lượt dùng còn lại khi là công cụ giữ lại; 0 = không giới hạn.</summary>
         public int Uses;
         public bool Locked;
+        /// <summary>Lineage (GDD 2.3): công cụ có giới hạn lượt đã bị "nuốt" vào món này — defId và lượt còn lại. null = không có.</summary>
+        public List<KeyValuePair<string, int>> Carried;
+        /// <summary>Chuỗi ổn định của Carried, dùng cho khoá trạng thái của bot.</summary>
+        public string CarriedKey => Carried == null || Carried.Count == 0 ? "" : "{" + string.Join(",", Carried.ConvertAll(kv => kv.Key + ":" + kv.Value)) + "}";
         public IEnumerable<Cell> Cells() { foreach (var c in Def.Cells) yield return Pos + c; }
     }
 
@@ -100,7 +104,7 @@ public class PuzzleRules
         var c = new PuzzleRules();
         foreach (var kv in Grids) c.Grids[kv.Key] = kv.Value;   // lưới không đổi -> dùng chung
         foreach (var kv in Defs) c.Defs[kv.Key] = kv.Value;
-        foreach (var b in Blocks.Values) c.Blocks[b.Uid] = new Block { Uid = b.Uid, Def = b.Def, GridId = b.GridId, Pos = b.Pos, Uses = b.Uses, Locked = b.Locked };
+        foreach (var b in Blocks.Values) c.Blocks[b.Uid] = new Block { Uid = b.Uid, Def = b.Def, GridId = b.GridId, Pos = b.Pos, Uses = b.Uses, Locked = b.Locked, Carried = b.Carried == null ? null : new List<KeyValuePair<string, int>>(b.Carried) };
         c.rules.AddRange(rules);
         c.nextUid = nextUid;
         return c;
@@ -259,6 +263,26 @@ public class PuzzleRules
         if (keepTarget && target.Uses > 0 && --target.Uses == 0) keepTarget = false;
         if (keepDrag && drag.Uses > 0 && --drag.Uses == 0) keepDrag = false;
 
+        // Lineage "nuốt rồi trả": công cụ có giới hạn lượt bị tiêu vào output khác thì output mang theo lượt còn lại;
+        // khi một rule sau trả lại đúng công cụ đó, nó quay về với lượt còn lại trừ 1 (hết lượt thì không trả).
+        var carried = new List<KeyValuePair<string, int>>();
+        foreach (var (blk, kept) in new[] { (target, keepTarget), (drag, keepDrag) })
+        {
+            if (kept) continue;   // công cụ giữ lại thì giữ luôn lineage của nó
+            if (blk.Carried != null) carried.AddRange(blk.Carried);
+            if (blk.Def.Uses > 0 && blk.Uses > 0 && rule.outputs.Length > 0 && System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0)
+                carried.Add(new KeyValuePair<string, int>(blk.Def.Id, blk.Uses));
+        }
+        var outs = new List<string>(); var outUses = new List<int>();   // outUses: lượt còn lại nếu là công cụ được trả, 0 = món mới
+        foreach (var id in spawn)
+        {
+            int k = carried.FindIndex(kv => kv.Key == id);
+            if (k < 0) { outs.Add(id); outUses.Add(0); continue; }
+            int left = carried[k].Value - 1;
+            carried.RemoveAt(k);
+            if (left > 0) { outs.Add(id); outUses.Add(left); }   // hết lượt thì không trả lại
+        }
+
         if (!keepDrag)
         {
             Blocks.Remove(dragUid);
@@ -270,9 +294,13 @@ public class PuzzleRules
             events?.Add(new RuleEvent { Type = EventType.Removed, Uid = targetUid, GridId = gridId, Pos = pos });
         }
 
-        foreach (var outId in spawn)
+        bool carriedGiven = false;
+        for (int si = 0; si < outs.Count; si++)
         {
+            string outId = outs[si];
             var nb = AddBlock(outId, "__held", pos);
+            if (outUses[si] > 0) nb.Uses = outUses[si];
+            else if (!carriedGiven && carried.Count > 0) { nb.Carried = carried; carriedGiven = true; }
             if (IsFree(nb.Def, gridId, pos, nb.Uid))
             {
                 nb.GridId = gridId;

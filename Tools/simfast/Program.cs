@@ -34,7 +34,7 @@ static class Program
         return fail == 0 ? 0 : 1;
     }
 
-    static string MKey(PuzzleRules r) => string.Join(";", r.Blocks.Values.Select(b => b.Def.Id + "#" + b.Uses + (b.Locked ? "L" : "")).OrderBy(s => s));
+    static string MKey(PuzzleRules r) => string.Join(";", r.Blocks.Values.Select(b => b.Def.Id + "#" + b.Uses + b.CarriedKey + (b.Locked ? "L" : "")).OrderBy(s => s));
 
     static List<string> Solve(PuzzleRules start, out int mergeCount)
     {

@@ -50,7 +50,7 @@ static class Program
     static string Kind(BlockDef d) => ruleIds.Contains(d.Id) ? d.Id : "shape:" + d.Tag + ":" + string.Join(" ", d.Cells.Select(c => c.ToString()));
 
     static string Key(Node n) => string.Join(";", n.R.Blocks.Values
-        .Select(b => Kind(b.Def) + (b.Uses > 0 ? "#" + b.Uses : "") + "@" + b.GridId + (b.GridId == PuzzleRules.InventoryId ? "" : b.Pos.ToString()))
+        .Select(b => Kind(b.Def) + (b.Uses > 0 ? "#" + b.Uses : "") + b.CarriedKey + "@" + b.GridId + (b.GridId == PuzzleRules.InventoryId ? "" : b.Pos.ToString()))
         .OrderBy(s => s)) + "|" + string.Join(",", n.Skipped.OrderBy(s => s));
 
     static readonly int MaxStates = int.TryParse(Environment.GetEnvironmentVariable("SIM_MAX_STATES"), out var m) ? m : 500000;
@@ -127,7 +127,7 @@ static class Program
             var blk = r.Blocks[u];
             if (blk.GridId != PuzzleRules.InventoryId || blk.Locked || blk.Def.Trash) continue;
             trayCells += blk.Def.Cells.Count();
-            if (!tried.Add(Kind(blk.Def) + "#" + blk.Uses)) continue;   // cùng loại: thử 1 cái là đủ
+            if (!tried.Add(Kind(blk.Def) + "#" + blk.Uses + blk.CarriedKey)) continue;   // cùng loại: thử 1 cái là đủ
             foreach (var c in blk.Def.Cells)
             {
                 var p = new Cell(target.x - c.x, target.y - c.y);
