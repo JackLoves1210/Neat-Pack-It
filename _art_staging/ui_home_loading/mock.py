@@ -31,7 +31,9 @@ def loading():
     cv.alpha_composite(fill, (int(W/2-S('00_Khoi_dong_Loading/6_hieu_ung/ui_loadingbar_2.png').width/2), int(H/2+580-fill.height/2)))
     text(cv, '62%', 48, TXT, (W/2, H/2+660)); return cv
 def home():
-    cv = cover('00_Khoi_dong_Loading/4_nen/ui_BG.png')
+    hb = '10_Trang_chu_Home/4_nen/bg_home.png'
+    has = (OV and os.path.exists(os.path.join(OV, hb))) or os.path.exists(A + hb)
+    cv = cover(hb if has else '00_Khoi_dong_Loading/4_nen/ui_BG.png')
     x, y, w, h = place(cv, S('08_Thang_Win/2_icon/ui_heart_currency.png'), 'TL', (190, -85), 1.1); text(cv, '24', 54, LIGHT, (x+w/2+42, y+h/2-2), True)
     place(cv, S('10_Trang_chu_Home/1_nut/btn_setting.png'), 'TR', (-90, -85), 1.1)
     place(cv, S('00_Khoi_dong_Loading/5_chu_logo/ui_logo.png'), 'TC', (0, -265), 0.5)

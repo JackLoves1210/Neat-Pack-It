@@ -117,7 +117,8 @@ public static partial class GameBuilder
     {
         var ui = NewCanvasRoot<HomeScreen>("HomeScreen");
         ui.isAnimFadeBg = false;
-        CoverImage(ui.transform, "bg", ctx.homeBg);
+        // Home có nền riêng; thiếu file thì dùng nền Loading.
+        CoverImage(ui.transform, "bg", ctx.homeScreenBg != null ? ctx.homeScreenBg : ctx.homeBg);
 
         var safe = NewSafeArea(ui.transform);
 

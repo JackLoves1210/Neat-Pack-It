@@ -22,7 +22,7 @@ public static partial class GameBuilder
         public Material outlineFont;
 
         // Nền + logo + loading
-        public Sprite homeBg, gameBg, logo, loadingText, loadingBarBg, loadingBarFill;
+        public Sprite homeBg, homeScreenBg, gameBg, logo, loadingText, loadingBarBg, loadingBarFill;
 
         // Home
         public Sprite page, chapterUnderline, cardLocked, cardCurrent, cardDone, cardBadge, lockIcon;
@@ -50,6 +50,7 @@ public static partial class GameBuilder
             "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat");
 
         ctx.homeBg = UI(ctx, "00_Khoi_dong_Loading/4_nen/ui_BG.png");
+        ctx.homeScreenBg = UI(ctx, "10_Trang_chu_Home/4_nen/bg_home.png");
         ctx.gameBg = UI(ctx, "10_Trang_chu_Home/4_nen/BG32.png");
         ctx.logo = UI(ctx, "00_Khoi_dong_Loading/5_chu_logo/ui_logo.png");
         ctx.loadingText = UI(ctx, "00_Khoi_dong_Loading/5_chu_logo/ui_loading_text.png");
