@@ -1,0 +1,7 @@
+# Home + Loading reskin (2026-12-12), chat ChatGPT "Create Packing Game Sprite Sheet"
+# home_bg  : phòng ấm (tường đào, dây đèn + cờ, cửa sổ tròn, sàn gỗ, thảm, vali, monstera, sách) -> home_bg2: dời dây cờ xuống chừa 14% trên (CoverImage cắt mép trên)
+#            pwarp lên 1024x2048: y "0:0,500:500,1150:1662,1536:2048" (giãn phần tường giữa)
+# page     : trang scrapbook kem + washi tape -> page2: bỏ hoa/sao góc dưới (đè tên level)
+# cards    : 3 khung thẻ (polaroid/mint phát sáng/phong bì kraft), gridsplit 3x1; polaroid: lật góc trái-dưới sang phải để bỏ sticker sao (đè hàng sao)
+# btns     : khung thanh loading da + ruột sọc kẹo (ruột đặt vừa rãnh: 603x37 tại (34,6) trong canvas 671x49); nút Play mới giống bản cũ -> giữ bản cũ
+# mock.py  : dựng thử Loading + Home theo GameBuilder (không phải ảnh chụp Unity)
