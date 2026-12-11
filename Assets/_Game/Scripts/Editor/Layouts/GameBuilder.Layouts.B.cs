@@ -284,5 +284,22 @@ public static partial class GameBuilder
                 ["bohoa_1x2"] = new Vector3(-430f, -420f, 0.5f),
             },
         },
+        // hopquanoel 837x1025: hộp Noel mở nắp (nắp dựng phía trên), đáy ~650x507 px → lưới 6x5 ô 100 px.
+        // Bảng khít 30 ô: 5 đồ trang trí nhỏ đặt trên nắp.
+        ["eventbox-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 100f,
+            cellSize = 0.85f,
+            grids = { ["Grid_1"] = new Vector2(8.5f, -105f) },
+            decor =
+            {
+                ["decor_64_1"] = new Vector3(-240f, 380f, 0.9f),
+                ["decor_64_2"] = new Vector3(-90f, 420f, 0.9f),
+                ["decor_64_3"] = new Vector3(40f, 400f, 0.9f),
+                ["decor_64_4"] = new Vector3(170f, 420f, 0.9f),
+                ["decor_64_5"] = new Vector3(290f, 380f, 0.9f),
+            },
+        },
     };
 }
