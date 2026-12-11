@@ -23,3 +23,4 @@ Ghi chú: cá L12 còn chấm mắt -> noeye.py. Dao L12 dùng lại dao L11. Kh
 # L21 sheet skincare ; L22 sheet mùa đông ; L21 túi hồng ; L22 vali kem ; TR_bg (sàn gỗ) ; L23 sheet quần áo/giày ; L23 vali xanh
 # L24 sheet 16 món (cắt bằng gridsplit.py) ; L24 vali mở ngang ; L25 sheet đồ vẽ (6 biến thể hộp bút ghép bằng pouch.py) ; L25 hộp gỗ ; DS_bg (dã ngoại) ; L24 thảm BG24_2 ; L21/L22/L23 win
 # Tổng ảnh ChatGPT cả batch L11–25: ~58
+# Sửa sau test của Dev: túi lưới _top L17–L21 làm nhìn xuyên bằng meshify.py (cắt phần trên viền, cắt theo silhouette cũ ở L17, mắt lưới alpha theo độ sáng, lấp lại khoá bị thủng); máy sấy L24 bỏ nền trắng trong vòng dây.
