@@ -513,5 +513,44 @@ public static partial class GameBuilder
                 ["Grid_4"] = new Vector2(190f, 295f),
             },
         },
+        // thunggiaycaytrong 1389x1153: thùng giấy, đáy ~1110x768 px (tâm lệch -2, +38) → lưới 5x4 ô 185 px; _top là mép trước.
+        // BG_garden-a_1 (bàn đá) lót dưới thùng.
+        ["garden-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 185f,
+            cellSize = 1.25f,
+            containerName = "thunggiaycaytrong",
+            grids = { ["Grid_1"] = new Vector2(-2f, 38f) },
+            underlays = { ["BG_garden-a_1"] = new Vector3(0f, -180f, 1.05f) },
+        },
+        // vuonco 1411x1007: mảng cỏ, ~1266x954 px (tâm lệch -10, +10) → lưới 5x4 ô 225 px; bồn cây anh đào ở góc trên phải.
+        ["garden-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 225f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-10f, 10f) },
+            decor = { ["boncayanhdaolon_2x3"] = new Vector3(560f, 560f, 0.55f) },
+        },
+        // gionan 1263x1200: giỏ mây lót khăn, khăn ~963x808 px (tâm lệch +11, -52) → lưới 5x4 ô 185 px; _top là vành trước.
+        ["garden-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 185f,
+            cellSize = 1.35f,
+            grids = { ["Grid_1"] = new Vector2(11f, -52f) },
+        },
+        // Dùng bồn gỗ bangohaitangtrongvuon_top 1422x1123 làm khung (lòng ~1224x840 px): Grid_1 5x2 ở trên, Grid_2 5x3 ở dưới, ô 160 px.
+        // Chân kệ bangohaitangtrongvuon và Grid_white không dùng.
+        ["garden-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 160f,
+            cellSize = 1.07f,
+            containerName = "bangohaitangtrongvuon_top",
+            frontName = "",
+            grids = { ["Grid_1"] = new Vector2(-12f, 304f), ["Grid_2"] = new Vector2(-12f, -115f) },
+        },
     };
 }
