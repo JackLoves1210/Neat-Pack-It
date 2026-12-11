@@ -580,6 +580,7 @@ public static partial class GameBuilder
             containerCenter = new Vector2(0f, 2.6f),
             cellPx = 175f,
             cellSize = 1.5f,
+            frontPx = new Vector2(0f, 28f),
             grids = { ["Grid_1"] = new Vector2(4f, 12f) },
         },
         ["campcook-a"] = new LayoutOverride
@@ -612,6 +613,72 @@ public static partial class GameBuilder
             frontName = "",
             grids = { ["Grid_1"] = new Vector2(-22f, 81f) },
             underlays = { ["bepluacamping_glow"] = new Vector3(0f, 0f, 0.62f) },
+        },
+        ["eventgift-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 205f,
+            cellSize = 1.4f,
+            frontPx = new Vector2(0f, 51f),
+            grids = { ["Grid_1"] = new Vector2(0f, 49f) },
+        },
+        ["eventgift-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 205f,
+            cellSize = 1.25f,
+            grids = { ["Grid_1"] = new Vector2(0f, -34f) },
+        },
+        ["eventgift-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 125f,
+            cellSize = 0.85f,
+            frontName = "",
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-233f, -93f), ["Grid_2"] = new Vector2(43f, -93f),
+                ["Grid_3"] = new Vector2(-233f, 242f), ["Grid_4"] = new Vector2(43f, 242f),
+                ["Grid_5"] = new Vector2(259f, 50f),
+            },
+        },
+        ["eventgift-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 135f,
+            cellSize = 0.85f,
+            grids = { ["Grid_1"] = new Vector2(-232f, -136f), ["Grid_2"] = new Vector2(222f, -136f) },
+        },
+        ["fastfood-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.6f,
+            frontPx = new Vector2(-1f, 66f),
+            grids = { ["Grid_1"] = new Vector2(0f, 37f) },
+        },
+        ["fastfood-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 210f,
+            cellSize = 1.8f,
+            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
+        },
+        ["fastfood-g"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.3f,
+            frontPx = new Vector2(-3f, 61f),
+            grids = { ["Grid_1"] = new Vector2(0f, 25f) },
+        },
+        ["fastfood-h"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.25f,
+            frontPx = new Vector2(-1f, 47f),
+            grids = { ["Grid_1"] = new Vector2(-4f, 25f) },
         },
     };
 }
