@@ -325,5 +325,21 @@ public static partial class GameBuilder
                 ["cuontrecuoncomcuon_2x1"] = new Vector3(200f, -400f, 0.45f),
             },
         },
+        // 2_khung_chua có 4 ảnh: khung = bangosushi 989x610 (mặt bàn ~967x533 px, tâm lệch lên 33.5) → lưới 3x2 ô 240 px.
+        // Lót dưới: chiếu tatami BG42_1 và lá trúc bangosushi_1 ló ra góc trên-trái. Ending_42_03 (bàn gỗ tối) không dùng.
+        ["sushi-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 240f,
+            cellSize = 1.6f,
+            containerName = "bangosushi",
+            frontName = "",
+            grids = { ["Grid_1"] = new Vector2(0f, 33.5f) },
+            underlays =
+            {
+                ["BG42_1"] = new Vector3(0f, -120f, 0.62f),
+                ["bangosushi_1"] = new Vector3(-430f, 250f, 0.9f),
+            },
+        },
     };
 }
