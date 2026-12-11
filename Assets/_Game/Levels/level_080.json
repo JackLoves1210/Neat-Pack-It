@@ -1,0 +1,494 @@
+{
+  "stageId": "fastfood-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "roraucuxalachcatimcachuaban_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bonnuocrua_4x2",
+      "width": 4,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaokembep_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diaboxaytamgiavi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xengdaothit_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haibanhtacochienvocung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haiquaboban_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coichayda_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batgiavitoiotraumuibam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dorauruasach_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diarauthailuu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaothitboxay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0,
+      "locked": true
+    },
+    {
+      "id": "diathitbochin_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haiquabo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haiquabocat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coigiavi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coinghienbo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coisotguacamole_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacothitbo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacorau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacosot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacothitrau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacothitsot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacorausot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "haitacohoanthien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "roraucuxalachcatimcachuaban_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "bonnuocrua_4x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4,
+      "usableTimes": 2,
+      "locked": true
+    },
+    {
+      "def": "chaokembep_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "locked": true
+    },
+    {
+      "def": "diaboxaytamgiavi_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "xengdaothit_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "haibanhtacochienvocung_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0,
+      "usableTimes": 2
+    },
+    {
+      "def": "haiquaboban_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "coichayda_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "batgiavitoiotraumuibam_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "roraucuxalachcatimcachuaban_2x2",
+        "bonnuocrua_4x2"
+      ],
+      "outputs": [
+        "dorauruasach_2x2",
+        "bonnuocrua_4x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongan_1x2",
+        "dorauruasach_2x2"
+      ],
+      "outputs": [
+        "diarauthailuu_2x2",
+        "daongan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diaboxaytamgiavi_2x2",
+        "chaokembep_2x2"
+      ],
+      "outputs": [
+        "chaothitboxay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xengdaothit_1x2",
+        "chaothitboxay_2x2"
+      ],
+      "outputs": [
+        "diathitbochin_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongan_1x2",
+        "haiquabo_2x1"
+      ],
+      "outputs": [
+        "haiquabocat_2x1",
+        "daongan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batgiavitoiotraumuibam_1x1",
+        "coichayda_2x2"
+      ],
+      "outputs": [
+        "coigiavi_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "haiquabocat_2x1",
+        "coichayda_2x2"
+      ],
+      "outputs": [
+        "coinghienbo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "haiquabocat_2x1",
+        "coigiavi_2x2"
+      ],
+      "outputs": [
+        "coisotguacamole_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batgiavitoiotraumuibam_1x1",
+        "coinghienbo_2x2"
+      ],
+      "outputs": [
+        "coisotguacamole_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitbochin_2x2",
+        "haibanhtacochienvocung_2x2"
+      ],
+      "outputs": [
+        "haitacothitbo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diarauthailuu_2x2",
+        "haibanhtacochienvocung_2x2"
+      ],
+      "outputs": [
+        "haitacorau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "coisotguacamole_2x2",
+        "haibanhtacochienvocung_2x2"
+      ],
+      "outputs": [
+        "haitacosot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diarauthailuu_2x2",
+        "haitacothitbo_2x2"
+      ],
+      "outputs": [
+        "haitacothitrau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "coisotguacamole_2x2",
+        "haitacothitbo_2x2"
+      ],
+      "outputs": [
+        "haitacothitsot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitbochin_2x2",
+        "haitacorau_2x2"
+      ],
+      "outputs": [
+        "haitacothitrau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "coisotguacamole_2x2",
+        "haitacorau_2x2"
+      ],
+      "outputs": [
+        "haitacorausot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitbochin_2x2",
+        "haitacosot_2x2"
+      ],
+      "outputs": [
+        "haitacothitsot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diarauthailuu_2x2",
+        "haitacosot_2x2"
+      ],
+      "outputs": [
+        "haitacorausot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "coisotguacamole_2x2",
+        "haitacothitrau_2x2"
+      ],
+      "outputs": [
+        "haitacohoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diarauthailuu_2x2",
+        "haitacothitsot_2x2"
+      ],
+      "outputs": [
+        "haitacohoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitbochin_2x2",
+        "haitacorausot_2x2"
+      ],
+      "outputs": [
+        "haitacohoanthien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "haiquaboban_2x1",
+        "bonnuocrua_4x2"
+      ],
+      "outputs": [
+        "haiquabo_2x1",
+        "bonnuocrua_4x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

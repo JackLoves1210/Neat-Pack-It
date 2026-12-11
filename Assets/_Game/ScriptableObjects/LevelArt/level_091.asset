@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_091
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: desk-c
+  background: {fileID: 21300000, guid: 6629669844483414ea9d4315f7753cdb, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 417d44e33262954419f5862675809f58, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.2017393
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.6
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.0142608695, y: 3.740522}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: laptopdong_2x2
+    sprite: {fileID: 21300000, guid: 0f75c51480241894388b829767a9accf, type: 3}
+  - defId: giadelaptop_2x2
+    sprite: {fileID: 21300000, guid: ef56111e8b50c5143b9a8befef2176ea, type: 3}
+  - defId: loamarshall_2x1
+    sprite: {fileID: 21300000, guid: cb54f0ee514e5734186e23143d0e6dd9, type: 3}
+  - defId: lothuytinh_1x1
+    sprite: {fileID: 21300000, guid: bc7296806dec13748800ef4d7be96113, type: 3}
+  - defId: bohoatulipvang_1x2
+    sprite: {fileID: 21300000, guid: 32692b5cde77c5146a30fbb6b206673a, type: 3}
+  - defId: khungtranhtrongdeban_1x1
+    sprite: {fileID: 21300000, guid: d2b1a82564f18144e9fca2c7fc346a8c, type: 3}
+  - defId: bucanhgiadinh_1x1
+    sprite: {fileID: 21300000, guid: f41e5dc6eeec4c64399582e0cbd81404, type: 3}
+  - defId: sogiaynote_1x1
+    sprite: {fileID: 21300000, guid: 3e86f677309978343b5766441cd91585, type: 3}
+  - defId: chuotkempad_1x2
+    sprite: {fileID: 21300000, guid: aa397302ee9405440a8d89f5aab84f89, type: 3}
+  - defId: hoptainghemo_1x1
+    sprite: {fileID: 21300000, guid: 2340ca3537e22ae4fb43e42105f497b0, type: 3}
+  - defId: haibentainghe_1x1
+    sprite: {fileID: 21300000, guid: ad6bbca7ec92f894ca79af34836f0c50, type: 3}
+  - defId: laptopdentrengia_2x2
+    sprite: {fileID: 21300000, guid: 24a5e9e1f973fb945a7e161b6ecc969a, type: 3}
+  - defId: lohoatulip_1x1
+    sprite: {fileID: 21300000, guid: 0aa298bc4bb652f478e335e5168b3fc3, type: 3}
+  - defId: khungtranhdeban_1x1
+    sprite: {fileID: 21300000, guid: 934a21143365ae349bc53d0df8b1afd0, type: 3}
+  - defId: hoptainghedong_1x1
+    sprite: {fileID: 21300000, guid: 905fbba4e596d5543bca6a58dc328abb, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 142d450b445635949b4313910625ec3b, type: 3}
+  - {fileID: 21300000, guid: d3e868f7ff904db45a58fdd9dced6f5f, type: 3}
+  - {fileID: 21300000, guid: ed0ed16de84200945996190153cfd58d, type: 3}
+  - {fileID: 21300000, guid: 07e5912b9f842b248853fb5b7895b067, type: 3}
+  - {fileID: 21300000, guid: 5ccc13ce8b770654bbee40fc32df9f1a, type: 3}
+  - {fileID: 21300000, guid: c658d0b5aa41c964b9d88887b7efb24c, type: 3}
+  - {fileID: 21300000, guid: b7c2211017a8c4e44aeca12b098997f3, type: 3}
+  - {fileID: 21300000, guid: 948defc0b1e26d345981f39479915530, type: 3}
+  - {fileID: 21300000, guid: e4ab8e6cdcfc1b2478a799ed1eaaa805, type: 3}
+  - {fileID: 21300000, guid: f1afd668653eac246aa3b7a1c1a937b5, type: 3}

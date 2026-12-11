@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_093
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: garden-a
+  background: {fileID: 21300000, guid: 3b0e09e05055ed441bffad9914630754, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 54c1e13259d70024d99ef65aa01c0652, type: 3}
+  containerFront: {fileID: 21300000, guid: f0a85c59f1764d04bb3cc6c0ecb70432, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.685459
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 1301a7b86d3c5ac4fa3d59f8083eb1b6, type: 3}
+    center: {x: 0, y: 1.3448648}
+    sortingOrder: -70
+    scale: 1.05
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.013945946, y: 2.8649728}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: chaucay_2x2
+    sprite: {fileID: 21300000, guid: e420172de81fbd4449541742ea6c162b, type: 3}
+  - defId: caygiongnhokemdat_2x2
+    sprite: {fileID: 21300000, guid: 8eab56905effbc949823b97196825edf, type: 3}
+  - defId: tuihatgionglon_2x2
+    sprite: {fileID: 21300000, guid: 40fbde6c4fe19034ab20e42c8a9d1561, type: 3}
+  - defId: baophanbonmo_3x3
+    sprite: {fileID: 21300000, guid: 3cedcd5feed59964a97d584aea5909df, type: 3}
+  - defId: sachhuongdantrongcay_2x2
+    sprite: {fileID: 21300000, guid: 0232a3be695418148b4be80d7c4701d5, type: 3}
+  - defId: tuigiay_2x2
+    sprite: {fileID: 21300000, guid: b6ffe1c5b20062d4abcb3eb9a2126fc5, type: 3}
+  - defId: chaithuocchocay_1x2
+    sprite: {fileID: 21300000, guid: c2eb5075ff6cccd45b1e3b590a0ccc54, type: 3}
+  - defId: nhieubangotencaylungtung_2x2
+    sprite: {fileID: 21300000, guid: 85d037c30bff61f46a9fecdc365c7a9b, type: 3}
+  - defId: cuondayvai_2x1
+    sprite: {fileID: 21300000, guid: 623151cd6503fa241a8a971ef69f1c4c, type: 3}
+  - defId: chaucaygiongnho_2x2
+    sprite: {fileID: 21300000, guid: 863115cedc3ec9f439fc8b7276f1f624, type: 3}
+  - defId: tuiphanbon_2x2
+    sprite: {fileID: 21300000, guid: b1d1452e837598e42b2ba14db294bfa7, type: 3}
+  - defId: nhieubanggotencaybuoc_1x2
+    sprite: {fileID: 21300000, guid: 00f6588c4a4c4da42b4ea7dd63b794e3, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 7ecb8467f6ec83344a7cc54f303482ba, type: 3}
+  - {fileID: 21300000, guid: 7da0cf6e723141348951a893b87fdb6f, type: 3}
+  - {fileID: 21300000, guid: 2232c62090868e04daf45e88808620c3, type: 3}
+  - {fileID: 21300000, guid: 0434713c80d83224bb0e694d22bed644, type: 3}
+  - {fileID: 21300000, guid: 2ff787afb6f00ed43bc8d3d29e10968d, type: 3}
+  - {fileID: 21300000, guid: 4d28bb06d16a5b04592d1cdbfe5f611e, type: 3}
+  - {fileID: 21300000, guid: 95f80d727f747b84e8c4f0a535c695d2, type: 3}
+  - {fileID: 21300000, guid: 84299e173c9367b438f6d77aff416579, type: 3}
+  - {fileID: 21300000, guid: 328bf8cb524ba2e41aba2bbc60206697, type: 3}

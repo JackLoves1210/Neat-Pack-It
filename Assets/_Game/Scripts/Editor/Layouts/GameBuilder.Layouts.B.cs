@@ -367,5 +367,190 @@ public static partial class GameBuilder
             },
             underlays = { ["BG44_1"] = new Vector3(0f, -20f, 1.05f) },
         },
+        // khaydadencaocap 981x595: khay đá đen viền gỗ, lòng đá ~763x463 px (tâm lệch 0, +33) → lưới 5x3 ô 145 px.
+        ["westernfood-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 145f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(0f, 33f) },
+        },
+        // BG19_2 1759x1289: xe đẩy inox, mặt trên ~1534x831 px (tâm lệch +4, +200) → lưới 3x2 ô 330 px; dao thìa, khăn nĩa hai bên.
+        ["westernfood-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 330f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(4f, 200f) },
+            decor = { ["BG46_2"] = new Vector3(-635f, 200f, 1f), ["BG46_3"] = new Vector3(640f, 200f, 0.9f) },
+        },
+        // Cùng xe đẩy BG19_2 → lưới 4x4 ô 190 px; dao thìa trái, nĩa phải.
+        ["westernfood-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 190f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(4f, 200f) },
+            decor = { ["BG47_2"] = new Vector3(-570f, 200f, 1.3f), ["BG47_3_1"] = new Vector3(575f, 200f, 1.3f) },
+        },
+        // bangocaocap 1945x1105: khay gỗ lót giấy hoa, lòng giấy ~1658x826 px (tâm lệch +4, +80) → lưới 6x4 ô 195 px.
+        ["westernfood-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 195f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(4f, 80f) },
+        },
+        // hopgiaopizza 900x1255: hộp pizza mở nắp, đáy giấy ~676x668 px (tâm lệch -15, -207) → lưới 3x3 ô 200 px; _top là mép trước hộp.
+        ["fastfood-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 200f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(-15f, -207f) },
+            frontPx = new Vector2(0f, 0f),
+        },
+        // khaynhuadoan 1076x848: khay nhựa đỏ, lòng khay ~896x678 px (tâm lệch 0, +10) → lưới 4x3 ô 210 px.
+        ["fastfood-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 210f,
+            cellSize = 1.7f,
+            grids = { ["Grid_1"] = new Vector2(0f, 10f) },
+        },
+        // diasutrang 1474x1183: đĩa sứ tròn trên khăn caro, lòng đĩa ~1140 px (tâm lệch -27, +13) → lưới 4x3 ô 215 px nằm trong đĩa.
+        ["fastfood-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 215f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-27f, 13f) },
+        },
+        // diataco 808x594: khay đỏ lót giấy hoa văn, lòng giấy ~661x447 px (tâm lệch -29, +23) → lưới 3x2 ô 200 px.
+        ["fastfood-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 200f,
+            cellSize = 2.0f,
+            grids = { ["Grid_1"] = new Vector2(-29f, 23f) },
+        },
+        // hopgodungdove 716x1020: vali gỗ mở nắp. Ngăn dưới ~622x453 px → Grid_1 4x3; nắp ~640x314 px → Grid_2 3x2 + Grid_3 1x2 cạnh nhau. Ô 145 px.
+        // _top/_bot chưa rõ vị trí nên không dùng.
+        ["painting-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.2f),
+            cellPx = 145f,
+            cellSize = 1.1f,
+            frontName = "",
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-18f, -130f),
+                ["Grid_2"] = new Vector2(-97f, 330f),
+                ["Grid_3"] = new Vector2(212f, 330f),
+            },
+        },
+        // khungtranhtreotuong 788x799: khung tranh viền vàng, lòng ~708x697 px (tâm lệch +1, +10) → lưới 3x3 ô 220 px.
+        ["painting-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 220f,
+            cellSize = 2.2f,
+            grids = { ["Grid_1"] = new Vector2(1f, 10f) },
+        },
+        // giaketranh 628x247: kệ gỗ treo tường, mặt kệ ~529 px ở y=72 → lưới 3x2 ô 170 px đặt NGỒI TRÊN kệ.
+        ["painting-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 0.6f),
+            cellPx = 170f,
+            cellSize = 1.8f,
+            grids = { ["Grid_1"] = new Vector2(7f, 221f) },
+        },
+        // giagovetranh 819x1238: giá vẽ, mặt bảng ~482x698 px (tâm lệch +6, +115) → lưới 2x3 ô 220 px; _top là kẹp trên đỉnh tranh.
+        ["painting-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 220f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(6f, 115f) },
+            frontPx = new Vector2(0f, 1076f),
+        },
+        // banhoc 1647x1211: bàn học, mặt bàn ~1620x829 px (tâm lệch -1, +179) → lưới 6x3 ô 250 px; chậu sen đặt cạnh ngăn kéo.
+        ["desk-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 250f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 179f) },
+            decor = { ["chausendatrangtri_1x1"] = new Vector3(-330f, -380f, 1f) },
+        },
+        // bandocsach 1818x1722: bàn tròn trên thảm, mặt bàn ~1447x1311 px (tâm lệch -24, +206) → lưới 5x4 ô 205 px nằm trong mặt tròn.
+        ["desk-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 205f,
+            cellSize = 1.05f,
+            grids = { ["Grid_1"] = new Vector2(-24f, 206f) },
+        },
+        // bannho 1010x1162: tủ đầu giường, mặt ~995x768 px (tâm lệch -2, +188) → lưới 4x3 ô 230 px.
+        ["desk-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 230f,
+            cellSize = 1.6f,
+            grids = { ["Grid_1"] = new Vector2(-2f, 188f) },
+        },
+        // bankempadvakego 965x756: bàn có kệ trên + tấm lót xanh. Lót: Grid_1 2x2 + Grid_2 1x2; kệ: Grid_3, Grid_4 2x1. Ô 140 px.
+        ["desk-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 140f,
+            cellSize = 1.35f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-185f, 13f),
+                ["Grid_2"] = new Vector2(172f, 13f),
+                ["Grid_3"] = new Vector2(-190f, 295f),
+                ["Grid_4"] = new Vector2(190f, 295f),
+            },
+        },
+        // thunggiaycaytrong 1389x1153: thùng giấy, đáy ~1110x768 px (tâm lệch -2, +38) → lưới 5x4 ô 185 px; _top là mép trước.
+        // BG_garden-a_1 (bàn đá) lót dưới thùng.
+        ["garden-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 185f,
+            cellSize = 1.25f,
+            containerName = "thunggiaycaytrong",
+            grids = { ["Grid_1"] = new Vector2(-2f, 38f) },
+            underlays = { ["BG_garden-a_1"] = new Vector3(0f, -180f, 1.05f) },
+        },
+        // vuonco 1411x1007: mảng cỏ, ~1266x954 px (tâm lệch -10, +10) → lưới 5x4 ô 225 px; bồn cây anh đào ở góc trên phải.
+        ["garden-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 225f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-10f, 10f) },
+            decor = { ["boncayanhdaolon_2x3"] = new Vector3(560f, 560f, 0.55f) },
+        },
+        // gionan 1263x1200: giỏ mây lót khăn, khăn ~963x808 px (tâm lệch +11, -52) → lưới 5x4 ô 185 px; _top là vành trước.
+        ["garden-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 185f,
+            cellSize = 1.35f,
+            grids = { ["Grid_1"] = new Vector2(11f, -52f) },
+        },
+        // Dùng bồn gỗ bangohaitangtrongvuon_top 1422x1123 làm khung (lòng ~1224x840 px): Grid_1 5x2 ở trên, Grid_2 5x3 ở dưới, ô 160 px.
+        // Chân kệ bangohaitangtrongvuon và Grid_white không dùng.
+        ["garden-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 160f,
+            cellSize = 1.07f,
+            containerName = "bangohaitangtrongvuon_top",
+            frontName = "",
+            grids = { ["Grid_1"] = new Vector2(-12f, 304f), ["Grid_2"] = new Vector2(-12f, -115f) },
+        },
     };
 }

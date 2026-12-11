@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_094
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: garden-b
+  background: {fileID: 21300000, guid: 5e7c1a2dda40ece4d93cd93353e812b6, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: f5e900ce35cd5284cab7e89c36270cb4, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.657511
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: d7d7c8e3307db934f8af852c4f4851bf, type: 3}
+    center: {x: 3.8328888, y: 6.432889}
+    sortingOrder: -45
+    scale: 0.55
+  cellSize: 1.5
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.068444446, y: 2.6684444}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: ghegodai_2x1
+    sprite: {fileID: 21300000, guid: 5620cfc5335989a448c0537c2cc6ee8c, type: 3}
+  - defId: bangonhococonmeongu_2x2
+    sprite: {fileID: 21300000, guid: 12eba414f955efa4c8945b66eb200e28, type: 3}
+  - defId: ghegonho_1x1
+    sprite: {fileID: 21300000, guid: 7d61fc261fca74f48a728ce6eaa1596a, type: 3}
+  - defId: khaytradaydu_2x1
+    sprite: {fileID: 21300000, guid: abec877f47207054d915e1ee2539aec2, type: 3}
+  - defId: cayvonmeo_1x2
+    sprite: {fileID: 21300000, guid: 7dc6f779981e8a7429c4a85d41f34559, type: 3}
+  - defId: chauhoalonhinhchuLramrap_2x2
+    sprite: {fileID: 21300000, guid: 4cd2c065fc29b0b439a06cccfdf60686, type: 3}
+  - defId: keotiacay_2x1
+    sprite: {fileID: 21300000, guid: dab20d30966f9e14995ef719074e210e, type: 3}
+  - defId: chaucaycanhnhoheo_1x2
+    sprite: {fileID: 21300000, guid: 7d898c3e40738fa4b8e4e9678bb905bd, type: 3}
+  - defId: binhtuoicay_1x1
+    sprite: {fileID: 21300000, guid: cf801714e856ffb4cb4a7589eb8ffda3, type: 3}
+  - defId: bangonho_2x2
+    sprite: {fileID: 21300000, guid: a780d28a5abbe914bb4056d680303607, type: 3}
+  - defId: conmeonho_1x1
+    sprite: {fileID: 21300000, guid: 6d2aba84c22099e4186d3c53d7f9c055, type: 3}
+  - defId: bangonhotra_2x2
+    sprite: {fileID: 21300000, guid: 20e7f552390cae143866dc170b9577e6, type: 3}
+  - defId: chauhoalonhinhchuL_2x2
+    sprite: {fileID: 21300000, guid: fff13b1517337604b9185dc8e93c8c0c, type: 3}
+  - defId: chaucaycanhnho_1x2
+    sprite: {fileID: 21300000, guid: d4d8a3ef4e3eef249b33b5264d66b6df, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 229971a7289eea248b81a5e3acb5ffe2, type: 3}
+  - {fileID: 21300000, guid: 8f35107b43ae02d4183ab7cb30afa228, type: 3}
+  - {fileID: 21300000, guid: a2c5e7c05567bf2419fb96ca15c5dd5c, type: 3}
+  - {fileID: 21300000, guid: 6ea77c578db5720409727562dcd478bc, type: 3}
+  - {fileID: 21300000, guid: 6fbb64e1ba1d58a45822a96d5109f72d, type: 3}
+  - {fileID: 21300000, guid: 98274b1ce7a2e5f4f90a633653d3c9ab, type: 3}
+  - {fileID: 21300000, guid: 3b3087796193dce4c9f524ffba60bc0a, type: 3}
+  - {fileID: 21300000, guid: 95b110b7373f55840bb373625c2b680e, type: 3}
+  - {fileID: 21300000, guid: c55e97905af7c8f48ab374ef2865288e, type: 3}
+  - {fileID: 21300000, guid: 9dc1726d65a7cd54dbfcb6057b5653cf, type: 3}

@@ -1,0 +1,504 @@
+{
+  "stageId": "painting-d",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 2,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "butcove_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butchi01_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuctay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daorocgiay01_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidunggiaya0_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bangcomau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocnuocruasach_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giayvetrang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvesketchsai_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvesketchxoasai_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemeowwithapearlearringsketch_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauxanhduong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemautrang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauvang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvexanhduong_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauxanhduongdave_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvetrang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemautrangdave_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvevang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butcovemauvangdave_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvexanhtrang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvexanhvang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvetrangvang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bucvemeowwithapearlearring_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocnuocruaban_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 1
+    }
+  ],
+  "blocks": [
+    {
+      "def": "butcove_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3,
+      "usableTimes": 3
+    },
+    {
+      "def": "butchi01_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "cuctay_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "daorocgiay01_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "tuidunggiaya0_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "bangcomau_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3,
+      "usableTimes": 3
+    },
+    {
+      "def": "cocnuocruasach_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daorocgiay01_1x2",
+        "tuidunggiaya0_2x3"
+      ],
+      "outputs": [
+        "giayvetrang_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchi01_2x1",
+        "giayvetrang_2x3"
+      ],
+      "outputs": [
+        "bucvesketchsai_2x3",
+        "butchi01_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuctay_1x1",
+        "bucvesketchsai_2x3"
+      ],
+      "outputs": [
+        "bucvesketchxoasai_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butchi01_2x1",
+        "bucvesketchxoasai_2x3"
+      ],
+      "outputs": [
+        "bucvemeowwithapearlearringsketch_2x3",
+        "butchi01_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangcomau_2x2"
+      ],
+      "outputs": [
+        "bangcomau_2x2",
+        "butcovemauxanhduong_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangcomau_2x2"
+      ],
+      "outputs": [
+        "bangcomau_2x2",
+        "butcovemautrang_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcove_1x2",
+        "bangcomau_2x2"
+      ],
+      "outputs": [
+        "bangcomau_2x2",
+        "butcovemauvang_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvemeowwithapearlearringsketch_2x3"
+      ],
+      "outputs": [
+        "bucvexanhduong_2x3",
+        "butcovemauxanhduongdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrang_1x2",
+        "bucvemeowwithapearlearringsketch_2x3"
+      ],
+      "outputs": [
+        "bucvetrang_2x3",
+        "butcovemautrangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvemeowwithapearlearringsketch_2x3"
+      ],
+      "outputs": [
+        "bucvevang_2x3",
+        "butcovemauvangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrang_1x2",
+        "bucvexanhduong_2x3"
+      ],
+      "outputs": [
+        "bucvexanhtrang_2x3",
+        "butcovemautrangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvexanhduong_2x3"
+      ],
+      "outputs": [
+        "bucvexanhvang_2x3",
+        "butcovemauvangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvetrang_2x3"
+      ],
+      "outputs": [
+        "bucvexanhtrang_2x3",
+        "butcovemauxanhduongdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvetrang_2x3"
+      ],
+      "outputs": [
+        "bucvetrangvang_2x3",
+        "butcovemauvangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvevang_2x3"
+      ],
+      "outputs": [
+        "bucvexanhvang_2x3",
+        "butcovemauxanhduongdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrang_1x2",
+        "bucvevang_2x3"
+      ],
+      "outputs": [
+        "bucvetrangvang_2x3",
+        "butcovemautrangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvang_1x2",
+        "bucvexanhtrang_2x3"
+      ],
+      "outputs": [
+        "bucvemeowwithapearlearring_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrang_1x2",
+        "bucvexanhvang_2x3"
+      ],
+      "outputs": [
+        "bucvemeowwithapearlearring_2x3",
+        "butcovemautrangdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduong_1x2",
+        "bucvetrangvang_2x3"
+      ],
+      "outputs": [
+        "bucvemeowwithapearlearring_2x3",
+        "butcovemauxanhduongdave_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduongdave_1x2",
+        "cocnuocruasach_2x2"
+      ],
+      "outputs": [
+        "cocnuocruaban_2x2",
+        "butcove_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauxanhduongdave_1x2",
+        "cocnuocruaban_2x2"
+      ],
+      "outputs": [
+        "cocnuocruaban_2x2",
+        "butcove_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrangdave_1x2",
+        "cocnuocruasach_2x2"
+      ],
+      "outputs": [
+        "cocnuocruaban_2x2",
+        "butcove_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemautrangdave_1x2",
+        "cocnuocruaban_2x2"
+      ],
+      "outputs": [
+        "cocnuocruaban_2x2",
+        "butcove_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butcovemauvangdave_1x2",
+        "cocnuocruasach_2x2"
+      ],
+      "outputs": [
+        "cocnuocruaban_2x2",
+        "butcove_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
