@@ -1,0 +1,185 @@
+{
+  "stageId": "sushi-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "nhieunhimbienconnap_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgodungdalanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengluonsong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "beplothan_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bachtuoclon_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daonhatngan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoptrungcaalmascaviarvang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieunhimbiencontrung_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungtrungnhimbien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengluonnuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duoibachtuoclon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "nhieunhimbienconnap_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "hopgodungdalanh_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "miengluonsong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "beplothan_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "bachtuoclon_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "daonhatngan_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0,
+      "usableTimes": 2
+    },
+    {
+      "def": "hoptrungcaalmascaviarvang_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "nhieunhimbiencontrung_2x1",
+        "hopgodungdalanh_2x2"
+      ],
+      "outputs": [
+        "hopdungtrungnhimbien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daonhatngan_1x2",
+        "nhieunhimbienconnap_2x1"
+      ],
+      "outputs": [
+        "nhieunhimbiencontrung_2x1",
+        "daonhatngan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "miengluonsong_2x2",
+        "beplothan_2x2"
+      ],
+      "outputs": [
+        "miengluonnuong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daonhatngan_1x2",
+        "bachtuoclon_2x2"
+      ],
+      "outputs": [
+        "duoibachtuoclon_2x1",
+        "daonhatngan_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

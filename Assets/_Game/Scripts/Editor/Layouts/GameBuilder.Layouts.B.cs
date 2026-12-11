@@ -341,5 +341,14 @@ public static partial class GameBuilder
                 ["bangosushi_1"] = new Vector3(-430f, 250f, 0.9f),
             },
         },
+        // khaygochuanbi2 1115x950: khay gỗ đỏ, lòng ~941x685 px (tâm lệch lên 30.5) → lưới 4x3 ô 228 px.
+        // Đồ dùng 11/12 ô, không có 3_trang_tri: để trống 1 ô (thắng khi khay hết đồ).
+        ["sushi-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 228f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(0f, 30.5f) },
+        },
     };
 }
