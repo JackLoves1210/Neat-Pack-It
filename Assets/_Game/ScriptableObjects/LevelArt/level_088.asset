@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_088
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: painting-d
+  background: {fileID: 21300000, guid: cf083de3f744b4442b73de138e419686, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 08d32d8ee49b6184bada5ed3fce53768, type: 3}
+  containerFront: {fileID: 21300000, guid: 43d5539f17a79ce44ba95c87111311b7, type: 3}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.360727
+  containerFrontOffset: {x: 0, y: 7.0429087}
+  overlays: []
+  cellSize: 1.4
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.039272726, y: 3.1527274}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: butcove_1x2
+    sprite: {fileID: 21300000, guid: e8940b6443c14494981e8a0be52ccd5d, type: 3}
+  - defId: butchi01_2x1
+    sprite: {fileID: 21300000, guid: 06e85fab4e83e4d499bf108faee624bd, type: 3}
+  - defId: cuctay_1x1
+    sprite: {fileID: 21300000, guid: 2a497a12dc62a9c4494237dc7af016f8, type: 3}
+  - defId: daorocgiay01_1x2
+    sprite: {fileID: 21300000, guid: d27717caf594e2744b6a97ded868e59b, type: 3}
+  - defId: tuidunggiaya0_2x3
+    sprite: {fileID: 21300000, guid: 0c6f88240873239499678e6ea18799eb, type: 3}
+  - defId: bangcomau_2x2
+    sprite: {fileID: 21300000, guid: 006fbfd425b9b604b807c2b3a015081f, type: 3}
+  - defId: cocnuocruasach_2x2
+    sprite: {fileID: 21300000, guid: d2a6c128c07369d4a9149e62b70e22ed, type: 3}
+  - defId: giayvetrang_2x3
+    sprite: {fileID: 21300000, guid: 081e8cb36e4cacc4795f55081ad036f9, type: 3}
+  - defId: bucvesketchsai_2x3
+    sprite: {fileID: 21300000, guid: 49fce75edb35f7445ad34e14ebfdc74e, type: 3}
+  - defId: bucvesketchxoasai_2x3
+    sprite: {fileID: 21300000, guid: dc91ff863e030714d97c578d3f56229a, type: 3}
+  - defId: bucvemeowwithapearlearringsketch_2x3
+    sprite: {fileID: 21300000, guid: d9e446c05a765eb4896f430adb056b21, type: 3}
+  - defId: butcovemauxanhduong_1x2
+    sprite: {fileID: 21300000, guid: 43a6f3328f0244044b615cc6af1fd288, type: 3}
+  - defId: butcovemautrang_1x2
+    sprite: {fileID: 21300000, guid: f3be01e3f38dbf24d818300a9e9ade65, type: 3}
+  - defId: butcovemauvang_1x2
+    sprite: {fileID: 21300000, guid: bdb23637b6075b349aa1eff9849bbb3b, type: 3}
+  - defId: bucvexanhduong_2x3
+    sprite: {fileID: 21300000, guid: c76d788a1cec42843ae0f1b73e99acda, type: 3}
+  - defId: butcovemauxanhduongdave_1x2
+    sprite: {fileID: 0}
+  - defId: bucvetrang_2x3
+    sprite: {fileID: 21300000, guid: fcbb21dfcc177994ea13a64b788a2bd3, type: 3}
+  - defId: butcovemautrangdave_1x2
+    sprite: {fileID: 0}
+  - defId: bucvevang_2x3
+    sprite: {fileID: 21300000, guid: c50dfb7e592e422448c0161076b02819, type: 3}
+  - defId: butcovemauvangdave_1x2
+    sprite: {fileID: 0}
+  - defId: bucvexanhtrang_2x3
+    sprite: {fileID: 21300000, guid: dcffeeceb578d9c4a9a747e7f2275dae, type: 3}
+  - defId: bucvexanhvang_2x3
+    sprite: {fileID: 21300000, guid: 932ed6f554b968a4ab669a3bd21cb592, type: 3}
+  - defId: bucvetrangvang_2x3
+    sprite: {fileID: 21300000, guid: d1cf3afa18d4ec94fb5fd58cf70bd7e2, type: 3}
+  - defId: bucvemeowwithapearlearring_2x3
+    sprite: {fileID: 21300000, guid: daaa9a20692535045897f1176f7bb476, type: 3}
+  - defId: cocnuocruaban_2x2
+    sprite: {fileID: 21300000, guid: fe0544609ff61194194abc339381c0b4, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: b308a5d4178807e4bace7fec755052cb, type: 3}
+  - {fileID: 21300000, guid: 173cb02e5e7b0ff4d94792fb9ecaaec0, type: 3}
+  - {fileID: 21300000, guid: c0fb75702739df14aad141fa7fdb2e80, type: 3}
+  - {fileID: 21300000, guid: f9476b6d2f4a89541a716a154f0c1499, type: 3}
+  - {fileID: 21300000, guid: cbaccfc65acb8cd42bfccd5033ce5116, type: 3}
+  - {fileID: 21300000, guid: d85c9e763979dc144874dbd5b8138e80, type: 3}
+  - {fileID: 21300000, guid: 22f04e7547aefb24d8a98d6fef4f2f19, type: 3}
+  - {fileID: 21300000, guid: 8a724547b8abda54c822a7588db7a196, type: 3}
