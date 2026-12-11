@@ -1,0 +1,308 @@
+{
+  "stageId": "roomcabinet-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 4,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 2,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_4",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 8,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "lokinhcao_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhthap_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhnho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuhatocchonguyenvo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaydapvo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhbanhcracker_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhngucoc01_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopyenmachmo01_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhnhohanhnhan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goibanhchocochipcookiesmo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonngodonghop_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "londauxanhdonghop_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopmigoimo_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vatmygoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuhatochodapvo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhhatoccho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhcaoyenmach_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lokinhthapcookies_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopmigoidong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "lokinhcao_1x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "lokinhthap_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "lokinhnho_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "nhieuhatocchonguyenvo_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "chaydapvo_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "lokinhbanhcracker_2x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 4
+    },
+    {
+      "def": "lokinhngucoc01_1x3",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "hopyenmachmo01_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "lokinhnhohanhnhan_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "def": "goibanhchocochipcookiesmo_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "lonngodonghop_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 0
+    },
+    {
+      "def": "londauxanhdonghop_1x2",
+      "grid": "inventory",
+      "x": 7,
+      "y": 0
+    },
+    {
+      "def": "hopmigoimo_2x3",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "vatmygoi_2x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "chaydapvo_2x1",
+        "nhieuhatocchonguyenvo_2x1"
+      ],
+      "outputs": [
+        "nhieuhatochodapvo_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuhatochodapvo_2x1",
+        "lokinhnho_1x2"
+      ],
+      "outputs": [
+        "lokinhhatoccho_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hopyenmachmo01_2x3",
+        "lokinhcao_1x3"
+      ],
+      "outputs": [
+        "lokinhcaoyenmach_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goibanhchocochipcookiesmo_2x2",
+        "lokinhthap_2x2"
+      ],
+      "outputs": [
+        "lokinhthapcookies_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "vatmygoi_2x2",
+        "hopmigoimo_2x3"
+      ],
+      "outputs": [
+        "hopmigoidong_2x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}

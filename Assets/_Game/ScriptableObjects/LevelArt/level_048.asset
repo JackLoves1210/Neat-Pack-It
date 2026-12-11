@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_048
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: jobskit-d
+  background: {fileID: 21300000, guid: 3c40f58883195d5479da7390ab35b89d, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 7db3d98a8a38f034ab5ee52ef1f4c422, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 3.1}
+  containerWidth: 6.4359417
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 6d4ac0c8102e7d04a8da2dc391c62900, type: 3}
+    center: {x: 2.34, y: 5.6585503}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -2.3324637, y: 4.6185503}
+  - gridId: Grid_2
+    center: {x: -0.0075362315, y: 4.6185503}
+  - gridId: Grid_3
+    center: {x: 2.34, y: 4.6185503}
+  - gridId: Grid_4
+    center: {x: -1.8501449, y: 1.509855}
+  - gridId: Grid_5
+    center: {x: 0.49362317, y: 1.509855}
+  - gridId: Grid_6
+    center: {x: 2.347536, y: 1.509855}
+  - gridId: inventory
+    center: {x: 0, y: -3.7}
+  blocks:
+  - defId: naplomaunuocdo_1x1
+    sprite: {fileID: 21300000, guid: 497f93e4f1548654dbdc9eb1273a5b36, type: 3}
+  - defId: lomaunuocdomo_1x1
+    sprite: {fileID: 21300000, guid: f23f339b013ac1d4d8973d5976fb5a45, type: 3}
+  - defId: lomaunuocxanh_1x1
+    sprite: {fileID: 21300000, guid: 045a23196e42b744189a85a4221d8ba3, type: 3}
+  - defId: hopdungmauvang_3x2
+    sprite: {fileID: 21300000, guid: c62a5c5ba7424d5468c380b468e37d87, type: 3}
+  - defId: covenho_1x2
+    sprite: {fileID: 21300000, guid: d7be7a4e1b13ba145bd277fa4dffc564, type: 3}
+  - defId: coveto_1x3
+    sprite: {fileID: 21300000, guid: 7b514fcb77257aa498f7685e47eddd4c, type: 3}
+  - defId: baytronmau_1x2
+    sprite: {fileID: 21300000, guid: 600470a202fc08143a42bf9aa79e6239, type: 3}
+  - defId: bangphamau_2x2
+    sprite: {fileID: 21300000, guid: 79a6573f0b9dc604d9239b2291aae23b, type: 3}
+  - defId: lonuocphamau_1x2
+    sprite: {fileID: 21300000, guid: d3ebd23f655291a4bbb51310310349a8, type: 3}
+  - defId: sovemo_4x2
+    sprite: {fileID: 21300000, guid: 51506b0aac661b94cb622362a0b1e8f2, type: 3}
+  - defId: nhieugiayvetay_2x2
+    sprite: {fileID: 21300000, guid: 6a3bdd37c7f4abd4d8245ede4e437af8, type: 3}
+  - defId: tuypmauden_2x1
+    sprite: {fileID: 21300000, guid: 8e90bd925a0d3424c83d41f7a34b3b94, type: 3}
+  - defId: tuypmautrang_2x1
+    sprite: {fileID: 21300000, guid: 6238a377dd5aa5442bc5c09e0470a9f8, type: 3}
+  - defId: lomaunuocdo_1x1
+    sprite: {fileID: 21300000, guid: 7839e35be69245f4eb6dff31d14d0e84, type: 3}
+  - defId: hopdungmaudovang_3x2
+    sprite: {fileID: 21300000, guid: 3f35a6a7ff43f234598bfb0ad115f85f, type: 3}
+  - defId: hopdungmauxanhvang_3x2
+    sprite: {fileID: 21300000, guid: 85d1d688ffed37e4189f3041a4e37f70, type: 3}
+  - defId: hopdungmaudoxanhvang_3x1
+    sprite: {fileID: 21300000, guid: 526a0de0633dc024fbf8b4911a9d0d57, type: 3}
+  - defId: sovedong_2x2
+    sprite: {fileID: 21300000, guid: 7686cdf43030e5342902eca6441f297a, type: 3}
+  winPhoto: {fileID: 0}

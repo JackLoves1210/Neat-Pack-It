@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_046
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: jobskit-b
+  background: {fileID: 21300000, guid: 286c9227d9f3bd84cb718670726c6fe9, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 8a6efdbe3bfc0954880ecd7aa002f087, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 3.2}
+  containerWidth: 8.0484
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.9, y: 3.2}
+  - gridId: Grid_2
+    center: {x: 1.8544, y: 3.2}
+  - gridId: inventory
+    center: {x: 0, y: -2.9}
+  blocks:
+  - defId: binhcafethuytinhmo_2x2
+    sprite: {fileID: 21300000, guid: 5d655e117e7969d40adf4820ffb2d59c, type: 3}
+  - defId: napbinhcafethuytinhmo_1x1
+    sprite: {fileID: 21300000, guid: 6222bdec97cd46a4eab6a1fb6e79b9ee, type: 3}
+  - defId: thanmayxaycaphecamtay_1x2
+    sprite: {fileID: 21300000, guid: f1f334b976b61c345a944835e827c82e, type: 3}
+  - defId: demayxaycaphecamtay_1x1
+    sprite: {fileID: 21300000, guid: b2b63803b11e74e4ea3ab8c3c816da2b, type: 3}
+  - defId: amdunnuoc_2x2
+    sprite: {fileID: 21300000, guid: 8b2e63d793483554eb4677a752fa3bb7, type: 3}
+  - defId: pheuloccaphe_2x2
+    sprite: {fileID: 21300000, guid: 3bad0135c3a1e5d498abaaa1b488dc1f, type: 3}
+  - defId: can_2x2
+    sprite: {fileID: 21300000, guid: 0da587e3909f376459f82092ddeba452, type: 3}
+  - defId: batinoxdongcaphe_1x1
+    sprite: {fileID: 21300000, guid: 731e2749443d18c4d98fb2c3922c9a2d, type: 3}
+  - defId: cocthuytinh_1x1
+    sprite: {fileID: 21300000, guid: 368e24e68bb6ab74791216e2fb72b975, type: 3}
+  - defId: miengxuccaphe_1x1
+    sprite: {fileID: 21300000, guid: 0befe5c5492960840bb8c9071cb70f4b, type: 3}
+  - defId: canxuccaphe_1x2
+    sprite: {fileID: 21300000, guid: f36a19614c3587847b22c2716fc9c15b, type: 3}
+  - defId: binhcafethuytinh_2x2
+    sprite: {fileID: 21300000, guid: 853bc8ad4987fcd479ccc5519a07884e, type: 3}
+  - defId: mayxaycaphecamtay_1x3
+    sprite: {fileID: 21300000, guid: ae3e02986f20418449c35f2fa45c0f59, type: 3}
+  - defId: xuccaphe_1x3
+    sprite: {fileID: 21300000, guid: f506b8763b4bf484b84d3dbfb99fe633, type: 3}
+  winPhoto: {fileID: 0}

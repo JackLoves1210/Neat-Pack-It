@@ -3,9 +3,201 @@ using UnityEngine;
 
 // Bố cục khung level 37–48 (nhánh levels/B: Kitchen Cabinet, Family room, Jobs Kit).
 // Chỉ nhánh này sửa file này. Cách đo và ý nghĩa từng trường: HANDOFF.md mục 3, class LayoutOverride trong GameBuilder.Levels.cs.
+// Số đo pixel: gốc = tâm ảnh khung, y hướng lên.
 public static partial class GameBuilder
 {
     static readonly Dictionary<string, LayoutOverride> LayoutOverrides_B = new Dictionary<string, LayoutOverride>
     {
+        // tubepgotrang 1220x866: tủ 4 ngăn. Trái: ngăn giữa (dưới ngăn kéo) x 95..603, y 251..481 = Grid_1 4x2;
+        // ngăn dưới y 542..793 = Grid_2 4x2. Phải: x 657..942, ngăn trên y 75..488 = Grid_3 2x3, ngăn dưới = Grid_4 2x2. Ô 122 px.
+        ["roomcabinet-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.75f),
+            cellPx = 122f,
+            cellSize = 0.98f,
+            trayCenter = new Vector2(0f, -4.2f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-266f, 67f),
+                ["Grid_2"] = new Vector2(-266f, -238f),
+                ["Grid_3"] = new Vector2(190f, 130f),
+                ["Grid_4"] = new Vector2(190f, -238f),
+            },
+        },
+        // ngankeobanbep 1329x1230: mặt bếp (y 27..376) + ngăn kéo kéo ra, 11 hốc (ô ~112 px). 9 hốc dùng làm lưới
+        // (hàng 1: Grid_1 2x1, Grid_2 3x1; hàng 2: Grid_3, Grid_4, Grid_8 2x2; hàng 3: Grid_6, Grid_7 1x3, Grid_5 2x3, Grid_9 2x2).
+        // Hốc 1x1 trên-phải: đồng hồ hẹn giờ (Bag_37_1). Khuôn bánh (Bag_37_2) + khăn (Bag_37_3) đặt trên mặt bếp.
+        // _ext_left/_ext_right = tủ bếp nối dài hai bên (lót dưới khung).
+        // Khung rộng nên camera không zoom, vị trí tuyệt đối có tác dụng: hạ khung để mặt bếp không bị HUD che.
+        ["roomcabinet-b"] = new LayoutOverride
+        {
+            containerName = "ngankeobanbep",
+            frontName = "",
+            containerCenter = new Vector2(0f, 1.85f),
+            cellPx = 112f,
+            cellSize = 0.85f,
+            trayCenter = new Vector2(0f, -3.5f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-271f, 178.5f),
+                ["Grid_2"] = new Vector2(55f, 178.5f),
+                ["Grid_3"] = new Vector2(-271f, -11f),
+                ["Grid_4"] = new Vector2(-1.5f, -11f),
+                ["Grid_8"] = new Vector2(260.5f, -11f),
+                ["Grid_6"] = new Vector2(-339.5f, -313f),
+                ["Grid_7"] = new Vector2(-197.5f, -313f),
+                ["Grid_5"] = new Vector2(-1.5f, -313f),
+                ["Grid_9"] = new Vector2(260.5f, -259.5f),
+            },
+            underlays =
+            {
+                ["ngankeobanbep_ext_left"] = new Vector3(-842.5f, 146f),
+                ["ngankeobanbep_ext_right"] = new Vector3(829.5f, 146f),
+            },
+            decor =
+            {
+                ["Bag_37_1"] = new Vector3(317f, 178.5f, 0.75f),
+                ["Bag_37_2"] = new Vector3(-70f, 300f, 0.7f),
+                ["Bag_37_3"] = new Vector3(200f, 290f, 0.7f),
+            },
+        },
+        // tugodunggiavi 1321x1054: tủ 2 tầng, lòng x 220..1086 (6 ô 140 px). Tầng trên = Grid_1 6x3, tầng dưới = Grid_2 6x2.
+        // Lọ đường (Bag_38_1) đứng cố định ở cột phải Grid_2 (2 ô tắt).
+        ["roomcabinet-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 140f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-7f, 190f), ["Grid_2"] = new Vector2(-7f, -245f) },
+            decor = { ["Bag_38_1"] = new Vector3(343f, -245f, 1f) },
+        },
+        // ngankeobep 1080x848: khay ngăn kéo 6 hốc (ô 140 px): 4 hốc 2x2 bên trái (Grid_1..4), cột phải 2x3 (Grid_5) + 2x1 (Grid_6).
+        // Thìa vàng (thia_2x1) đặt trên mặt trước ngăn kéo, bên trái tay nắm.
+        ["roomcabinet-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 140f,
+            cellSize = 1.05f,
+            trayCenter = new Vector2(0f, -3.6f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-300f, 200f),
+                ["Grid_2"] = new Vector2(-2f, 200f),
+                ["Grid_3"] = new Vector2(-300f, -125f),
+                ["Grid_4"] = new Vector2(-2f, -125f),
+                ["Grid_5"] = new Vector2(300f, 140f),
+                ["Grid_6"] = new Vector2(300f, -188f),
+            },
+            decor = { ["thia_2x1"] = new Vector3(-350f, -331f, 0.6f) },
+        },
+        // tunhuaphongtam 1371x1077: tủ 2 tầng, lòng x 282..1089 (5 ô 158 px). Tầng trên = Grid_1 (9 ô, ô (4,0) là chai nước hoa
+        // Bag_40_1), tầng dưới = Grid_2.
+        ["roomcabinet-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 158f,
+            cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -3.5f),
+            grids = { ["Grid_1"] = new Vector2(0f, 201f), ["Grid_2"] = new Vector2(0f, -208f) },
+            decor = { ["Bag_40_1"] = new Vector3(316f, 122f, 0.7f) },
+        },
+        // Tuthuoc 1296x786: tủ thuốc, lòng x 216..1058 (ô 138 px). Tầng trên = Grid_1 6x2; tầng dưới có kệ lửng bên trái:
+        // trên kệ = Grid_2 4x1 (ô (3,0) là lọ thuốc giảm đau Bag_41_1), dưới kệ = Grid_3 4x1; bên phải = Grid_4 2x2.
+        // Hộp gạc (Bag_41_2) + cuộn băng (Bag_41_3) đặt trên nóc tủ.
+        ["roomcabinet-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 138f,
+            cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -3.0f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-11f, 181f),
+                ["Grid_2"] = new Vector2(-156f, -38f),
+                ["Grid_3"] = new Vector2(-156f, -233f),
+                ["Grid_4"] = new Vector2(272f, -164f),
+            },
+            decor =
+            {
+                ["Bag_41_1"] = new Vector3(51f, -38f, 1f),
+                ["Bag_41_2"] = new Vector3(-380f, 465f, 0.6f),
+                ["Bag_41_3"] = new Vector3(390f, 432f, 0.85f),
+            },
+        },
+        // nganbanbanhoc 2048x1565: mặt bàn học (tràn hai bên màn hình) + ngăn kéo, lòng x 683..1388, y 724..1422 -> Grid_1 5x5 ô 140 px.
+        ["roomcabinet-g"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(-0.08f, 3.9f),
+            cellPx = 140f,
+            cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -4.0f),
+            grids = { ["Grid_1"] = new Vector2(11f, -293f) },
+        },
+        // giodochoi 1118x795: giỏ nhựa, đáy giỏ -> Grid_1 6x4 ô 128 px. Vịt bông (Bag_43_1) ngồi ở góc trên-phải giỏ.
+        ["roomcabinet-h"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 128f,
+            cellSize = 1.1f,
+            trayCenter = new Vector2(0f, -3.6f),
+            grids = { ["Grid_1"] = new Vector2(-24f, 10f) },
+            decor = { ["Bag_43_1"] = new Vector3(450f, 330f, 0.8f) },
+        },
+        // hopdungkimchi 1086x961: hộp kim chỉ 6 hốc (ô 155 px): trái 1x3 (Grid_1), giữa 3x3 (Grid_2), dưới 2x1 + 2x1 (Grid_3, Grid_4),
+        // cột phải 1x2 + 1x2 (Grid_5 trên, Grid_6 dưới). Cuộn chỉ (Bag_44_1) đặt ở góc trên-phải hộp.
+        ["jobskit-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 155f,
+            cellSize = 1.1f,
+            trayCenter = new Vector2(0f, -3.6f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-355f, 130f),
+                ["Grid_2"] = new Vector2(-8f, 130f),
+                ["Grid_3"] = new Vector2(-277.5f, -246.5f),
+                ["Grid_4"] = new Vector2(63f, -246.5f),
+                ["Grid_5"] = new Vector2(350f, 205f),
+                ["Grid_6"] = new Vector2(350f, -180.5f),
+            },
+            decor = { ["Bag_44_1"] = new Vector3(470f, 410f, 0.75f) },
+        },
+        // hopgodung 1059x788: khay gỗ 2 ngăn (ô 150 px) -> Grid_1 3x4 trái, Grid_2 3x4 phải.
+        ["jobskit-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.2f),
+            cellPx = 150f,
+            cellSize = 1.1f,
+            trayCenter = new Vector2(0f, -2.9f),
+            grids = { ["Grid_1"] = new Vector2(-250f, 0f), ["Grid_2"] = new Vector2(244f, 0f) },
+        },
+        // Hopyte 999x883: hộp y tế, lòng xanh x 100..877, y 44..683 -> Grid_1 6x5 ô 122 px. Nhiệt kế (Bag_46_1) trên mặt trước hộp.
+        ["jobskit-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 122f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-11f, 60f) },
+            decor = { ["Bag_46_1"] = new Vector3(222f, -330f, 1f) },
+        },
+        // hopdungcove 854x888: hộp gỗ 6 hốc (ô 138 px). Hàng trên: 1x3, 3x3, 1x3 (Grid_1..3); hàng dưới: 2x2, 2x2, 1x2 (Grid_4..6).
+        // Ô (0,2) của Grid_3 là khăn tay gấp (Bag_47_1).
+        ["jobskit-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.1f),
+            cellPx = 138f,
+            cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -3.7f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-309.5f, 201.5f),
+                ["Grid_2"] = new Vector2(-1f, 201.5f),
+                ["Grid_3"] = new Vector2(310.5f, 201.5f),
+                ["Grid_4"] = new Vector2(-245.5f, -211f),
+                ["Grid_5"] = new Vector2(65.5f, -211f),
+                ["Grid_6"] = new Vector2(311.5f, -211f),
+            },
+            decor = { ["Bag_47_1"] = new Vector3(310.5f, 339.5f, 1f) },
+        },
     };
 }

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_047
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: jobskit-c
+  background: {fileID: 21300000, guid: 25c0d6966b4174d409b9dc40685c6937, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 937ec98294ab4254a98274abe4d65ec1, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.8}
+  containerWidth: 8.516066
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: f04c3bd2f77c19745883187089cd8ce8, type: 3}
+    center: {x: 1.892459, y: -0.013114691}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.09377049, y: 3.3114753}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: tuichuomlanh_2x2
+    sprite: {fileID: 21300000, guid: 960ed1a91bc1fda44a78bad6d469ec45, type: 3}
+  - defId: maydohuyetap_2x2
+    sprite: {fileID: 21300000, guid: 32c8fe42d6cf58f468b47a4bb8b0347e, type: 3}
+  - defId: hopdungmayhuyetapmo_2x3
+    sprite: {fileID: 21300000, guid: bcff7f7a3baf22e45acd1e35acdab2c0, type: 3}
+  - defId: binhsitphunlanh_1x2
+    sprite: {fileID: 21300000, guid: 7caec10b5c3b82c42996cee0cba10540, type: 3}
+  - defId: tiemadrenaline_1x2
+    sprite: {fileID: 21300000, guid: 5765b0bfb460ecd4998e8de41096bfe3, type: 3}
+  - defId: ongngheyte_2x2
+    sprite: {fileID: 21300000, guid: b310adedd03ba5f4bb9c03b5e8e8a1d9, type: 3}
+  - defId: densoi_2x1
+    sprite: {fileID: 21300000, guid: 30723c1f2dc30d14887bc1e54f6d7a74, type: 3}
+  - defId: banggac_1x1
+    sprite: {fileID: 21300000, guid: 5c431b10d635cd947862bf3d27bc0c2f, type: 3}
+  - defId: tuidungbanggacthieu_2x1
+    sprite: {fileID: 21300000, guid: 2ad0e78d586c059428de951ce27eedfc, type: 3}
+  - defId: nhip_2x1
+    sprite: {fileID: 21300000, guid: bc470d58ceda06f42b76c5026c725d7f, type: 3}
+  - defId: gangtaytrai_2x2
+    sprite: {fileID: 21300000, guid: d2cde47772ffd6a47bb7eeb5ac795c0c, type: 3}
+  - defId: gangtayphai_2x2
+    sprite: {fileID: 21300000, guid: b29ab0f0f1186cb4eb8247fd9dfd5e4f, type: 3}
+  - defId: keoyte_2x1
+    sprite: {fileID: 21300000, guid: 2acc9df7a8d107648b71a7d3aa9e6018, type: 3}
+  - defId: hopdungmayhuyetap_2x2
+    sprite: {fileID: 21300000, guid: 1a6bcfe01dc7e604c9ce4f070c32477e, type: 3}
+  - defId: tuidungbanggac_2x1
+    sprite: {fileID: 21300000, guid: f811c383ee5c2d2418a37cd3aaffb564, type: 3}
+  - defId: nhieugangtay_2x2
+    sprite: {fileID: 21300000, guid: 439dce2a5eabc8e4d9afd405b7762728, type: 3}
+  winPhoto: {fileID: 0}

@@ -47,7 +47,7 @@ https://claude.ai/artifact/XtNGWjUjTaC5Zrir87ayaM ("Neat Pack tiến độ", slu
 | Nhánh | Đã xong (bot thắng trong Unity) | Đang làm | Ghi chú |
 |---|---|---|---|
 | `levels/A` | 26–36 (bot thắng trong Unity) | – | Luật mới (gộp vào HANDOFF §4 khi merge): **rác** `defs[].trash` + thùng rác (L31, L32, L36); **nhiều rule cùng cặp input + công cụ N lần** = lần dùng thứ k chọn rule thứ k (L26); món có tag chỉ vào khe cùng tag. Công cụ mới: `Tools/mbparse.py` (JSON từ merge_book), `Tools/packsol.py` (lời giải khi bot Sim quá tải), playsol hỗ trợ `rác: bỏ X`. Món `keo02_1x2 (xoay 270°)` L32: ảnh đã vẽ dọc, không cần xoay. |
-| `levels/B` | – | – | |
+| `levels/B` | **37–48** (bot thắng trong Sim và trong Unity, console sạch) | – | Sim BFS không kịp ở khay lớn (L37 > 4 triệu trạng thái) → thêm bot nhanh `Tools/simfast` (ghép trước, xếp sau, chạy lại bằng `PuzzleRules` để kiểm); JSON sinh bằng `Tools/levels_b.py`. Chưa có `8_anh_thang_that` cho L37–48 (popup thắng khung trống). Điểm tự quyết cần duyệt: ô dư thành ô tắt có đồ trang trí (L39 lọ đường 2 ô, L41 nước hoa, L42 lọ thuốc, L48 khăn tay ở Grid_3 (0,2)); L38 hốc 1x1 đặt đồng hồ, 2 hốc không dùng; vị trí đồ trang trí ngoài lưới (L38, L40, L42, L44, L45, L47); thứ tự Grid ↔ ngăn theo ảnh (không có ảnh thắng để đối chiếu). `GameConfig.asset` không commit, Build Game sau khi gộp sẽ sinh lại |
 
 ## Câu giao việc cho agent
 

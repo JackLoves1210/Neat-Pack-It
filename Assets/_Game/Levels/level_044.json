@@ -1,0 +1,237 @@
+{
+  "stageId": "roomcabinet-h",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 6,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "tamjigsawthieu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengjigsaw_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdochoivuongtrontamgiac_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoitron_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoitamgiac_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bupbethieu_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vaybupbe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gaubong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dochoithapvongthieu_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vongthap_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdunglego_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tamjigsawdu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bupbemacvay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dochoithapvong_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "tamjigsawthieu_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "miengjigsaw_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "hopdochoivuongtrontamgiac_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "khoitron_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "khoitamgiac_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "bupbethieu_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "vaybupbe_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "gaubong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "dochoithapvongthieu_1x3",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "vongthap_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "hopdunglego_3x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "miengjigsaw_1x1",
+        "tamjigsawthieu_2x2"
+      ],
+      "outputs": [
+        "tamjigsawdu_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoitron_1x1",
+        "hopdochoivuongtrontamgiac_2x2"
+      ],
+      "outputs": [
+        "hopdochoivuongtrontamgiac_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoitamgiac_1x1",
+        "hopdochoivuongtrontamgiac_2x2"
+      ],
+      "outputs": [
+        "hopdochoivuongtrontamgiac_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "vaybupbe_1x1",
+        "bupbethieu_1x2"
+      ],
+      "outputs": [
+        "bupbemacvay_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "vongthap_1x1",
+        "dochoithapvongthieu_1x3"
+      ],
+      "outputs": [
+        "dochoithapvong_1x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

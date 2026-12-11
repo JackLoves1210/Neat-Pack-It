@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_039
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: roomcabinet-c
+  background: {fileID: 21300000, guid: 664be021fb8262043b4f3c74d9aaa49f, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 0116a997c28d5a94dbe992a4c7b4bf8d, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.813143
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 715368981ca8bad4993b6cabbd1a2649, type: 3}
+    center: {x: 2.5479999, y: 0.78}
+    sortingOrder: -45
+    scale: 1
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.051999997, y: 4.0114284}
+  - gridId: Grid_2
+    center: {x: -0.051999997, y: 0.78}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: batotkho_3x2
+    sprite: {fileID: 21300000, guid: e9d5197115f11044b8daad10b18e858c, type: 3}
+  - defId: bathuongthao_1x1
+    sprite: {fileID: 21300000, guid: aa42b783c2ef47f4896bf855efe27d42, type: 3}
+  - defId: lothuytinhnho_1x2
+    sprite: {fileID: 21300000, guid: 9eeeb13b0ee43194eba62fbcff63f9f0, type: 3}
+  - defId: logiavibotnghe_1x2
+    sprite: {fileID: 21300000, guid: 71165401c3fa77b468cd95c2991b7fc2, type: 3}
+  - defId: logiavithyme_1x2
+    sprite: {fileID: 21300000, guid: 8ece36684618c6342a20254105d3c390, type: 3}
+  - defId: logiavicarry_1x2
+    sprite: {fileID: 21300000, guid: 4f6cb0d1617ce6849a43839714e3c902, type: 3}
+  - defId: loractieubanggo_1x2
+    sprite: {fileID: 21300000, guid: 92897cbb0e1f44c47a8ca22e73b49f3e, type: 3}
+  - defId: chaituongosrirachatmo_1x2
+    sprite: {fileID: 21300000, guid: 9f2d0d35046e1f647a085b551034b723, type: 3}
+  - defId: napchaisriracha_1x1
+    sprite: {fileID: 21300000, guid: 64991d8c9364c07409cdd0540b019ccf, type: 3}
+  - defId: chaiketchup_1x2
+    sprite: {fileID: 21300000, guid: 2369479898068804fb8d932b54d06c95, type: 3}
+  - defId: chaimutat_1x2
+    sprite: {fileID: 21300000, guid: f1b5c54015524e04e90bf57cc60e2b04, type: 3}
+  - defId: mayxaybot_2x3
+    sprite: {fileID: 21300000, guid: 48a0d4d31398fad4ba123b2299354db5, type: 3}
+  - defId: batbotot_2x1
+    sprite: {fileID: 21300000, guid: 3a9a2ef7c16040640bc9d9ba0a388b0d, type: 3}
+  - defId: logiavibotot_1x2
+    sprite: {fileID: 21300000, guid: 1d7ffff202179ef4cbaedc8e24672583, type: 3}
+  - defId: logiavihuongthao_1x2
+    sprite: {fileID: 21300000, guid: a688a2f6ae1b7f84b900c0b85b9d1bd4, type: 3}
+  - defId: chaituongosriracha_1x3
+    sprite: {fileID: 21300000, guid: 10d1206db4c7a8e4fa80ba8ca33b3334, type: 3}
+  winPhoto: {fileID: 0}

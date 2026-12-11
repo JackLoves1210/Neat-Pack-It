@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_041
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: roomcabinet-e
+  background: {fileID: 21300000, guid: 8a4141cf07e3dbf4abbbb88995e3e6b4, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: e06ff51382911f34c81fbbd224b23353, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 9.024303
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 53b3e87ce80a36b4081ac0c59d543fc7, type: 3}
+    center: {x: 2.08, y: 3.703038}
+    sortingOrder: -45
+    scale: 0.7
+  cellSize: 1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 4.223038}
+  - gridId: Grid_2
+    center: {x: 0, y: 1.5308862}
+  - gridId: inventory
+    center: {x: 0, y: -3.5}
+  blocks:
+  - defId: khantam01_2x2
+    sprite: {fileID: 21300000, guid: 84d7fcf7fbf202c419c960b7267177a1, type: 3}
+  - defId: khantam02_2x2
+    sprite: {fileID: 21300000, guid: 99e72b5faa68c3a47a338752dd8e7c5b, type: 3}
+  - defId: chaidaugoi_1x2
+    sprite: {fileID: 21300000, guid: 4dc40106300fba948b303963f1e27734, type: 3}
+  - defId: chaidauxa_1x2
+    sprite: {fileID: 21300000, guid: fb656dafaef93cb4297422eeb0d8a087, type: 3}
+  - defId: cuongiay_1x1
+    sprite: {fileID: 21300000, guid: 201a4e5d206f2c14cb764d41bc31621a, type: 3}
+  - defId: hopbongtaimo_1x2
+    sprite: {fileID: 21300000, guid: 8cce88d64fd08344c82d7e5a431a0c94, type: 3}
+  - defId: nhieubongtai_1x2
+    sprite: {fileID: 21300000, guid: 023a4df906877814dbd8efce47e3c033, type: 3}
+  - defId: hoptamnhakhoa_1x2
+    sprite: {fileID: 21300000, guid: 49510dcda714b5b498997ff8a9ecd967, type: 3}
+  - defId: chairuataytrong_1x2
+    sprite: {fileID: 21300000, guid: 7f9649576a929354496a461f70107f3d, type: 3}
+  - defId: napchainuocruatay_1x2
+    sprite: {fileID: 21300000, guid: 6168feafb0b66b742abf31460e3a8d97, type: 3}
+  - defId: binhnuocruatayto_2x2
+    sprite: {fileID: 21300000, guid: 2e9e000420fbeb747952ba24f2511dc2, type: 3}
+  - defId: cocnhua_1x1
+    sprite: {fileID: 21300000, guid: 4459fe4a39d17424da03c778e9891fd7, type: 3}
+  - defId: banchai_1x2
+    sprite: {fileID: 21300000, guid: 7db81488251577d4b8f6882541acc2b7, type: 3}
+  - defId: chongkhantam_2x2
+    sprite: {fileID: 21300000, guid: 88b7c9051138b7948ac627e0aca5b72c, type: 3}
+  - defId: hopbongtaidong_1x2
+    sprite: {fileID: 21300000, guid: 16be5870e8e5a944f9dbfe6defcce983, type: 3}
+  - defId: chairuatayday_1x2
+    sprite: {fileID: 21300000, guid: be58494983e468b4f93c9d0a57323136, type: 3}
+  - defId: chairuataydong_1x2
+    sprite: {fileID: 21300000, guid: 3031dc6f4c21f3d4e88ae47d54ee825a, type: 3}
+  - defId: cocdungbanchai_1x2
+    sprite: {fileID: 21300000, guid: a39b8aea776b47a4ab8322065d06d4fb, type: 3}
+  winPhoto: {fileID: 0}
