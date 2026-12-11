@@ -1,0 +1,160 @@
+{
+  "stageId": "picnic-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "diaxalach_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diathitnguoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chainuocchanh_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hailatsandwich_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "osandwich_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sandwichxalach_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sandwich_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sandwichthitnguoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "diaxalach_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "diathitnguoi_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "chainuocchanh_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "hailatsandwich_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "daongan_1x2",
+        "osandwich_3x2"
+      ],
+      "outputs": [
+        "hailatsandwich_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diaxalach_2x2",
+        "hailatsandwich_2x2"
+      ],
+      "outputs": [
+        "sandwichxalach_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitnguoi_2x2",
+        "sandwichxalach_2x2"
+      ],
+      "outputs": [
+        "sandwich_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diathitnguoi_2x2",
+        "hailatsandwich_2x2"
+      ],
+      "outputs": [
+        "sandwichthitnguoi_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diaxalach_2x2",
+        "sandwichthitnguoi_2x2"
+      ],
+      "outputs": [
+        "sandwich_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

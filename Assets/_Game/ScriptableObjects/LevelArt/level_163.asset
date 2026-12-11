@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_163
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: picnic-b
+  background: {fileID: 21300000, guid: 54858b1ef00aaa24eadd0ff3a9dfc4b2, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 89712b624286aa046bf47e44196543c1, type: 3}
+  containerFront: {fileID: 21300000, guid: 826485e7067a8e44aad25ea04b2705de, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.370174
+  containerFrontOffset: {x: 0.010173913, y: 0.234}
+  overlays: []
+  cellSize: 2.3
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.2307825}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: diaxalach_2x2
+    sprite: {fileID: 21300000, guid: 26cb7c19f85e7f4408e60db95976f10d, type: 3}
+  - defId: diathitnguoi_2x2
+    sprite: {fileID: 21300000, guid: b67e2e6779615b344a20835e7ab51bb0, type: 3}
+  - defId: chainuocchanh_1x2
+    sprite: {fileID: 21300000, guid: 9870186c344d314478343baf5ed793f3, type: 3}
+  - defId: hailatsandwich_2x2
+    sprite: {fileID: 21300000, guid: 1b469ac79c4655a489926d8593ac18b1, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: a16c9948d7f96e645a79e56ddf45abaa, type: 3}
+  - defId: osandwich_3x2
+    sprite: {fileID: 21300000, guid: 8016c382335f570469ddeac0dadc81bf, type: 3}
+  - defId: sandwichxalach_2x2
+    sprite: {fileID: 21300000, guid: 787898bff125adc4cb4fc74ba062729a, type: 3}
+  - defId: sandwich_2x2
+    sprite: {fileID: 21300000, guid: 6a9ad280fafc49a4fb802d90460842b7, type: 3}
+  - defId: sandwichthitnguoi_2x2
+    sprite: {fileID: 21300000, guid: bcea4a9528049d04aa6690ae15fd959d, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 386cc04124c296c43a9283c9f4e3b33d, type: 3}
+  - {fileID: 21300000, guid: fe31b055fd7ade343912833d362028b7, type: 3}
+  - {fileID: 21300000, guid: 2b7737d003dccf142881c59aceb52aa8, type: 3}
+  - {fileID: 21300000, guid: faa988bc2123f4d448117a4cc978d45f, type: 3}
+  - {fileID: 21300000, guid: 093d57d3041df9449a36ae2795bdc93d, type: 3}
+  - {fileID: 21300000, guid: a1dd3a2b9f00d124a872caa012aea858, type: 3}
+  - {fileID: 21300000, guid: 48aa8934ac3b6364e852fb5eec293b04, type: 3}
