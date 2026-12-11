@@ -367,5 +367,13 @@ public static partial class GameBuilder
             },
             underlays = { ["BG44_1"] = new Vector3(0f, -20f, 1.05f) },
         },
+        // khaydadencaocap 981x595: khay đá đen viền gỗ, lòng đá ~763x463 px (tâm lệch 0, +33) → lưới 5x3 ô 145 px.
+        ["westernfood-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 145f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(0f, 33f) },
+        },
     };
 }

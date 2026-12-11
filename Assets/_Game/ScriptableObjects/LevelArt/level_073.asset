@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_073
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: westernfood-a
+  background: {fileID: 21300000, guid: 187122ef7ef030c42b75c05733483036, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 52af1f50b553c554ebc64feb234c949a, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.8}
+  containerWidth: 9.742345
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.4
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 3.1277242}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: miengbosteaksongtamgiavi_2x2
+    sprite: {fileID: 21300000, guid: a0e160a331264d54e8aee0a09e740430, type: 3}
+  - defId: rokhoaitay_2x2
+    sprite: {fileID: 21300000, guid: c2d5dc3dac30cea4b9cae3a8cfd9b443, type: 3}
+  - defId: chaokembepkhongdau_3x3
+    sprite: {fileID: 21300000, guid: eccb172355c6045478ae28767f12e73c, type: 3}
+  - defId: diabovahuongthao_2x1
+    sprite: {fileID: 21300000, guid: ee00ad8e473edf84c8a5df99f68bdb7f, type: 3}
+  - defId: daongan01_2x1
+    sprite: {fileID: 21300000, guid: 7c345daf56fbf4747bda7e35c2df3a6a, type: 3}
+  - defId: lonuongvuong02_2x2
+    sprite: {fileID: 21300000, guid: f166a795f27b7ee4c8bdbbc33ba594dc, type: 3}
+  - defId: bomangtaysong_3x1
+    sprite: {fileID: 21300000, guid: 61954f87ac97a4f4f84763542d53caeb, type: 3}
+  - defId: chaobohuongthao_3x3
+    sprite: {fileID: 21300000, guid: ee1304693d384d54a90872a702aecc8e, type: 3}
+  - defId: chaonuocthitbo_3x3
+    sprite: {fileID: 21300000, guid: 51968acd53b260c4884a4440cbef5974, type: 3}
+  - defId: miengsteakchin_2x2
+    sprite: {fileID: 21300000, guid: ae65430b6247a264aa1c24fa7bcbe8ab, type: 3}
+  - defId: mangtaychin_3x1
+    sprite: {fileID: 21300000, guid: 9335cae18f1554548b1fbf2a65fc00a8, type: 3}
+  - defId: miengsteakchincat_3x2
+    sprite: {fileID: 21300000, guid: 84d87bbf384074f45a0d0e26402c0701, type: 3}
+  - defId: khoaitaycatlat_2x2
+    sprite: {fileID: 21300000, guid: 31cec72a0c0180340a4426172df24f37, type: 3}
+  - defId: khoaitaynuong_2x2
+    sprite: {fileID: 21300000, guid: 9a64de802ef9f464fb5987db07c7b5ff, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: c424717491966d24dbd8a1a589017485, type: 3}
+  - {fileID: 21300000, guid: c695a2d77d54d424f89e6910c0aff389, type: 3}
+  - {fileID: 21300000, guid: 7ce27ee3649180746b1f8fcb1208ca79, type: 3}
+  - {fileID: 21300000, guid: 92e444e5721f5334781a1633c5a7485a, type: 3}
+  - {fileID: 21300000, guid: c4db5cf43f6e88943ab4fb973b62fc30, type: 3}
+  - {fileID: 21300000, guid: a266701e18963fc4597b03e3cbb7637c, type: 3}
+  - {fileID: 21300000, guid: f18a113241cd7aa46be5f08af701a96a, type: 3}
+  - {fileID: 21300000, guid: 217f02cdcfbdaf245999d6ed52ae1488, type: 3}
+  - {fileID: 21300000, guid: ade2a514d7b91d946b98a98dee13ed2d, type: 3}

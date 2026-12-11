@@ -1,0 +1,229 @@
+{
+  "stageId": "westernfood-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "miengbosteaksongtamgiavi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "rokhoaitay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaokembepkhongdau_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabovahuongthao_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daongan01_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonuongvuong02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bomangtaysong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaobohuongthao_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaonuocthitbo_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsteakchin_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mangtaychin_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "miengsteakchincat_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoaitaycatlat_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoaitaynuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "miengbosteaksongtamgiavi_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "rokhoaitay_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "chaokembepkhongdau_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3,
+      "locked": true
+    },
+    {
+      "def": "diabovahuongthao_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "daongan01_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0,
+      "usableTimes": 2
+    },
+    {
+      "def": "lonuongvuong02_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "locked": true
+    },
+    {
+      "def": "bomangtaysong_3x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "diabovahuongthao_2x1",
+        "chaokembepkhongdau_3x3"
+      ],
+      "outputs": [
+        "chaobohuongthao_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "miengbosteaksongtamgiavi_2x2",
+        "chaobohuongthao_3x3"
+      ],
+      "outputs": [
+        "chaonuocthitbo_3x3",
+        "miengsteakchin_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bomangtaysong_3x1",
+        "chaonuocthitbo_3x3"
+      ],
+      "outputs": [
+        "mangtaychin_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongan01_2x1",
+        "miengsteakchin_2x2"
+      ],
+      "outputs": [
+        "miengsteakchincat_3x2",
+        "daongan01_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongan01_2x1",
+        "rokhoaitay_2x2"
+      ],
+      "outputs": [
+        "khoaitaycatlat_2x2",
+        "daongan01_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoaitaycatlat_2x2",
+        "lonuongvuong02_2x2"
+      ],
+      "outputs": [
+        "khoaitaynuong_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
