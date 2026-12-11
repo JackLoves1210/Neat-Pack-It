@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_161
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: petspace-d
+  background: {fileID: 21300000, guid: e74b8d569755b324297dd51f62dacf9d, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 0}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 15.4
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.5
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -2.002, y: 2.6}
+  - gridId: Grid_2
+    center: {x: 2.772, y: 2.6}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: chaudalonnuoica_3x3
+    sprite: {fileID: 21300000, guid: fc7998a506c9b9c4eb10baed383f0a90, type: 3}
+  - defId: tuicakoi_2x2
+    sprite: {fileID: 21300000, guid: bb260efaa7cae6248bb15e8493d8e0d0, type: 3}
+  - defId: nhieusenmotla_2x2
+    sprite: {fileID: 21300000, guid: 77046f885ef553944a1a0ae1b16ccf3e, type: 3}
+  - defId: nhieucaytieucanh_2x1
+    sprite: {fileID: 21300000, guid: 2edfe0b1e3a460141a5be92fa40438a1, type: 3}
+  - defId: xodasoi_2x2
+    sprite: {fileID: 21300000, guid: 3717d0b1ec56b6540aec45a0253b12fe, type: 3}
+  - defId: khungtochimbanggo_2x2
+    sprite: {fileID: 21300000, guid: e1b8ee7ff71755e4abd7091fcf8909dd, type: 3}
+  - defId: cotgo_1x2
+    sprite: {fileID: 21300000, guid: 2d3b6b1eb00913f4bba38551daac042f, type: 3}
+  - defId: chimse_1x1
+    sprite: {fileID: 21300000, guid: 2457854dfa624654cb1ae34598a4d18d, type: 3}
+  - defId: chaudanhieusen_3x3
+    sprite: {fileID: 21300000, guid: d4a97a530b2e6764cb96d28a4012445b, type: 3}
+  - defId: chaudanhieucay_3x3
+    sprite: {fileID: 21300000, guid: 1e563c64c184a6c4aa9caef2b0b5c7f3, type: 3}
+  - defId: chaudanhieusoi_3x3
+    sprite: {fileID: 21300000, guid: fe14a65fb601ce4409d24409c70f31ca, type: 3}
+  - defId: chaudanhieusencay_3x3
+    sprite: {fileID: 21300000, guid: 6888b660b167c1e4399431fc406e9829, type: 3}
+  - defId: chaudanhieusensoi_3x3
+    sprite: {fileID: 21300000, guid: 661efcdb0e4662d40873365a753730b9, type: 3}
+  - defId: chaudanhieucaysoi_3x3
+    sprite: {fileID: 21300000, guid: 2298262f63be8014cb7faa23238a0de6, type: 3}
+  - defId: chaudalonhoanthien_3x3
+    sprite: {fileID: 21300000, guid: 112db361f0eec6243a29c7206c32e83e, type: 3}
+  - defId: chaudalonthacakoi_3x3
+    sprite: {fileID: 21300000, guid: 82a6cc0c5ec0f924f8bd3c875a6bcd4e, type: 3}
+  - defId: tochim_2x3
+    sprite: {fileID: 21300000, guid: 198cb8b69ca26d746a09c9fa370d1b03, type: 3}
+  - defId: tochimse_2x3
+    sprite: {fileID: 21300000, guid: c4d47871a524fc748892dc24e875bb2e, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 8337a34e3f62b9846a4480d9fbf30665, type: 3}
+  - {fileID: 21300000, guid: 7cd41989a661bbb49b18229b0c6032a1, type: 3}
+  - {fileID: 21300000, guid: e5abe2a659a748f4c89d2df2d80c96ad, type: 3}
+  - {fileID: 21300000, guid: 8965a9ba94818b5488cd64fc1869c923, type: 3}
+  - {fileID: 21300000, guid: 38a0db959ead92247ac630b83e6b6bc1, type: 3}
+  - {fileID: 21300000, guid: 8e997603623409346bac03e3de65910e, type: 3}
+  - {fileID: 21300000, guid: c610cd217fe7fc345a68ee0ca7bcd330, type: 3}
