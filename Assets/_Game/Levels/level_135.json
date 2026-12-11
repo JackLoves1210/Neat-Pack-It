@@ -1,0 +1,497 @@
+{
+  "stageId": "fastfood-g",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "tambanhtortilla_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaythitbonuongxesoi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaysotguacamole_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaypicodegallo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "losotsourcream_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaorankembep_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthit_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhsot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhpico_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhsour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthitsot_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthitpico_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthitsour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhsotpico_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhsotsour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhpicosour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthitsotpico_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhthitsotsour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tambanhsotpicosour_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonbanhburritos_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonbanhburritosapchao_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "tambanhtortilla_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "khaythitbonuongxesoi_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "khaysotguacamole_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khaypicodegallo_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "losotsourcream_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "chaorankembep_3x3",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2,
+      "locked": true
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhtortilla_3x3"
+      ],
+      "outputs": [
+        "tambanhthit_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhtortilla_3x3"
+      ],
+      "outputs": [
+        "tambanhsot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhtortilla_3x3"
+      ],
+      "outputs": [
+        "tambanhpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhtortilla_3x3"
+      ],
+      "outputs": [
+        "tambanhsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhthit_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhthit_3x3"
+      ],
+      "outputs": [
+        "tambanhthitpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhthit_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhsot_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsot_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhsot_3x3"
+      ],
+      "outputs": [
+        "tambanhsotpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhsot_3x3"
+      ],
+      "outputs": [
+        "tambanhsotsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhpico_3x3"
+      ],
+      "outputs": [
+        "tambanhthitpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhpico_3x3"
+      ],
+      "outputs": [
+        "tambanhsotpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhpico_3x3"
+      ],
+      "outputs": [
+        "tambanhpicosour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhsour_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhsour_3x3"
+      ],
+      "outputs": [
+        "tambanhsotsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhsour_3x3"
+      ],
+      "outputs": [
+        "tambanhpicosour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhthitsot_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhthitsot_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhthitpico_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhthitsour_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhsotpico_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotpico_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhsotpico_3x3"
+      ],
+      "outputs": [
+        "tambanhsotpicosour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhsotsour_3x3"
+      ],
+      "outputs": [
+        "tambanhthitsotsour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhsotsour_3x3"
+      ],
+      "outputs": [
+        "tambanhsotpicosour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotguacamole_2x1",
+        "tambanhpicosour_3x3"
+      ],
+      "outputs": [
+        "tambanhsotpicosour_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "losotsourcream_1x1",
+        "tambanhthitsotpico_3x3"
+      ],
+      "outputs": [
+        "cuonbanhburritos_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaypicodegallo_2x1",
+        "tambanhthitsotsour_3x3"
+      ],
+      "outputs": [
+        "cuonbanhburritos_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbonuongxesoi_2x1",
+        "tambanhsotpicosour_3x3"
+      ],
+      "outputs": [
+        "cuonbanhburritos_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cuonbanhburritos_3x2",
+        "chaorankembep_3x3"
+      ],
+      "outputs": [
+        "cuonbanhburritosapchao_3x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
