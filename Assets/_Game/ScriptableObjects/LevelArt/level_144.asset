@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_144
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: journal-a
+  background: {fileID: 21300000, guid: 4c59aa80dcc7ca34084339ae1849ca7c, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: a543138cb53d2524caea731be27ff9af, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 9.956332
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.15
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.20824999, y: 2.7388332}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: hoababykho_1x2
+    sprite: {fileID: 21300000, guid: c1cdddd8be28a4e44a072f595e8d00be, type: 3}
+  - defId: buomtieuban_2x2
+    sprite: {fileID: 21300000, guid: b990ff9996425d240a9d88fb6d290d1b, type: 3}
+  - defId: anhphimdangdai_1x4
+    sprite: {fileID: 21300000, guid: f06b09f680f39d54d9db53992c9fbf73, type: 3}
+  - defId: keo01_2x1
+    sprite: {fileID: 21300000, guid: f4f1ac35df9ad2f498ae43696c8fd4ce, type: 3}
+  - defId: anhlon_3x3
+    sprite: {fileID: 21300000, guid: 0f6a0ed12a99a4842a2b469ada7715e2, type: 3}
+  - defId: no_1x1
+    sprite: {fileID: 21300000, guid: 560162c1c6b955b4fb497484a0b2cbd1, type: 3}
+  - defId: laphongkho_2x2
+    sprite: {fileID: 21300000, guid: 8a2ce82321f18984fb9c51d0dbc7f401, type: 3}
+  - defId: canhduongxi_1x2
+    sprite: {fileID: 21300000, guid: 55462e0373348924c9250f48fff2736c, type: 3}
+  - defId: phongbithunho_2x2
+    sprite: {fileID: 21300000, guid: a581f6e316f55b84da4efdb68b803799, type: 3}
+  - defId: anhhoalon_2x2
+    sprite: {fileID: 21300000, guid: 9f950d4d4567cd6428a08b9d58d800cf, type: 3}
+  - defId: anhphim_1x2
+    sprite: {fileID: 21300000, guid: 8f7da197a48cbe249887c5a21f40c485, type: 3}
+  - defId: anhphim02_1x2
+    sprite: {fileID: 21300000, guid: bfca1043ac8e3fe429af506d68105fc2, type: 3}
+  - defId: anhlondacat_1x3
+    sprite: {fileID: 21300000, guid: 90ce18e045ebe814ca2f59766e560ddb, type: 3}
+  - defId: phongbithunhocoanh_2x2
+    sprite: {fileID: 21300000, guid: c4cab938bde38c84da10256fc5090619, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: f1038b9e0a848c74ba29767b58616c21, type: 3}
+  - {fileID: 21300000, guid: fcfa26a63fe44b74abe54100225af886, type: 3}
+  - {fileID: 21300000, guid: 37f54ff9273ca4f47a20b9437c947cf2, type: 3}
+  - {fileID: 21300000, guid: 3ef49c47d5af1a64282154fffe3694de, type: 3}
