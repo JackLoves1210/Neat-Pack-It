@@ -434,5 +434,45 @@ public static partial class GameBuilder
             cellSize = 2.0f,
             grids = { ["Grid_1"] = new Vector2(-29f, 23f) },
         },
+        // hopgodungdove 716x1020: vali gỗ mở nắp. Ngăn dưới ~622x453 px → Grid_1 4x3; nắp ~640x314 px → Grid_2 3x2 + Grid_3 1x2 cạnh nhau. Ô 145 px.
+        // _top/_bot chưa rõ vị trí nên không dùng.
+        ["painting-a"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.2f),
+            cellPx = 145f,
+            cellSize = 1.1f,
+            frontName = "",
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-18f, -130f),
+                ["Grid_2"] = new Vector2(-97f, 330f),
+                ["Grid_3"] = new Vector2(212f, 330f),
+            },
+        },
+        // khungtranhtreotuong 788x799: khung tranh viền vàng, lòng ~708x697 px (tâm lệch +1, +10) → lưới 3x3 ô 220 px.
+        ["painting-b"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 220f,
+            cellSize = 2.2f,
+            grids = { ["Grid_1"] = new Vector2(1f, 10f) },
+        },
+        // giaketranh 628x247: kệ gỗ treo tường, mặt kệ ~529 px ở y=72 → lưới 3x2 ô 170 px đặt NGỒI TRÊN kệ.
+        ["painting-c"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 0.6f),
+            cellPx = 170f,
+            cellSize = 1.8f,
+            grids = { ["Grid_1"] = new Vector2(7f, 221f) },
+        },
+        // giagovetranh 819x1238: giá vẽ, mặt bảng ~482x698 px (tâm lệch +6, +115) → lưới 2x3 ô 220 px; _top là kẹp trên đỉnh tranh.
+        ["painting-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 220f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(6f, 115f) },
+            frontPx = new Vector2(0f, 1076f),
+        },
     };
 }

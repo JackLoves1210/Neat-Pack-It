@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_085
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: painting-a
+  background: {fileID: 21300000, guid: aaa629c92e794fb48b305ce439216179, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: ee1eda0f445a10443a1f01271d9fe782, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.2}
+  containerWidth: 5.629241
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.14151724, y: 1.1779311}
+  - gridId: Grid_2
+    center: {x: -0.7626207, y: 4.7944827}
+  - gridId: Grid_3
+    center: {x: 1.6667585, y: 4.7944827}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: cuonvaidungbut_3x2
+    sprite: {fileID: 21300000, guid: 2ea1ce3e0ea82e346a53cc5dc7d7ef07, type: 3}
+  - defId: nhieubutlong_1x2
+    sprite: {fileID: 21300000, guid: 4cd1bdfb295f9a34a97b66ae1d25a248, type: 3}
+  - defId: hopdungbangmau_2x2
+    sprite: {fileID: 21300000, guid: 606beedb8a3de4543b36f660400626ed, type: 3}
+  - defId: sovemong_3x2
+    sprite: {fileID: 21300000, guid: 5c1c8442bfe87d64d9243bda3c085c6c, type: 3}
+  - defId: khaynhuaphamauban_2x1
+    sprite: {fileID: 21300000, guid: 007cbb47bc950a9499259463ceeac95f, type: 3}
+  - defId: chainuocrua_1x2
+    sprite: {fileID: 21300000, guid: 90f7583b89d49454f9ca0d3b4e32b106, type: 3}
+  - defId: hopkhanlau_1x1
+    sprite: {fileID: 21300000, guid: 34d220724bddc024cbee3f60c12ba2f4, type: 3}
+  - defId: butmuccaocap_1x2
+    sprite: {fileID: 21300000, guid: 5bbddd22225f4b14da4bbdb648181379, type: 3}
+  - defId: hopdungbutcaocapmo_2x2
+    sprite: {fileID: 21300000, guid: 9888d47aceb2ff448afaad3b50668927, type: 3}
+  - defId: cuonvaidungbutcuon_1x2
+    sprite: {fileID: 21300000, guid: a96669214e025ee41993ef230e875a95, type: 3}
+  - defId: khaynhuaphamaudonuoc_2x1
+    sprite: {fileID: 21300000, guid: 54a7cb367f116764a8e9db0825510ed4, type: 3}
+  - defId: khaynhuaphamausach_2x1
+    sprite: {fileID: 21300000, guid: 8c8657c2acd296e408a421fa7da8cd21, type: 3}
+  - defId: khanlauban_1x1
+    sprite: {fileID: 21300000, guid: 93b1ef0cbf9c9144face4a42e2030edd, type: 3}
+  - defId: hopdungbutcaocap_1x2
+    sprite: {fileID: 21300000, guid: 7aa8b7f1c5028834d978606bbbd5dc5b, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 642e554c72564904998c7895ed325e69, type: 3}
+  - {fileID: 21300000, guid: b49999265f75c3c46841d1859ac43ad0, type: 3}
+  - {fileID: 21300000, guid: 3ac6d77d7af8c0440b4d3134d36a16ee, type: 3}
+  - {fileID: 21300000, guid: 98232e6e5ca56e34f95b38763ef110c0, type: 3}
+  - {fileID: 21300000, guid: 58ea9b84c60e73540b5347437d892a9a, type: 3}
+  - {fileID: 21300000, guid: a41b3935423309c44a0e08feda1d6d2a, type: 3}
+  - {fileID: 21300000, guid: 39f830d0785b4d840b66e9b870ce56e9, type: 3}
+  - {fileID: 21300000, guid: c1c9bc74d717bc64c8c1ba0536fc18fb, type: 3}

@@ -1,0 +1,229 @@
+{
+  "stageId": "painting-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 1,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "cuonvaidungbut_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieubutlong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungbangmau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sovemong_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaynhuaphamauban_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chainuocrua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopkhanlau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butmuccaocap_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopdungbutcaocapmo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuonvaidungbutcuon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaynhuaphamaudonuoc_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaynhuaphamausach_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khanlauban_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0,
+      "trash": true
+    },
+    {
+      "id": "hopdungbutcaocap_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "cuonvaidungbut_3x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "nhieubutlong_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "hopdungbangmau_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "sovemong_3x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "khaynhuaphamauban_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "chainuocrua_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "hopkhanlau_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "butmuccaocap_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "hopdungbutcaocapmo_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "nhieubutlong_1x2",
+        "cuonvaidungbut_3x2"
+      ],
+      "outputs": [
+        "cuonvaidungbutcuon_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chainuocrua_1x2",
+        "khaynhuaphamauban_2x1"
+      ],
+      "outputs": [
+        "khaynhuaphamaudonuoc_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hopkhanlau_1x1",
+        "khaynhuaphamaudonuoc_2x1"
+      ],
+      "outputs": [
+        "khaynhuaphamausach_2x1",
+        "khanlauban_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "butmuccaocap_1x2",
+        "hopdungbutcaocapmo_2x2"
+      ],
+      "outputs": [
+        "hopdungbutcaocap_1x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
