@@ -1,0 +1,247 @@
+{
+  "stageId": "eventgift-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "cuonlento_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "2quedanlen_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "photosheetco2tamanhdoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keo02_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bitmat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nenthom03_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khung4anhcosan2anh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "soiruybangbuockhan_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khanlendadanxong_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khanlendabuocruybang_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tamanhroi01_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tamanhroi02_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khung4anhcosan3anh01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khung4anhcosan3anh02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khung4anhdaydu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "cuonlento_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "2quedanlen_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "photosheetco2tamanhdoc_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "keo02_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "bitmat_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "nenthom03_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "khung4anhcosan2anh_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "soiruybangbuockhan_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "2quedanlen_1x2",
+        "cuonlento_2x2"
+      ],
+      "outputs": [
+        "khanlendadanxong_2x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "soiruybangbuockhan_2x1",
+        "khanlendadanxong_2x3"
+      ],
+      "outputs": [
+        "khanlendabuocruybang_2x3"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "keo02_1x2",
+        "photosheetco2tamanhdoc_1x2"
+      ],
+      "outputs": [
+        "tamanhroi01_1x1",
+        "tamanhroi02_1x1"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tamanhroi02_1x1",
+        "khung4anhcosan2anh_2x2"
+      ],
+      "outputs": [
+        "khung4anhcosan3anh01_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tamanhroi01_1x1",
+        "khung4anhcosan2anh_2x2"
+      ],
+      "outputs": [
+        "khung4anhcosan3anh02_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tamanhroi02_1x1",
+        "khung4anhcosan3anh02_2x2"
+      ],
+      "outputs": [
+        "khung4anhdaydu_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "tamanhroi01_1x1",
+        "khung4anhcosan3anh01_2x2"
+      ],
+      "outputs": [
+        "khung4anhdaydu_2x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}
