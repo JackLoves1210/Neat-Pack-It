@@ -34,7 +34,7 @@ Hai máy làm song song trên hai nhánh, gộp về `main` khi xong một đợ
    - `levels/A` → `Assets/_Game/Scripts/Editor/Layouts/GameBuilder.Layouts.A.cs` (`LayoutOverrides_A`)
    - `levels/B` → `Assets/_Game/Scripts/Editor/Layouts/GameBuilder.Layouts.B.cs` (`LayoutOverrides_B`)
    - Không sửa `LayoutOverrides` trong `GameBuilder.Levels.cs` (level 1–25). Builder gom mọi field tên `LayoutOverrides*`, trùng stageId thì báo lỗi trong Console.
-3. **Sau mỗi lần Build Game**, bỏ những thay đổi chỉ đổi mã định danh nội bộ (nội dung không đổi), trừ khi chính bạn sửa code UI:
+3. **Sau mỗi lần Build Game**, những thay đổi chỉ đổi mã định danh nội bộ (nội dung không đổi) thì **không commit**, trừ khi chính bạn sửa code UI. **Không `git restore` chúng khi Unity đang mở**: scene đang mở (Loading/Home/GamePlay) bị đổi trên đĩa làm Unity hiện hộp hỏi reload scene, Editor đứng chờ và mọi lệnh MCP treo (trông như mất kết nối). Chỉ chạy lệnh dưới khi đã đóng Unity:
    ```
    git restore Assets/Resources/UICanvases Assets/_Game/Scenes/GamePlay.unity Assets/_Game/Scenes/Home.unity Assets/_Game/Scenes/Loading.unity
    ```

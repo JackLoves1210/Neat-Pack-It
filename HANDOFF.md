@@ -98,6 +98,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 5. MCP mất kết nối (WebSocket đóng): khởi động lại Unity / MCP server.
 6. **Sau khi merge nhánh**, refresh xong Unity có thể vẫn chưa nạp file Layouts mới: Build Game lặng lẽ dùng bố cục ước lượng cho các level đó (L37–48 lần gộp đợt 1, LevelArt bị đổi `containerWidth`/`cellSize`). Trước khi Build chạy `unity_mcp.py code Tools/unity/layouts.cs`: phải thấy đủ `LayoutOverrides_A` và `LayoutOverrides_B` với số level đúng. Sau Build, `git diff Assets/_Game/ScriptableObjects/LevelArt` của level cũ phải trống.
 
+7. **MCP treo, log báo `[WebSocket] Connection closed` lặp lại, Unity vẫn chạy:** thường không phải mất kết nối mà là hộp thoại "scene đã đổi trên đĩa, reload?" đang chờ trong Editor. Gây ra khi `git restore`/`checkout`/`stash`/`merge` đụng file `.unity` của scene đang mở (đã gặp 2026-12-11 khi restore Loading/Home/GamePlay sau Build Game). Bấm Reload trong Unity là chạy tiếp. Phòng tránh: sau Build Game để yên thay đổi scene/prefab (không commit), không restore khi Unity đang mở.
+
 ## 7. Việc còn lại
 
 - [x] **L1–L48** chơi được, bot thắng trong Unity (đợt 1 gộp vào `main` ngày 2026-12-11).

@@ -124,7 +124,13 @@ Theo `references/unity-build.md`:
    lỗi console, số con dưới `PoolManager` không tăng mãi. **Play thêm lần thứ hai** (BaseProject tắt Domain Reload
    nên static giữ giá trị từ lần trước — lỗi static chỉ lộ ra ở lần Play thứ hai).
 5. Đổi Game view 1080x1920, 1080x2400, 1536x2048: bàn chơi và HUD không bị cắt.
-6. Không tự kiểm được bước nào → ghi đúng vào HANDOFF "chưa kiểm", không viết "đã chạy".
+6. **MCP đột nhiên không trả lời** (mọi lệnh treo, log có `[WebSocket] Connection closed` lặp lại) mà Unity vẫn chạy:
+   thường là **hộp thoại modal** trong Editor đang chờ bấm, hay gặp nhất là "scene đã đổi trên đĩa, reload?". Nó hiện
+   khi file `.unity` của scene ĐANG MỞ bị đổi từ ngoài: `git restore`/`git checkout`/`git stash`/`git merge` lên scene
+   đó, hoặc tool khác ghi đè. Đừng chẩn là mất kết nối MCP và đừng tự tắt server MCP: nhờ người dùng nhìn Unity, bấm
+   Reload (hoặc Ignore). Phòng tránh: sau Build Game **không `git restore` scene/prefab đang mở**, cứ để thay đổi đó
+   nằm ngoài commit; muốn bỏ hẳn thì làm khi Unity đã đóng.
+7. Không tự kiểm được bước nào → ghi đúng vào HANDOFF "chưa kiểm", không viết "đã chạy".
 
 ### Bước 7 — Bàn giao
 
