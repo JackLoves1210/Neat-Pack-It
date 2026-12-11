@@ -301,5 +301,15 @@ public static partial class GameBuilder
                 ["decor_64_5"] = new Vector3(290f, 380f, 0.9f),
             },
         },
+        // hopquahalloween 1052x1146: hộp Halloween có nơ, lòng ~873x800 px → lưới 5x5 ô 160 px. Bảng khít 25 ô:
+        // Bag_65_1 đặt trên mặt trước hộp, ngoài lưới.
+        ["eventbox-d"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 160f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(5.5f, 122f) },
+            decor = { ["Bag_65_1"] = new Vector3(-400f, -390f, 0.8f) },
+        },
     };
 }

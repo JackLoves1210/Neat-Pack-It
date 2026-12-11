@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_068
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: eventbox-d
+  background: {fileID: 21300000, guid: 7035e0057e09ea44fbd7190b7e391832, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: bfc3facb5c11d1e4f92ae2752edf245a, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 3}
+  containerWidth: 7.4955
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 428900c5bed5dc1429005a3ba584c9dd, type: 3}
+    center: {x: -2.85, y: 0.22125006}
+    sortingOrder: -45
+    scale: 0.8
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.0391875, y: 3.86925}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: quabingokhachinhmaa_3x3
+    sprite: {fileID: 21300000, guid: 81afa2ec061b0cc4981915d074612d91, type: 3}
+  - defId: caynento_1x3
+    sprite: {fileID: 21300000, guid: 4167f3b161888f14ea477854e10783f5, type: 3}
+  - defId: napbingo_2x2
+    sprite: {fileID: 21300000, guid: d86dcb30d08491644a15275f677ade2d, type: 3}
+  - defId: nenthom_1x1
+    sprite: {fileID: 21300000, guid: 7da9687b6936bf54aadf4a66795a5f53, type: 3}
+  - defId: mottuikeocandycorn_1x1
+    sprite: {fileID: 21300000, guid: c1c8139297592d943bfdd4aed565af63, type: 3}
+  - defId: 2caykeomuteyeball_1x2
+    sprite: {fileID: 21300000, guid: cb32b8abe4493c5489d41e02ddf86ac2, type: 3}
+  - defId: bongmanhoibong_2x2
+    sprite: {fileID: 21300000, guid: 0b7de4b2296370947b9cd70c91a5c93f, type: 3}
+  - defId: vongtayphatsang_1x1
+    sprite: {fileID: 21300000, guid: 9646ac475c3f20647a6183392ad11602, type: 3}
+  - defId: figurebodyboxuong_1x2
+    sprite: {fileID: 21300000, guid: c6ab1daf91ddfa54492e3fd5bdd7c37e, type: 3}
+  - defId: figuredaulau_1x1
+    sprite: {fileID: 21300000, guid: 1de37b5a08e5f9441a6db845ae440232, type: 3}
+  - defId: figurebase_1x1
+    sprite: {fileID: 21300000, guid: 88ece5a065608df4aabcb4971018f104, type: 3}
+  - defId: khanhalloweenmauvangcam_3x3
+    sprite: {fileID: 21300000, guid: a5b2c70da8e98b24bb611b5ddce3a193, type: 3}
+  - defId: quabingokhachinhmacocaynen_3x3
+    sprite: {fileID: 21300000, guid: 1cab7fd071adf744b818c0ce32b92e32, type: 3}
+  - defId: quabingokhachinhmaconap_3x3
+    sprite: {fileID: 21300000, guid: 4d8f4b69daf732a478ea2535d9ce9276, type: 3}
+  - defId: figurebodyboxuongcodaulau_1x2
+    sprite: {fileID: 21300000, guid: 5463090bd03b90c438637c778fce8b53, type: 3}
+  - defId: figurebodyboxuongcobase_1x2
+    sprite: {fileID: 21300000, guid: 449220bea1f00fe4995a9b16fe83928e, type: 3}
+  - defId: figureboxuonghoanchinh_1x2
+    sprite: {fileID: 21300000, guid: 314582c4b496ee647a696ceb1d369f15, type: 3}
+  - defId: khanhalloweenmauvangcamdagap_2x2
+    sprite: {fileID: 21300000, guid: 9a38826b24e8a2445834668710601389, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: d15f31fbf0be5a3439513b1f4bd628bd, type: 3}
+  - {fileID: 21300000, guid: 12e74b4f8eee5b04eb9ce25539bbeaa8, type: 3}
+  - {fileID: 21300000, guid: 28f55ad6de8286b47b872655a5619e48, type: 3}
+  - {fileID: 21300000, guid: b6c7ca648ec340f48a962d10bbc727b9, type: 3}
+  - {fileID: 21300000, guid: 3eafa9f0968cde14b947a37064a0ec13, type: 3}
+  - {fileID: 21300000, guid: 0f806f4c6ce474d47a145f4451d11671, type: 3}
+  - {fileID: 21300000, guid: d023fd3b04a8aef4bac070dd47d944a5, type: 3}
+  - {fileID: 21300000, guid: 7ce3ef0886ac1c847ba6a5bf13f71166, type: 3}
+  - {fileID: 21300000, guid: 1ddab198da926134abdb0b1a401b553f, type: 3}
