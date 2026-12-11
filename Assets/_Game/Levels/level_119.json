@@ -1,0 +1,155 @@
+{
+  "stageId": "brunch-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "latbanhminuong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaokembepkieuanh_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaytrungsong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieumiengbaconsong_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xucxichran_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaidauoliu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaorandauan_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 2
+    },
+    {
+      "id": "motquatrungopla_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieumiengbaconchin_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "latbanhminuong_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "chaokembepkieuanh_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "usableTimes": 1
+    },
+    {
+      "def": "khaytrungsong_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "nhieumiengbaconsong_3x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "xucxichran_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "chaidauoliu_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "khaytrungsong_2x2",
+        "chaorandauan_3x3"
+      ],
+      "outputs": [
+        "motquatrungopla_2x2",
+        "chaorandauan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieumiengbaconsong_3x1",
+        "chaorandauan_3x3"
+      ],
+      "outputs": [
+        "nhieumiengbaconchin_2x1",
+        "chaorandauan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaidauoliu_1x1",
+        "chaokembepkieuanh_3x3"
+      ],
+      "outputs": [
+        "chaorandauan_3x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

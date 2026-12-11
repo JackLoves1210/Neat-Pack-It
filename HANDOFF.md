@@ -73,7 +73,8 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 | Khe có tag | `grids[].tag` + `defs[].tag` | hai chiều: lưới có tag chỉ nhận món cùng tag, món có tag chỉ vào lưới cùng tag (L16, L30) |
 | Rác | `defs[].trash: true` | không đặt lên bảng được; kéo món rác lên bảng thì hiện thùng rác giữa bảng, thả vào để bỏ (`TryDiscard`) (L31, L32, L36) |
 | Nhiều rule cùng cặp input + công cụ N lần | nhiều `rules[]` cùng `inputs`, công cụ có `usableTimes` | lần dùng thứ k chọn rule thứ k theo thứ tự trong JSON (L26: bảng màu ra đen → vàng → xanh) |
-| Lineage "nuốt rồi trả" | công cụ có `usableTimes` bị tiêu vào output khác (không có trong `outputs`); rule sau ghi lại công cụ đó trong `outputs` | `Block.Carried` mang lượt còn lại qua các món; khi rule trả công cụ về, nó quay lại với lượt còn lại − 1, hết lượt thì không trả (L58 súng bắn len dùng 4 lần) |
+| Lineage "nuốt rồi trả" | công cụ có lượt giới hạn (`blocks[].usableTimes` hoặc `defs[].usableTimes`) bị tiêu vào output khác (không có trong `outputs`); rule sau ghi lại công cụ đó trong `outputs` | `Block.Carried` mang lượt còn lại qua các món; khi rule trả công cụ về, nó quay lại với lượt còn lại − 1, hết lượt thì không trả (L58 súng bắn len, L113 bếp từ dùng 2 lần) |
+| Thiết bị khoá đổi trạng thái | merge_book ghi "(KHÓA)" ở món ra -> `defs[].locked` (mbparse tự ghi) | món ra đó vẫn khoá nếu sinh ra từ ghép lên món đang khoá (chảo L81, máy pha cà phê L82, nhiều nồi/chảo L120); món ra khác không khoá |
 | Món đặt xoay sẵn | merge_book ghi "(xoay 90°/270°)" | không cần luật: ảnh đã vẽ đúng chiều WxH trong tên (L32, L55, L58, L59), giữ nguyên WxH |
 | Thắng | khay trống | không bắt buộc lấp đầy bảng |
 

@@ -44,7 +44,7 @@ def build(n, cells_patch=None, inactive=None, tray=None, out=None):
     stage, grids, mtray, blocks, rules = parse(n)
     cells_patch = cells_patch or {}; inactive = inactive or {}
     tray = tray or mtray
-    uses, defuses, locked, tags, trash, sizes = {}, {}, set(), {}, set(), {}
+    uses, defuses, locked, tags, trash, sizes, deflocked = {}, {}, set(), {}, set(), {}, set()
     for b in blocks:
         sizes[b['name']] = b['cells']
         u = re.search(r'dùng (\d+) lần', b['ann'])
@@ -58,6 +58,7 @@ def build(n, cells_patch=None, inactive=None, tray=None, out=None):
             u = re.search(r'dùng (\d+) lần', o['ann'])
             if u: defuses[o['name']] = int(u[1])
             if 'rác' in o['ann']: trash.add(o['name'])
+            if 'KHÓA' in o['ann']: deflocked.add(o['name'])   # thiết bị đổi trạng thái: vẫn khoá
     names = [b['name'] for b in blocks]
     extra = [x for r in rules for x in [r['a'], r['b']] + [o['name'] for o in r['outs']]]
     g2 = []
@@ -80,8 +81,9 @@ def build(n, cells_patch=None, inactive=None, tray=None, out=None):
             raise SystemExit(f"{x['id']}: {sizes[x['id']]} ô trong khung {w}x{h}, cần --cells")
         if x['id'] in tags: x['tag'] = tags[x['id']]
         if x['id'] in trash: x['trash'] = True
+        if x['id'] in deflocked: x['locked'] = True
     io.open(path, 'w', encoding='utf-8').write(json.dumps(d, indent=2, ensure_ascii=False))
-    print(f'L{n} {stage}: {len(d["blocks"])} món, {len(d["rules"])} rule, uses={uses} defuses={defuses} locked={sorted(locked)} tags={tags} trash={sorted(trash)}')
+    print(f'L{n} {stage}: {len(d["blocks"])} món, {len(d["rules"])} rule, uses={uses} defuses={defuses} locked={sorted(locked)} tags={tags} trash={sorted(trash)} deflocked={sorted(deflocked)}')
 
 if __name__ == '__main__':
     args = sys.argv[1:]

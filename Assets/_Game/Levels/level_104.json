@@ -1,0 +1,250 @@
+{
+  "stageId": "gift-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 5,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "mayanhvuonginstax_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quatcamtay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghemo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tainghetrai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tainghephai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dedenngumattrang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dennguhinhmattrang_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thubongtraitim_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thanhkeodeodai_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goibanhgau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mockhoa_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "denngu01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghemotrai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghemophai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casetainghedong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "mayanhvuonginstax_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "quatcamtay_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "casetainghemo_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "tainghetrai_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "tainghephai_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "dedenngumattrang_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "dennguhinhmattrang_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "thubongtraitim_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "thanhkeodeodai_1x3",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "goibanhgau_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "mockhoa_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "dennguhinhmattrang_2x2",
+        "dedenngumattrang_2x2"
+      ],
+      "outputs": [
+        "denngu01_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tainghetrai_1x1",
+        "casetainghemo_1x1"
+      ],
+      "outputs": [
+        "casetainghemotrai_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tainghephai_1x1",
+        "casetainghemo_1x1"
+      ],
+      "outputs": [
+        "casetainghemophai_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tainghephai_1x1",
+        "casetainghemotrai_1x1"
+      ],
+      "outputs": [
+        "casetainghedong_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tainghetrai_1x1",
+        "casetainghemophai_1x1"
+      ],
+      "outputs": [
+        "casetainghedong_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

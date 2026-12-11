@@ -270,7 +270,7 @@ public class PuzzleRules
         {
             if (kept) continue;   // công cụ giữ lại thì giữ luôn lineage của nó
             if (blk.Carried != null) carried.AddRange(blk.Carried);
-            if (blk.Def.Uses > 0 && blk.Uses > 0 && rule.outputs.Length > 0 && System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0)
+            if (blk.Uses > 0 && rule.outputs.Length > 0 && System.Array.IndexOf(rule.outputs, blk.Def.Id) < 0)
                 carried.Add(new KeyValuePair<string, int>(blk.Def.Id, blk.Uses));
         }
         var outs = new List<string>(); var outUses = new List<int>();   // outUses: lượt còn lại nếu là công cụ được trả, 0 = món mới
@@ -294,12 +294,15 @@ public class PuzzleRules
             events?.Add(new RuleEvent { Type = EventType.Removed, Uid = targetUid, GridId = gridId, Pos = pos });
         }
 
+        // Thiết bị khoá đổi trạng thái (VD chảo L81): món ra có def.Locked thì khoá tiếp nếu món đích/món kéo vốn đang khoá.
+        bool fromLocked = target.Locked || drag.Locked;
         bool carriedGiven = false;
         for (int si = 0; si < outs.Count; si++)
         {
             string outId = outs[si];
             var nb = AddBlock(outId, "__held", pos);
             if (outUses[si] > 0) nb.Uses = outUses[si];
+            if (fromLocked && nb.Def.Locked) nb.Locked = true;
             else if (!carriedGiven && carried.Count > 0) { nb.Carried = carried; carriedGiven = true; }
             if (IsFree(nb.Def, gridId, pos, nb.Uid))
             {

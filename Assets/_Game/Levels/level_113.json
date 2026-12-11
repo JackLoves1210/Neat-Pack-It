@@ -1,0 +1,262 @@
+{
+  "stageId": "lunch-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 5,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "nhieumiykho_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noinuoc_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaokhong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsotcachua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batphomaisatnho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thitbam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "beptu_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quatao_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batbongcaixanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "noinuocsoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamiykhong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaonong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaosotcachua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaosotcachuathitbam_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamiysotcachua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamiyhoanthien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "nhieumiykho_1x3",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "noinuoc_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "chaokhong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "batsotcachua_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "batphomaisatnho_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "thitbam_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "beptu_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "quatao_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "batbongcaixanh_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "noinuoc_2x2",
+        "beptu_2x2"
+      ],
+      "outputs": [
+        "noinuocsoi_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieumiykho_1x3",
+        "noinuocsoi_2x2"
+      ],
+      "outputs": [
+        "beptu_2x2",
+        "diamiykhong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaokhong_2x2",
+        "beptu_2x2"
+      ],
+      "outputs": [
+        "chaonong_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batsotcachua_1x1",
+        "chaonong_2x2"
+      ],
+      "outputs": [
+        "chaosotcachua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thitbam_1x1",
+        "chaosotcachua_2x2"
+      ],
+      "outputs": [
+        "beptu_2x2",
+        "chaosotcachuathitbam_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaosotcachuathitbam_2x2",
+        "diamiykhong_2x2"
+      ],
+      "outputs": [
+        "diamiysotcachua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batphomaisatnho_1x1",
+        "diamiysotcachua_2x2"
+      ],
+      "outputs": [
+        "diamiyhoanthien_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

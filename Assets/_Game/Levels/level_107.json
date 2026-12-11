@@ -1,0 +1,195 @@
+{
+  "stageId": "thefridge-c",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "hopkem03_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuoclon_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaylamdatrong_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonlamkem_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhieuquelamkem_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaikemsua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "pizza_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuihutchankhong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonlamdadonuoc_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonlamkemdokemsua_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khuonlamkemhoanthien_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "pizzachankhong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "hopkem03_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "def": "binhnuoclon_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "khaylamdatrong_3x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "khuonlamkem_3x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "nhieuquelamkem_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "chaikemsua_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "pizza_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "tuihutchankhong_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "binhnuoclon_2x3",
+        "khaylamdatrong_3x2"
+      ],
+      "outputs": [
+        "khuonlamdadonuoc_3x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nhieuquelamkem_2x2",
+        "khuonlamkemdokemsua_3x2"
+      ],
+      "outputs": [
+        "khuonlamkemhoanthien_3x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "chaikemsua_2x2",
+        "khuonlamkem_3x2"
+      ],
+      "outputs": [
+        "khuonlamkemdokemsua_3x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "pizza_2x2",
+        "tuihutchankhong_2x2"
+      ],
+      "outputs": [
+        "pizzachankhong_2x2"
+      ],
+      "isBidirectional": true
+    }
+  ]
+}
