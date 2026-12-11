@@ -1,0 +1,92 @@
+{
+  "stageId": "picnic-a",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "diaxucxich_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhbun_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopsotcachua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoaitaychien_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hotdog_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "diaxucxich_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "banhbun_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "hopsotcachua_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khoaitaychien_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "diaxucxich_2x1",
+        "banhbun_2x1"
+      ],
+      "outputs": [
+        "hotdog_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}

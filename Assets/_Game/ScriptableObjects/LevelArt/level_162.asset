@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_162
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: picnic-a
+  background: {fileID: 21300000, guid: 3822950e1d5158f429d75154195d4b60, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 90699062fe084ef49a29394b45888f96, type: 3}
+  containerFront: {fileID: 21300000, guid: 46c77043ed1ef75479382eb3580e6783, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.9200006
+  containerFrontOffset: {x: 0.096, y: 0.45600003}
+  overlays: []
+  cellSize: 2.2
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0.080000006, y: 3.248}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: diaxucxich_2x1
+    sprite: {fileID: 21300000, guid: 317b7ec3237d2c94e889a75efadd0257, type: 3}
+  - defId: banhbun_2x1
+    sprite: {fileID: 21300000, guid: b0a8b047812f0994389e4d41582dfc1f, type: 3}
+  - defId: hopsotcachua_1x1
+    sprite: {fileID: 21300000, guid: c6cfe3e7f4725e24a8f4723db3ac4fa1, type: 3}
+  - defId: khoaitaychien_1x1
+    sprite: {fileID: 21300000, guid: c6152740021174b4fa847bc916929680, type: 3}
+  - defId: hotdog_2x1
+    sprite: {fileID: 21300000, guid: 94b2d957ddb2ee54fbcb0a1eedda5b6a, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: ce661e21594788d47b19ece740d669b5, type: 3}
+  - {fileID: 21300000, guid: 2b509627f2514374caa80cbaae470a87, type: 3}
+  - {fileID: 21300000, guid: 4200b44aa4364de45aa9b6e11b5d0518, type: 3}
+  - {fileID: 21300000, guid: f4a5c765d1ea0d14bbc64d67f894441b, type: 3}
+  - {fileID: 21300000, guid: e94d72b0b464fcf4ebe2d1b9282822ec, type: 3}
+  - {fileID: 21300000, guid: 26eb7dd5c50737649aef7899349069bb, type: 3}
