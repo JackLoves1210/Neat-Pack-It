@@ -1,0 +1,252 @@
+{
+  "stageId": "petspace-b",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "vongchaychochuot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuothamster_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khungnhachochuot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sannhago_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cauthanggo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuochochuottrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chainuoc01_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaudoanhamstertrong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuidoanchochuot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vongchaychuothamster_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhavasan_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sanvacauthang_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhachuothamster_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuochochuotday_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaudoanchuotday_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "vongchaychochuot_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "chuothamster_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khungnhachochuot_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "sannhago_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "cauthanggo_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "binhnuochochuottrong_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "chainuoc01_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "chaudoanhamstertrong_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "tuidoanchochuot_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "chuothamster_1x1",
+        "vongchaychochuot_2x2"
+      ],
+      "outputs": [
+        "vongchaychuothamster_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khungnhachochuot_1x1",
+        "sannhago_3x3"
+      ],
+      "outputs": [
+        "nhavasan_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cauthanggo_1x2",
+        "sannhago_3x3"
+      ],
+      "outputs": [
+        "sanvacauthang_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cauthanggo_1x2",
+        "nhavasan_3x3"
+      ],
+      "outputs": [
+        "nhachuothamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khungnhachochuot_1x1",
+        "sanvacauthang_3x3"
+      ],
+      "outputs": [
+        "nhachuothamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chainuoc01_1x2",
+        "binhnuochochuottrong_1x1"
+      ],
+      "outputs": [
+        "binhnuochochuotday_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuidoanchochuot_2x2",
+        "chaudoanhamstertrong_2x2"
+      ],
+      "outputs": [
+        "chaudoanchuotday_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
