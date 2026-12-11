@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_136
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: fastfood-h
+  background: {fileID: 21300000, guid: 4d0078dfbe5adef4ab1bd7ac5ef5a2ad, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 206141215e7da76469d3113302e4d4c7, type: 3}
+  containerFront: {fileID: 21300000, guid: 2cea932f406788943bdca9a8dfbbe3df, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 7.5077996
+  containerFrontOffset: {x: -0.0064499998, y: 0.30315}
+  overlays: []
+  cellSize: 1.25
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.025799999, y: 2.76125}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: goibanhtortillachips_1x2
+    sprite: {fileID: 21300000, guid: a466923c7bfddc946a0296cf943e8a3b, type: 3}
+  - defId: khaysotphomai_2x1
+    sprite: {fileID: 21300000, guid: aa1e0630a72ba8f43b6eec38247eac33, type: 3}
+  - defId: khaythitbobamsong_2x2
+    sprite: {fileID: 21300000, guid: 4efd993a769fe94499fb5634ed8d4ab3, type: 3}
+  - defId: chaorankembepcodauan_3x3
+    sprite: {fileID: 21300000, guid: 06105a175d500ee439f503105397f68d, type: 3}
+  - defId: khayhanhtaycachuaotchuongcat_2x1
+    sprite: {fileID: 21300000, guid: 19ee4beb21ea9ea41b0f8cf40af287f5, type: 3}
+  - defId: diasu_3x3
+    sprite: {fileID: 21300000, guid: 9379b4fd154b5214d90bcb71e38615f6, type: 3}
+  - defId: keocat_2x1
+    sprite: {fileID: 21300000, guid: 770a07b6cccf2f84b8ab235b3a4ca97e, type: 3}
+  - defId: goibanhtortillachipsmo_1x2
+    sprite: {fileID: 21300000, guid: ebe3f4fc081072b498e9f4577be46f51, type: 3}
+  - defId: chaothitbobam_2x2
+    sprite: {fileID: 21300000, guid: e84e7d4bd19b5c14abcc0156ce155a07, type: 3}
+  - defId: diatortillachips_3x3
+    sprite: {fileID: 21300000, guid: 3b45972bc9bf8b1468d1a5ecd0c9ba1e, type: 3}
+  - defId: diachipbo_3x3
+    sprite: {fileID: 21300000, guid: 30eaeeb0969f1704e94efba4a00d01fa, type: 3}
+  - defId: diachiprau_3x3
+    sprite: {fileID: 21300000, guid: 5717ccb358683ff40b8af11033e7ae1c, type: 3}
+  - defId: diachipphomai_3x3
+    sprite: {fileID: 21300000, guid: 6556c5a6bbcd1154193c1ea3576d1f1f, type: 3}
+  - defId: diatortillachipborau_3x3
+    sprite: {fileID: 21300000, guid: 100427dd28387d741bcc00bbe346dd08, type: 3}
+  - defId: diatortillachipbophomai_3x3
+    sprite: {fileID: 21300000, guid: 8c84f25fd8e3b9a459259cd795e8d432, type: 3}
+  - defId: diatortillachiprauphomai_3x3
+    sprite: {fileID: 21300000, guid: c774c65fac8931d47902976672089b77, type: 3}
+  - defId: dianachos_3x3
+    sprite: {fileID: 21300000, guid: 0ce0b2c56d6ae104b8003ec4f459ed81, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 9bc79edae533a274dab89fe4e79fe6ac, type: 3}
+  - {fileID: 21300000, guid: da624d03a255c0d49ba3b18596c7d630, type: 3}
+  - {fileID: 21300000, guid: 33286f7bce97e854a8c588379b19914e, type: 3}
+  - {fileID: 21300000, guid: 3c41b7d439b482b4f814bde0702abacb, type: 3}
+  - {fileID: 21300000, guid: 5f47266aab534bc47b069b49a740941d, type: 3}
+  - {fileID: 21300000, guid: 7725ab690add99840a24ef06c995a9b5, type: 3}
+  - {fileID: 21300000, guid: d288de4086545844e9ca75c641bae068, type: 3}
+  - {fileID: 21300000, guid: 1cfe645bdd3e9bd408881148749aea50, type: 3}
+  - {fileID: 21300000, guid: 107a9d6a9082bd742853ca42230934c9, type: 3}
+  - {fileID: 21300000, guid: c93e8cd227aaf0043a04d3527f7b3e03, type: 3}
+  - {fileID: 21300000, guid: 205f1c9a428150647b4303844489b2f3, type: 3}
+  - {fileID: 21300000, guid: 1aca36080def90c47b2df9b737c1ca88, type: 3}
+  - {fileID: 21300000, guid: 07a19a7eedd9c4540b118245269ff847, type: 3}
+  - {fileID: 21300000, guid: 515dd7a9fade9ab4b8d02b7f39d21a52, type: 3}
+  - {fileID: 21300000, guid: fe915053cb2b36a498e48ea1948eaca5, type: 3}

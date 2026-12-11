@@ -1,0 +1,335 @@
+{
+  "stageId": "fastfood-h",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "goibanhtortillachips_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaysotphomai_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaythitbobamsong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaorankembepcodauan_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khayhanhtaycachuaotchuongcat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diasu_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keocat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goibanhtortillachipsmo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaothitbobam_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatortillachips_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diachipbo_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diachiprau_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diachipphomai_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatortillachipborau_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatortillachipbophomai_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatortillachiprauphomai_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dianachos_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "goibanhtortillachips_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khaysotphomai_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "khaythitbobamsong_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "chaorankembepcodauan_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3,
+      "locked": true
+    },
+    {
+      "def": "khayhanhtaycachuaotchuongcat_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "diasu_3x3",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "keocat_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "keocat_2x1",
+        "goibanhtortillachips_1x2"
+      ],
+      "outputs": [
+        "goibanhtortillachipsmo_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaythitbobamsong_2x2",
+        "chaorankembepcodauan_3x3"
+      ],
+      "outputs": [
+        "chaothitbobam_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goibanhtortillachipsmo_1x2",
+        "diasu_3x3"
+      ],
+      "outputs": [
+        "diatortillachips_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaothitbobam_2x2",
+        "diatortillachips_3x3"
+      ],
+      "outputs": [
+        "diachipbo_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khayhanhtaycachuaotchuongcat_2x1",
+        "diatortillachips_3x3"
+      ],
+      "outputs": [
+        "diachiprau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotphomai_2x1",
+        "diatortillachips_3x3"
+      ],
+      "outputs": [
+        "diachipphomai_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khayhanhtaycachuaotchuongcat_2x1",
+        "diachipbo_3x3"
+      ],
+      "outputs": [
+        "diatortillachipborau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotphomai_2x1",
+        "diachipbo_3x3"
+      ],
+      "outputs": [
+        "diatortillachipbophomai_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaothitbobam_2x2",
+        "diachiprau_3x3"
+      ],
+      "outputs": [
+        "diatortillachipborau_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotphomai_2x1",
+        "diachiprau_3x3"
+      ],
+      "outputs": [
+        "diatortillachiprauphomai_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaothitbobam_2x2",
+        "diachipphomai_3x3"
+      ],
+      "outputs": [
+        "diatortillachipbophomai_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khayhanhtaycachuaotchuongcat_2x1",
+        "diachipphomai_3x3"
+      ],
+      "outputs": [
+        "diatortillachiprauphomai_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khaysotphomai_2x1",
+        "diatortillachipborau_3x3"
+      ],
+      "outputs": [
+        "dianachos_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khayhanhtaycachuaotchuongcat_2x1",
+        "diatortillachipbophomai_3x3"
+      ],
+      "outputs": [
+        "dianachos_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaothitbobam_2x2",
+        "diatortillachiprauphomai_3x3"
+      ],
+      "outputs": [
+        "dianachos_3x3"
+      ],
+      "isBidirectional": false
+    }
+  ]
+}
