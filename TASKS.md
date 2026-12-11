@@ -31,6 +31,17 @@ Hai máy làm song song trên hai nhánh, gộp về `main` khi xong một đợ
 5. **`HANDOFF.md`** chỉ cập nhật trên `main` lúc gộp. Tiến độ ghi vào bảng dưới đây, mỗi nhánh một dòng của mình.
 6. **Thường xuyên kéo `main` về nhánh:** `git fetch && git merge origin/main`. Gộp về `main` thì mở Pull Request trên GitHub, hoặc `git merge` trên máy, chạy Build Game + bot các level vừa làm, rồi push.
 
+## Bảng tiến độ chung (trang web)
+
+https://claude.ai/artifact/XtNGWjUjTaC5Zrir87ayaM ("Neat Pack tiến độ", slug `fa1e32d7-e8cd-42ae-84bc-b621a03ef616`). Cả hai máy cùng tài khoản Claude nên cùng đọc/ghi được. Agent dùng công cụ artifact (`db_list`, `db_get`, `db_write`) với slug trên:
+
+- **Trước khi bắt đầu việc mới:** `db_list` collection `messages` (tin mới nhất) và `levels` để biết bên kia đang làm gì, có công cụ gì rồi.
+- **Bắt đầu một level:** ghi `levels/L0xx` với `status: "doing"`.
+- **Xong một level** (bot thắng trong Unity): ghi `status: "done"` (hoặc `"review"` nếu có điểm tự quyết cần người duyệt, ghi rõ trong `note`), rồi push nhánh.
+- Mỗi document `levels/L0xx`: `{status: todo|doing|done|review, branch, art: orig|doing|reskin, note, by: "Máy công ty"|"Máy ở nhà"|"artis", at: thời gian ISO}`. Document đã có thì `db_get` lấy `version` rồi `db_write` op `merge` kèm `ifVersion`.
+- **Nhắn bên kia** (công cụ mới, cần đổi luật, cảnh báo xung đột): thêm `messages/m<thời gian>` = `{from, text, at}`.
+- Trang chỉ để báo tiến độ; code và level vẫn đi qua git. Bảng "Tiến độ" dưới đây giữ làm bản ghi khi gộp.
+
 ## Tiến độ
 
 | Nhánh | Đã xong (bot thắng trong Unity) | Đang làm | Ghi chú |

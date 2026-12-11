@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neat Pack tiến độ</title>
+<meta name="claude:search" content="Bảng tiến độ làm level cho một game xếp đồ: 120 ô level xếp theo chương như nhãn trên thùng hàng, mỗi ô tô màu theo trạng thái (chưa làm, đang làm, bot thắng, cần duyệt) và đánh dấu art đã reskin. Bấm một ô để xem nhánh, ghi chú và lần cập nhật cuối. Bên dưới là bảng tin để các máy và người làm nhắn nhau. Giống một kanban hoặc packing checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: thân thiện, gọn, như tờ kê hàng dán trên thùng của chính game.
+   IDEA: phiếu đóng gói (packing manifest) – mỗi level là một ô tem trên tờ phiếu.
+   PICTURE: lưới 120 ô tem theo chương, tô màu trạng thái, chiếm gần hết màn đầu.
+   COLOUR and TYPE: nền giấy kraft, mực nâu đậm, hồng dâu của game làm điểm nhấn, xanh lơ cho "bot thắng"; Baloo 2 + Nunito Sans.
+   LAYOUT: tiêu đề + số tổng một hàng, lưới chương, rồi chi tiết ô và bảng tin hai cột (xếp chồng trên điện thoại). */
+:root{color-scheme:light dark;--bg:light-dark(#efe0c6,#2a2119);--card:light-dark(#fbf4e7,#362b21);--ink:light-dark(#3b2a1d,#f3e7d4);--mut:light-dark(#7d6750,#bba68c);--line:light-dark(#d8c3a2,#4c3d2f);
+--todo:light-dark(#e7d6ba,#43362a);--doing:#f2b33d;--done:#2f9e8f;--review:#e2557c;--accent:#e2557c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+.sub{color:var(--mut);margin:6px 0 0}
+.tot{display:flex;gap:10px;flex-wrap:wrap}
+.tot div{background:var(--card);border:1.5px dashed var(--line);border-radius:12px;padding:8px 14px;min-width:92px}
+.tot b{display:block;font:800 28px/1 "Baloo 2",sans-serif}.tot span{font-size:13px;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin:18px 0 6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.chap{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 14px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.chap h3{font-size:16px;font-weight:700}.chap h3 small{display:block;font:600 12px "Nunito Sans",sans-serif;color:var(--mut)}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.t{position:relative;width:52px;height:44px;border-radius:9px;border:0;background:var(--todo);color:var(--ink);font:800 17px "Baloo 2",sans-serif;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.t[data-s=doing]{background:var(--doing);color:#3b2a1d}.t[data-s=done]{background:var(--done);color:#fff}.t[data-s=review]{background:var(--review);color:#fff}
+.t.art::after{content:"";position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--accent)}
+.t.artdoing::after{content:"";position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;border:2px dashed #fff}
+.t[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.t:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+.panel{background:var(--card);border-radius:16px;padding:18px 20px;border:1.5px solid var(--line)}
+.panel h2{font-size:24px;margin-bottom:10px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}dt{color:var(--mut);font-size:14px}dd{margin:0;overflow-wrap:anywhere}
+.msg{border-top:1px solid var(--line);padding:10px 0}.msg:first-child{border-top:0}
+.msg .h{font-size:13px;color:var(--mut)}.msg .h b{color:var(--ink)}.msg p{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+form{display:grid;gap:8px;margin-bottom:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+select,textarea,button{font:inherit;font-size:16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;min-height:44px}
+textarea{width:100%;min-height:76px;resize:vertical}
+button.go{background:var(--accent);color:#fff;border:0;font-weight:700;padding:8px 20px;cursor:pointer}
+button.go:disabled{opacity:.5}
+.note{font-size:13px;color:var(--mut)}
+.empty{color:var(--mut);font-style:italic}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.chap{grid-template-columns:minmax(0,1fr)}.t{width:46px;height:40px;font-size:15px}}
+@media(prefers-reduced-motion:no-preference){.t{transition:transform .15s}.t:hover{transform:translateY(-2px)}}
+</style></head><body>
+<div class="band">
+<header><div><h1>Neat Pack: tiến độ level</h1><p class="sub" id="sub">Đang tải dữ liệu…</p></div>
+<div class="tot" id="tot"></div></header>
+<div class="legend"><span><i style="background:var(--todo)"></i>Chưa làm</span><span><i style="background:var(--doing)"></i>Đang làm</span><span><i style="background:var(--done)"></i>Bot thắng</span><span><i style="background:var(--review)"></i>Cần duyệt / lỗi</span><span><i style="background:#fff;border-radius:50%;box-shadow:0 0 0 2px var(--accent)"></i>Art đã reskin</span></div>
+<div id="board"></div>
+</div>
+<div class="band cols">
+<section class="panel" id="detail"><h2>Chọn một level</h2><p class="empty">Bấm vào ô bất kỳ ở trên để xem nhánh, ghi chú và lần cập nhật cuối.</p></section>
+<section class="panel"><h2>Bảng tin</h2>
+<form id="f"><div class="row"><select id="who" aria-label="Người gửi"><option>Bạn</option><option>Máy công ty (levels/A)</option><option>Máy ở nhà (levels/B)</option><option>artis (art)</option></select></div>
+<textarea id="txt" placeholder="Nhắn cho các máy: đang làm gì, công cụ mới, chỗ cần duyệt…" aria-label="Tin nhắn"></textarea>
+<div class="row"><button class="go" id="send" type="submit">Gửi</button><span class="note" id="fs"></span></div></form>
+<div id="msgs"><p class="empty">Chưa có tin nhắn.</p></div></section>
+</div>
+<script>
+{
+const LV=[[1,"suitcase-a","Weekend Escape","Suitcase"],[2,"suitcase-b","Dreamy Getaway","Suitcase"],[3,"suitcase-c","Makeup Box","Suitcase"],[4,"suitcase-d","Duck Suitcase","Suitcase"],[5,"sweetgifts-a","Gift With Love","Sweet Gifts"],[6,"sweetgifts-d","Cozy Sleepover","Sweet Gifts"],[7,"sweetgifts-c","Pretty in Pink","Sweet Gifts"],[8,"sweetgifts-b","Bunny Surprise","Sweet Gifts"],[9,"grill-a","Patio Grill Out","Grill"],[10,"grill-b","Whole Roast BBQ","Grill"],[11,"grill-c","Hearty Skewers","Grill"],[12,"grill-d","Grand Grill Party","Grill"],[13,"sweetbox-a","Donut Day","Sweet Box"],[14,"sweetbox-b","Chocolate Workshop","Sweet Box"],[15,"sweetbox-c","Cake Box","Sweet Box"],[16,"sweetbox-d","Candy Fest","Sweet Box"],[17,"kitpack-a","Sewing Kit","Kit Pack"],[18,"kitpack-b","Beauty Essentials","Kit Pack"],[19,"kitpack-c","Tech Kit","Kit Pack"],[20,"kitpack-d","Care Kit","Kit Pack"],[21,"travel-e","Beauty Essentials","Travel"],[22,"travel-f","Winter Getaway","Travel"],[23,"travel-c","Summer Trip","Travel"],[24,"travel-d","Long Term travel","Travel"],[25,"drawingspace-a","Drawing Set","Drawing Space"],[26,"drawingspace-b","Meownalisa","Drawing Space"],[27,"drawingspace-c","Resin Set","Drawing Space"],[28,"drawingspace-d","Epoxy Resin Beach","Drawing Space"],[29,"cozycorners-a","Around World","Cozy Corners"],[30,"cozycorners-d","Kitchen Cozy","Cozy Corners"],[31,"cozycorners-c","Little Greek","Cozy Corners"],[32,"cozycorners-b","Night Shelf","Cozy Corners"],[33,"farmproduct-a","Garden Harvest Box","Farm's Product"],[34,"farmproduct-b","Fresh Dairy Crate","Farm's Product"],[35,"farmproduct-c","Sweet Fruit Basket","Farm's Product"],[36,"farmproduct-d","Honey & Pantry","Farm's Product"],[37,"roomcabinet-a","Spice Cabinet","Kitchen Cabinet"],[38,"roomcabinet-b","Kitchen Cupboard","Kitchen Cabinet"],[39,"roomcabinet-c","Spice Cabinet","Kitchen Cabinet"],[40,"roomcabinet-d","Ceramic Tea Set","Kitchen Cabinet"],[41,"roomcabinet-e","Bathroom Shelves","Family room"],[42,"roomcabinet-f","Medical Cabinet","Family room"],[43,"roomcabinet-g","Desk drawers","Family room"],[44,"roomcabinet-h","Toy storage cabinet","Family room"],[45,"jobskit-a","Sewing box","Jobs Kit"],[46,"jobskit-b","Barista Set","Jobs Kit"],[47,"jobskit-c","First Aid Box","Jobs Kit"],[48,"jobskit-d","Painting set","Jobs Kit"],[49,"teabreak-a","Tea Set Outside","Tea Break"],[50,"teabreak-b","Royal High Tea","Tea Break"],[51,"teabreak-c","Matcha & Croissant","Tea Break"],[52,"teabreak-d","Mooncake Atelier","Tea Break"],[53,"lunchbox-a","Japanese Bento","Lunchbox"],[54,"lunchbox-b","Cute Onigiri","Lunchbox"],[55,"lunchbox-c","Gyoza Feast","Lunchbox"],[56,"lunchbox-e","Fried Box","Lunchbox"],[57,"workshopspace-a","Candle Birthday","Workshop Space"],[58,"workshopspace-b","MeowCarpet","Workshop Space"],[59,"workshopspace-c","Terrarium","Workshop Space"],[60,"workshopspace-d","Ceramic Space","Workshop Space"],[61,"lunch-f","Sweet Tea Set","Sweet Desert"],[62,"foodinthedish-f","Dessert Box","Sweet Desert"],[63,"foodinthedish-a","Sweet Pancake Breakfast","Sweet Desert"],[64,"sweetdesert-a","Sunset Sweet","Sweet Desert"],[65,"eventbox-a","Baby box","Event box"],[66,"eventbox-b","Celebration gift","Event box"],[67,"eventbox-c","Christmas Present","Event box"],[68,"eventbox-d","Halloween set","Event box"],[69,"sushi-a","Sushi Craft","Sushi"],[70,"sushi-b","Leaf Wrap Sushi","Sushi"],[71,"sushi-c","Mise en place","Sushi"],[72,"sushi-d","Sushi Platter","Sushi"],[73,"westernfood-a","Sizzling Steak","Western Food"],[74,"westernfood-b","Ratatouille","Western Food"],[75,"westernfood-c","Beef Wellington","Western Food"],[76,"westernfood-d","Cheese Fondue","Western Food"],[77,"fastfood-a","Fast Pizza Box","Fast Food"],[78,"fastfood-b","Crispy Chicken Tray","Fast Food"],[79,"fastfood-c","Classic Burger Set","Fast Food"],[80,"fastfood-d","Fresh Taco Plate","Fast Food"],[81,"breakfastfam-a","Sweet Breakfast","Breakfast Family"],[82,"breakfastfam-b","Coffee morning","Breakfast Family"],[83,"breakfastfam-c","American Breakfast","Breakfast Family"],[84,"breakfastfam-d","Ramen Bowl","Breakfast Family"],[85,"painting-a","Art Picnic Set","Painting"],[86,"painting-b","Painting Corner","Painting"],[87,"painting-c","Little Artist","Painting"],[88,"painting-d","Dreamy Gallery","Painting"],[89,"desk-a","Cozy Study","Desk Decor"],[90,"desk-b","Sweet Corner","Desk Decor"],[91,"desk-c","Calm Workspace","Desk Decor"],[92,"desk-d","Gaming Time","Desk Decor"],[93,"garden-a","Little Garden","Garden"],[94,"garden-b","Blooming Corner","Garden"],[95,"garden-c","Garden Time","Garden"],[96,"garden-d","Flower Stand","Garden"],[97,"picnic-e","Spring Bento","Picnic Session"],[98,"picnic-f","Summer Picnic","Picnic Session"],[99,"picnic-g","Autumn Basket","Picnic Session"],[100,"picnic-h","Winter Treats","Picnic Session"],[101,"gift-d","Graduation Gift","Gift Box"],[102,"gift-b","Lavender Stationery Box","Gift Box"],[103,"gift-c","Romantic Present","Gift Box"],[104,"gift-a","Birthday Gift","Gift Box"],[105,"thefridge-a","Cozy Fridge","The Fridge"],[106,"thefridge-b","Side refrigerator","The Fridge"],[107,"thefridge-c","Freezer Restock","The Fridge"],[108,"thefridge-d","Kitchen Pantry","The Fridge"],[109,"asiahotpot-a","Sichuan Hotpot","Asia Hotpot"],[110,"asiahotpot-b","Twin Hotpot","Asia Hotpot"],[111,"asiahotpot-c","Hotpot Night","Asia Hotpot"],[112,"asiahotpot-d","Hotpot Family","Asia Hotpot"],[113,"lunch-b","Italian Spaghetti","Lunch"],[114,"lunch-c","Bento Lunch Box","Lunch"],[115,"lunch-d","Outdoor BBQ Party","Lunch"],[116,"lunch-e","Korean Feast","Lunch"],[117,"brunch-a","Fish'n Chip","Brunch Meal"],[118,"brunch-b","Oatmeal","Brunch Meal"],[119,"brunch-c","Simple Breakfast","Brunch Meal"],[120,"brunch-d","ColdCut","Brunch Meal"]];
+const SL={todo:"Chưa làm",doing:"Đang làm",done:"Bot thắng",review:"Cần duyệt"};
+const AL={reskin:"Đã reskin",doing:"Đang reskin",orig:"Art gốc"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const key=n=>"L"+String(n).padStart(3,"0");
+let st={},msgs=[],sel=null,db=null;
+const board=document.getElementById("board");
+const chapters=[];for(const l of LV){let c=chapters[chapters.length-1];if(!c||c.name!==l[3])chapters.push(c={name:l[3],ls:[]});c.ls.push(l)}
+board.innerHTML=chapters.map((c,i)=>`<div class="chap"><h3>${esc(c.name)}<small>Chương ${i+1} · L${c.ls[0][0]}–${c.ls[c.ls.length-1][0]}</small></h3><div class="tiles">${c.ls.map(l=>`<button class="t" id="${key(l[0])}" data-n="${l[0]}" aria-pressed="false" title="L${l[0]} ${esc(l[2])}">${l[0]}</button>`).join("")}</div></div>`).join("");
+function paint(){
+  let c={todo:0,doing:0,done:0,review:0},art=0;
+  for(const l of LV){const k=key(l[0]),d=st[k]||{},s=SL[d.status]?d.status:"todo",b=document.getElementById(k);
+    b.dataset.s=s;b.classList.toggle("art",d.art==="reskin");b.classList.toggle("artdoing",d.art==="doing");c[s]++;if(d.art==="reskin")art++;
+    b.title=`L${l[0]} ${l[2]} · ${SL[s]}${d.branch?" · "+d.branch:""}`}
+  document.getElementById("tot").innerHTML=[[c.done,"bot thắng"],[c.doing,"đang làm"],[c.review,"cần duyệt"],[art,"art reskin"]].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
+  const last=Object.values(st).map(d=>d.at||"").sort().pop();
+  document.getElementById("sub").textContent=`${c.done}/120 level xong${last?" · cập nhật "+fmt(last):""}`;
+  if(sel)show(sel);
+}
+function fmt(t){const d=new Date(t);return isNaN(d)?t:d.toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"})}
+function show(n){sel=n;for(const b of board.querySelectorAll(".t"))b.setAttribute("aria-pressed",String(+b.dataset.n===n));
+  const l=LV[n-1],d=st[key(n)]||{};
+  document.getElementById("detail").innerHTML=`<h2>L${n} · ${esc(l[2])}</h2><dl><dt>Chương</dt><dd>${esc(l[3])}</dd><dt>stageId</dt><dd>${esc(l[1])}</dd><dt>Trạng thái</dt><dd>${esc(SL[d.status]||SL.todo)}</dd><dt>Nhánh</dt><dd>${esc(d.branch||"–")}</dd><dt>Art</dt><dd>${esc(AL[d.art]||AL.orig)}</dd><dt>Ghi chú</dt><dd>${esc(d.note||"–")}</dd><dt>Cập nhật</dt><dd>${d.at?esc(fmt(d.at))+(d.by?" · "+esc(d.by):""):"–"}</dd></dl>`}
+board.addEventListener("click",e=>{const b=e.target.closest(".t");if(b)show(+b.dataset.n)});
+function drawMsgs(){const el=document.getElementById("msgs");
+  el.innerHTML=msgs.length?msgs.map(m=>`<div class="msg"><div class="h"><b>${esc(m.from)}</b> · ${esc(fmt(m.at))}</div><p>${esc(m.text)}</p></div>`).join(""):`<p class="empty">Chưa có tin nhắn.</p>`}
+paint();
+const fs=document.getElementById("fs");
+const timer=setTimeout(()=>{document.getElementById("sub").textContent="Chưa tải được dữ liệu (cần đăng nhập Claude). Bảng đang hiện trống."},10000);
+claude.use("db").then(d=>{db=d;if(!db){clearTimeout(timer);document.getElementById("sub").textContent="Không có kết nối dữ liệu ở chế độ xem này.";document.getElementById("send").disabled=true;return}
+  db.collection("levels").onSnapshot(q=>{clearTimeout(timer);st={};for(const s of q.docs)st[s.id]=s.data();paint()},err=>{clearTimeout(timer);document.getElementById("sub").textContent="Lỗi tải dữ liệu: "+err.message});
+  db.collection("messages").orderBy("at","desc").limit(60).onSnapshot(q=>{msgs=q.docs.map(s=>s.data());drawMsgs()},()=>{});
+});
+document.getElementById("f").addEventListener("submit",async e=>{e.preventDefault();const t=document.getElementById("txt");const text=t.value.trim();if(!text||!db)return;
+  const btn=document.getElementById("send");btn.disabled=true;fs.textContent="Đang gửi…";
+  try{const at=new Date().toISOString();await db.doc("messages/m"+Date.now()+Math.random().toString(36).slice(2,6)).set({from:document.getElementById("who").value,text,at});t.value="";fs.textContent="Đã gửi."}
+  catch(err){fs.textContent="Không gửi được: "+err.message}finally{btn.disabled=false}});
+}
+</script></body></html>
