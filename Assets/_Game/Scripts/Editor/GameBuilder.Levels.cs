@@ -54,6 +54,27 @@ public static partial class GameBuilder
         public string frontName;
     }
 
+    /// <summary>
+    /// Bố cục theo stageId. Gom từ MỌI field static kiểu Dictionary&lt;string, LayoutOverride&gt; có tên bắt đầu "LayoutOverrides"
+    /// (file này = level 1–25; Editor/Layouts/GameBuilder.Layouts.*.cs = mỗi nhánh làm song song 1 file riêng, tránh xung đột git).
+    /// Trùng stageId giữa các file -> báo lỗi.
+    /// </summary>
+    static bool TryGetLayout(string stageId, out LayoutOverride ov)
+    {
+        ov = null;
+        if (string.IsNullOrEmpty(stageId)) return false;
+        var flags = System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public;
+        string owner = null;
+        foreach (var f in typeof(GameBuilder).GetFields(flags))
+        {
+            if (!f.Name.StartsWith("LayoutOverrides") || f.FieldType != typeof(Dictionary<string, LayoutOverride>)) continue;
+            if (!(f.GetValue(null) is Dictionary<string, LayoutOverride> d) || !d.TryGetValue(stageId, out var found)) continue;
+            if (owner != null) Debug.LogError($"[{GameInfo.Name}] {stageId}: bố cục khai báo ở cả {owner} và {f.Name}");
+            owner = f.Name; ov = found;
+        }
+        return ov != null;
+    }
+
     static readonly Dictionary<string, LayoutOverride> LayoutOverrides = new Dictionary<string, LayoutOverride>
     {
         // valivintage 1145x770: lòng vali x 36..1093, 4 ô ngang.
@@ -415,7 +436,7 @@ public static partial class GameBuilder
 
         art.background = FirstSprite(dir, "1_nen", null);
         art.backgroundBottom = SecondSprite(dir, "1_nen");
-        LayoutOverrides.TryGetValue(model.stageId ?? "", out var lov);
+        TryGetLayout(model.stageId, out var lov);
         string cname = lov?.containerName;
         art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top"));
         string fname = lov?.frontName;
@@ -445,7 +466,7 @@ public static partial class GameBuilder
 
     static void LayoutLevel(LevelArtSO art, LevelModel model)
     {
-        LayoutOverrides.TryGetValue(model.stageId ?? "", out var ov);
+        TryGetLayout(model.stageId, out var ov);
         if (ov != null && ov.cellSize > 0f) art.cellSize = ov.cellSize;
         float pitch = art.cellSize + art.cellGap;
         var boardGrids = new List<GridModel>();

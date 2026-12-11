@@ -1,6 +1,7 @@
 # HANDOFF — Neat Pack (Make It Fit: Packing Puzzle)
 
 > Bàn giao project. Phiên Claude Code mới: "Đọc CLAUDE.md và HANDOFF.md rồi làm tiếp level 26".
+> **Làm song song 2 nhánh: xem `TASKS.md`** (phân công level, quy tắc tránh xung đột).
 > Cập nhật: 2026-12-11 · Repo: https://github.com/JackLoves1210/Neat-Pack-It (nhánh `main`)
 
 ---
@@ -39,7 +40,7 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
    - `python Tools/gridov.py <khung.png> Tools/out/g.png` phủ lưới 50/100 px để đo bằng mắt.
    - `python Tools/fastmatch.py <khung.png> <khung_top.png>` dò vị trí mảnh trước → `frontPx`.
    - Đo lòng hộp bằng mask màu (numpy + scipy `ndimage.label`): tìm bbox các vùng sáng/đồng màu → tâm lưới (pixel, gốc = tâm ảnh, y lên) và `cellPx` (kích thước ô theo pixel).
-4. **Thêm `LayoutOverride`** cho stageId trong `Assets/_Game/Scripts/Editor/GameBuilder.Levels.cs` (mọi số đo đều là pixel trên ảnh khung):
+4. **Thêm `LayoutOverride`** cho stageId (level 26 trở đi: trong file Layouts của nhánh, `Assets/_Game/Scripts/Editor/Layouts/`, xem `TASKS.md`; level 1–25 nằm trong `Assets/_Game/Scripts/Editor/GameBuilder.Levels.cs`) (mọi số đo đều là pixel trên ảnh khung):
    - `containerCenter` (world), `cellPx`, `cellSize` (giảm khi khung to), `trayCenter`, `grids` (tâm từng lưới), `frontPx`.
    - `containerName` (khi `2_khung_chua` có nhiều ảnh), `frontName` (mảnh trước; `""` = không có).
    - `overlays` (đè lên đồ, order 40), `underlays` (lót dưới khung, order -70), `decor` (từ `3_trang_tri`, order -45).
