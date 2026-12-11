@@ -13,11 +13,23 @@ Hai máy làm song song trên hai nhánh, gộp về `main` khi xong một đợ
 - Nhánh A phải làm cơ chế **rác** và **xoay** trước khi làm L31–L32. Xong thì gộp vào `main` sớm, để đợt sau (L49 trở đi có xoay, lineage ở L58) dùng chung.
 - Việc thêm, độc lập với level: reskin art L11–L25 theo `Design/ART_PIPELINE.md`. Chỉ thay file PNG, giữ nguyên kích thước và `.meta`, nên không đụng nhánh nào.
 
-Đợt 2 (sau khi gộp đợt 1): L49–L60 (Tea Break, Lunchbox, Workshop Space: khoá, công cụ, xoay, lineage L58). Chia lại khi tới.
+Đợt 1 đã gộp vào `main` ngày 2026-12-11 (L1–48, art L1–20).
+
+## Phân công đợt 2 (đã duyệt)
+
+| Nhánh | Máy | Level | Chương | Cơ chế cần |
+|---|---|---|---|---|
+| `levels/A` | máy công ty | **49–60** | Tea Break, Lunchbox, Workshop Space | **Mới: món đặt xoay sẵn (L55, L58–60), lineage "nuốt rồi trả" (L58)**; còn lại đã có |
+| `levels/B` | máy ở nhà | **61–72** | Sweet Desert, Event box, Sushi | chỉ cơ chế đã có, không sửa luật |
+
+- Cả hai nhánh bắt đầu bằng `git fetch && git merge origin/main`, rồi Build Game.
+- Bộ công cụ chung: JSON bằng `python Tools/mbparse.py <n>`; bot bằng `Sim/`, khay lớn dùng `Tools/simfast`; `Tools/packsol.py` dự phòng. `Tools/levels_b.py` không viết thêm.
+- Nhánh B gặp cơ chế chưa có thì dừng level đó, ghi vào dòng tiến độ của mình và nhắn lên trang.
+- Art: artis reskin L21–25 → L26–36 → L37–48. Mỗi đợt art: máy công ty Build Game + bot các level đó, thắng thì ghi `art: reskin` lên trang và commit PNG đợt đó.
 
 ## Quy tắc để không xung đột khi gộp
 
-1. **Luật chơi chỉ một nhánh sửa:** `Assets/_Game/Scripts/Core/Rules/*`, `GamePlay/Puzzle/*`, `Sim/Program.cs` do nhánh A sở hữu trong đợt 1. Nhánh B cần đổi luật thì báo, không tự sửa.
+1. **Luật chơi chỉ một nhánh sửa:** `Assets/_Game/Scripts/Core/Rules/*`, `GamePlay/Puzzle/*`, `Sim/Program.cs` do nhánh A sở hữu (đợt 1 và đợt 2). Nhánh B cần đổi luật thì báo, không tự sửa.
 2. **Bố cục khung:** mỗi nhánh chỉ thêm vào file của mình:
    - `levels/A` → `Assets/_Game/Scripts/Editor/Layouts/GameBuilder.Layouts.A.cs` (`LayoutOverrides_A`)
    - `levels/B` → `Assets/_Game/Scripts/Editor/Layouts/GameBuilder.Layouts.B.cs` (`LayoutOverrides_B`)

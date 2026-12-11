@@ -29,7 +29,7 @@
 4. Xoá save: **MakeItFit > Reset Player Data**.
 5. Kiểm compile không cần mở Unity: `bash .claude/skills/unity-game-from-design/scripts/check-compile.sh . Assets/_Game/Scripts`
 
-## 3. Quy trình làm 1 level (đã dùng cho L4–L25)
+## 3. Quy trình làm 1 level (đã dùng cho L4–L48)
 
 Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 `1_nen` (nền, có thể 2 mảnh), `2_khung_chua` (khung + `*_top`/`*_bottom` vẽ đè), `3_trang_tri` (đồ trang trí cố định), `5_mon_ban_dau` / `6_mon_trung_gian` / `7_mon_hoan_thanh` (sprite món, tên `ten_WxH`), `8_anh_thang_that` (ảnh thắng).
@@ -45,10 +45,12 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
    - `containerName` (khi `2_khung_chua` có nhiều ảnh), `frontName` (mảnh trước; `""` = không có).
    - `overlays` (đè lên đồ, order 40), `underlays` (lót dưới khung, order -70), `decor` (từ `3_trang_tri`, order -45).
    - Giá trị lớp là `Vector3(x, y, scale)`. Tên có hậu tố `#n` để dùng 1 ảnh nhiều lần.
-5. **Viết JSON level** bằng `Tools/mklevel.py` (hàm `level2(...)`: tự xếp khay, hỗ trợ `uses`, `locked`, `defuses`; sau đó vá thêm `cells` cho món không chữ nhật, `tag` cho khe). Xem các ví dụ trong phần cuối file.
+5. **Viết JSON level** bằng `python Tools/mbparse.py <n>` (đọc thẳng merge_book: món, rule, `dùng N lần`, KHÓA, rác, `tag X`; tuỳ chọn `--cells`, `--inactive`, `--tray`). Cách cũ: `Tools/mklevel.py` (hàm `level2(...)`: tự xếp khay, hỗ trợ `uses`, `locked`, `defuses`; sau đó vá thêm `cells` cho món không chữ nhật, `tag` cho khe). Xem các ví dụ trong phần cuối file.
 6. **Bot kiểm level:** `cd Sim && dotnet run -- ../Assets/_Game/Levels/level_###.json > ../Tools/solutions/sol_###.txt`.
    - Level lớn: đặt biến môi trường `SIM_MAX_STATES` (mặc định 500000), ví dụ `SIM_MAX_STATES=3000000`.
-   - L24 quá lớn cho bot, nên `sol_024.txt` được viết tay theo merge_book.
+   - Khay lớn (Sim không kịp): `dotnet run --project Tools/simfast -- Assets/_Game/Levels/level_###.json > Tools/solutions/sol_###.txt` (ghép trước, xếp sau, tự bỏ rác, chạy lại bằng `PuzzleRules` để kiểm).
+   - Dự phòng: `python Tools/packsol.py <n> --mb` (ghép theo dãy merge_book rồi xếp bảng).
+   - L24, L29 viết tay theo merge_book.
 7. **Build Game** (xem gotcha #1), rồi **bot chơi trong Unity** và chụp ảnh:
    ```
    python .claude/skills/unity-game-from-design/scripts/unity_mcp.py call manage_editor '{"action":"play"}'
@@ -68,7 +70,9 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 | Ra nhiều món | `outputs` lặp | món ra thêm hiện ở ô trống gần nhất, hết chỗ thì vào khay |
 | Công cụ giữ lại, dùng N lần | món có trong cả inputs và outputs; `blocks[].usableTimes` hoặc `defs[].usableTimes` | công cụ bật về chỗ cũ, hết lượt thì biến mất (L12, L14, L16) |
 | Thiết bị khoá | `blocks[].locked: true` | không kéo được, chỉ làm đích ghép (L13) |
-| Khe có tag | `grids[].tag` + `defs[].tag` | lưới chỉ nhận món cùng tag (L16) |
+| Khe có tag | `grids[].tag` + `defs[].tag` | hai chiều: lưới có tag chỉ nhận món cùng tag, món có tag chỉ vào lưới cùng tag (L16, L30) |
+| Rác | `defs[].trash: true` | không đặt lên bảng được; kéo món rác lên bảng thì hiện thùng rác giữa bảng, thả vào để bỏ (`TryDiscard`) (L31, L32, L36) |
+| Nhiều rule cùng cặp input + công cụ N lần | nhiều `rules[]` cùng `inputs`, công cụ có `usableTimes` | lần dùng thứ k chọn rule thứ k theo thứ tự trong JSON (L26: bảng màu ra đen → vàng → xanh) |
 | Thắng | khay trống | không bắt buộc lấp đầy bảng |
 
 ## 5. Công cụ
@@ -77,9 +81,12 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 |---|---|
 | `Sim/` | bot .NET (BFS) kiểm level thắng được, in lời giải |
 | `Tools/playsol.py`, `Tools/unity/*.cs` | bot chơi lời giải trong Unity qua MCP, chụp ảnh |
-| `Tools/mklevel.py` | sinh JSON level |
+| `Tools/mbparse.py` | sinh JSON level từ merge_book (cách chính) |
+| `Tools/simfast` | bot nhanh cho khay lớn (.NET), in lời giải cùng định dạng Sim, có bước `rác: bỏ X` |
+| `Tools/packsol.py` | dự phòng: ghép theo dãy cho trước rồi xếp bảng bằng quay lui |
+| `Tools/mklevel.py`, `Tools/levels_b.py` | cách sinh JSON cũ (L1–25, L37–48), giữ làm bản ghi |
 | `Tools/survey.py`, `gridov.py`, `fastmatch.py` | xem và đo art |
-| `Tools/solutions/sol_###.txt` | lời giải L1–L25 |
+| `Tools/solutions/sol_###.txt` | lời giải L1–L48 (playsol hiểu `ghép`, `rác: bỏ`, `đặt`) |
 | `.claude/skills/unity-game-from-design/scripts/unity_mcp.py` | điều khiển Unity Editor (MCP server `http://127.0.0.1:8080`, package `com.coplaydev.unity-mcp`) |
 
 ## 6. Gotcha đã gặp
@@ -89,14 +96,18 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 3. **Sim gộp trạng thái** theo loại món: món không có trong rule được gộp theo hình, có tính tag và số lượt dùng. Thêm cơ chế mới thì nhớ cập nhật `Kind/Key` trong `Sim/Program.cs`.
 4. Play mode khi Unity không focus chạy rất chậm: chạy `Tools/unity/run_in_background.cs` sau khi vào Play.
 5. MCP mất kết nối (WebSocket đóng): khởi động lại Unity / MCP server.
+6. **Sau khi merge nhánh**, refresh xong Unity có thể vẫn chưa nạp file Layouts mới: Build Game lặng lẽ dùng bố cục ước lượng cho các level đó (L37–48 lần gộp đợt 1, LevelArt bị đổi `containerWidth`/`cellSize`). Trước khi Build chạy `unity_mcp.py code Tools/unity/layouts.cs`: phải thấy đủ `LayoutOverrides_A` và `LayoutOverrides_B` với số level đúng. Sau Build, `git diff Assets/_Game/ScriptableObjects/LevelArt` của level cũ phải trống.
 
 ## 7. Việc còn lại
 
-- [ ] **Level 26 trở đi** (merge_book có 120 stage; dữ liệu đang có 25/120). Cơ chế mới sắp gặp: **rác** (trash, từ level 31), **lineage "nuốt rồi trả"** (GDD).
+- [x] **L1–L48** chơi được, bot thắng trong Unity (đợt 1 gộp vào `main` ngày 2026-12-11).
+- [ ] **L49 trở đi** (đợt 2: L49–60 nhánh A, L61–72 nhánh B, xem `TASKS.md`). Cơ chế mới: **món đặt xoay sẵn** (L55, L58–60), **lineage "nuốt rồi trả"** (L58, GDD).
+- [ ] Ảnh thắng thật cho **L24–L48** (thiếu `8_anh_thang_that`, popup hiện khung trống).
+- [ ] L31, L36 thắng được mà không cần làm hết công thức (simfast thắng L31 với 0 lần ghép, L36 với 2): bảng dư chỗ. Cần duyệt có siết lại không.
+- [ ] Điểm tự quyết L29–32, L38–48: xem ghi chú từng level trên trang tiến độ.
 - [ ] **Hiệu ứng thắng "Cooked"** cho chapter Grill (GDD: `WinTransformRule`) — chưa có art món chín.
-- [ ] Ảnh thắng thật cho **L24, L25** (thiếu `8_anh_thang_that`, popup hiện khung trống).
 - [ ] Decor bàn trang điểm L3 (cọ, son), file SFX.
-- [ ] Reskin art "Neat Pack" cho level 11 trở đi (L1–10 đã xong, xem mục 8).
+- [ ] Reskin art "Neat Pack" cho level 21 trở đi (L1–20 đã xong và commit, artis đang làm L21–25, xem mục 8).
 - [ ] Các điểm tự quyết cần người duyệt: tag khe L16 (theo ảnh thắng), hình chữ L của máy sấy L18/L24 (bỏ trống góc dưới-trái), ô trống bảng L11/L14/L15, kích thước khay một số level, bút lông L25 giữ 1x3 dọc.
 
 ## 8. Reskin art (Neat Pack)
@@ -105,5 +116,5 @@ Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 
 - Làm bằng ChatGPT trong một phiên Claude riêng; bản nháp/nguồn ở `_art_staging/` (ui_neatpack, level_neatpack).
 - Art gốc trước reskin sao lưu ở `_art_backup/` (UI_2026-12-10, Ingame_2026-12-10).
-- Quy tắc: giữ nguyên kích thước canvas và GUID `.meta` khi thay art, để `LayoutOverride` và prefab không phải sửa. Sau khi thay art: Build Game rồi chạy lại bot L1–L10 để kiểm.
+- Quy tắc: giữ nguyên kích thước canvas và GUID `.meta` khi thay art, để `LayoutOverride` và prefab không phải sửa. Sau khi thay art: Build Game rồi chạy lại bot các level của đợt đó để kiểm, thắng thì commit PNG đợt đó.
 - Chữ trên UI không vẽ sẵn trong art mà dùng TMP (font Baloo2): Completed, Time's up!, Setting, Next, Replay, Notice, Loading...

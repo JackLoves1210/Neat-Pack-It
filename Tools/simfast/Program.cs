@@ -46,10 +46,16 @@ static class Program
         while (q.Count > 0)
         {
             var (r, path) = q.Dequeue();
-            if (r.Blocks.Values.Where(b => !b.Locked).Sum(b => b.Def.Size) <= boardCells)
+            // Thắng = khay trống: món khoá (thiết bị) còn trong khay thì phải ghép tiếp, chưa xếp được.
+            bool lockedInTray = r.Blocks.Values.Any(b => b.Locked && b.GridId == PuzzleRules.InventoryId);
+            if (!lockedInTray && r.Blocks.Values.Where(b => !b.Locked && !b.Def.Trash).Sum(b => b.Def.Size) <= boardCells)
             {
-                var place = Place(r, board);
-                if (place != null) { mergeCount = path.Count; return path.Concat(place).ToList(); }
+                // Rác không lên bảng được: bỏ hết vào thùng rác trước khi xếp.
+                var rc = r.Clone(); var trash = new List<string>();
+                foreach (var t in rc.Blocks.Values.Where(b => b.Def.Trash && b.GridId == PuzzleRules.InventoryId).ToList())
+                    if (rc.TryDiscard(t.Uid, null)) trash.Add($"rác: bỏ {t.Def.Id}");
+                var place = Place(rc, board);
+                if (place != null) { mergeCount = path.Count; return path.Concat(trash).Concat(place).ToList(); }
             }
             var uids = r.Blocks.Keys.ToList();
             foreach (int a in uids)
@@ -142,6 +148,11 @@ static class Program
                     if (done) break;
                 }
                 if (!done) { Console.Error.WriteLine("Verify lỗi: " + step); return false; }
+            }
+            else if (step.StartsWith("rác"))
+            {
+                var blk = r.Blocks.Values.FirstOrDefault(b => b.Def.Id == w[2] && b.GridId == PuzzleRules.InventoryId);
+                if (blk == null || !r.TryDiscard(blk.Uid, null)) { Console.Error.WriteLine("Verify lỗi: " + step); return false; }
             }
             else
             {
