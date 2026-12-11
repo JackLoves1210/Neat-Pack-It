@@ -12,7 +12,7 @@ for spec in sys.argv[3:]:
     el, rest = spec.split('=', 1)
     name, mode = (rest.split(':', 1) + ['fit'])[:2]
     hit = False
-    for sub in ('3_trang_tri', '5_mon_ban_dau', '6_mon_trung_gian', '7_mon_hoan_thanh'):
+    for sub in ('3_trang_tri', '4_trang_tri_khi_thang', '5_mon_ban_dau', '6_mon_trung_gian', '7_mon_hoan_thanh'):
         if os.path.isfile(os.path.join(base, sub, name)):
             lines.append(f'{el} {L}/{sub}/{name} {mode}'); hit = True
     if not hit: print('NOT FOUND', name, file=sys.stderr)
