@@ -9,3 +9,4 @@
 #                 pwarp 1024x2048 y "0:0,60:120,450:720,1150:1662,1536:2048" (kéo đèn lồng xuống dưới hàng nút trên)
 #                 file mới 10_Trang_chu_Home/4_nen/bg_home.png; GameBuilder: ctx.homeScreenBg (thiếu file -> dùng ui_BG)
 # fix_tapes.py: băng washi 2 góc trên đè tiêu đề chương dài -> dựng lại mép trên (mép dưới lật dọc), dán lại băng nhỏ (SC=0.45 CY=20 CX=80 ANG=-10) phía trên đỉnh chữ; đủ chỗ cho "Chapter 42 · Package Delivery" (759 đơn vị, Baloo2 56)
+# home6_concept: ChatGPT vẽ concept màn Home 6 level/chapter theo ảnh mẫu người dùng (thẻ polaroid có thumbnail vali, level 1 tick, level 2 play + 0%, 3-6 xám + khoá). Chỉ là concept, chưa cắt thành sprite.
