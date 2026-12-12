@@ -360,9 +360,9 @@ public static partial class GameBuilder
 
         ui.likeOff = Art(WinArt + "ic_heart_line.png", null);
         ui.likeOn = Art(WinArt + "ic_heart_fill.png", null);
-        ui.btnLike = ArtButton(card.transform, "btn-like", ui.likeOff, Center, new Vector2(-228, -240), 0.9f, ctx, null, out _);
+        ui.btnLike = ArtButton(card.transform, "btn-like", ui.likeOff, Center, new Vector2(-232, -240), 0.9f, ctx, null, out _);
         ui.likeIcon = (Image)ui.btnLike.targetGraphic;
-        ArtImage(card.transform, "comment", Art(WinArt + "ic_comment.png", null), Center, new Vector2(-150, -240), 0.9f);
+        ArtImage(card.transform, "comment", Art(WinArt + "ic_comment.png", null), Center, new Vector2(-132, -240), 0.9f);
         ui.btnShare = ArtButton(card.transform, "btn-share", Art(WinArt + "btn_share.png", null), Center,
             new Vector2(162, -240), 0.95f, ctx, "SHARE", out var shareLabel, 40);
         shareLabel.color = ColText;
