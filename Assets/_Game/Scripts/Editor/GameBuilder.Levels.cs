@@ -77,12 +77,14 @@ public static partial class GameBuilder
 
     static readonly Dictionary<string, LayoutOverride> LayoutOverrides = new Dictionary<string, LayoutOverride>
     {
-        // valivintage 1145x770: lòng vali x 36..1093, 4 ô ngang.
+        // valivintage 1145x770: lòng vali x 50..1095, y 40..587 (từ đỉnh) -> 4x2 ô bước 261 px. Đáy vali (phần lót sáng, nhìn chếch từ trên) y 89..587 nên lưới đặt thấp: tâm (0, 50).
+        // cellSize 1.27 giữ vali rộng 5.75 đơn vị như trước (1145 / 261 * 1.31).
         ["suitcase-a"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.7f),
-            cellPx = 1145f / 5.75f * (LevelCellSize + LevelCellGap),
-            grids = { ["Grid_1"] = new Vector2(-8f, 95f) },
+            cellPx = 261f,
+            cellSize = 1.27f,
+            grids = { ["Grid_1"] = new Vector2(0f, 50f) },
         },
         // valinhohaingan 1231x960: 2 ngăn, đáy ngăn trái x 90..530, phải x 665..1108, y 140..780 (từ đỉnh).
         ["suitcase-b"] = new LayoutOverride

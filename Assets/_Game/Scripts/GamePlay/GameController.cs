@@ -37,7 +37,8 @@ public class GameController : Singleton<GameController>
     public LevelClock Clock { get; } = new LevelClock();
     public LevelInfo Info { get; private set; }
 
-    public static string LevelSceneName(int levelIndex) => $"Level_{levelIndex + 1:000}";
+    /// <param name="fileIndex">Index file (level_001 -> 0), xem LevelManager.FileIndex.</param>
+    public static string LevelSceneName(int fileIndex) => $"Level_{fileIndex + 1:000}";
 
     void Bind(PuzzleBoardView b)
     {
@@ -50,6 +51,8 @@ public class GameController : Singleton<GameController>
         b.InputLocked = () => !CanInput;
         b.OnWin += HandleWin;
         b.OnWrongCombine += () => { WrongCombineCount++; SoundManager.Play(SFXType.WrongMerge); };
+        b.OnWrongDrop += () => SoundManager.Play(SFXType.WrongMerge);
+        b.OnReturned += () => SoundManager.Play(SFXType.Return);
         b.OnMerged += () => SoundManager.Play(SFXType.Merge);
         b.OnPicked += () => SoundManager.Play(SFXType.Pick);
         b.OnPlaced += () => SoundManager.Play(SFXType.Place);
@@ -82,7 +85,8 @@ public class GameController : Singleton<GameController>
     IEnumerator LoadLevelRoutine(int levelIndex, TextAsset levelJson)
     {
         IsBusy = true;
-        string sceneName = LevelSceneName(levelIndex);
+        // Scene level đặt tên theo số file (Level_###), không theo vị trí chơi.
+        string sceneName = LevelSceneName(LevelManager.Ins.FileIndex(levelIndex));
         if (loadedScene != sceneName)
         {
             yield return UnloadLevelScene();

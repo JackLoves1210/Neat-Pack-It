@@ -9,8 +9,8 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Màn thắng trước popup (Design/ref/win_sequence/WIN_SEQUENCE.md):
-///   ẩn HUD -> đồ trang trí khi thắng (LevelArtSO.winDecor) bay vào chỗ trống quanh hộp -> nút máy ảnh hiện ra, chờ
-///   người chơi bấm -> khung ngắm -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> PopupWin.
+///   ẩn HUD -> camera lia về hộp -> đồ trang trí khi thắng (LevelArtSO.winDecor) bay vào chỗ trống quanh hộp -> nút máy ảnh hiện ra, chờ
+///   người chơi bấm (UICanvas WinOverlay) -> khung ngắm -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> PopupWin.
 /// Ảnh tĩnh (Photo) dùng để lưu Sticker Book; ô ảnh của PopupWin hiện LiveTexture: camera phụ render realtime đúng vùng
 /// chụp, chạy tới khi Cleanup() (level mới / về Home).
 /// Art trang trí không kèm vị trí: tự xếp sát quanh hộp, không đè hộp/lưới, không ra ngoài khung camera.
@@ -18,14 +18,6 @@ using UnityEngine.UI;
 /// </summary>
 public class WinSequence : MonoBehaviour
 {
-    [Header("Art")]
-    [Tooltip("4 góc lấy nét giữa khung ngắm (ui_screenshot_1_cropped)")]
-    public Sprite focusSprite;
-    [Tooltip("Nền nút chụp (nút xanh chung)")]
-    public Sprite shutterButtonSprite;
-    [Tooltip("Icon máy ảnh trên nút chụp")]
-    public Sprite shutterIconSprite;
-
     [Header("Thời gian (s)")]
     public float hudFade = 0.2f;
     public float decorStagger = 0.08f;
@@ -41,6 +33,18 @@ public class WinSequence : MonoBehaviour
     public int decorSortingOrder = -70;
     [Tooltip("Lề quanh hộp khi chụp (world)")]
     public float photoMargin = 0.45f;
+    [Tooltip("Góc nghiêng tối đa (độ) của món trang trí; mỗi món nghiêng trái/phải xen kẽ. 0 = để thẳng")]
+    public float decorTilt = 12f;
+
+    [Header("Camera lúc thắng")]
+    [Tooltip("Thời gian camera lia về hộp (s). 0 = không lia")]
+    public float camFocusTime = 0.5f;
+    [Tooltip("Bề ngang khung nhìn so với bề ngang hộp (chừa chỗ cho đồ trang trí hai bên)")]
+    public float camWidthScale = 1.5f;
+    [Tooltip("Bề cao khung nhìn so với bề cao hộp (chừa chỗ cho đồ trang trí và nút chụp)")]
+    public float camHeightScale = 3.0f;
+    [Tooltip("Tâm hộp nằm ở độ cao này của màn hình (0 = đáy, 1 = đỉnh)")]
+    public float camBoxViewportY = 0.58f;
 
     /// <summary>Ảnh vừa chụp (giữ tới level sau để PopupWin hiển thị).</summary>
     public Texture2D Photo { get; private set; }
@@ -60,9 +64,11 @@ public class WinSequence : MonoBehaviour
     static void ResetStatics() => AutoShoot = false;
 
     readonly List<GameObject> spawned = new List<GameObject>();
-    Canvas overlay;
-    RectTransform shutter;
+    WinOverlay overlay;
     bool shot;
+    Camera movedCam;
+    Vector3 camHomePos;
+    float camHomeSize;
 
     #region Luồng
 
@@ -73,36 +79,48 @@ public class WinSequence : MonoBehaviour
         yield return new WaitForSeconds(hudFade + 0.05f);
 
         Bounds frame = board.ContentBounds(false);
+        float focusTime = FocusCamera(cam, frame);
+        if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
         float duration = SpawnDecor(board, art, frame, cam);
         if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
 
         // Chờ người chơi bấm nút máy ảnh (không tự chụp khi đồ trang trí vừa bay xong).
-        if (!AutoShoot)
+        var ui = Overlay();
+        if (!AutoShoot && ui != null)
         {
-            ShowShutter();
+            shot = false;
+            ui.ShowShutter(Shoot);
             yield return new WaitUntil(() => shot || AutoShoot);
-            HideShutter();
+            ui.HideShutter();
         }
 
         Rect photoWorld = PhotoRect(frame, photoAspect, cam);
-        ShowViewfinder(photoWorld, cam);
+        if (ui != null && cam != null)
+            ui.ShowViewfinder(cam.WorldToViewportPoint(photoWorld.min), cam.WorldToViewportPoint(photoWorld.max));
         yield return new WaitForSeconds(viewfinderHold);
 
         ReleasePhoto();
         Photo = Capture(cam, photoWorld);
-        SavePhoto(Photo, stageId);
+        WinPhotoStore.Save(Photo, stageId);
         StartLive(cam, photoWorld);
-        HideViewfinder();
-        yield return Flash();
+        if (ui != null)
+        {
+            ui.HideViewfinder();
+            yield return ui.Flash(flashIn, flashOut);
+        }
     }
 
     /// <summary>Bấm nút chụp (nút trên màn hoặc công cụ kiểm gọi).</summary>
-    public void Shoot() => shot = true;
+    public void Shoot()
+    {
+        if (!shot) SoundManager.Play(SFXType.Shutter);
+        shot = true;
+    }
 
     public void Cleanup()
     {
-        HideShutter();
         StopLive();
+        RestoreCamera();
         foreach (var go in spawned)
         {
             if (go == null) continue;
@@ -112,12 +130,9 @@ public class WinSequence : MonoBehaviour
             Destroy(go);
         }
         spawned.Clear();
-        if (overlay != null)
-        {
-            foreach (var g in overlay.GetComponentsInChildren<Graphic>(true)) g.DOKill();
-            Destroy(overlay.gameObject);
-            overlay = null;
-        }
+        // UI màn thắng là UICanvas (WinOverlay): đóng qua UIManager, không huỷ. Lúc tắt scene UIManager có thể đã mất.
+        if (overlay != null && overlay.gameObject.activeSelf && UIManager.Ins != null) overlay.CloseDirectly();
+        overlay = null;
         ReleasePhoto();
     }
 
@@ -133,6 +148,52 @@ public class WinSequence : MonoBehaviour
     {
         if (UIManager.Ins == null || !UIManager.Ins.IsOpened<GamePlay>()) return;
         UIManager.Ins.GetUI<GamePlay>().HideForWin(0.2f);
+    }
+
+    /// <summary>
+    /// Lia + zoom camera về hộp: hộp nằm giữa theo chiều ngang, hơi cao hơn tâm màn để chừa chỗ cho nút chụp.
+    /// Chỉ zoom vào và kẹp trong vùng nền phủ (khung thiết kế) nên không lộ mép nền. Trả về thời gian lia.
+    /// </summary>
+    float FocusCamera(Camera cam, Bounds frame)
+    {
+        if (cam == null || !cam.orthographic || camFocusTime <= 0f) return 0f;
+        RestoreCamera();
+        float curSize = cam.orthographicSize, aspect = cam.aspect;
+        Vector3 curPos = cam.transform.position;
+        float size = Mathf.Max(frame.size.x * camWidthScale / (2f * aspect), frame.size.y * camHeightScale * 0.5f);
+        size = Mathf.Clamp(size, curSize * 0.6f, curSize);
+        float x = frame.center.x;
+        float y = frame.center.y - (camBoxViewportY - 0.5f) * 2f * size;
+        // Vùng nền chắc chắn phủ: khung thiết kế (CameraFit, tâm gốc toạ độ) gộp với khung nhìn hiện tại.
+        float curHalfW = curSize * aspect;
+        var cover = Rect.MinMaxRect(curPos.x - curHalfW, curPos.y - curSize, curPos.x + curHalfW, curPos.y + curSize);
+        var fit = cam.GetComponent<CameraFit>();
+        if (fit != null)
+            cover = Rect.MinMaxRect(Mathf.Min(cover.xMin, -fit.minHalfWidth), Mathf.Min(cover.yMin, -fit.minHalfHeight),
+                Mathf.Max(cover.xMax, fit.minHalfWidth), Mathf.Max(cover.yMax, fit.minHalfHeight));
+        float halfW = size * aspect;
+        x = Mathf.Clamp(x, Mathf.Min(cover.xMin + halfW, cover.center.x), Mathf.Max(cover.xMax - halfW, cover.center.x));
+        y = Mathf.Clamp(y, Mathf.Min(cover.yMin + size, cover.center.y), Mathf.Max(cover.yMax - size, cover.center.y));
+        var target = new Vector3(x, y, curPos.z);
+        if (Mathf.Approximately(size, curSize) && (target - curPos).sqrMagnitude < 0.0001f) return 0f;
+
+        movedCam = cam;
+        camHomePos = curPos;
+        camHomeSize = curSize;
+        cam.DOOrthoSize(size, camFocusTime).SetEase(Ease.InOutSine).SetTarget(cam);
+        cam.transform.DOMove(target, camFocusTime).SetEase(Ease.InOutSine);
+        return camFocusTime;
+    }
+
+    /// <summary>Trả camera về chỗ trước khi lia (level mới sẽ tự Focus lại sau đó).</summary>
+    void RestoreCamera()
+    {
+        if (movedCam == null) return;
+        DOTween.Kill(movedCam);
+        movedCam.transform.DOKill();
+        movedCam.orthographicSize = camHomeSize;
+        movedCam.transform.position = camHomePos;
+        movedCam = null;
     }
 
     #endregion
@@ -187,6 +248,9 @@ public class WinSequence : MonoBehaviour
             var go = new GameObject("WinDecor_" + sprite.name);
             go.transform.SetParent(board.transform, false);
             go.transform.position = r.center;
+            // Nghiêng trái/phải xen kẽ, độ nghiêng 50–100% decorTilt (đổi theo thứ tự món, không ngẫu nhiên để ảnh chụp ổn định)
+            float tilt = decorTilt * (0.5f + 0.5f * Mathf.Repeat(i * 0.37f, 1f)) * (i % 2 == 0 ? 1f : -1f);
+            go.transform.rotation = Quaternion.Euler(0f, 0f, tilt);
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = sprite;
             sr.sortingOrder = decorSortingOrder;
@@ -197,6 +261,9 @@ public class WinSequence : MonoBehaviour
             float delay = i * decorStagger;
             go.transform.DOScale(target, decorPop).SetEase(Ease.OutBack).SetDelay(delay);
             sr.DOFade(1f, decorPop * 0.6f).SetDelay(delay);
+            // Tiếng "pốp" luân phiên 3 cao độ, phát đúng lúc món bắt đầu nảy vào.
+            SFXType pop = SFXType.DecorPop1 + (i % 3);
+            DOVirtual.DelayedCall(delay, () => SoundManager.Play(pop)).SetTarget(go.transform);
             spawned.Add(go);
             t = delay + decorPop;
         }
@@ -286,34 +353,18 @@ public class WinSequence : MonoBehaviour
         return Rect.MinMaxRect(a.x, a.y, b.x, b.y);
     }
 
-    Canvas Overlay()
+    /// <summary>Mở lớp UI màn thắng (Resources/UICanvases/WinOverlay.prefab, do Build Game dựng). Thiếu prefab thì bỏ qua phần UI.</summary>
+    WinOverlay Overlay()
     {
         if (overlay != null) return overlay;
-        var go = new GameObject("WinOverlay", typeof(RectTransform));
-        overlay = go.AddComponent<Canvas>();
-        overlay.renderMode = RenderMode.ScreenSpaceOverlay;
-        overlay.sortingOrder = 500;   // trên HUD và popup (chớp trắng phủ cả popup đang hiện)
-        go.AddComponent<GraphicRaycaster>();   // cho nút chụp nhận chạm
+        if (UIManager.Ins == null) return null;
+        if (Resources.Load<WinOverlay>("UICanvases/WinOverlay") == null)
+        {
+            Debug.LogWarning($"[{GameInfo.Name}] Thiếu prefab UICanvases/WinOverlay: chạy Build Game để dựng. Màn thắng bỏ qua nút chụp.");
+            return null;
+        }
+        overlay = UIManager.Ins.OpenUI<WinOverlay>();
         return overlay;
-    }
-
-    /// <summary>Image neo tại điểm anchor (tỉ lệ trong cha), lệch offset pixel. anchorMin != anchorMax thì giãn theo cha.</summary>
-    static Image NewImage(string name, Transform parent, Sprite sprite, Color color, Vector2 anchorMin, Vector2 anchorMax,
-        Vector2 offset, Vector2 size)
-    {
-        var go = new GameObject(name, typeof(RectTransform));
-        go.transform.SetParent(parent, false);
-        var rt = (RectTransform)go.transform;
-        rt.anchorMin = anchorMin;
-        rt.anchorMax = anchorMax;
-        rt.pivot = new Vector2(0.5f, 0.5f);
-        rt.anchoredPosition = offset;
-        rt.sizeDelta = size;
-        var img = go.AddComponent<Image>();
-        img.sprite = sprite;
-        img.color = color;
-        img.raycastTarget = false;
-        return img;
     }
 
     #region Hình realtime
@@ -357,122 +408,6 @@ public class WinSequence : MonoBehaviour
 
     #endregion
 
-    #region Nút chụp
-
-    /// <summary>Nút máy ảnh xanh ở đáy màn (dưới bàn), nảy vào rồi nhấp nhô chờ bấm. Overlay không có CanvasScaler: cỡ theo pixel.</summary>
-    void ShowShutter()
-    {
-        shot = false;
-        HideShutter();
-        float f = Mathf.Min(Screen.width / 1080f, Screen.height / 1920f);
-        Vector2 size = shutterButtonSprite != null ? shutterButtonSprite.rect.size * 0.8f * f : new Vector2(300f, 150f) * f;
-        var bottom = new Vector2(0.5f, 0f);
-        var bg = NewImage("Shutter", Overlay().transform, shutterButtonSprite,
-            shutterButtonSprite != null ? Color.white : new Color(0.55f, 0.75f, 0.45f), bottom, bottom,
-            new Vector2(0f, Screen.height * 0.045f + size.y * 0.5f), size);
-        bg.raycastTarget = true;
-        shutter = bg.rectTransform;
-        if (shutterIconSprite != null)
-        {
-            var icon = NewImage("icon", shutter, shutterIconSprite, Color.white, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(0f, size.y * 0.05f), Vector2.zero);
-            float ih = size.y * 0.55f;
-            icon.rectTransform.sizeDelta = new Vector2(ih * shutterIconSprite.rect.width / shutterIconSprite.rect.height, ih);
-        }
-        var btn = bg.gameObject.AddComponent<Button>();
-        btn.targetGraphic = bg;
-        btn.onClick.AddListener(() =>
-        {
-            if (shot) return;
-            CoreServices.UIAudio.Play(UISound.Click);
-            Shoot();
-        });
-
-        shutter.localScale = Vector3.zero;
-        shutter.DOScale(1f, 0.35f).SetEase(Ease.OutBack);
-        shutter.DOScale(1.06f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetDelay(0.5f);
-    }
-
-    void HideShutter()
-    {
-        if (shutter == null) return;
-        shutter.DOKill();
-        Destroy(shutter.gameObject);
-        shutter = null;
-    }
-
-    #endregion
-
-    RectTransform viewfinder;
-
-    /// <summary>Khung ngắm neo theo toạ độ viewport của vùng chụp: đúng chỗ ở mọi độ phân giải.</summary>
-    void ShowViewfinder(Rect world, Camera cam)
-    {
-        if (cam == null) return;
-        Vector2 vMin = cam.WorldToViewportPoint(world.min), vMax = cam.WorldToViewportPoint(world.max);
-        var root = new GameObject("Viewfinder", typeof(RectTransform)).GetComponent<RectTransform>();
-        root.SetParent(Overlay().transform, false);
-        root.anchorMin = vMin;
-        root.anchorMax = vMax;
-        root.pivot = new Vector2(0.5f, 0.5f);
-        root.anchoredPosition = Vector2.zero;
-        root.sizeDelta = Vector2.zero;
-        viewfinder = root;
-        var group = root.gameObject.AddComponent<CanvasGroup>();
-
-        Rect r = ToScreen(world, cam);
-        float minSide = Mathf.Min(r.width, r.height);
-        float thick = Mathf.Max(3f, Screen.height * 0.004f);
-        float len = minSide * 0.12f;
-        var white = new Color(1f, 1f, 1f, 0.95f);
-
-        // Ô sáng phủ vùng chụp
-        NewImage("tint", root, null, new Color(1f, 1f, 1f, 0.22f), Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
-
-        // 4 góc chữ L
-        foreach (var ax in new[] { 0f, 1f })
-        foreach (var ay in new[] { 0f, 1f })
-        {
-            var a = new Vector2(ax, ay);
-            float sx = ax > 0f ? -1f : 1f, sy = ay > 0f ? -1f : 1f;   // hướng vào trong
-            NewImage("corner_h", root, null, white, a, a, new Vector2(sx * len * 0.5f, sy * thick * 0.5f), new Vector2(len, thick));
-            NewImage("corner_v", root, null, white, a, a, new Vector2(sx * thick * 0.5f, sy * len * 0.5f), new Vector2(thick, len));
-        }
-
-        // Dấu lấy nét giữa khung + dấu cộng lệch phải
-        var mid = new Vector2(0.5f, 0.5f);
-        float focus = minSide * 0.2f;
-        if (focusSprite != null) NewImage("focus", root, focusSprite, white, mid, mid, Vector2.zero, new Vector2(focus, focus));
-        Vector2 plus = new Vector2(focus * 0.75f, focus * 0.15f);
-        float pl = focus * 0.22f;
-        NewImage("plus_h", root, null, white, mid, mid, plus, new Vector2(pl, thick * 0.8f));
-        NewImage("plus_v", root, null, white, mid, mid, plus, new Vector2(thick * 0.8f, pl));
-
-        group.alpha = 0f;
-        group.DOFade(1f, 0.2f).SetTarget(root);
-        root.localScale = Vector3.one * 1.08f;
-        root.DOScale(1f, 0.3f).SetEase(Ease.OutCubic);
-    }
-
-    void HideViewfinder()
-    {
-        if (viewfinder == null) return;
-        DOTween.Kill(viewfinder);
-        viewfinder.DOKill();
-        Destroy(viewfinder.gameObject);
-        viewfinder = null;
-    }
-
-    IEnumerator Flash()
-    {
-        var flash = NewImage("Flash", Overlay().transform, null, new Color(1f, 1f, 1f, 0f), Vector2.zero, Vector2.one,
-            Vector2.zero, Vector2.zero);
-        flash.DOFade(1f, flashIn);
-        yield return new WaitForSeconds(flashIn);
-        flash.DOFade(0f, flashOut).SetEase(Ease.OutSine)
-            .OnComplete(() => { if (flash != null) Destroy(flash.gameObject); });
-    }
-
     /// <summary>Render camera vào RenderTexture rồi cắt vùng chụp: không dính UI Overlay, chạy cả khi Unity ở nền.</summary>
     static Texture2D Capture(Camera cam, Rect world)
     {
@@ -501,22 +436,6 @@ public class WinSequence : MonoBehaviour
         RenderTexture.active = active;
         RenderTexture.ReleaseTemporary(rt);
         return tex;
-    }
-
-    /// <summary>Lưu ảnh cho Sticker Book (GDD: StageWins/&lt;stage&gt;.png). Lỗi ghi file thì bỏ qua.</summary>
-    static void SavePhoto(Texture2D tex, string stageId)
-    {
-        if (tex == null || string.IsNullOrEmpty(stageId)) return;
-        try
-        {
-            string dir = Path.Combine(Application.persistentDataPath, "StageWins");
-            Directory.CreateDirectory(dir);
-            File.WriteAllBytes(Path.Combine(dir, stageId + ".png"), tex.EncodeToPNG());
-        }
-        catch (Exception e)
-        {
-            Debug.LogWarning($"[{GameInfo.Name}] Không lưu được ảnh thắng: {e.Message}");
-        }
     }
 
     #endregion

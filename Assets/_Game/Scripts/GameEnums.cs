@@ -8,4 +8,4 @@ public enum SceneType { Loading, Home, GamePlay }
 public enum PoolType { TapVfx, Block }
 
 /// <summary>SFX của game. Tên file clip khai báo trong SoundManager.ClipFiles.</summary>
-public enum SFXType { Click, Coin, Win, Lose, Pick, Place, Merge, WrongMerge }
+public enum SFXType { Click, Coin, Win, Lose, Pick, Place, Merge, WrongMerge, Return, Shutter, DecorPop1, DecorPop2, DecorPop3, Popup, Tick, LevelStart }

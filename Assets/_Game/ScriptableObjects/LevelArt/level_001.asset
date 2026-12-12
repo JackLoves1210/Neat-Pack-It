@@ -18,14 +18,14 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: 5af2819a3b1ffdb4887885c78e129439, type: 3}
   containerFront: {fileID: 21300000, guid: adf144b53fc97c842be58fda7f9e72cf, type: 3}
   containerCenter: {x: 0, y: 2.7}
-  containerWidth: 5.7500005
+  containerWidth: 5.7469344
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1.25
+  cellSize: 1.27
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.040174674, y: 3.1770744}
+    center: {x: 0, y: 2.9509578}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:

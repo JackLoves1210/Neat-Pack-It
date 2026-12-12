@@ -19,10 +19,16 @@ public class GameConfigSO : ScriptableObject
     public float[] starMilestones = { 0.66f, 0.33f };
 
     [Header("Meta (GDD 2.6)")]
-    [Tooltip("Số level mỗi chapter = số thẻ trên trang Home (builder đặt theo HomeCardsPerPage)")]
+    [Tooltip("Số level TỐI ĐA mỗi chapter = số thẻ trên trang Home (builder đặt theo HomeCardsPerPage)")]
     public int levelsPerChapter = 6;
 
-    [Tooltip("Thông tin stage theo thứ tự chơi (lineup AB1). Builder đồng bộ từ Design/merge_book.md.")]
+    [Tooltip("Chapter theo thứ tự chơi (mỗi chapter một theme, tối đa levelsPerChapter level). Builder đồng bộ từ Design/chapters.json.")]
+    public ChapterInfo[] chapters = new ChapterInfo[0];
+
+    [Tooltip("Thứ tự chơi: [vị trí chơi] = index file (level_001.json -> 0). Trống = chơi theo số file. Builder đồng bộ từ Design/chapters.json.")]
+    public int[] playOrder = new int[0];
+
+    [Tooltip("Thông tin stage theo index FILE (level_001 -> [0]). Builder đồng bộ từ Design/merge_book.md.")]
     public LevelInfo[] levelInfos = new LevelInfo[0];
 
     [Header("Level")]
@@ -37,4 +43,14 @@ public class GameConfigSO : ScriptableObject
 
     [Header("Màu nền camera")]
     public Color backgroundColor = new Color(0.97f, 0.80f, 0.70f);
+}
+
+/// <summary>Một chapter trên Home: các level liên tiếp [firstIndex, firstIndex + count) trong thứ tự chơi.</summary>
+[System.Serializable]
+public class ChapterInfo
+{
+    public string id;       // VD "suitcase", "picnic1"
+    public string title;    // VD "Suitcase" — hiện trên ruy băng Home
+    public int firstIndex;  // vị trí chơi của level đầu chapter
+    public int count;       // số level hiện có (1..levelsPerChapter)
 }

@@ -25,6 +25,14 @@ public class SoundManager : SoundManagerBase<SoundManager, SFXType>
         { SFXType.Place, "sfx_place" },
         { SFXType.Merge, "sfx_merge" },
         { SFXType.WrongMerge, "sfx_wrong" },
+        { SFXType.Return, "sfx_return" },
+        { SFXType.Shutter, "sfx_shutter" },
+        { SFXType.DecorPop1, "sfx_decor_pop_1" },
+        { SFXType.DecorPop2, "sfx_decor_pop_2" },
+        { SFXType.DecorPop3, "sfx_decor_pop_3" },
+        { SFXType.Popup, "sfx_popup" },
+        { SFXType.Tick, "sfx_tick" },
+        { SFXType.LevelStart, "sfx_level_start" },
     };
 
     /// <summary>Chưa có clip riêng thì mượn clip gần nghĩa.</summary>
@@ -39,6 +47,7 @@ public class SoundManager : SoundManagerBase<SoundManager, SFXType>
     {
         { SFXType.Coin, 0.05f },
         { SFXType.Place, 0.05f },
+        { SFXType.Return, 0.08f },
     };
 
     static readonly Dictionary<SFXType, VibrationType> Haptics = new Dictionary<SFXType, VibrationType>

@@ -1,0 +1,492 @@
+{
+ "levelsPerChapter": 6,
+ "chapters": [
+  {
+   "chapter": 1,
+   "id": "suitcase",
+   "title": "Suitcase",
+   "levels": [
+    { "stageId": "suitcase-a", "file": "level_001", "name": "Weekend Escape", "difficulty": 4.3 },
+    { "stageId": "suitcase-d", "file": "level_004", "name": "Duck Suitcase", "difficulty": 6.5 },
+    { "stageId": "suitcase-c", "file": "level_003", "name": "Makeup Box", "difficulty": 6.8 },
+    { "stageId": "suitcase-b", "file": "level_002", "name": "Dreamy Getaway", "difficulty": 8 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 2,
+   "id": "sweetgifts",
+   "title": "Sweet Gifts",
+   "levels": [
+    { "stageId": "sweetgifts-a", "file": "level_005", "name": "Gift With Love", "difficulty": 5.3 },
+    { "stageId": "sweetgifts-d", "file": "level_006", "name": "Cozy Sleepover", "difficulty": 6.9 },
+    { "stageId": "sweetgifts-b", "file": "level_008", "name": "Bunny Surprise", "difficulty": 7.8 },
+    { "stageId": "sweetgifts-c", "file": "level_007", "name": "Pretty in Pink", "difficulty": 15.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 3,
+   "id": "picnic1",
+   "title": "Picnic Day",
+   "levels": [
+    { "stageId": "picnic-a", "file": "level_162", "name": "Garden Picnic", "difficulty": 4.2 },
+    { "stageId": "picnic-b", "file": "level_163", "name": "Homemade Sandwich", "difficulty": 6.8 },
+    { "stageId": "picnic-c", "file": "level_164", "name": "Beach Brunch", "difficulty": 7.3 },
+    { "stageId": "picnic-d", "file": "level_165", "name": "Sweet Sunset", "difficulty": 13.3 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 4,
+   "id": "kitpack",
+   "title": "Kit Pack",
+   "levels": [
+    { "stageId": "kitpack-a", "file": "level_017", "name": "Sewing Kit", "difficulty": 5.2 },
+    { "stageId": "kitpack-b", "file": "level_018", "name": "Beauty Essentials", "difficulty": 8.2 },
+    { "stageId": "kitpack-c", "file": "level_019", "name": "Tech Kit", "difficulty": 9 },
+    { "stageId": "kitpack-d", "file": "level_020", "name": "Care Kit", "difficulty": 9.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 5,
+   "id": "asiahotpot",
+   "title": "Asia Hotpot",
+   "levels": [
+    { "stageId": "asiahotpot-a", "file": "level_109", "name": "Sichuan Hotpot", "difficulty": 3.6 },
+    { "stageId": "asiahotpot-b", "file": "level_110", "name": "Twin Hotpot", "difficulty": 3.6 },
+    { "stageId": "asiahotpot-d", "file": "level_112", "name": "Hotpot Family", "difficulty": 7 },
+    { "stageId": "asiahotpot-c", "file": "level_111", "name": "Hotpot Night", "difficulty": 8.4 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 6,
+   "id": "petspace",
+   "title": "Pet Space",
+   "levels": [
+    { "stageId": "petspace-a", "file": "level_158", "name": "Kitty Haven", "difficulty": 6.6 },
+    { "stageId": "petspace-c", "file": "level_160", "name": "Puppy Playground", "difficulty": 11.3 },
+    { "stageId": "petspace-b", "file": "level_159", "name": "Hamster Home", "difficulty": 11.6 },
+    { "stageId": "petspace-d", "file": "level_161", "name": "Little Pond", "difficulty": 18.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 7,
+   "id": "thefridge",
+   "title": "The Fridge",
+   "levels": [
+    { "stageId": "thefridge-a", "file": "level_105", "name": "Cozy Fridge", "difficulty": 10.2 },
+    { "stageId": "thefridge-d", "file": "level_108", "name": "Kitchen Pantry", "difficulty": 12.2 },
+    { "stageId": "thefridge-c", "file": "level_107", "name": "Freezer Restock", "difficulty": 12.6 },
+    { "stageId": "thefridge-b", "file": "level_106", "name": "Side refrigerator", "difficulty": 20.3 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 8,
+   "id": "campcook",
+   "title": "Camp Cook",
+   "levels": [
+    { "stageId": "campcook-a", "file": "level_125", "name": "Campfire Feast", "difficulty": 3.8 },
+    { "stageId": "campcook-b", "file": "level_126", "name": "Riverside BBQ", "difficulty": 8.4 },
+    { "stageId": "campcook-c", "file": "level_127", "name": "Crispy Bites", "difficulty": 9.4 },
+    { "stageId": "campcook-d", "file": "level_128", "name": "Cozy Stew", "difficulty": 14.3 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 9,
+   "id": "gift",
+   "title": "Gift Box",
+   "levels": [
+    { "stageId": "gift-a", "file": "level_104", "name": "Birthday Gift", "difficulty": 7 },
+    { "stageId": "gift-b", "file": "level_102", "name": "Lavender Stationery Box", "difficulty": 9.6 },
+    { "stageId": "gift-c", "file": "level_103", "name": "Romantic Present", "difficulty": 13.3 },
+    { "stageId": "gift-d", "file": "level_101", "name": "Graduation Gift", "difficulty": 13.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 10,
+   "id": "grill",
+   "title": "Grill",
+   "levels": [
+    { "stageId": "grill-a", "file": "level_009", "name": "Patio Grill Out", "difficulty": 3.1 },
+    { "stageId": "grill-d", "file": "level_012", "name": "Grand Grill Party", "difficulty": 5.4 },
+    { "stageId": "grill-c", "file": "level_011", "name": "Hearty Skewers", "difficulty": 8.9 },
+    { "stageId": "grill-b", "file": "level_010", "name": "Whole Roast BBQ", "difficulty": 9.3 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 11,
+   "id": "cozycorners",
+   "title": "Cozy Corners",
+   "levels": [
+    { "stageId": "cozycorners-c", "file": "level_031", "name": "Little Greek", "difficulty": 6.7 },
+    { "stageId": "cozycorners-a", "file": "level_029", "name": "Around World", "difficulty": 7.3 },
+    { "stageId": "cozycorners-d", "file": "level_030", "name": "Kitchen Cozy", "difficulty": 11.2 },
+    { "stageId": "cozycorners-b", "file": "level_032", "name": "Night Shelf", "difficulty": 18.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 12,
+   "id": "lunchbox",
+   "title": "Lunchbox",
+   "levels": [
+    { "stageId": "lunchbox-a", "file": "level_053", "name": "Japanese Bento", "difficulty": 6.8 },
+    { "stageId": "lunchbox-b", "file": "level_054", "name": "Cute Onigiri", "difficulty": 8.8 },
+    { "stageId": "lunchbox-e", "file": "level_056", "name": "Fried Box", "difficulty": 11.1 },
+    { "stageId": "lunchbox-c", "file": "level_055", "name": "Gyoza Feast", "difficulty": 13.5 },
+    { "stageId": "lunchbox-d", "file": "level_148", "name": "Fried Rice Box", "difficulty": 19.8 }
+   ],
+   "missing": 1
+  },
+  {
+   "chapter": 13,
+   "id": "farmproduct",
+   "title": "Farm Product",
+   "levels": [
+    { "stageId": "farmproduct-a", "file": "level_033", "name": "Garden Harvest Box", "difficulty": 4.5 },
+    { "stageId": "farmproduct-d", "file": "level_036", "name": "Honey & Pantry", "difficulty": 9.6 },
+    { "stageId": "farmproduct-b", "file": "level_034", "name": "Fresh Dairy Crate", "difficulty": 11.6 },
+    { "stageId": "farmproduct-c", "file": "level_035", "name": "Sweet Fruit Basket", "difficulty": 14.5 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 14,
+   "id": "travel",
+   "title": "Travel",
+   "levels": [
+    { "stageId": "travel-e", "file": "level_021", "name": "Beauty Essentials", "difficulty": 4.4 },
+    { "stageId": "travel-a", "file": "level_166", "name": "Makeup Box", "difficulty": 6.8 },
+    { "stageId": "travel-b", "file": "level_167", "name": "Duck Suitcase", "difficulty": 9.4 },
+    { "stageId": "travel-f", "file": "level_022", "name": "Winter Getaway", "difficulty": 10.9 },
+    { "stageId": "travel-c", "file": "level_023", "name": "Summer Trip", "difficulty": 13.4 },
+    { "stageId": "travel-d", "file": "level_024", "name": "Long Term travel", "difficulty": 13.8 }
+   ],
+   "missing": 0
+  },
+  {
+   "chapter": 15,
+   "id": "journal",
+   "title": "Journal",
+   "levels": [
+    { "stageId": "journal-b", "file": "level_145", "name": "Sticker Book", "difficulty": 6.5 },
+    { "stageId": "journal-a", "file": "level_144", "name": "Nature Specimen Journal", "difficulty": 7.5 },
+    { "stageId": "journal-c", "file": "level_146", "name": "Handmade Kit", "difficulty": 16.1 }
+   ],
+   "missing": 3
+  },
+  {
+   "chapter": 16,
+   "id": "sushi",
+   "title": "Sushi",
+   "levels": [
+    { "stageId": "sushi-a", "file": "level_069", "name": "Sushi Craft", "difficulty": 8.8 },
+    { "stageId": "sushi-c", "file": "level_071", "name": "Mise en place", "difficulty": 12.1 },
+    { "stageId": "sushi-d", "file": "level_072", "name": "Sushi Platter", "difficulty": 15.7 },
+    { "stageId": "sushi-b", "file": "level_070", "name": "Leaf Wrap Sushi", "difficulty": 18 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 17,
+   "id": "garden",
+   "title": "Garden",
+   "levels": [
+    { "stageId": "garden-b", "file": "level_094", "name": "Blooming Corner", "difficulty": 5.6 },
+    { "stageId": "garden-a", "file": "level_093", "name": "Little Garden", "difficulty": 10.9 },
+    { "stageId": "garden-c", "file": "level_095", "name": "Garden Time", "difficulty": 11.6 },
+    { "stageId": "garden-d", "file": "level_096", "name": "Flower Stand", "difficulty": 18.8 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 18,
+   "id": "desk",
+   "title": "Desk Decor",
+   "levels": [
+    { "stageId": "desk-b", "file": "level_090", "name": "Sweet Corner", "difficulty": 8.6 },
+    { "stageId": "desk-a", "file": "level_089", "name": "Cozy Study", "difficulty": 11.6 },
+    { "stageId": "desk-c", "file": "level_091", "name": "Calm Workspace", "difficulty": 14.1 },
+    { "stageId": "desk-d", "file": "level_092", "name": "Gaming Time", "difficulty": 18.4 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 19,
+   "id": "eventbox",
+   "title": "Event Box",
+   "levels": [
+    { "stageId": "eventbox-c", "file": "level_067", "name": "Christmas Present", "difficulty": 9.6 },
+    { "stageId": "eventbox-b", "file": "level_066", "name": "Celebration gift", "difficulty": 12.1 },
+    { "stageId": "eventbox-a", "file": "level_065", "name": "Baby box", "difficulty": 12.3 },
+    { "stageId": "eventbox-d", "file": "level_068", "name": "Halloween set", "difficulty": 15.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 20,
+   "id": "afternoonbreak",
+   "title": "Afternoon Break",
+   "levels": [
+    { "stageId": "afternoonbreak-d", "file": "level_124", "name": "Mini S'Mores Board", "difficulty": 6.8 },
+    { "stageId": "afternoonbreak-b", "file": "level_122", "name": "Charcuterie Board", "difficulty": 8.9 },
+    { "stageId": "afternoonbreak-c", "file": "level_123", "name": "Matcha Cafe", "difficulty": 12.3 },
+    { "stageId": "afternoonbreak-a", "file": "level_121", "name": "Farmhouse Apple Tea", "difficulty": 12.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 21,
+   "id": "roomcabinet2",
+   "title": "Family Room",
+   "levels": [
+    { "stageId": "roomcabinet-f", "file": "level_042", "name": "Medical Cabinet", "difficulty": 10.7 },
+    { "stageId": "roomcabinet-h", "file": "level_044", "name": "Toy storage cabinet", "difficulty": 14.3 },
+    { "stageId": "roomcabinet-g", "file": "level_043", "name": "Desk drawers", "difficulty": 15.1 },
+    { "stageId": "roomcabinet-e", "file": "level_041", "name": "Bathroom Shelves", "difficulty": 16.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 22,
+   "id": "westernfood",
+   "title": "Western Food",
+   "levels": [
+    { "stageId": "westernfood-d", "file": "level_076", "name": "Cheese Fondue", "difficulty": 8.6 },
+    { "stageId": "westernfood-c", "file": "level_075", "name": "Beef Wellington", "difficulty": 11.1 },
+    { "stageId": "westernfood-a", "file": "level_073", "name": "Sizzling Steak", "difficulty": 14.4 },
+    { "stageId": "westernfood-b", "file": "level_074", "name": "Ratatouille", "difficulty": 20.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 23,
+   "id": "eventgift",
+   "title": "Event Gift",
+   "levels": [
+    { "stageId": "eventgift-a", "file": "level_129", "name": "Event Gift A", "difficulty": 8 },
+    { "stageId": "eventgift-b", "file": "level_130", "name": "Event Gift D", "difficulty": 9.1 },
+    { "stageId": "eventgift-d", "file": "level_132", "name": "Event Gift B", "difficulty": 10.6 },
+    { "stageId": "eventgift-c", "file": "level_131", "name": "Event Gift C", "difficulty": 15.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 24,
+   "id": "picnic2",
+   "title": "Picnic Seasons",
+   "levels": [
+    { "stageId": "picnic-g", "file": "level_099", "name": "Autumn Basket", "difficulty": 9.4 },
+    { "stageId": "picnic-e", "file": "level_097", "name": "Spring Bento", "difficulty": 10.9 },
+    { "stageId": "picnic-h", "file": "level_100", "name": "Winter Treats", "difficulty": 15.3 },
+    { "stageId": "picnic-f", "file": "level_098", "name": "Summer Picnic", "difficulty": 18.5 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 25,
+   "id": "jobskit",
+   "title": "Jobs Kit",
+   "levels": [
+    { "stageId": "jobskit-b", "file": "level_046", "name": "Barista Set", "difficulty": 8.6 },
+    { "stageId": "jobskit-c", "file": "level_047", "name": "First Aid Box", "difficulty": 11.1 },
+    { "stageId": "jobskit-d", "file": "level_048", "name": "Painting set", "difficulty": 18.9 },
+    { "stageId": "jobskit-a", "file": "level_045", "name": "Sewing box", "difficulty": 19.4 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 26,
+   "id": "brunch",
+   "title": "Brunch Meal",
+   "levels": [
+    { "stageId": "brunch-c", "file": "level_119", "name": "Simple Breakfast", "difficulty": 9.4 },
+    { "stageId": "brunch-d", "file": "level_120", "name": "ColdCut", "difficulty": 11.3 },
+    { "stageId": "brunch-b", "file": "level_118", "name": "Oatmeal", "difficulty": 14.1 },
+    { "stageId": "brunch-a", "file": "level_117", "name": "Fish'n Chip", "difficulty": 14.4 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 27,
+   "id": "roomcabinet1",
+   "title": "Kitchen Cabinet",
+   "levels": [
+    { "stageId": "roomcabinet-c", "file": "level_039", "name": "Spice Cabinet", "difficulty": 9.8 },
+    { "stageId": "roomcabinet-d", "file": "level_040", "name": "Ceramic Tea Set", "difficulty": 16.4 },
+    { "stageId": "roomcabinet-b", "file": "level_038", "name": "Kitchen Cupboard", "difficulty": 19.2 },
+    { "stageId": "roomcabinet-a", "file": "level_037", "name": "Spice Cabinet", "difficulty": 19.9 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 28,
+   "id": "fastfood2",
+   "title": "Snack Fiesta",
+   "levels": [
+    { "stageId": "fastfood-e", "file": "level_133", "name": "Crispy Nuggets", "difficulty": 8.9 },
+    { "stageId": "fastfood-f", "file": "level_134", "name": "Cheesy Mac", "difficulty": 15.1 },
+    { "stageId": "fastfood-h", "file": "level_136", "name": "Nacho Fiesta", "difficulty": 15.8 },
+    { "stageId": "fastfood-g", "file": "level_135", "name": "Burrito Fiesta", "difficulty": 16.8 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 29,
+   "id": "packagedelivery",
+   "title": "Package Delivery",
+   "levels": [
+    { "stageId": "packagedelivery-b", "file": "level_154", "name": "Clothes Box", "difficulty": 13.4 },
+    { "stageId": "packagedelivery-c", "file": "level_155", "name": "Pink Vanity Box", "difficulty": 13.6 },
+    { "stageId": "packagedelivery-a", "file": "level_153", "name": "Farm Fresh Crate", "difficulty": 14.8 },
+    { "stageId": "packagedelivery-e", "file": "level_157", "name": "Coffee Takeaway", "difficulty": 15.8 },
+    { "stageId": "packagedelivery-d", "file": "level_156", "name": "Food Delivery", "difficulty": 19.7 }
+   ],
+   "missing": 1
+  },
+  {
+   "chapter": 30,
+   "id": "festival",
+   "title": "Festival",
+   "levels": [
+    { "stageId": "festival-a", "file": "level_137", "name": "Easter Joy", "difficulty": 9.4 },
+    { "stageId": "festival-c", "file": "level_139", "name": "Christmas Magic", "difficulty": 11.2 },
+    { "stageId": "festival-b", "file": "level_138", "name": "Thanksgiving Dinner", "difficulty": 12.6 },
+    { "stageId": "festival-d", "file": "level_140", "name": "Spring Festival", "difficulty": 21.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 31,
+   "id": "foodinthedish",
+   "title": "Food in the Dish",
+   "levels": [
+    { "stageId": "foodinthedish-d", "file": "level_143", "name": "Hearty Steak Dinner", "difficulty": 4.8 },
+    { "stageId": "foodinthedish-a", "file": "level_063", "name": "Sweet Pancake Breakfast", "difficulty": 6.8 },
+    { "stageId": "foodinthedish-c", "file": "level_142", "name": "Sushi & Sashimi Platter", "difficulty": 12.1 },
+    { "stageId": "foodinthedish-f", "file": "level_062", "name": "Dessert Box", "difficulty": 16.1 },
+    { "stageId": "foodinthedish-b", "file": "level_141", "name": "Brunch Taco Spread", "difficulty": 26.4 }
+   ],
+   "missing": 1
+  },
+  {
+   "chapter": 32,
+   "id": "sweetbox",
+   "title": "Sweet Box",
+   "levels": [
+    { "stageId": "sweetdesert-a", "file": "level_064", "name": "Sunset Sweet", "difficulty": 4 },
+    { "stageId": "sweetbox-c", "file": "level_015", "name": "Cake Box", "difficulty": 12.1 },
+    { "stageId": "sweetbox-a", "file": "level_013", "name": "Donut Day", "difficulty": 16.4 },
+    { "stageId": "sweetbox-b", "file": "level_014", "name": "Chocolate Workshop", "difficulty": 20 },
+    { "stageId": "sweetbox-d", "file": "level_016", "name": "Candy Fest", "difficulty": 21.7 }
+   ],
+   "missing": 1
+  },
+  {
+   "chapter": 33,
+   "id": "drawingspace",
+   "title": "Drawing Space",
+   "levels": [
+    { "stageId": "drawingspace-c", "file": "level_027", "name": "Resin Set", "difficulty": 5.6 },
+    { "stageId": "drawingspace-a", "file": "level_025", "name": "Drawing Set", "difficulty": 12.4 },
+    { "stageId": "drawingspace-d", "file": "level_028", "name": "Epoxy Resin Beach", "difficulty": 26.1 },
+    { "stageId": "drawingspace-b", "file": "level_026", "name": "Meownalisa", "difficulty": 27.6 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 34,
+   "id": "breakfastfam",
+   "title": "Breakfast Family",
+   "levels": [
+    { "stageId": "breakfastfam-d", "file": "level_084", "name": "Ramen Bowl", "difficulty": 12.1 },
+    { "stageId": "breakfastfam-b", "file": "level_082", "name": "Coffee morning", "difficulty": 14.9 },
+    { "stageId": "breakfastfam-a", "file": "level_081", "name": "Sweet Breakfast", "difficulty": 22.7 },
+    { "stageId": "breakfastfam-c", "file": "level_083", "name": "American Breakfast", "difficulty": 23.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 35,
+   "id": "lunch",
+   "title": "Lunch",
+   "levels": [
+    { "stageId": "lunch-d", "file": "level_115", "name": "Outdoor BBQ Party", "difficulty": 12.4 },
+    { "stageId": "lunch-f", "file": "level_061", "name": "Sweet Tea Set", "difficulty": 13.6 },
+    { "stageId": "lunch-b", "file": "level_113", "name": "Italian Spaghetti", "difficulty": 17.6 },
+    { "stageId": "lunch-e", "file": "level_116", "name": "Korean Feast", "difficulty": 20.2 },
+    { "stageId": "lunch-a", "file": "level_147", "name": "Fast-Food Combo", "difficulty": 20.6 },
+    { "stageId": "lunch-c", "file": "level_114", "name": "Bento Lunch Box", "difficulty": 34.9 }
+   ],
+   "missing": 0
+  },
+  {
+   "chapter": 36,
+   "id": "painting",
+   "title": "Painting",
+   "levels": [
+    { "stageId": "painting-a", "file": "level_085", "name": "Art Picnic Set", "difficulty": 12.5 },
+    { "stageId": "painting-b", "file": "level_086", "name": "Painting Corner", "difficulty": 20.8 },
+    { "stageId": "painting-c", "file": "level_087", "name": "Little Artist", "difficulty": 22.4 },
+    { "stageId": "painting-d", "file": "level_088", "name": "Dreamy Gallery", "difficulty": 31.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 37,
+   "id": "teabreak",
+   "title": "Tea Break",
+   "levels": [
+    { "stageId": "teabreak-b", "file": "level_050", "name": "Royal High Tea", "difficulty": 17.7 },
+    { "stageId": "teabreak-d", "file": "level_052", "name": "Mooncake Atelier", "difficulty": 17.9 },
+    { "stageId": "teabreak-c", "file": "level_051", "name": "Matcha & Croissant", "difficulty": 19 },
+    { "stageId": "teabreak-a", "file": "level_049", "name": "Tea Set Outside", "difficulty": 31.1 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 38,
+   "id": "fastfood1",
+   "title": "Fast Food",
+   "levels": [
+    { "stageId": "fastfood-b", "file": "level_078", "name": "Crispy Chicken Tray", "difficulty": 17.9 },
+    { "stageId": "fastfood-c", "file": "level_079", "name": "Classic Burger Set", "difficulty": 21.8 },
+    { "stageId": "fastfood-a", "file": "level_077", "name": "Fast Pizza Box", "difficulty": 28.6 },
+    { "stageId": "fastfood-d", "file": "level_080", "name": "Fresh Taco Plate", "difficulty": 30.3 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 39,
+   "id": "workshopspace",
+   "title": "Workshop Space",
+   "levels": [
+    { "stageId": "workshopspace-d", "file": "level_060", "name": "Ceramic Space", "difficulty": 16.4 },
+    { "stageId": "workshopspace-c", "file": "level_059", "name": "Terrarium", "difficulty": 26 },
+    { "stageId": "workshopspace-a", "file": "level_057", "name": "Candle Birthday", "difficulty": 29.1 },
+    { "stageId": "workshopspace-b", "file": "level_058", "name": "MeowCarpet", "difficulty": 32.8 }
+   ],
+   "missing": 2
+  },
+  {
+   "chapter": 40,
+   "id": "noodle",
+   "title": "Noodle",
+   "levels": [
+    { "stageId": "noodle-d", "file": "level_152", "name": "Spicy Noodles", "difficulty": 24.8 },
+    { "stageId": "noodle-a", "file": "level_149", "name": "Pasta Love", "difficulty": 29.4 },
+    { "stageId": "noodle-b", "file": "level_150", "name": "Cozy Lasagna", "difficulty": 30.8 },
+    { "stageId": "noodle-c", "file": "level_151", "name": "Cozy Ramen", "difficulty": 31.3 }
+   ],
+   "missing": 2
+  }
+ ]
+}

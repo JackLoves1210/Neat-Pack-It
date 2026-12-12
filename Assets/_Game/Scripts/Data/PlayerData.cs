@@ -13,11 +13,29 @@ public class PlayerData
     public bool isSoundOn = true;
     public bool isVibrateOn = true;
 
-    /// <summary>Tiến trình: level cao nhất đã mở, tính từ 0 (hiển thị "Level 1" = 0).</summary>
+    /// <summary>Phiên bản cấu trúc save. Save cũ không có field này -> 0 (sao lưu theo index, xem LevelManager.EnsureSave).</summary>
+    public int saveVersion;
+    public const int CurrentSaveVersion = 2;
+
+    /// <summary>Tiến trình: level cao nhất đã mở, tính từ 0 theo THỨ TỰ CHƠI (hiển thị "Level 1" = 0).</summary>
     public int currentLevelIndex;
+
+    /// <summary>stageId của level đang mở cao nhất ("" = đã hết nội dung). Thứ tự chơi đổi / chèn level mới thì
+    /// currentLevelIndex được tính lại từ đây.</summary>
+    public string progressStageId = "";
     public int coinAmount;
     public string firstOpenDateTimeStr = "";
 
-    /// <summary>Số sao (1–3) tốt nhất của từng level đã thắng, index = level index. 0 = chưa thắng.</summary>
+    /// <summary>CŨ (saveVersion 0): sao theo index file. Chỉ còn để đọc save cũ rồi chuyển sang stageStars.</summary>
     public List<int> levelStars = new List<int>();
+
+    /// <summary>Số sao (1–3) tốt nhất của từng level đã thắng, khoá theo stageId.</summary>
+    public List<StageStar> stageStars = new List<StageStar>();
+}
+
+[Serializable]
+public class StageStar
+{
+    public string stageId;
+    public int stars;
 }

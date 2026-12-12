@@ -4,9 +4,9 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Thẻ polaroid một level trên trang chapter ở Home (6 thẻ / chapter):
-///   đã thắng   : ảnh màu + huy hiệu tick xanh;
+///   đã thắng   : ảnh người chơi chụp lúc thắng (WinPhotoStore; chưa có thì ảnh vẽ sẵn) + huy hiệu tick xanh;
 ///   đang mở    : khung sáng vàng + ảnh màu + huy hiệu play;
-///   đang khoá  : ảnh xám + ổ khoá "xem quảng cáo" (chưa có SDK quảng cáo -> báo sắp có).
+///   đang khoá  : ảnh che bí ẩn + tên "? ? ?" (thiếu ảnh che thì ảnh xám) + ổ khoá; bấm -> PopupUnlock (xem quảng cáo để mở sớm).
 /// Bấm thẻ đã mở -> popup LevelInfo.
 /// </summary>
 public class HomeLevelCard : MonoBehaviour
@@ -26,6 +26,12 @@ public class HomeLevelCard : MonoBehaviour
     public Sprite adLockBadge;
     [Tooltip("Ảnh khi level chưa có thumbnail riêng")]
     public Sprite defaultThumb;
+    [Tooltip("Ảnh che cho level chưa mở (gói quà dấu hỏi). Để trống thì dùng ảnh level tô xám như cũ")]
+    public Sprite mysteryThumb;
+    [Tooltip("Tên hiện trên thẻ level chưa mở")]
+    public string mysteryTitle = "? ? ?";
+    [Tooltip("Tô xám ảnh che của level chưa mở")]
+    public bool mysteryGray = true;
     [Tooltip("Vật liệu NeatPack/UIGrayscale cho ảnh level đang khoá")]
     public Material grayMaterial;
 
@@ -36,31 +42,42 @@ public class HomeLevelCard : MonoBehaviour
         button.onClick.AddListener(OnClick);
     }
 
+    /// <param name="index">Vị trí chơi của level; âm = chapter không có level ở ô này -> ẩn thẻ.</param>
     public void Setup(int index)
     {
         levelIndex = index;
         var lm = LevelManager.Ins;
-        bool exists = index < lm.LevelCount;
+        bool exists = index >= 0 && index < lm.LevelCount;
         gameObject.SetActive(exists);
         if (!exists) return;
 
-        bool unlocked = lm.IsUnlocked(index);
-        bool done = DataManager.Ins.GetStars(index) > 0;
+        bool unlocked = EarlyUnlock.IsOpen(index);   // mở theo tiến trình hoặc đã mở sớm bằng quảng cáo
+        bool done = lm.GetStars(index) > 0;
 
         frame.sprite = unlocked && !done ? currentFrameSprite : frameSprite;
         Sprite levelThumb = lm.GetThumbnail(index);
-        thumb.sprite = levelThumb != null ? levelThumb : defaultThumb;
-        thumb.material = unlocked ? null : grayMaterial;
+        if (levelThumb == null) levelThumb = defaultThumb;
+        // Level đã thắng: hiện ảnh người chơi tự chụp (cắt giữa theo tỉ lệ ảnh thẻ); chưa có ảnh thì dùng ảnh vẽ sẵn.
+        if (done)
+        {
+            float aspect = levelThumb != null ? levelThumb.rect.width / levelThumb.rect.height : 0f;
+            Sprite photo = WinPhotoStore.GetSprite(lm.StageIdAt(index), aspect);
+            if (photo != null) levelThumb = photo;
+        }
+        // Level chưa mở: giấu ảnh và tên thật sau ảnh che bí ẩn (không có ảnh che thì tô xám ảnh level như cũ).
+        bool mystery = !unlocked && mysteryThumb != null;
+        thumb.sprite = mystery ? mysteryThumb : levelThumb;
+        thumb.material = unlocked || (mystery && !mysteryGray) ? null : grayMaterial;
         badge.sprite = done ? doneBadge : unlocked ? playBadge : adLockBadge;
         numberText.text = (index + 1).ToString();
-        titleText.text = lm.GetInfo(index).title.ToUpperInvariant();
+        titleText.text = mystery ? mysteryTitle : lm.GetInfo(index).title.ToUpperInvariant();
     }
 
     void OnClick()
     {
-        if (!LevelManager.Ins.IsUnlocked(levelIndex))
+        if (!EarlyUnlock.IsOpen(levelIndex))
         {
-            PopupNotice.Show("Locked", "Watching an ad to unlock levels is coming soon!");
+            PopupUnlock.Show(levelIndex, () => Setup(levelIndex));
             return;
         }
         UIManager.Ins.OpenUI<PopupLevelInfo>().OnInitt(levelIndex);

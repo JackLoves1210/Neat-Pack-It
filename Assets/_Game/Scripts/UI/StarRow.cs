@@ -8,6 +8,8 @@ public class StarRow : MonoBehaviour
     public Image[] stars;
     public Sprite onSprite;
     public Sprite offSprite;
+    [Tooltip("Tuỳ chọn: khung sao trống nằm dưới từng sao. Có khung thì sao chưa đạt ẩn đi (chỉ còn khung), không dùng offSprite")]
+    public Image[] slots;
 
     public void Set(int count, bool animate = false)
     {
@@ -16,7 +18,9 @@ public class StarRow : MonoBehaviour
             var img = stars[i];
             bool on = i < count;
             img.transform.DOKill();
-            img.sprite = on ? onSprite : offSprite;
+            bool framed = slots != null && i < slots.Length && slots[i] != null;
+            img.sprite = on || framed ? onSprite : offSprite;
+            if (framed) img.enabled = on;   // chưa đạt: chỉ còn khung trống
             img.transform.localScale = Vector3.one;
             if (animate && on)
             {

@@ -1,0 +1,42 @@
+Chapter 1 - L1 suitcase-a: tất (2026-12-12). 3 lượt ChatGPT, 0 lượt làm lại.
+Prompt đầy đủ: Design/art_prompts_chapter_01.md (lượt 3 dùng bản rút gọn STYLE, ảnh vuông).
+gpt_src/L1_tatdaile1.png   -> out/tatdaile1_1x2.png   (104x240)
+gpt_src/L1_tatdaile2.png   -> out/tatdaile2_1x2.png   (103x240)
+gpt_src/L1_doitatdaico.png -> out/doitatdaico_2x2.png (236x242, kéo ngang 18% để ống tất vừa cột phải)
+Cắt nền: work/cut_fit.py (Pillow, không cần scipy). Chưa chuẩn hoá màu viền về #5A4038.
+
+Bản 2 (2026-12-12, kiểu nữ tính: hồng, cổ ren, nơ, chấm bi, gót tím nhạt). Thêm 3 lượt ChatGPT, cùng đoạn chat.
+gpt_src/L1_tatnu1.png   -> out_v2/tatdaile1_1x2.png   (khung 116x232, tất cao 212)
+gpt_src/L1_tatnu2.png   -> out_v2/tatdaile2_1x2.png   (khung 116x232, tất cao 212)
+gpt_src/L1_doitatnu.png -> out_v2/doitatdaico_2x2.png (khung 232x232, hình 206x212 đặt lệch phải để ống tất không lấn ô máy ảnh)
+Bản 1 (xanh) còn ở out/.
+Lưu ý: BlockView co sprite theo bề ngang ô (cao tối đa 120% ô), nên khung ảnh phải đúng tỉ lệ ô (1x2 = 1:2, 2x2 = 1:1); muốn món nhỏ thì chừa viền trong suốt.
+
+Đồ trang trí màn thắng L1 (2026-12-12): 1 lượt ChatGPT, bảng 4x3 (gpt_src/L1_decor_sheet.png), cắt bằng work/decor_cut.py -> out_decor/E_suitcase-a_1..11.png (giữ khung ảnh cũ).
+Đổi nội dung theo luật: kính tim -> kính tròn, hộ chiếu bỏ chữ, bịt mắt bỏ mắt, móc khoá gấu -> quả bông + sao, ảnh địa danh -> đồi cỏ. Số 6 = chun buộc tóc + vòng ngọc (ghép 2 món của bảng).
+Bản cũ sao lưu ở _art_backup/Ingame_2026-12-12/.
+
+Quần áo L1 vẽ lại viền mảnh (2026-12-12): 1 lượt ChatGPT, bảng 2x2 (gpt_src/L1_clothes_sheet.png) -> out_clothes/chongao, chongquan, chongaoquan, chongquanao (giữ khung ảnh cũ). Bản cũ ở _art_backup/Ingame_2026-12-12/.
+
+Bong bóng báo ghép sai (2026-12-12): 1 lượt ChatGPT, cùng đoạn chat (gpt_src/UI_mergesai.png) -> out_ui/ui_mergesai.png (220x220),
+xử lý bằng D:/Claude_Artis/skills/flower-art/scripts/process_asset.py --size 220 --margin 0.03. Đầu đuôi bong bóng ở px (14,199).
+Thay Assets/_Game/Art/UI/04_Man_choi_Gameplay/2_icon/ui_mergesai.png (cũ 203x214, sao lưu ở _art_backup/UI_2026-12-12/).
+
+Demo trang chọn level (2026-12-12): 1 lượt ChatGPT, cùng đoạn chat -> Design/ref/home_chapter_panel_demo_v1.png (1024x1536).
+Ảnh ý tưởng: một khung sổ dán chứa 6 thẻ level (2x3), đồ trang trí du lịch quanh khung cho chapter Suitcase, 2 nút mũi tên hai bên. Chưa đưa vào game.
+
+Ảnh che level chưa mở (2026-12-12): 1 lượt ChatGPT, cùng đoạn chat (gpt_src/UI_thumb_mystery.png, 1536x1024)
+-> cắt giữa theo tỉ lệ 436:368 rồi thu về 436x368 = Assets/_Game/Art/UI/10_Trang_chu_Home/7_thumb/thumb_mystery.png (file mới, dùng chung mọi chapter).
+
+Khung trang Home + decor chapter 1 (2026-12-12): 2 lượt ChatGPT, cùng đoạn chat.
+gpt_src/UI_home_panel.png -> out_ui/home_panel.png (850x1280) = Assets/_Game/Art/UI/10_Trang_chu_Home/8_chapter/panel_page.png
+gpt_src/UI_home_decor_ch01.png (bảng 3x2, mỗi ô 512 px) -> out_ui/ch01/decor_1..6.png = .../8_chapter/ch01/decor_1..6.png
+  1 máy bay giấy + thẻ hành lý (300), 2 bản đồ + máy ảnh (320), 3 kính + dép (240), 4 hộ chiếu (260), 5 tim (120), 6 sao (120).
+  Thứ tự file = thứ tự ô decor trong Home: trên-trái, trên-phải, dưới-trái, dưới-phải, nhỏ trái, nhỏ phải.
+Xử lý: process_asset.py --margin 0.02; decor_1 xoá tay lỗ trắng trong vòng dây thẻ hành lý.
+
+Băng dán kem trong mờ (2026-12-12): 1 lượt ChatGPT, cùng đoạn chat (gpt_src/UI_tape_cream.png) -> process_asset.py --size 320 --no-square,
+rồi hạ alpha (giấy ~78%, viền ~92%) = Assets/_Game/Art/UI/10_Trang_chu_Home/6_home6/tape_cream.png. Thay cho tape_pink/tape_mint trên thẻ level.
+
+Demo popup thông tin level (2026-12-12): 1 lượt ChatGPT, cùng đoạn chat -> Design/ref/popup_level_info_demo_v1.png (1024x1536). Ảnh ý tưởng, chưa đưa vào game.
+logo_cat.png: kitten peeking over invisible wall (head + 2 paws + tail), white bg; composed onto ui_logo.png with work/logo_cat_compose.py (x330 line112 w270 pad60)

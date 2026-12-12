@@ -41,11 +41,17 @@ public class PuzzleBoardView : MonoBehaviour
     public Sprite trayPanelSprite;
     public Color trayPanelColor = new Color(1f, 0.97f, 0.9f, 0.85f);
     public Sprite wrongMarkSprite;
+    [Tooltip("Bề ngang bong bóng báo sai, tính theo số ô")]
+    public float wrongMarkCells = 0.85f;
+    [Tooltip("Vị trí đầu đuôi bong bóng trong ảnh (0..1 từ góc dưới-trái): bong bóng nảy ra từ điểm này")]
+    public Vector2 wrongMarkTail = new Vector2(0.065f, 0.095f);
     public Color cellColor = new Color(1f, 1f, 1f, 0.18f);
     [Tooltip("Màu ô trống trong hộp: khối bo góc tối mờ. Trường mới, scene level cũ chưa lưu nên lấy giá trị này.")]
     public Color slotColor = new Color(0.32f, 0.27f, 0.22f, 0.3f);
     [Tooltip("Phần cạnh ô thu vào (tỉ lệ cạnh ô) để giữa các ô có khe rõ")]
-    [Range(0f, 0.2f)] public float slotInset = 0.05f;
+    [Range(0f, 0.2f)] public float slotInset = 0.03f;
+    [Tooltip("Rê món lại gần món ghép được thì món đích phồng/phát sáng. Tắt = không gợi ý, người chơi tự tìm cặp ghép")]
+    public bool showCombineHint = false;
 
     const string SlotSpritePath = "Board/cell_slot";
     static Sprite slotSprite;
@@ -93,10 +99,15 @@ public class PuzzleBoardView : MonoBehaviour
     public event Action OnWin;
     /// <summary>Bắn khi kéo ngược chiều công thức (merge_fail).</summary>
     public event Action OnWrongCombine;
+    /// <summary>Thả một món đè lên món không có luật ghép (không tính là ghép sai).</summary>
+    public event Action OnWrongDrop;
     /// <summary>Bắn đúng lúc 2 món chạm nhau khi ghép (cho âm thanh / rung).</summary>
     public event Action OnMerged;
     /// <summary>Bắn khi nhấc một món lên / đặt xuống lưới.</summary>
     public event Action OnPicked, OnPlaced;
+    /// <summary>Một món bay về khay: thả hụt về chỗ cũ, hoặc bị món khác đẩy ra khỏi bảng.</summary>
+    public event Action OnReturned;
+    int droppedUid;   // món người chơi vừa thả (để phân biệt với món bị đẩy ra)
     /// <summary>Trả true để chặn input (popup đang mở...).</summary>
     public Func<bool> InputLocked;
 
@@ -114,8 +125,13 @@ public class PuzzleBoardView : MonoBehaviour
     float cellSize = 1.25f, cellGap = 0.04f;
     readonly List<SpriteRenderer> previewCells = new List<SpriteRenderer>();
     readonly List<GameObject> staticObjects = new List<GameObject>();
+    // Ô xám của bảng (không tính khay): ẩn khi có món nằm trên, hiện lại khi món được nhấc đi.
+    readonly Dictionary<(string grid, Cell cell), (SpriteRenderer sr, float alpha)> slotCells = new Dictionary<(string, Cell), (SpriteRenderer, float)>();
+    readonly HashSet<(string grid, Cell cell)> coveredSlots = new HashSet<(string, Cell)>();
+    readonly HashSet<(string grid, Cell cell)> hiddenSlots = new HashSet<(string, Cell)>();
     readonly List<PuzzleRules.RuleEvent> events = new List<PuzzleRules.RuleEvent>();
     SpriteRenderer wrongMark;
+    Transform wrongPivot;   // đặt ở đầu đuôi bong bóng; ảnh là con, lệch lên trên-phải
     Camera cam;
     int busyCount;
 
@@ -155,12 +171,22 @@ public class PuzzleBoardView : MonoBehaviour
 
         if (wrongMark == null && wrongMarkSprite != null)
         {
-            var go = new GameObject("WrongMark");
-            go.transform.SetParent(transform, false);
+            wrongPivot = new GameObject("WrongMark").transform;
+            wrongPivot.SetParent(transform, false);
+            var go = new GameObject("bubble");
+            go.transform.SetParent(wrongPivot, false);
             wrongMark = go.AddComponent<SpriteRenderer>();
             wrongMark.sprite = wrongMarkSprite;
             wrongMark.sortingOrder = 90;
-            go.SetActive(false);
+            wrongPivot.gameObject.SetActive(false);
+        }
+        if (wrongMark != null)
+        {
+            // Cỡ theo ô; dời ảnh để đầu đuôi trùng gốc pivot.
+            var b = wrongMark.sprite.bounds;
+            float k = wrongMarkCells * Pitch / b.size.x;
+            wrongMark.transform.localScale = Vector3.one * k;
+            wrongMark.transform.localPosition = -(b.min + new Vector3(b.size.x * wrongMarkTail.x, b.size.y * wrongMarkTail.y)) * k;
         }
     }
 
@@ -169,6 +195,7 @@ public class PuzzleBoardView : MonoBehaviour
         DOTween.Kill(this);
         foreach (var v in views.Values) if (v != null) Release(v);
         views.Clear();
+        ClearSlots();
         foreach (var go in staticObjects) if (go != null) Destroy(go);
         staticObjects.Clear();
         origins.Clear();
@@ -176,7 +203,7 @@ public class PuzzleBoardView : MonoBehaviour
         HideHoverGlow();
         if (trashBin != null) { trashBin.transform.DOKill(); trashBin.gameObject.SetActive(false); }
         foreach (var fx in fxPool) if (fx != null) { fx.transform.DOKill(); fx.DOKill(); fx.gameObject.SetActive(false); }
-        if (wrongMark != null) wrongMark.gameObject.SetActive(false);
+        if (wrongPivot != null) wrongPivot.gameObject.SetActive(false);
         held = null; hoverTarget = null; pressed = dragging = false; busyCount = 0;
         Art = null;
     }
@@ -315,6 +342,7 @@ public class PuzzleBoardView : MonoBehaviour
             sr.color = slot != null ? slotColor : cellColor;
             sr.sortingOrder = -40;
             FitSprite(sr, slot != null ? cellSize * (1f - slotInset * 2f) : cellSize);
+            if (!g.IsInventory) slotCells[(g.Id, new Cell(x, y))] = (sr, sr.color.a);
             staticObjects.Add(go);
         }
     }
@@ -461,6 +489,39 @@ public class PuzzleBoardView : MonoBehaviour
 
     #endregion
 
+    #region Ô xám dưới món
+
+    void ClearSlots()
+    {
+        foreach (var s in slotCells.Values) if (s.sr != null) s.sr.DOKill();
+        slotCells.Clear();
+        coveredSlots.Clear();
+        hiddenSlots.Clear();
+    }
+
+    /// <summary>Ô có món đặt lên thì mờ đi hẳn; món đang được nhấc lên không tính, nên ô cũ hiện lại ngay khi nhấc.</summary>
+    void LateUpdate()
+    {
+        if (Rules == null || slotCells.Count == 0) return;
+        coveredSlots.Clear();
+        foreach (var b in Rules.Blocks.Values)
+        {
+            if (b.GridId == PuzzleRules.InventoryId) continue;
+            if (dragging && held != null && b.Uid == held.Uid) continue;
+            foreach (var c in b.Cells()) coveredSlots.Add((b.GridId, c));
+        }
+        foreach (var kv in slotCells)
+        {
+            bool hide = coveredSlots.Contains(kv.Key);
+            if (hide == hiddenSlots.Contains(kv.Key) || kv.Value.sr == null) continue;
+            if (hide) hiddenSlots.Add(kv.Key); else hiddenSlots.Remove(kv.Key);
+            kv.Value.sr.DOKill();
+            kv.Value.sr.DOFade(hide ? 0f : kv.Value.alpha, 0.12f);
+        }
+    }
+
+    #endregion
+
     #region Input
 
     void Update()
@@ -555,6 +616,8 @@ public class PuzzleBoardView : MonoBehaviour
         }
         HideTrashBin();
 
+        bool wrongShown = false;
+        droppedUid = v.Uid;
         // 1) Ghép nếu đang trỏ vào món khác
         var target = FindCombineTarget(v);
         if (target != null)
@@ -562,7 +625,7 @@ public class PuzzleBoardView : MonoBehaviour
             events.Clear();
             var result = Rules.TryCombine(v.Uid, target.Uid, events);
             if (result == PuzzleRules.CombineResult.Combined) { PlayCombine(v, target); return; }
-            if (result == PuzzleRules.CombineResult.WrongDirection) { ShowWrongMark(target.transform.position); ShakeNo(target); }
+            if (result == PuzzleRules.CombineResult.WrongDirection) { ShowWrongMark(target, true); ShakeNo(target); wrongShown = true; }
         }
 
         // 2) Đặt vào lưới
@@ -572,7 +635,13 @@ public class PuzzleBoardView : MonoBehaviour
             if (Rules.TryPlace(v.Uid, gridId, pos, events)) { OnPlaced?.Invoke(); PlayEvents(); return; }
         }
 
-        // 3) Không hợp lệ: về chỗ cũ
+        // 3) Không hợp lệ: về chỗ cũ. Thả đè lên một món không ghép được thì báo bong bóng X trên món đó.
+        if (!wrongShown)
+        {
+            var over = FindOverlapTarget(v);
+            if (over != null) { ShowWrongMark(over, false); ShakeNo(over); wrongShown = true; }
+        }
+        if (!wrongShown) OnReturned?.Invoke();
         var b = Rules.Blocks[v.Uid];
         busyCount++;
         v.MoveTo(BlockCenter(b.GridId, b.Pos, b.Def), snapDuration).OnComplete(() =>
@@ -586,15 +655,47 @@ public class PuzzleBoardView : MonoBehaviour
 
     #region Ghép + preview
 
-    /// <summary>Vùng nhận diện bán kính (0.2 + 0.5 x kích thước) quanh tâm món đích (GDD 2.3).</summary>
-    BlockView FindCombineTarget(BlockView dragged)
+    /// <summary>Ô thả (def đặt tại pos trên lưới gridId) có trùng ô nào của món đích không.</summary>
+    static bool DropTouches(BlockDef def, string gridId, Cell pos, PuzzleRules.Block target)
+    {
+        if (target.GridId != gridId) return false;
+        foreach (var c in def.Cells)
+        {
+            var cell = pos + c;
+            foreach (var t in target.Cells()) if (t.Equals(cell)) return true;
+        }
+        return false;
+    }
+
+    /// <summary>Món gần nhất đang bị món kéo đè lên (cùng bán kính với vùng ghép), không xét có luật ghép hay không.</summary>
+    BlockView FindOverlapTarget(BlockView dragged)
     {
         BlockView best = null;
         float bestDist = float.MaxValue;
         foreach (var v in views.Values)
         {
             if (v == dragged) continue;
+            float size = Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
+            float radius = 0.2f * Pitch + 0.5f * size;
+            float d = Vector2.Distance(dragged.transform.position, v.transform.position);
+            if (d <= radius && d < bestDist) { best = v; bestDist = d; }
+        }
+        return best;
+    }
+
+    /// <summary>Vùng nhận diện bán kính (0.2 + 0.5 x kích thước) quanh tâm món đích (GDD 2.3).</summary>
+    BlockView FindCombineTarget(BlockView dragged)
+    {
+        BlockView best = null;
+        float bestDist = float.MaxValue;
+        // Chỗ thả hợp lệ trên bảng (nếu có): món đích nào không bị ô thả này chạm tới thì coi là "đặt cạnh", không ghép.
+        bool hasDrop = TryFindDrop(dragged, out string dropGrid, out Cell dropPos)
+            && dropGrid != PuzzleRules.InventoryId && Rules.CanPlace(dragged.Uid, dropGrid, dropPos);
+        foreach (var v in views.Values)
+        {
+            if (v == dragged) continue;
             if (Rules.ProbeCombine(dragged.Uid, v.Uid, out _) == PuzzleRules.CombineResult.None) continue;
+            if (hasDrop && !DropTouches(dragged.Def, dropGrid, dropPos, Rules.Blocks[v.Uid])) continue;
             float size = Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
             float radius = 0.2f * Pitch + 0.5f * size;
             float d = Vector2.Distance(dragged.transform.position, v.transform.position);
@@ -620,7 +721,7 @@ public class PuzzleBoardView : MonoBehaviour
         HideHoverGlow();
         if (fadedHeld != null) { fadedHeld.sprite.DOKill(); fadedHeld.sprite.DOFade(1f, 0.1f); fadedHeld = null; }
         hoverTarget = v;
-        if (v == null) return;
+        if (v == null || !showCombineHint) return;   // vẫn nhớ món đích để thả là ghép, chỉ bỏ hiệu ứng gợi ý
 
         bool valid = held != null && Rules.ProbeCombine(held.Uid, v.Uid, out _) == PuzzleRules.CombineResult.Combined;
         v.transform.DOKill();
@@ -677,17 +778,21 @@ public class PuzzleBoardView : MonoBehaviour
     {
         HidePreview();
         if (!TryFindDrop(held, out string gridId, out Cell pos)) return;
+        if (gridId == PuzzleRules.InventoryId) return;   // chỉ gợi ý chỗ thả trên bảng, không vẽ ô dưới món khi còn ở khay
         bool ok = Rules.CanPlace(held.Uid, gridId, pos);
         int i = 0;
         foreach (var c in held.Def.Cells)
         {
             var sr = PreviewCell(i++);
-            FitSprite(sr, cellSize);
+            FitSprite(sr, PreviewSize);
             sr.transform.position = CellCenter(gridId, pos + c);
             sr.color = ok ? validColor : invalidColor;
             sr.gameObject.SetActive(true);
         }
     }
+
+    /// <summary>Ô gợi ý chỗ thả: cùng hình bo góc và cùng cỡ với ô xám của bảng (thiếu sprite ô thì dùng ô vuông cũ).</summary>
+    float PreviewSize => SlotSprite != null ? cellSize * (1f - slotInset * 2f) : cellSize;
 
     SpriteRenderer PreviewCell(int index)
     {
@@ -696,9 +801,9 @@ public class PuzzleBoardView : MonoBehaviour
             var go = new GameObject("preview");
             go.transform.SetParent(transform, false);
             var sr = go.AddComponent<SpriteRenderer>();
-            sr.sprite = cellSprite;
-            sr.sortingOrder = 55;
-            FitSprite(sr, cellSize);
+            sr.sprite = SlotSprite != null ? SlotSprite : cellSprite;   // ô bo góc giống ô xám của bảng
+            sr.sortingOrder = -30;   // trên ô xám (-40), dưới mọi món (>= 1): bóng không đè lên món đang nằm trên bàn
+            FitSprite(sr, PreviewSize);
             previewCells.Add(sr);
         }
         return previewCells[index];
@@ -771,20 +876,35 @@ public class PuzzleBoardView : MonoBehaviour
 
     #endregion
 
-    void ShowWrongMark(Vector3 at)
+    /// <summary>Bong bóng dấu X nảy lên ở góc trên của món đích (đuôi bong bóng chỉ vào món), giữ một nhịp rồi thu lại.</summary>
+    /// <param name="countAsWrong">true: tính là ghép sai (đếm sao). false: chỉ là thả nhầm chỗ, vẫn phát tiếng báo.</param>
+    void ShowWrongMark(BlockView target, bool countAsWrong)
     {
-        OnWrongCombine?.Invoke();
-        if (wrongMark == null) return;
-        var t = wrongMark.transform;
+        if (countAsWrong) OnWrongCombine?.Invoke();
+        else OnWrongDrop?.Invoke();
+        if (wrongPivot == null || target == null) return;
+        var t = wrongPivot;
         t.DOKill();
-        t.position = at + Vector3.back * 0.1f;
+        // Đầu đuôi chạm góc trên-phải của món, bong bóng nằm chếch ra ngoài nên không che món.
+        float w = target.Def.Width * Pitch, h = target.Def.Height * Pitch;
+        Vector3 tip = target.transform.position + new Vector3(w * 0.22f, h * 0.5f - Pitch * 0.2f, -0.1f);
+        // Sát mép phải khung hình thì lật điểm bám sang trái để bong bóng không tràn ra ngoài.
+        float bubble = wrongMarkCells * Pitch;
+        if (cam != null)
+        {
+            float right = cam.transform.position.x + cam.orthographicSize * cam.aspect - 0.1f;
+            if (tip.x + bubble > right) tip.x = right - bubble;
+        }
+        t.position = tip;
         t.localScale = Vector3.zero;
-        wrongMark.gameObject.SetActive(true);
+        t.localRotation = Quaternion.Euler(0f, 0f, -10f);
+        t.gameObject.SetActive(true);
         DOTween.Sequence().SetTarget(t)
-            .Append(t.DOScale(0.9f, 0.2f).SetEase(Ease.OutBack))
-            .AppendInterval(0.4f)
-            .Append(t.DOScale(0f, 0.15f))
-            .OnComplete(() => wrongMark.gameObject.SetActive(false));
+            .Append(t.DOScale(1f, 0.22f).SetEase(Ease.OutBack))
+            .Join(t.DOLocalRotate(Vector3.zero, 0.3f).SetEase(Ease.OutBack))
+            .AppendInterval(0.55f)
+            .Append(t.DOScale(0f, 0.15f).SetEase(Ease.InSine))
+            .OnComplete(() => t.gameObject.SetActive(false));
     }
 
     #endregion
@@ -820,8 +940,8 @@ public class PuzzleBoardView : MonoBehaviour
     float FootprintSize(BlockView v) => Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
 
     /// <summary>
-    /// Ghép (~0.6s): món kéo bị HÚT vào món đích (lùi nhẹ rồi lao vào, xoay, thu nhỏ) trong lúc món đích nén lại
-    /// -> chạm: chớp sáng + hạt lấp lánh + rung -> món đích phồng rồi tan -> món mới nảy ra (vượt cỡ, lắc nhẹ) trên quầng sáng.
+    /// Ghép (~0.75s, bản nhẹ nhàng): món kéo TRÔI vào món đích (ease mềm, xoay ít, thu nhỏ vừa) trong lúc món đích nén nhẹ
+    /// -> chạm: quầng sáng dịu + vài hạt lấp lánh trôi chậm -> món đích phồng nhẹ rồi tan -> món mới nở ra êm (vượt cỡ ít, đung đưa nhẹ).
     /// Món mới không vừa chỗ cũ thì nảy ra từ chỗ ghép rồi bay vòng cung về khay.
     /// </summary>
     void PlayCombine(BlockView dragged, BlockView target)
@@ -829,7 +949,7 @@ public class PuzzleBoardView : MonoBehaviour
         busyCount++;
         Vector3 center = target.transform.position;
         float size = Mathf.Max(FootprintSize(target), FootprintSize(dragged));
-        const float absorb = 0.2f;
+        const float absorb = 0.28f;
 
         // Công cụ giữ lại (GDD 2.3): block vẫn còn trong Rules sau TryCombine.
         bool keepDrag = Rules.Blocks.ContainsKey(dragged.Uid);
@@ -844,14 +964,14 @@ public class PuzzleBoardView : MonoBehaviour
         var seq = DOTween.Sequence().SetTarget(this);
         // 1) Hút vào + nén đón (công cụ giữ lại: chỉ "chấm" vào món đích rồi về chỗ)
         Vector3 dip = keepDrag ? Vector3.Lerp(dragged.transform.position, center, 0.75f) : center;
-        seq.Append(dragged.transform.DOMove(dip, absorb).SetEase(Ease.InBack, 2.2f));
+        seq.Append(dragged.transform.DOMove(dip, absorb).SetEase(Ease.InOutSine));
         if (!keepDrag)
         {
-            seq.Join(dragged.transform.DOScale(dragged.BaseScale * 0.5f, absorb).SetEase(Ease.InQuad));
-            seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -20f), absorb));
+            seq.Join(dragged.transform.DOScale(dragged.BaseScale * 0.7f, absorb).SetEase(Ease.InSine));
+            seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -8f), absorb));
         }
-        else seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -25f), absorb));
-        seq.Join(target.transform.DOScale(new Vector3(target.BaseScale * 1.1f, target.BaseScale * 0.86f, 1f), absorb).SetEase(Ease.OutQuad));
+        else seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -12f), absorb));
+        seq.Join(target.transform.DOScale(new Vector3(target.BaseScale * 1.05f, target.BaseScale * 0.95f, 1f), absorb).SetEase(Ease.OutSine));
 
         // 2) Chạm
         seq.AppendCallback(() =>
@@ -869,13 +989,13 @@ public class PuzzleBoardView : MonoBehaviour
         }
         if (keepTarget)
         {
-            seq.Append(target.transform.DOScale(target.BaseScale * 1.12f, 0.09f).SetEase(Ease.OutQuad));
-            seq.Append(target.transform.DOScale(target.BaseScale, 0.2f).SetEase(Ease.OutBack, 3f));
+            seq.Append(target.transform.DOScale(target.BaseScale * 1.06f, 0.14f).SetEase(Ease.OutSine));
+            seq.Append(target.transform.DOScale(target.BaseScale, 0.26f).SetEase(Ease.InOutSine));
         }
         else
         {
-            seq.Append(target.transform.DOScale(target.BaseScale * 1.22f, 0.09f).SetEase(Ease.OutQuad));
-            seq.Join(target.sprite.DOFade(0f, 0.12f));
+            seq.Append(target.transform.DOScale(target.BaseScale * 1.1f, 0.16f).SetEase(Ease.OutSine));
+            seq.Join(target.sprite.DOFade(0f, 0.16f));
             seq.AppendCallback(() => Release(target));
         }
 
@@ -901,9 +1021,9 @@ public class PuzzleBoardView : MonoBehaviour
             int finalOrder = OrderFor(b);
             if (inPlace)
             {
-                seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.18f, 0.16f).SetEase(Ease.OutQuad));
-                seq.Insert(spawnAt + 0.16f, t.DOScale(v.BaseScale, 0.18f).SetEase(Ease.OutBack, 3f));
-                seq.Insert(spawnAt + 0.05f, t.DOPunchRotation(new Vector3(0f, 0f, 9f), 0.4f, 7, 0.6f));
+                seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.08f, 0.24f).SetEase(Ease.OutSine));
+                seq.Insert(spawnAt + 0.24f, t.DOScale(v.BaseScale, 0.26f).SetEase(Ease.InOutSine));
+                seq.Insert(spawnAt + 0.05f, t.DOPunchRotation(new Vector3(0f, 0f, 4f), 0.5f, 4, 0.5f));
             }
             else
             {
@@ -911,7 +1031,7 @@ public class PuzzleBoardView : MonoBehaviour
                 seq.Insert(spawnAt + 0.12f, t.DOJump(dest, 1.2f, 1, 0.45f).SetEase(Ease.InOutQuad));
                 seq.Insert(spawnAt + 0.45f, t.DOScale(v.BaseScale, 0.12f));
             }
-            seq.InsertCallback(spawnAt + 0.5f, () => v.SetOrder(finalOrder));
+            seq.InsertCallback(spawnAt + 0.55f, () => v.SetOrder(finalOrder));
         }
 
         seq.OnComplete(() =>
@@ -921,46 +1041,46 @@ public class PuzzleBoardView : MonoBehaviour
         });
     }
 
-    /// <summary>Chớp sáng tròn + vòng hạt lấp lánh bung ra quanh tâm.</summary>
+    /// <summary>Quầng sáng dịu nở chậm + vài hạt lấp lánh trôi nhẹ ra quanh tâm.</summary>
     void Burst(Vector3 center, float size)
     {
         if (fxGlowSprite != null)
         {
             var flash = GetFx(fxGlowSprite, 70);
             flash.transform.position = center;
-            flash.color = mergeFlashColor;
+            flash.color = new Color(mergeFlashColor.r, mergeFlashColor.g, mergeFlashColor.b, mergeFlashColor.a * 0.6f);
             flash.transform.localScale = Vector3.one * ScaleFor(fxGlowSprite, size * 0.5f);
-            flash.transform.DOScale(ScaleFor(fxGlowSprite, size * 2.1f), 0.4f).SetEase(Ease.OutCubic);
-            flash.DOFade(0f, 0.4f).SetEase(Ease.InQuad).OnComplete(() => flash.gameObject.SetActive(false));
+            flash.transform.DOScale(ScaleFor(fxGlowSprite, size * 1.6f), 0.55f).SetEase(Ease.OutSine);
+            flash.DOFade(0f, 0.55f).SetEase(Ease.InSine).OnComplete(() => flash.gameObject.SetActive(false));
 
             // Quầng ấm còn đọng lại phía sau món mới
             var under = GetFx(fxGlowSprite, 15);
             under.transform.position = center;
-            under.color = new Color(hoverGlowColor.r, hoverGlowColor.g, hoverGlowColor.b, 0.85f);
+            under.color = new Color(hoverGlowColor.r, hoverGlowColor.g, hoverGlowColor.b, 0.55f);
             under.transform.localScale = Vector3.one * ScaleFor(fxGlowSprite, size * 1.2f);
             under.transform.DOScale(ScaleFor(fxGlowSprite, size * 1.7f), 0.7f).SetEase(Ease.OutQuad);
             under.DOFade(0f, 0.7f).SetEase(Ease.InQuad).OnComplete(() => under.gameObject.SetActive(false));
         }
         if (fxSparkleSprite == null) return;
-        const int count = 9;
+        const int count = 6;
         float start = UnityEngine.Random.Range(0f, 360f);
         for (int i = 0; i < count; i++)
         {
             var sp = GetFx(fxSparkleSprite, 71);
             float ang = (start + i * 360f / count + UnityEngine.Random.Range(-12f, 12f)) * Mathf.Deg2Rad;
             var dir = new Vector3(Mathf.Cos(ang), Mathf.Sin(ang), 0f);
-            float dist = size * UnityEngine.Random.Range(0.55f, 0.95f);
-            float s = size * UnityEngine.Random.Range(0.14f, 0.26f);
+            float dist = size * UnityEngine.Random.Range(0.45f, 0.75f);
+            float s = size * UnityEngine.Random.Range(0.12f, 0.2f);
             var c = sparkleColors.Length > 0 ? sparkleColors[i % sparkleColors.Length] : Color.white;
             sp.color = c;
             sp.transform.position = center + dir * size * 0.15f;
             sp.transform.localScale = Vector3.zero;
-            float dur = UnityEngine.Random.Range(0.4f, 0.55f);
-            sp.transform.DOMove(center + dir * dist, dur).SetEase(Ease.OutCubic);
-            sp.transform.DORotate(new Vector3(0f, 0f, UnityEngine.Random.Range(-120f, 120f)), dur, RotateMode.FastBeyond360);
+            float dur = UnityEngine.Random.Range(0.6f, 0.8f);
+            sp.transform.DOMove(center + dir * dist, dur).SetEase(Ease.OutSine);
+            sp.transform.DORotate(new Vector3(0f, 0f, UnityEngine.Random.Range(-60f, 60f)), dur, RotateMode.FastBeyond360);
             DOTween.Sequence().SetTarget(sp.transform)
-                .Append(sp.transform.DOScale(ScaleFor(fxSparkleSprite, s), dur * 0.35f).SetEase(Ease.OutBack))
-                .Append(sp.transform.DOScale(0f, dur * 0.65f).SetEase(Ease.InQuad))
+                .Append(sp.transform.DOScale(ScaleFor(fxSparkleSprite, s), dur * 0.4f).SetEase(Ease.OutSine))
+                .Append(sp.transform.DOScale(0f, dur * 0.6f).SetEase(Ease.InSine))
                 .OnComplete(() => sp.gameObject.SetActive(false));
         }
     }
@@ -995,6 +1115,7 @@ public class PuzzleBoardView : MonoBehaviour
                     var b = Rules.Blocks[e.Uid];
                     var v = views[e.Uid];
                     v.SetOrder(60);
+                    if (e.Uid != droppedUid && b.GridId == PuzzleRules.InventoryId) OnReturned?.Invoke();
                     seq.Join(v.MoveTo(BlockCenter(b.GridId, b.Pos, b.Def), snapDuration)
                         .OnComplete(() => { v.SetOrder(OrderFor(b)); v.Land(); }));
                     break;
@@ -1029,6 +1150,6 @@ public class PuzzleBoardView : MonoBehaviour
     void OnDisable()
     {
         DOTween.Kill(this);
-        if (wrongMark != null) wrongMark.transform.DOKill();
+        if (wrongPivot != null) wrongPivot.DOKill();
     }
 }

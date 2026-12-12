@@ -31,6 +31,8 @@
 
 ## 3. Quy trình làm 1 level (đã dùng cho L4–L48)
 
+> Chỉnh lại một level đã có (tăng số merge, vẽ lại art, căn lưới, âm thanh) thì làm theo `Design/level_polish_workflow.md`, viết từ lần chỉnh Level 1 ngày 2026-12-12.
+
 Art mỗi level ở `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/`:
 `1_nen` (nền, có thể 2 mảnh), `2_khung_chua` (khung + `*_top`/`*_bottom` vẽ đè), `3_trang_tri` (đồ trang trí cố định), `5_mon_ban_dau` / `6_mon_trung_gian` / `7_mon_hoan_thanh` (sprite món, tên `ten_WxH`), `4_trang_tri_khi_thang` (đồ trang trí bay vào lúc thắng, không kèm vị trí: `WinSequence` tự xếp quanh hộp), `8_anh_thang_that` (ảnh thắng vẽ sẵn, giờ chỉ là dự phòng).
 

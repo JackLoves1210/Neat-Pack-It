@@ -299,10 +299,13 @@ MonoBehaviour:
     isMusicOn: 1
     isSoundOn: 1
     isVibrateOn: 1
+    saveVersion: 0
     currentLevelIndex: 0
+    progressStageId: 
     coinAmount: 0
     firstOpenDateTimeStr: 
     levelStars: 
+    stageStars: []
 --- !u!1 &2973366493423026773
 GameObject:
   m_ObjectHideFlags: 0

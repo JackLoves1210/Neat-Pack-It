@@ -144,6 +144,7 @@ public static partial class GameBuilder
         cfg.levelInfos = SyncLevelInfos(cfg.levelInfos);
         SyncLevels(cfg);   // GameBuilder.Levels.cs: JSON + LevelArt theo số level
         cfg.levelsPerChapter = HomeCardsPerPage;
+        SyncChapters(cfg);
         cfg.levelThumbs = new Sprite[cfg.levels.Length];
         for (int i = 0; i < cfg.levelThumbs.Length; i++)
         {
@@ -202,6 +203,100 @@ public static partial class GameBuilder
     }
 
     static string NonEmpty(string value, string fallback) => string.IsNullOrEmpty(value) ? fallback : value;
+
+    #region Chapter + thứ tự chơi (Design/chapters.json)
+
+    const string ChaptersPath = "Design/chapters.json";
+
+    [System.Serializable] class ChaptersFile { public ChapterEntry[] chapters; }
+    [System.Serializable] class ChapterEntry { public string id; public string title; public ChapterLevel[] levels; }
+    [System.Serializable] class ChapterLevel { public string stageId; public string file; }
+
+    /// <summary>Chỉ đồng bộ chapter + thứ tự chơi vào GameConfig (không dựng lại prefab / scene). Dùng sau khi sửa Design/chapters.json.</summary>
+    [MenuItem(GameInfo.MenuRoot + "/Sync Chapters", priority = 6)]
+    static void SyncChaptersMenu()
+    {
+        var cfg = AssetDatabase.LoadAssetAtPath<GameConfigSO>(GameConfigPath);
+        if (cfg == null) { Debug.LogError($"[{GameInfo.Name}] Chưa có {GameConfigPath} — chạy {GameInfo.MenuRoot}/Build Game trước."); return; }
+        cfg.levelsPerChapter = HomeCardsPerPage;
+        if (SyncChapters(cfg))
+        {
+            EditorUtility.SetDirty(cfg);
+            AssetDatabase.SaveAssets();
+        }
+    }
+
+    /// <summary>
+    /// Đọc Design/chapters.json -> cfg.chapters + cfg.playOrder. Mỗi chapter là một theme, tối đa levelsPerChapter level;
+    /// level chỉ theo tên file (level_###) và được đối chiếu stageId với file JSON.
+    /// Có lỗi dữ liệu thì báo hết lỗi và GIỮ NGUYÊN cấu hình cũ. Không có file -> xoá chapter (chơi theo số file).
+    /// </summary>
+    static bool SyncChapters(GameConfigSO cfg)
+    {
+        if (!File.Exists(ChaptersPath))
+        {
+            Debug.LogWarning($"[{GameInfo.Name}] Không thấy {ChaptersPath} — chơi theo số file, chia đều {cfg.levelsPerChapter} level mỗi chapter.");
+            cfg.chapters = new ChapterInfo[0];
+            cfg.playOrder = new int[0];
+            return true;
+        }
+
+        var data = JsonUtility.FromJson<ChaptersFile>(File.ReadAllText(ChaptersPath));
+        var errors = new List<string>();
+        if (data == null || data.chapters == null || data.chapters.Length == 0) errors.Add("không có chapter nào");
+
+        var chapters = new List<ChapterInfo>();
+        var order = new List<int>();
+        var used = new Dictionary<int, string>();   // index file -> chapter đã dùng
+        var fileRe = new Regex(@"^level_(\d+)$");
+
+        if (errors.Count == 0)
+        {
+            foreach (var ch in data.chapters)
+            {
+                string name = string.IsNullOrEmpty(ch.id) ? "(chapter không có id)" : ch.id;
+                int n = ch.levels != null ? ch.levels.Length : 0;
+                if (n == 0) { errors.Add($"chapter {name}: không có level"); continue; }
+                if (n > cfg.levelsPerChapter) errors.Add($"chapter {name}: {n} level, tối đa {cfg.levelsPerChapter}");
+
+                chapters.Add(new ChapterInfo { id = ch.id, title = NonEmpty(ch.title, ch.id), firstIndex = order.Count, count = n });
+                foreach (var lv in ch.levels)
+                {
+                    var m = fileRe.Match(lv.file ?? "");
+                    if (!m.Success) { errors.Add($"chapter {name}: file \"{lv.file}\" phải có dạng level_###"); continue; }
+                    int file = int.Parse(m.Groups[1].Value) - 1;
+                    if (file < 0 || file >= cfg.levels.Length || cfg.levels[file] == null)
+                    {
+                        errors.Add($"chapter {name}: không có {LevelDir}/{lv.file}.json");
+                        continue;
+                    }
+                    string stageId = JsonUtility.FromJson<LevelModel>(cfg.levels[file].text).stageId;
+                    if (stageId != lv.stageId) errors.Add($"chapter {name}: {lv.file} có stageId \"{stageId}\", chapters.json ghi \"{lv.stageId}\"");
+                    if (used.TryGetValue(file, out string other)) errors.Add($"{lv.file} xuất hiện 2 lần (chapter {other} và {name})");
+                    else used[file] = name;
+                    order.Add(file);
+                }
+            }
+
+            for (int file = 0; file < cfg.levels.Length; file++)
+            {
+                if (cfg.levels[file] != null && !used.ContainsKey(file)) errors.Add($"level_{file + 1:000} không nằm trong chapter nào");
+            }
+        }
+
+        if (errors.Count > 0)
+        {
+            Debug.LogError($"[{GameInfo.Name}] {ChaptersPath} có {errors.Count} lỗi — GIỮ NGUYÊN chapter cũ:\n- " + string.Join("\n- ", errors));
+            return false;
+        }
+
+        cfg.chapters = chapters.ToArray();
+        cfg.playOrder = order.ToArray();
+        Debug.Log($"[{GameInfo.Name}] Chapter: {cfg.chapters.Length} chapter, {cfg.playOrder.Length} level theo {ChaptersPath}.");
+        return true;
+    }
+
+    #endregion
 
     static void CreatePoolPrefabs(Ctx ctx)
     {

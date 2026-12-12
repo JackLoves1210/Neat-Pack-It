@@ -15,6 +15,7 @@ public class DataManager : SaveDataManagerBase<DataManager, PlayerData>
     protected override PlayerData CreateNewData() => new PlayerData
     {
         firstOpenDateTimeStr = DateTime.UtcNow.ToString("o"),
+        saveVersion = PlayerData.CurrentSaveVersion,
     };
 
     protected override bool IsFreshData(PlayerData data) => data.isNew;
@@ -33,28 +34,51 @@ public class DataManager : SaveDataManagerBase<DataManager, PlayerData>
         return true;
     }
 
-    public void SetCurrentLevelIndex(int index)
+    /// <summary>Đặt tiến trình. Gọi qua LevelManager.SetProgress để stageId luôn khớp với index.</summary>
+    public void SetProgress(int index, string stageId)
     {
         if (playerData == null) return;
         playerData.currentLevelIndex = Math.Max(0, index);
+        playerData.progressStageId = stageId ?? "";
         SaveData();
     }
 
-    /// <summary>Sao tốt nhất của level (0 = chưa thắng).</summary>
-    public int GetStars(int levelIndex)
+    /// <summary>Sao tốt nhất của level theo stageId (0 = chưa thắng).</summary>
+    public int GetStars(string stageId)
     {
-        if (playerData == null || playerData.levelStars == null || levelIndex < 0 || levelIndex >= playerData.levelStars.Count) return 0;
-        return playerData.levelStars[levelIndex];
+        var entry = FindStar(stageId);
+        return entry != null ? entry.stars : 0;
     }
 
-    /// <summary>Ghi sao nếu tốt hơn kỷ lục cũ, rồi lưu.</summary>
-    public void SetStars(int levelIndex, int stars)
+    /// <summary>Ghi sao nếu tốt hơn kỷ lục cũ, rồi lưu (save = false: gộp nhiều lần ghi, tự gọi SaveData sau).</summary>
+    public void SetStars(string stageId, int stars, bool save = true)
     {
-        if (playerData == null || levelIndex < 0) return;
-        if (playerData.levelStars == null) playerData.levelStars = new System.Collections.Generic.List<int>();
-        while (playerData.levelStars.Count <= levelIndex) playerData.levelStars.Add(0);
-        if (stars > playerData.levelStars[levelIndex]) playerData.levelStars[levelIndex] = stars;
-        SaveData();
+        if (playerData == null || string.IsNullOrEmpty(stageId)) return;
+        if (playerData.stageStars == null) playerData.stageStars = new System.Collections.Generic.List<StageStar>();
+        var entry = FindStar(stageId);
+        if (entry == null) playerData.stageStars.Add(new StageStar { stageId = stageId, stars = stars });
+        else if (stars > entry.stars) entry.stars = stars;
+        if (save) SaveData();
+    }
+
+    public int TotalStars()
+    {
+        int sum = 0;
+        if (playerData != null && playerData.stageStars != null)
+        {
+            foreach (var s in playerData.stageStars) sum += s.stars;
+        }
+        return sum;
+    }
+
+    StageStar FindStar(string stageId)
+    {
+        if (playerData == null || playerData.stageStars == null || string.IsNullOrEmpty(stageId)) return null;
+        foreach (var s in playerData.stageStars)
+        {
+            if (s.stageId == stageId) return s;
+        }
+        return null;
     }
 
     /// <summary>Xoá tiến trình (cheat / nút chơi lại). Giữ cài đặt âm thanh và rung.</summary>
