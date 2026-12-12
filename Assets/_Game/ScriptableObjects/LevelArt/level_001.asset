@@ -37,8 +37,12 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 4e647f9fa83f12045bfd60700b788fb1, type: 3}
   - defId: chongquanao_2x2
     sprite: {fileID: 21300000, guid: 036e8b540b3c5574f9cdd1fb5e9f941e, type: 3}
-  - defId: mayxaytoc_2x2
-    sprite: {fileID: 21300000, guid: 6575b88017cfced40beb29644c7542d9, type: 3}
+  - defId: tatdaile1_1x2
+    sprite: {fileID: 21300000, guid: d46fb6ad3c4a79448a7429e3f9e6060a, type: 3}
+  - defId: tatdaile2_1x2
+    sprite: {fileID: 21300000, guid: 43368c0de4cea7f429dbf7f262e272f4, type: 3}
+  - defId: doitatdaico_2x2
+    sprite: {fileID: 21300000, guid: 857d0e9eae273b1409fb78191cde8c61, type: 3}
   - defId: mayanhchupngay_1x1
     sprite: {fileID: 21300000, guid: 56af5673e438e3540b04177f68b5a18b, type: 3}
   winPhoto: {fileID: 21300000, guid: 70b5588739fa2684787be3ac2aed4f67, type: 3}

@@ -8,13 +8,15 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L1 · suitcase-a — "Weekend Escape" (Suitcase)
 - **Bảng:** 8 ô — Grid_1 4x2
-- **Khay 4x4:** `chongao_2x2`[4], `chongquan_2x2`[4], `mayxaytoc_2x2`[3], `mayanhchupngay_1x1`[1]  → tổng 12 ô
-- **Công thức (2/2 dùng được):**
+- **Khay 4x4:** `chongao_2x2`[4], `chongquan_2x2`[4], `tatdaile1_1x2`[2], `tatdaile2_1x2`[2], `mayanhchupngay_1x1`[1]  → tổng 13 ô
+- **Công thức (3/3 dùng được):**
   1. `chongao_2x2`[4] → `chongquan_2x2`[4] ⇒ `chongaoquan_2x2`[4]
   2. `chongquan_2x2`[4] → `chongao_2x2`[4] ⇒ `chongquanao_2x2`[4]
-- **Lời giải (1 lần ghép, 3 trạng thái khả dĩ):**
+  3. `tatdaile1_1x2`[2] ⇄ `tatdaile2_1x2`[2] ⇒ `doitatdaico_2x2`[3] (2 chiều; đôi tất chữ L, khuyết góc trên-trái)
+- **Lời giải (2 lần ghép):**
   1. #1: kéo `chongao_2x2` lên `chongquan_2x2`
-  → còn 3 món lên bảng: `chongaoquan_2x2`[4], `mayanhchupngay_1x1`[1], `mayxaytoc_2x2`[3] — 8/8 ô (khít)
+  2. #3: kéo `tatdaile1_1x2` lên `tatdaile2_1x2`
+  → còn 3 món lên bảng: `chongaoquan_2x2`[4], `doitatdaico_2x2`[3], `mayanhchupngay_1x1`[1] (máy ảnh vào góc khuyết của đôi tất) — 8/8 ô (khít)
 
 ## L2 · suitcase-b — "Dreamy Getaway" (Suitcase)
 - **Bảng:** 12 ô — Grid_1 2x3; Grid_2 2x3

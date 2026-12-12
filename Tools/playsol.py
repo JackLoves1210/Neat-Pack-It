@@ -8,7 +8,7 @@ Dùng (từ gốc project, Unity đang mở + MCP server http://127.0.0.1:8080):
 
 File lời giải = output của bot Sim (`cd Sim && dotnet run -- ../Assets/_Game/Levels/level_###.json > ...`):
 dòng 1 tiêu đề, mỗi dòng sau "ghép: kéo A lên B", "rác: bỏ A" (kéo vào thùng rác) hoặc "đặt A vào Grid_X(x,y)".
-Ảnh: l<n>_start / _merged (sau lần ghép cuối) / _before_last / _win.png
+Ảnh: l<n>_start / _merged (sau lần ghép cuối) / _before_last / _decor (chờ bấm chụp) / _win.png
 """
 import os,re,subprocess,sys,tempfile,time
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -40,4 +40,6 @@ for i,l in enumerate(steps):
     if i==len(steps)-2: snap(f'l{n}_before_last.png')
 time.sleep(2)
 print(code(open(os.path.join(TOOLS,'unity','state.cs'),encoding='utf-8').read())[:400])
+snap(f'l{n}_decor.png')   # đồ trang trí + nút máy ảnh chờ bấm
+time.sleep(5); print(code(open(os.path.join(TOOLS,'unity','shoot.cs'),encoding='utf-8').read())); time.sleep(3)   # bấm chụp
 snap(f'l{n}_win.png')
