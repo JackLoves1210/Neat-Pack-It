@@ -42,6 +42,27 @@ public class PuzzleBoardView : MonoBehaviour
     public Color trayPanelColor = new Color(1f, 0.97f, 0.9f, 0.85f);
     public Sprite wrongMarkSprite;
     public Color cellColor = new Color(1f, 1f, 1f, 0.18f);
+    [Tooltip("Màu ô trống trong hộp: khối bo góc tối mờ. Trường mới, scene level cũ chưa lưu nên lấy giá trị này.")]
+    public Color slotColor = new Color(0.32f, 0.27f, 0.22f, 0.3f);
+    [Tooltip("Phần cạnh ô thu vào (tỉ lệ cạnh ô) để giữa các ô có khe rõ")]
+    [Range(0f, 0.2f)] public float slotInset = 0.05f;
+
+    const string SlotSpritePath = "Board/cell_slot";
+    static Sprite slotSprite;
+    static bool slotLoaded;
+
+    /// <summary>Sprite ô bo góc (Resources/Board/cell_slot). Nạp từ Resources để khỏi dựng lại 167 scene level.</summary>
+    static Sprite SlotSprite
+    {
+        get
+        {
+            if (!slotLoaded) { slotSprite = Resources.Load<Sprite>(SlotSpritePath); slotLoaded = true; }
+            return slotSprite;
+        }
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetSlotSprite() { slotSprite = null; slotLoaded = false; }
     public Color validColor = new Color(0.45f, 0.9f, 0.45f, 0.55f);
     public Color invalidColor = new Color(0.95f, 0.35f, 0.35f, 0.55f);
 
@@ -289,10 +310,11 @@ public class PuzzleBoardView : MonoBehaviour
             go.transform.SetParent(origin, false);
             go.transform.position = CellCenter(g.Id, new Cell(x, y));
             var sr = go.AddComponent<SpriteRenderer>();
-            sr.sprite = cellSprite;
-            sr.color = cellColor;
+            var slot = SlotSprite;
+            sr.sprite = slot != null ? slot : cellSprite;
+            sr.color = slot != null ? slotColor : cellColor;
             sr.sortingOrder = -40;
-            FitSprite(sr, cellSize);
+            FitSprite(sr, slot != null ? cellSize * (1f - slotInset * 2f) : cellSize);
             staticObjects.Add(go);
         }
     }
