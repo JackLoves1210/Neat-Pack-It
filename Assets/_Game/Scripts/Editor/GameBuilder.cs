@@ -251,6 +251,7 @@ public static partial class GameBuilder
         transition.bgImg = AddImage(fade, null, ColBg, false);
         loader.sceneTransition = transition;
         transitionGo.SetActive(false);
+        BuildScreenWipe(loader.transform, ctx);   // GameBuilder.Wipe.cs: màn khép/mở theo hình + Ads break
 
         // UI
         var uiManager = AddManager<UIManager>(root.transform);

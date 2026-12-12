@@ -251,25 +251,42 @@ public class LevelManager : Singleton<LevelManager>
         if (LevelCount > 0) levelIndex = Mathf.Clamp(levelIndex, 0, LevelCount - 1);
         PlayingIndex = Mathf.Max(0, levelIndex);
 
+        bool ads = adBreakPending;
+        adBreakPending = false;
+
         if (GameSceneLoader.Ins.currentSceneType == SceneType.GamePlay && GameController.Ins != null)
         {
-            UIManager.Ins.CloseAll();
-            UIManager.Ins.OpenUI<GamePlay>();
-            StartPlaying();
+            ScreenWipe.Run(done =>
+            {
+                UIManager.Ins.CloseAll();
+                UIManager.Ins.OpenUI<GamePlay>();
+                StartPlaying();
+                done();
+            }, ads);
             return;
         }
 
-        GameSceneLoader.Ins.ChangeScene(SceneType.GamePlay, () =>
+        ChangeSceneWipe(SceneType.GamePlay, () =>
         {
             UIManager.Ins.OpenUI<GamePlay>();
             StartPlaying();
-        });
+        }, ads);
     }
+
+    /// <summary>Đổi scene sau màn khép hình (ScreenWipe); MANAGER chưa có ScreenWipe thì dùng màn mờ dần của core.</summary>
+    static void ChangeSceneWipe(SceneType scene, Action onLoaded, bool ads = false)
+    {
+        bool wipe = ScreenWipe.Ins != null;
+        ScreenWipe.Run(done => GameSceneLoader.Ins.ChangeScene(scene, onLoaded, done, !wipe, !wipe), ads);
+    }
+
+    // Vừa thắng một level: lần PlayLevel kế tiếp chèn "Ads break" (AdService.InterstitialDue).
+    bool adBreakPending;
 
     public void GoHome()
     {
         IsPlaying = false;
-        GameSceneLoader.Ins.ChangeScene(SceneType.Home, () => UIManager.Ins.OpenUI<HomeScreen>());
+        ChangeSceneWipe(SceneType.Home, () => UIManager.Ins.OpenUI<HomeScreen>());
     }
 
     /// <summary>Nút Play ở Home / Next ở popup Win: level đang mở cao nhất (hoặc báo hết nội dung).</summary>
@@ -311,6 +328,7 @@ public class LevelManager : Singleton<LevelManager>
         if (index == ProgressIndex) SetProgress(index + 1);
         if (coin > 0) DataManager.Ins.ChangeCoins(coin, "win_level");
 
+        adBreakPending = AdService.InterstitialDue(index);
         SoundManager.Play(SFXType.Win);
         LevelEnded?.Invoke(index, true);
         UIManager.Ins.OpenUI<PopupWin>().OnInitt(index, GetInfo(index), stars, coin, photo);
