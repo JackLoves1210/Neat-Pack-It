@@ -20,166 +20,162 @@ MonoBehaviour:
   levelsPerChapter: 6
   chapters:
   - id: suitcase
-    title: Suitcase
+    title: Travel
     firstIndex: 0
-    count: 4
+    count: 6
   - id: sweetgifts
     title: Sweet Gifts
-    firstIndex: 4
+    firstIndex: 6
     count: 4
   - id: picnic1
     title: Picnic Day
-    firstIndex: 8
+    firstIndex: 10
     count: 4
   - id: kitpack
     title: Kit Pack
-    firstIndex: 12
-    count: 4
+    firstIndex: 14
+    count: 6
   - id: asiahotpot
     title: Asia Hotpot
-    firstIndex: 16
+    firstIndex: 20
     count: 4
   - id: petspace
     title: Pet Space
-    firstIndex: 20
+    firstIndex: 24
     count: 4
   - id: thefridge
     title: The Fridge
-    firstIndex: 24
+    firstIndex: 28
     count: 4
   - id: campcook
     title: Camp Cook
-    firstIndex: 28
+    firstIndex: 32
     count: 4
   - id: gift
     title: Gift Box
-    firstIndex: 32
+    firstIndex: 36
     count: 4
   - id: grill
     title: Grill
-    firstIndex: 36
+    firstIndex: 40
     count: 4
   - id: cozycorners
     title: Cozy Corners
-    firstIndex: 40
+    firstIndex: 44
     count: 4
   - id: lunchbox
     title: Lunchbox
-    firstIndex: 44
+    firstIndex: 48
     count: 5
   - id: farmproduct
     title: Farm Product
-    firstIndex: 49
-    count: 4
-  - id: travel
-    title: Travel
     firstIndex: 53
-    count: 6
+    count: 4
   - id: journal
     title: Journal
-    firstIndex: 59
+    firstIndex: 57
     count: 3
   - id: sushi
     title: Sushi
-    firstIndex: 62
+    firstIndex: 60
     count: 4
   - id: garden
     title: Garden
-    firstIndex: 66
+    firstIndex: 64
     count: 4
   - id: desk
     title: Desk Decor
-    firstIndex: 70
+    firstIndex: 68
     count: 4
   - id: eventbox
     title: Event Box
-    firstIndex: 74
+    firstIndex: 72
     count: 4
   - id: afternoonbreak
     title: Afternoon Break
-    firstIndex: 78
+    firstIndex: 76
     count: 4
   - id: roomcabinet2
     title: Family Room
-    firstIndex: 82
+    firstIndex: 80
     count: 4
   - id: westernfood
     title: Western Food
-    firstIndex: 86
+    firstIndex: 84
     count: 4
   - id: eventgift
     title: Event Gift
-    firstIndex: 90
+    firstIndex: 88
     count: 4
   - id: picnic2
     title: Picnic Seasons
-    firstIndex: 94
+    firstIndex: 92
     count: 4
   - id: jobskit
     title: Jobs Kit
-    firstIndex: 98
+    firstIndex: 96
     count: 4
   - id: brunch
     title: Brunch Meal
-    firstIndex: 102
+    firstIndex: 100
     count: 4
   - id: roomcabinet1
     title: Kitchen Cabinet
-    firstIndex: 106
+    firstIndex: 104
     count: 4
   - id: fastfood2
     title: Snack Fiesta
-    firstIndex: 110
+    firstIndex: 108
     count: 4
   - id: packagedelivery
     title: Package Delivery
-    firstIndex: 114
+    firstIndex: 112
     count: 5
   - id: festival
     title: Festival
-    firstIndex: 119
+    firstIndex: 117
     count: 4
   - id: foodinthedish
     title: Food in the Dish
-    firstIndex: 123
+    firstIndex: 121
     count: 5
   - id: sweetbox
     title: Sweet Box
-    firstIndex: 128
+    firstIndex: 126
     count: 5
   - id: drawingspace
     title: Drawing Space
-    firstIndex: 133
+    firstIndex: 131
     count: 4
   - id: breakfastfam
     title: Breakfast Family
-    firstIndex: 137
+    firstIndex: 135
     count: 4
   - id: lunch
     title: Lunch
-    firstIndex: 141
+    firstIndex: 139
     count: 6
   - id: painting
     title: Painting
-    firstIndex: 147
+    firstIndex: 145
     count: 4
   - id: teabreak
     title: Tea Break
-    firstIndex: 151
+    firstIndex: 149
     count: 4
   - id: fastfood1
     title: Fast Food
-    firstIndex: 155
+    firstIndex: 153
     count: 4
   - id: workshopspace
     title: Workshop Space
-    firstIndex: 159
+    firstIndex: 157
     count: 4
   - id: noodle
     title: Noodle
-    firstIndex: 163
+    firstIndex: 161
     count: 4
-  playOrder: 0000000003000000020000000100000004000000050000000700000006000000a1000000a2000000a3000000a4000000100000001100000012000000130000006c0000006d0000006f0000006e0000009d0000009f0000009e000000a0000000680000006b0000006a000000690000007c0000007d0000007e0000007f00000067000000650000006600000064000000080000000b0000000a000000090000001e0000001c0000001d0000001f00000034000000350000003700000036000000930000002000000023000000210000002200000014000000a5000000a6000000150000001600000017000000900000008f00000091000000440000004600000047000000450000005d0000005c0000005e0000005f00000059000000580000005a0000005b000000420000004100000040000000430000007b000000790000007a00000078000000290000002b0000002a000000280000004b0000004a000000480000004900000080000000810000008300000082000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000740000002600000027000000250000002400000084000000850000008700000086000000990000009a000000980000009c0000009b000000880000008a000000890000008b0000008e0000003e0000008d0000003d0000008c0000003f0000000e0000000c0000000d0000000f0000001a000000180000001b0000001900000053000000510000005000000052000000720000003c0000007000000073000000920000007100000054000000550000005600000057000000310000003300000032000000300000004d0000004e0000004c0000004f0000003b0000003a000000380000003900000097000000940000009500000096000000
+  playOrder: 00000000030000000100000015000000160000001700000004000000050000000700000006000000a1000000a2000000a3000000a40000001400000010000000020000001100000012000000130000006c0000006d0000006f0000006e0000009d0000009f0000009e000000a0000000680000006b0000006a000000690000007c0000007d0000007e0000007f00000067000000650000006600000064000000080000000b0000000a000000090000001e0000001c0000001d0000001f000000340000003500000037000000360000009300000020000000230000002100000022000000900000008f00000091000000440000004600000047000000450000005d0000005c0000005e0000005f00000059000000580000005a0000005b000000420000004100000040000000430000007b000000790000007a00000078000000290000002b0000002a000000280000004b0000004a000000480000004900000080000000810000008300000082000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000740000002600000027000000250000002400000084000000850000008700000086000000990000009a000000980000009c0000009b000000880000008a000000890000008b0000008e0000003e0000008d0000003d0000008c0000003f0000000e0000000c0000000d0000000f0000001a000000180000001b0000001900000053000000510000005000000052000000720000003c0000007000000073000000920000007100000054000000550000005600000057000000310000003300000032000000300000004d0000004e0000004c0000004f0000003b0000003a000000380000003900000097000000940000009500000096000000
   levelInfos:
   - stageId: suitcase-a
     title: Weekend Escape
@@ -200,7 +196,7 @@ MonoBehaviour:
     winCaption: Packed with love and little dreams!
     winHashtags: '#MakeupBox #NeatPack'
   - stageId: suitcase-d
-    title: Duck Suitcase
+    title: Airport Ready
     theme: Suitcase
     description: Passport, shades, ready to go!
     winCaption: Packed with love and little dreams!
@@ -302,27 +298,27 @@ MonoBehaviour:
     winCaption: Packed with love and little dreams!
     winHashtags: '#CareKit #NeatPack'
   - stageId: travel-e
-    title: Beauty Essentials
+    title: Skincare Pouch
     theme: Travel
     description: Fit everything neatly into the travel!
     winCaption: Packed with love and little dreams!
     winHashtags: '#BeautyEssentials #NeatPack'
   - stageId: travel-f
-    title: Winter Getaway
+    title: Long Flight
     theme: Travel
-    description: Fit everything neatly into the travel!
+    description: Neck pillow, warm socks, sweet dreams.
     winCaption: Packed with love and little dreams!
     winHashtags: '#WinterGetaway #NeatPack'
   - stageId: travel-c
     title: Summer Trip
     theme: Travel
-    description: Fit everything neatly into the travel!
+    description: Iron the dress, lace the shoes.
     winCaption: Packed with love and little dreams!
     winHashtags: '#SummerTrip #NeatPack'
   - stageId: travel-d
-    title: Long Term travel
+    title: The Big Trip
     theme: Travel
-    description: Fit everything neatly into the travel!
+    description: Two halves, one big adventure.
     winCaption: Packed with love and little dreams!
     winHashtags: '#LongTermtravel #NeatPack'
   - stageId: drawingspace-a
@@ -1183,6 +1179,18 @@ MonoBehaviour:
     description: Fit everything neatly into the travel!
     winCaption: Packed with love and little dreams!
     winHashtags: '#DuckSuitcase #NeatPack'
+  - stageId: suitcase-e
+    title: Beach Day
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#BeachDay #NeatPack'
+  - stageId: suitcase-f
+    title: Winter Trip
+    theme: Suitcase
+    description: Fit everything neatly into the suitcase!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#WinterTrip #NeatPack'
   levels:
   - {fileID: 4900000, guid: b7301284af3f8ac4e8507b218ae43fd0, type: 3}
   - {fileID: 4900000, guid: ab3e6b68d09ee044f89048ea91f97b7e, type: 3}
@@ -1349,8 +1357,10 @@ MonoBehaviour:
   - {fileID: 4900000, guid: c2c6b10ec1aeafa4f87b738edae597f1, type: 3}
   - {fileID: 4900000, guid: 4ec8f791bc337f3458c18c8c4b71400d, type: 3}
   - {fileID: 4900000, guid: 8e05780f122d5f94ba16785e34f0b52f, type: 3}
-  - {fileID: 4900000, guid: cbefd4fdf8427a745b2b91a7837f20e6, type: 3}
-  - {fileID: 4900000, guid: 941507d8dde8e4242be6f54ee168dc34, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   levelArts:
   - {fileID: 11400000, guid: 2276b4febb5efcc4c80809bf8ca44ffd, type: 2}
   - {fileID: 11400000, guid: 484a7f689149a3e4e8728f8ec68cf238, type: 2}
@@ -1517,8 +1527,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9821d62c791d66547aaf70571f03a3c5, type: 2}
   - {fileID: 11400000, guid: 2bfdb36b7c28bb94ca69a0074b4d8bda, type: 2}
   - {fileID: 11400000, guid: db8756ee962fca4419a21481a582b460, type: 2}
-  - {fileID: 11400000, guid: cbb488fa22b5fc442a15a067eaba9fa2, type: 2}
-  - {fileID: 11400000, guid: d93db7993cee1b54eab53c14271a04a6, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   levelThumbs:
   - {fileID: 21300000, guid: 7c9400e6df3cd4a43b1dfb6633170375, type: 3}
   - {fileID: 21300000, guid: 6d5c913d3ada0e84db5248bf3744c8fd, type: 3}
@@ -1687,4 +1699,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: a185978d588533d40a224feffe89d1ab, type: 3}
   - {fileID: 21300000, guid: fa61fd48059ba6d4b9e908450be054e8, type: 3}
   - {fileID: 21300000, guid: f3bc0f46fdcc9d048918009dc37214e7, type: 3}
+  - {fileID: 21300000, guid: 807d6478f18409440bd6c581173c5723, type: 3}
+  - {fileID: 21300000, guid: d4f288cdc0eb3fb4c966ed037d80654d, type: 3}
   backgroundColor: {r: 0.98, g: 0.8, b: 0.76, a: 1}

@@ -1,0 +1,10 @@
+Chapter 1, hai level mới (2026-12-12): Beach Day (suitcase-e, level_168) và Winter Trip (suitcase-f, level_169).
+5 lượt ChatGPT, cùng đoạn chat dự án:
+  gpt_src/beach_sheet_A.png   bảng 4x3, 12 món Beach Day
+  gpt_src/winter_sheet_B.png  bảng 4x3, 12 món Winter Trip
+  gpt_src/winter_sheet_C.png  bảng 4x2: 7 món Winter Trip + bình nước (Beach Day)
+  gpt_src/beach_container.png vali mây nhìn từ trên (1254x1254)
+  gpt_src/winter_container.png vali chần bông 2 ngăn (1536x1024)
+Cắt món: py -I Tools/art/sheet_cut.py <sheet> <cols> <rows> <outdir> <ten_WxH ...>  (160 px mỗi ô, lề 5%).
+Khung: py -I Tools/art/container_cut.py <src> <dst> <scaleX> 1  -- vali mây co ngang 0.954, vali chần bông co ngang 0.775 để ô lưới vuông.
+Nền (1_nen) và đồ trang trí lúc thắng (4_trang_tri_khi_thang) đang chép từ Level 1. thumb_168/169 dựng từ khung + bố cục lời giải.

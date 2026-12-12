@@ -1,0 +1,39 @@
+{
+  "stageId": "suitcase-e",
+  "grids": [
+    { "id": "Grid_1", "width": 4, "height": 4, "inactive": [] },
+    { "id": "inventory", "width": 6, "height": 4, "inactive": [] }
+  ],
+  "defs": [
+    { "id": "khantamgap_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "dotam_2x1", "width": 2, "height": 1, "cells": [] },
+    { "id": "chongdobien_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "deplaotrai_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "deplaophai_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "doideplao_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "tuiluoimo_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "tuiluoidungdep_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "tuypkemchongnangkhongnap_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "napkemchongnang_1x1", "width": 1, "height": 1, "cells": [] },
+    { "id": "tuypkemchongnang_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "muorom_2x2", "width": 2, "height": 2, "cells": [] },
+    { "id": "binhnuoc_1x2", "width": 1, "height": 2, "cells": [] }
+  ],
+  "blocks": [
+    { "def": "khantamgap_2x2", "grid": "inventory", "x": 0, "y": 2 },
+    { "def": "tuiluoimo_2x2", "grid": "inventory", "x": 2, "y": 2 },
+    { "def": "muorom_2x2", "grid": "inventory", "x": 4, "y": 2 },
+    { "def": "deplaotrai_1x2", "grid": "inventory", "x": 0, "y": 0 },
+    { "def": "deplaophai_1x2", "grid": "inventory", "x": 1, "y": 0 },
+    { "def": "tuypkemchongnangkhongnap_1x2", "grid": "inventory", "x": 2, "y": 0 },
+    { "def": "binhnuoc_1x2", "grid": "inventory", "x": 3, "y": 0 },
+    { "def": "dotam_2x1", "grid": "inventory", "x": 4, "y": 1 },
+    { "def": "napkemchongnang_1x1", "grid": "inventory", "x": 4, "y": 0 }
+  ],
+  "rules": [
+    { "inputs": ["dotam_2x1", "khantamgap_2x2"], "outputs": ["chongdobien_2x2"], "isBidirectional": false },
+    { "inputs": ["deplaotrai_1x2", "deplaophai_1x2"], "outputs": ["doideplao_1x2"], "isBidirectional": true },
+    { "inputs": ["doideplao_1x2", "tuiluoimo_2x2"], "outputs": ["tuiluoidungdep_2x2"], "isBidirectional": false },
+    { "inputs": ["napkemchongnang_1x1", "tuypkemchongnangkhongnap_1x2"], "outputs": ["tuypkemchongnang_1x2"], "isBidirectional": false }
+  ]
+}

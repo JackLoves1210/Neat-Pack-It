@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_169
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: suitcase-f
+  background: {fileID: 21300000, guid: 6ab38c5367566ed47984f81a48d12261, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 63c8af89506ed124abd6fcacade69edc, type: 3}
+  containerFront: {fileID: 21300000, guid: 64a35756dd07ba24dae1c62597108b8c, type: 3}
+  containerCenter: {x: 0, y: 3}
+  containerWidth: 6.3729806
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 0.88
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -1.0540398, y: 2.9512582}
+  - gridId: Grid_2
+    center: {x: 1.5109935, y: 2.9512582}
+  - gridId: inventory
+    center: {x: 0, y: -3.7}
+  blocks:
+  - defId: gangtaytrai_1x1
+    sprite: {fileID: 21300000, guid: 812ba2dfa023b3f449e9f66cfcc06e9c, type: 3}
+  - defId: gangtayphai_1x1
+    sprite: {fileID: 21300000, guid: c6278368ebad5e84db769891e6712b1d, type: 3}
+  - defId: doigangtay_1x1
+    sprite: {fileID: 21300000, guid: daf583becbb073a49a3329884d602ec3, type: 3}
+  - defId: mulen_2x1
+    sprite: {fileID: 21300000, guid: f1bfcede88a1cbc40bf9d982a9b23c71, type: 3}
+  - defId: mulenkemgang_2x1
+    sprite: {fileID: 21300000, guid: f370380047deb944bb5f16acebde1e3c, type: 3}
+  - defId: khanchoangcuon_2x2
+    sprite: {fileID: 21300000, guid: c42ea6a7392b6b643a6c4b0039a613b6, type: 3}
+  - defId: bodolen_2x2
+    sprite: {fileID: 21300000, guid: 5987e0dbf81a7d9459d3ddcc61879e3c, type: 3}
+  - defId: aolengap_2x1
+    sprite: {fileID: 21300000, guid: 5d1a0617d47a9ed40a235452e116999d, type: 3}
+  - defId: aophao_2x2
+    sprite: {fileID: 21300000, guid: a6961f5cac3bfbb4fb6e25be4f6ee5d5, type: 3}
+  - defId: chongaoam_2x2
+    sprite: {fileID: 21300000, guid: b7b53b06871c1e34ca539fdfaec4d3bd, type: 3}
+  - defId: kinhtruottuyet_2x1
+    sprite: {fileID: 21300000, guid: 345c5c5065c32484e84547814cbc7f2f, type: 3}
+  - defId: hopkinhtruottuyetmo_2x1
+    sprite: {fileID: 21300000, guid: 238462f1ce2d64b4d8efcb5fe1d824c3, type: 3}
+  - defId: hopkinhtruottuyet_2x1
+    sprite: {fileID: 21300000, guid: f7c3550b43e8bd141a778c01986e91bd, type: 3}
+  - defId: goitra_1x1
+    sprite: {fileID: 21300000, guid: 9504f06666b1cdb4ab37867d4ca2cdda, type: 3}
+  - defId: binhgiunhietmo_1x2
+    sprite: {fileID: 21300000, guid: 99e6d7668f21e3c4fac216f1d2a8956c, type: 3}
+  - defId: binhtra_1x2
+    sprite: {fileID: 21300000, guid: a3ed009d0c22ee64db3d00390ec1724a, type: 3}
+  - defId: doibot_2x2
+    sprite: {fileID: 21300000, guid: 9e5f3b24de8599041a7685e73fc69e1c, type: 3}
+  - defId: sotaydulich_1x2
+    sprite: {fileID: 21300000, guid: ce01cbab8c58fde41b05fec079eeabb3, type: 3}
+  - defId: mayanhchupngay_1x1
+    sprite: {fileID: 21300000, guid: 1a7d839786c8bc944b5e9b58d9b0a7dc, type: 3}
+  - defId: hopkeo_1x1
+    sprite: {fileID: 21300000, guid: 082b0d5b86e7458418b5e8c6328aa6f9, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: ab431cfbb84d0204dafd3db0bfcfe10d, type: 3}
+  - {fileID: 21300000, guid: 1d3d5e547d2c09b43a697f1840577424, type: 3}
+  - {fileID: 21300000, guid: 90f58fd88ca8d4841955347aafe393d9, type: 3}
+  - {fileID: 21300000, guid: 22491d02a32262f47b1b5ab8294f832b, type: 3}
+  - {fileID: 21300000, guid: 894a31d595810804493ea5aef669964f, type: 3}
+  - {fileID: 21300000, guid: f3345872b0534cf4893d698a45076ec8, type: 3}
+  - {fileID: 21300000, guid: f34fd7657f64bec41a61b073057fb714, type: 3}
+  - {fileID: 21300000, guid: ff8b562414a99a6409990a735e561a51, type: 3}
+  - {fileID: 21300000, guid: 0e3b6cca8186a3d4d83d3b44bf80dc2f, type: 3}
+  - {fileID: 21300000, guid: fb0891e66c171414eb31c10891f16f0f, type: 3}
+  - {fileID: 21300000, guid: 23fa651b603bbf24aa74c1f56a27840a, type: 3}

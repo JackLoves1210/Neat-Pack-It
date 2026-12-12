@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_168
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  stageId: suitcase-e
+  background: {fileID: 21300000, guid: 37f4d70fc043d22449e2639a2cabf51a, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 1c5e33fb945d3fb42bdc75b2d8cc1319, type: 3}
+  containerFront: {fileID: 21300000, guid: 979d983f43c7ae94ebb6efe596a7a901, type: 3}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 6.03347
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.05
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: 0, y: 2.8615296}
+  - gridId: inventory
+    center: {x: 0, y: -3.7}
+  blocks:
+  - defId: khantamgap_2x2
+    sprite: {fileID: 21300000, guid: 36a9519003cb48648bcad5da1f5a5e60, type: 3}
+  - defId: dotam_2x1
+    sprite: {fileID: 21300000, guid: 6a927a387e70cdd44b883d7ad7797843, type: 3}
+  - defId: chongdobien_2x2
+    sprite: {fileID: 21300000, guid: 095aca2cb8d83424e849f07711bf80d1, type: 3}
+  - defId: deplaotrai_1x2
+    sprite: {fileID: 21300000, guid: fa9838fb246f7294bb95c8ecb4738d7f, type: 3}
+  - defId: deplaophai_1x2
+    sprite: {fileID: 21300000, guid: 527cd3493ff9cb544b7960cfa6f80f55, type: 3}
+  - defId: doideplao_1x2
+    sprite: {fileID: 21300000, guid: 00acd07b15bec864894aa56223343ead, type: 3}
+  - defId: tuiluoimo_2x2
+    sprite: {fileID: 21300000, guid: 98e44ed453a14994885137d8db1a391e, type: 3}
+  - defId: tuiluoidungdep_2x2
+    sprite: {fileID: 21300000, guid: ebcfc2d9e11f19346b5a66755ada93d6, type: 3}
+  - defId: tuypkemchongnangkhongnap_1x2
+    sprite: {fileID: 21300000, guid: 49f39df711b2d87429138971e1e744d1, type: 3}
+  - defId: napkemchongnang_1x1
+    sprite: {fileID: 21300000, guid: 278fc1b70f265084ebbb75d24898b7a8, type: 3}
+  - defId: tuypkemchongnang_1x2
+    sprite: {fileID: 21300000, guid: d55e4baba4aa1234896dbcb55b4b879f, type: 3}
+  - defId: muorom_2x2
+    sprite: {fileID: 21300000, guid: 8cbeb0b1fd6fbd04a89b1ddc725e569b, type: 3}
+  - defId: binhnuoc_1x2
+    sprite: {fileID: 21300000, guid: 19f82ed6ee8c4344897e4b044dcd6594, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: a8a9a121c679e6e4d9e37e38f44e1657, type: 3}
+  - {fileID: 21300000, guid: 5f91722b0f3b37c41b056a80710a3952, type: 3}
+  - {fileID: 21300000, guid: a20f5f5dd2154e04282c747dddf6da7a, type: 3}
+  - {fileID: 21300000, guid: 0296a47457ee262448adcb454f3d927b, type: 3}
+  - {fileID: 21300000, guid: d9210b4ba590f3148894e92b364f6952, type: 3}
+  - {fileID: 21300000, guid: fe188d5d738d1ce43ae388ae1682d7fb, type: 3}
+  - {fileID: 21300000, guid: 2c6dd966308e71d4cb3a57e8568dc358, type: 3}
+  - {fileID: 21300000, guid: 2353b97a536189345ae5765262284ad4, type: 3}
+  - {fileID: 21300000, guid: 6ec6cb99006654b43b84b59a7e4f6495, type: 3}
+  - {fileID: 21300000, guid: e1c7ac7670d89da43a2fea949a309ec7, type: 3}
+  - {fileID: 21300000, guid: f2e657ab09e72b24cbd0dc748d447017, type: 3}

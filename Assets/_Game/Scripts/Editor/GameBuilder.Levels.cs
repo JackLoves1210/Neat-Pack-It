@@ -86,6 +86,28 @@ public static partial class GameBuilder
             cellSize = 1.27f,
             grids = { ["Grid_1"] = new Vector2(0f, 50f) },
         },
+        // valimay 941x1095 (vali mây đi biển, nhìn chếch từ phía trước; quai trên thành trước; valimay_top = thành trước + 2 góc, vẽ đè đồ).
+        // Ảnh đã chỉnh để 4x4 ô nằm trọn trên ĐÁY (không lấn thành sau): co ngang 0.95, kéo dọc dải đáy 8%.
+        // Đáy x 123..817, y 210..896 (từ đỉnh) -> ô bước 170 px, tâm (0, -6).
+        ["suitcase-e"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 170f,
+            cellSize = 1.05f,
+            grids = { ["Grid_1"] = new Vector2(0f, -6f) },
+            trayCenter = new Vector2(0f, -3.7f),
+        },
+        // valichanbong 1046x1068 (vali chần bông mùa đông 2 ngăn; valichanbong_top = thành trước + 2 góc, vẽ đè đồ).
+        // Ảnh đã chỉnh để lưới nằm trọn trên ĐÁY từng ngăn: ngăn trái 3 ô, ngăn phải 2 ô, kéo dọc dải đáy 11%.
+        // Đáy ngăn trái x 121..579, ngăn phải x 617..925, y 237..846 (từ đỉnh) -> ô bước 151 px; tâm lưới (-173, -8) và (248, -8).
+        ["suitcase-f"] = new LayoutOverride
+        {
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 151f,
+            cellSize = 0.88f,
+            grids = { ["Grid_1"] = new Vector2(-173f, -8f), ["Grid_2"] = new Vector2(248f, -8f) },
+            trayCenter = new Vector2(0f, -3.7f),
+        },
         // valinhohaingan 1231x960: 2 ngăn, đáy ngăn trái x 90..530, phải x 665..1108, y 140..780 (từ đỉnh).
         ["suitcase-b"] = new LayoutOverride
         {
