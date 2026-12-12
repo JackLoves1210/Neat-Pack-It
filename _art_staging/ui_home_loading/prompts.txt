@@ -12,3 +12,4 @@
 # home6_concept: ChatGPT vẽ concept màn Home 6 level/chapter theo ảnh mẫu người dùng (thẻ polaroid có thumbnail vali, level 1 tick, level 2 play + 0%, 3-6 xám + khoá). Chỉ là concept, chưa cắt thành sprite.
 # home6_concept2: bỏ thanh 0% ở level 2; ổ khoá level 3-6 thành nút xem ads (ổ khoá cam có nút play trắng)
 # home6: sheet (khung/huy hiệu/ruy băng/băng dính/thumb mặc định) -> cut_sheet6.py; 6 thumbnail -> cut_thumbs6.py (thumb_###.png 436x368 = tỉ lệ ô ảnh 362x306); mock_home6_game.py dựng đúng số liệu BuildHome
+# thumbs/: 161 thumbnail L7–165 vẽ theo lô 8 ảnh (scenes.txt -> batches.json, step.sh = lưu + cut_batch.py); L166/167 chép từ L3/L4 (cùng nội dung). _thumbs_all.png = toàn bộ 167.
