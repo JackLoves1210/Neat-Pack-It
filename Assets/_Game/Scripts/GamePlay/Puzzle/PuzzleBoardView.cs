@@ -338,10 +338,11 @@ public class PuzzleBoardView : MonoBehaviour
             go.transform.position = CellCenter(g.Id, new Cell(x, y));
             var sr = go.AddComponent<SpriteRenderer>();
             var slot = SlotSprite;
-            sr.sprite = slot != null ? slot : cellSprite;
-            sr.color = slot != null ? slotColor : cellColor;
+            var custom = Art != null ? Art.slotSprite : null;   // level có ảnh ô riêng (khung_o)
+            sr.sprite = GridCellSprite;
+            sr.color = custom != null ? Color.white : slot != null ? slotColor : cellColor;
             sr.sortingOrder = -40;
-            FitSprite(sr, slot != null ? cellSize * (1f - slotInset * 2f) : cellSize);
+            FitSprite(sr, GridCellSize);
             if (!g.IsInventory) slotCells[(g.Id, new Cell(x, y))] = (sr, sr.color.a);
             staticObjects.Add(go);
         }
@@ -352,7 +353,8 @@ public class PuzzleBoardView : MonoBehaviour
         var v = Acquire();
         var art = Art != null ? Art.GetBlockSprite(b.Def.Id) : null;
         if (art == null) Debug.LogWarning($"[Puzzle] Thiếu sprite cho block {b.Def.Id}");
-        v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap), OrderFor(b));
+        float bs = Art != null && Art.blockScale > 0f ? Art.blockScale : 1f;
+        v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap) * bs, OrderFor(b));
         v.transform.position = BlockCenter(b.GridId, b.Pos, b.Def);
         views[b.Uid] = v;
         return v;
@@ -784,6 +786,7 @@ public class PuzzleBoardView : MonoBehaviour
         foreach (var c in held.Def.Cells)
         {
             var sr = PreviewCell(i++);
+            sr.sprite = GridCellSprite;   // level đổi ảnh ô thì bóng đổi theo
             FitSprite(sr, PreviewSize);
             sr.transform.position = CellCenter(gridId, pos + c);
             sr.color = ok ? validColor : invalidColor;
@@ -791,8 +794,22 @@ public class PuzzleBoardView : MonoBehaviour
         }
     }
 
-    /// <summary>Ô gợi ý chỗ thả: cùng hình bo góc và cùng cỡ với ô xám của bảng (thiếu sprite ô thì dùng ô vuông cũ).</summary>
-    float PreviewSize => SlotSprite != null ? cellSize * (1f - slotInset * 2f) : cellSize;
+    /// <summary>Sprite ô của lưới bảng: ảnh ô riêng của level (khung_o) > ô bo góc mặc định > ô vuông cũ.</summary>
+    Sprite GridCellSprite
+    {
+        get
+        {
+            var custom = Art != null ? Art.slotSprite : null;
+            return custom != null ? custom : SlotSprite != null ? SlotSprite : cellSprite;
+        }
+    }
+
+    /// <summary>Cỡ ô của lưới bảng, khớp với sprite ở GridCellSprite.</summary>
+    float GridCellSize => Art != null && Art.slotSprite != null ? cellSize + cellGap * 0.5f
+        : SlotSprite != null ? cellSize * (1f - slotInset * 2f) : cellSize;
+
+    /// <summary>Ô gợi ý chỗ thả (bóng dưới món đang kéo): cùng sprite, cùng cỡ với ô lưới của vali, chỉ khác màu.</summary>
+    float PreviewSize => GridCellSize;
 
     SpriteRenderer PreviewCell(int index)
     {
@@ -801,7 +818,7 @@ public class PuzzleBoardView : MonoBehaviour
             var go = new GameObject("preview");
             go.transform.SetParent(transform, false);
             var sr = go.AddComponent<SpriteRenderer>();
-            sr.sprite = SlotSprite != null ? SlotSprite : cellSprite;   // ô bo góc giống ô xám của bảng
+            sr.sprite = GridCellSprite;   // giống ô lưới của vali
             sr.sortingOrder = -30;   // trên ô xám (-40), dưới mọi món (>= 1): bóng không đè lên món đang nằm trên bàn
             FitSprite(sr, PreviewSize);
             previewCells.Add(sr);

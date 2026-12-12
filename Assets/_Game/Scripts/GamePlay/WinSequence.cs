@@ -30,6 +30,10 @@ public class WinSequence : MonoBehaviour
     [Header("Xếp trang trí")]
     [Tooltip("Cạnh dài tối đa của một món trang trí, tính theo số ô")]
     public float decorMaxCells = 2.2f;
+    [Tooltip("Món trang trí được lấn vào mép hộp bao nhiêu (world) để ôm sát hộp")]
+    public float decorTuck = 0.22f;
+    [Tooltip("Bề rộng vành đồ trang trí quanh hộp, tính theo số ô. Ảnh chụp ôm hộp + vành này, đồ xếp gọn trong ảnh")]
+    public float decorRingCells = 1.5f;
     public int decorSortingOrder = -70;
     [Tooltip("Lề quanh hộp khi chụp (world)")]
     public float photoMargin = 0.45f;
@@ -81,7 +85,8 @@ public class WinSequence : MonoBehaviour
         Bounds frame = board.ContentBounds(false);
         float focusTime = FocusCamera(cam, frame);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
-        float duration = SpawnDecor(board, art, frame, cam);
+        Rect photoWorld = PhotoRect(frame, photoAspect, cam, board.CellSize * decorRingCells);
+        float duration = SpawnDecor(board, art, frame, cam, photoWorld);
         if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
 
         // Chờ người chơi bấm nút máy ảnh (không tự chụp khi đồ trang trí vừa bay xong).
@@ -94,7 +99,6 @@ public class WinSequence : MonoBehaviour
             ui.HideShutter();
         }
 
-        Rect photoWorld = PhotoRect(frame, photoAspect, cam);
         if (ui != null && cam != null)
             ui.ShowViewfinder(cam.WorldToViewportPoint(photoWorld.min), cam.WorldToViewportPoint(photoWorld.max));
         yield return new WaitForSeconds(viewfinderHold);
@@ -201,7 +205,7 @@ public class WinSequence : MonoBehaviour
     #region Trang trí
 
     /// <summary>Xếp + cho từng món bay vào. Trả về thời gian tới lúc món cuối hiện xong.</summary>
-    float SpawnDecor(PuzzleBoardView board, LevelArtSO art, Bounds frame, Camera cam)
+    float SpawnDecor(PuzzleBoardView board, LevelArtSO art, Bounds frame, Camera cam, Rect photo)
     {
         if (art == null || art.winDecor == null || art.winDecor.Length == 0 || cam == null) return 0f;
 
@@ -210,12 +214,16 @@ public class WinSequence : MonoBehaviour
             ? art.containerWidth / art.container.bounds.size.x
             : 0.5f;
         k *= art.winDecorScale > 0f ? art.winDecorScale : 1f;
-        float maxSide = board.CellSize * decorMaxCells;
+        // Đồ nằm trong vành giữa hộp và mép ảnh (được lấn vào hộp decorTuck), nên không to hơn vành đó.
+        float ring = Mathf.Min(frame.min.x - photo.xMin, photo.xMax - frame.max.x, frame.min.y - photo.yMin, photo.yMax - frame.max.y);
+        ring = Mathf.Max(ring, board.CellSize * 0.8f);
+        float maxSide = Mathf.Min(board.CellSize * decorMaxCells, (ring + decorTuck) * 1.6f);
 
         float halfH = cam.orthographicSize, halfW = halfH * cam.aspect;
         Vector2 c = cam.transform.position;
         var view = Rect.MinMaxRect(c.x - halfW + 0.15f, c.y - halfH + 0.15f, c.x + halfW - 0.15f, c.y + halfH - 0.15f);
-        var block = Rect.MinMaxRect(frame.min.x - 0.05f, frame.min.y - 0.05f, frame.max.x + 0.05f, frame.max.y + 0.05f);
+        // Món được lấn nhẹ vào mép hộp (nằm dưới hộp, ló ra từ sau) để ôm sát hộp.
+        var block = Rect.MinMaxRect(frame.min.x + decorTuck, frame.min.y + decorTuck, frame.max.x - decorTuck, frame.max.y - decorTuck);
 
         var items = new List<(Sprite sprite, Vector2 size)>();
         foreach (var s in art.winDecor)
@@ -235,10 +243,14 @@ public class WinSequence : MonoBehaviour
             var it = items[n];
             Vector2 size = it.size;
             float frac = Mathf.Repeat(0.08f + n * 0.618034f, 1f);
-            for (int attempt = 0; attempt < 3; attempt++, size *= 0.8f)
+            for (int attempt = 0; attempt < 4; attempt++, size *= 0.82f)
             {
                 Vector2 anchor = PerimeterPoint(block, frac, size);
-                if (TryPlace(size, view, block, placed, anchor, out var r)) { placed.Add((it.sprite, r)); break; }
+                // Xếp gọn trong khung ảnh (ôm sát hộp như ảnh bày đồ), nên ảnh chụp lấy được hết đồ trang trí.
+                const float edge = 0.08f;   // món nghiêng vẫn nằm trong ảnh
+                var area = Rect.MinMaxRect(Mathf.Max(photo.xMin, view.xMin) + edge, Mathf.Max(photo.yMin, view.yMin) + edge,
+                    Mathf.Min(photo.xMax, view.xMax) - edge, Mathf.Min(photo.yMax, view.yMax) - edge);
+                if (TryPlace(size, area, block, placed, anchor, out var r)) { placed.Add((it.sprite, r)); break; }
             }
         }
 
@@ -319,7 +331,7 @@ public class WinSequence : MonoBehaviour
                 spread = Mathf.Min(spread, Vector2.Distance(r.center, p.rect.center));
             }
             if (clash) continue;
-            float score = Vector2.Distance(r.center, anchor) + 0.6f * Gap(r, block) - 0.15f * spread;
+            float score = 0.6f * Vector2.Distance(r.center, anchor) + 1.2f * Gap(r, block) - 0.1f * spread;
             if (score < bestScore) { bestScore = score; best = r; }
         }
         return bestScore < float.MaxValue;
@@ -344,9 +356,10 @@ public class WinSequence : MonoBehaviour
     #region Khung ngắm + chụp
 
     /// <summary>Vùng chụp: hộp + lề, nới theo tỉ lệ khung ảnh trong popup, kẹp trong khung camera.</summary>
-    Rect PhotoRect(Bounds frame, float aspect, Camera cam)
+    Rect PhotoRect(Bounds frame, float aspect, Camera cam, float ring = 0f)
     {
-        float w = frame.size.x + photoMargin * 2f, h = frame.size.y + photoMargin * 2f;
+        float pad = Mathf.Max(photoMargin, ring);
+        float w = frame.size.x + pad * 2f, h = frame.size.y + pad * 2f;
         if (aspect > 0f)
         {
             if (w / h < aspect) w = h * aspect;

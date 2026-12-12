@@ -68,6 +68,12 @@ public class LevelArtSO : ScriptableObject
     [Tooltip("Hệ số phóng đồ trang trí lúc thắng. Khung có ảnh to (tỉ lệ world/pixel nhỏ) thì tăng lên để món không bị bé.")]
     public float winDecorScale = 1f;
 
+    [Tooltip("Ảnh một ô của lưới (2_khung_chua/khung_o.png). Có thì lát vào từng ô thay cho ô xám mặc định.")]
+    public Sprite slotSprite;
+
+    [Tooltip("Hệ số phóng món đồ so với ô. > 1 = đồ to hơn một chút, trông chật kín khung.")]
+    public float blockScale = 1f;
+
     public Sprite GetBlockSprite(string defId)
     {
         foreach (var b in blocks) if (b.defId == defId) return b.sprite;

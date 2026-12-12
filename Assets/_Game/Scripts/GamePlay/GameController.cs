@@ -47,7 +47,8 @@ public class GameController : Singleton<GameController>
         b.pollPointer = false;
         b.SpawnBlock = () => PoolManager.Ins.SpawnUnder<BlockView>(PoolType.Block, levelRoot, Vector3.zero,
             Quaternion.identity, Vector3.one);
-        b.DespawnBlock = v => PoolManager.Ins.Despawn(PoolType.Block, v.gameObject);
+        // Lúc thoát Play giữa màn, pool hoặc món có thể đã bị huỷ trước OnDisable -> bỏ qua thay vì ném NullReference.
+        b.DespawnBlock = v => { if (v != null && PoolManager.Ins != null) PoolManager.Ins.Despawn(PoolType.Block, v.gameObject); };
         b.InputLocked = () => !CanInput;
         b.OnWin += HandleWin;
         b.OnWrongCombine += () => { WrongCombineCount++; SoundManager.Play(SFXType.WrongMerge); };

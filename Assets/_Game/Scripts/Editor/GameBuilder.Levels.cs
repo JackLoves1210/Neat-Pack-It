@@ -21,6 +21,8 @@ public static partial class GameBuilder
 
     const float LevelCellSize = 1.25f;
     const float LevelCellGap = 0.04f;
+    /// <summary>Tên file ảnh một ô trong 2_khung_chua (không phải khung chứa).</summary>
+    const string SlotArtName = "khung_o";
     static readonly Vector2 DefaultTrayCenter = new Vector2(0f, -4.3f);
     const float DefaultBoardCenterY = 3.18f;
 
@@ -54,6 +56,8 @@ public static partial class GameBuilder
         public string frontName;
         /// <summary>Hệ số phóng đồ trang trí lúc thắng (0 = 1). Tăng khi ảnh khung to khiến món trang trí bị bé.</summary>
         public float decorScale;
+        /// <summary>Hệ số phóng món đồ so với ô (0 = 1). > 1 để đồ trông chật kín khung.</summary>
+        public float itemScale;
     }
 
     /// <summary>
@@ -79,14 +83,17 @@ public static partial class GameBuilder
 
     static readonly Dictionary<string, LayoutOverride> LayoutOverrides = new Dictionary<string, LayoutOverride>
     {
-        // valivintage 1145x770: lòng vali x 50..1095, y 40..587 (từ đỉnh) -> 4x2 ô bước 261 px. Đáy vali (phần lót sáng, nhìn chếch từ trên) y 89..587 nên lưới đặt thấp: tâm (0, 50).
-        // cellSize 1.27 giữ vali rộng 5.75 đơn vị như trước (1145 / 261 * 1.31).
+        // valivintage 1415x1001 (vali mint, nhìn thẳng có chiều sâu): đáy x 102..1316, y 122..729 (từ đỉnh) = 1214x607 -> 4x2 ô bước 303.5 px, tâm lưới (1.5, 75).
+        // cellSize 1.23 giữ vali rộng ~5.9 đơn vị. valivintage_top 1415x342 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô lát vào lưới.
+        // itemScale 1.07: đồ to hơn ô một chút, xếp vào trông chật kín vali.
         ["suitcase-a"] = new LayoutOverride
         {
+            containerName = "valivintage",
             containerCenter = new Vector2(0f, 2.7f),
-            cellPx = 261f,
-            cellSize = 1.27f,
-            grids = { ["Grid_1"] = new Vector2(0f, 50f) },
+            cellPx = 303.5f,
+            cellSize = 1.23f,
+            itemScale = 1.07f,
+            grids = { ["Grid_1"] = new Vector2(1.5f, 75f) },
         },
         // valimay 941x1095 (vali mây đi biển, nhìn chếch từ phía trước; quai trên thành trước; valimay_top = thành trước + 2 góc, vẽ đè đồ).
         // Ảnh đã chỉnh để 4x4 ô nằm trọn trên ĐÁY (không lấn thành sau): co ngang 0.95, kéo dọc dải đáy 8%.
@@ -466,7 +473,8 @@ public static partial class GameBuilder
         art.backgroundBottom = SecondSprite(dir, "1_nen");
         TryGetLayout(model.stageId, out var lov);
         string cname = lov?.containerName;
-        art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top"));
+        art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top") && n != SlotArtName);
+        art.slotSprite = FirstSprite(dir, "2_khung_chua", n => n == SlotArtName);
         string fname = lov?.frontName;
         art.containerFront = fname == "" ? null : FirstSprite(dir, "2_khung_chua", n => fname != null ? n == fname : n.Contains("_top"));
         art.overlays = new LevelArtSO.Overlay[0];
@@ -498,6 +506,7 @@ public static partial class GameBuilder
         TryGetLayout(model.stageId, out var ov);
         if (ov != null && ov.cellSize > 0f) art.cellSize = ov.cellSize;
         art.winDecorScale = ov != null && ov.decorScale > 0f ? ov.decorScale : 1f;
+        art.blockScale = ov != null && ov.itemScale > 0f ? ov.itemScale : 1f;
         float pitch = art.cellSize + art.cellGap;
         var boardGrids = new List<GridModel>();
         GridModel tray = null;
