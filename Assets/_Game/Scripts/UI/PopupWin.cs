@@ -21,6 +21,8 @@ public class PopupWin : UICanvas
     public TMP_Text starRewardText;
     public StarRow starRow;
     public RawImage photo;
+    [Tooltip("Cha của lấp lánh (thẻ ảnh). Ô ảnh nằm trong Mask nên không đặt lấp lánh vào cha của photo.")]
+    public RectTransform sparkleHost;
     public Button btnNext;
     public Button btnHome;
 
@@ -72,7 +74,16 @@ public class PopupWin : UICanvas
         if (starRow != null) starRow.Set(stars, true);
         SetLiked(false);
 
-        if (shot != null)
+        var ws = GameController.Ins != null ? GameController.Ins.winSequence : null;
+        var live = ws != null ? ws.LiveTexture : null;
+        if (live != null)
+        {
+            // Màn game realtime đúng vùng chụp (camera phụ của WinSequence).
+            photo.texture = live;
+            photo.uvRect = new Rect(0, 0, 1, 1);
+            photo.color = Color.white;
+        }
+        else if (shot != null)
         {
             photo.texture = shot;
             photo.uvRect = new Rect(0, 0, 1, 1);
@@ -117,7 +128,7 @@ public class PopupWin : UICanvas
     {
         StopSparkles();
         if (sparkleSprite == null || photo == null) return;
-        var host = (RectTransform)photo.transform.parent;   // khung ảnh
+        var host = sparkleHost != null ? sparkleHost : (RectTransform)photo.transform.parent;   // thẻ ảnh
         while (sparkles.Count < sparkleCount)
         {
             var go = new GameObject("sparkle", typeof(RectTransform));

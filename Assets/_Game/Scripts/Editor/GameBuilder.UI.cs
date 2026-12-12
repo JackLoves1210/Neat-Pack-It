@@ -341,9 +341,18 @@ public static partial class GameBuilder
         // Thẻ ảnh kiểu bài đăng
         ui.sparkleSprite = Art("UI/08_Thang_Win/6_hieu_ung/WinSparkle.png", null);
         var card = ArtImage(root, "photo-card", Art(WinArt + "win_card.png", null), Center, new Vector2(0, 170), 1f);
-        var photo = NewUI("photo", card.transform);
-        Place(photo, Center, Center, new Vector2(0, 70), new Vector2(530, 440));
+        // Ô ảnh 540x450 trong suốt góc vuông: nền kem của thẻ, trên đó ảnh realtime bo góc bằng Mask.
+        var window = NewUI("photo-window", card.transform);
+        Place(window, Center, Center, new Vector2(0, 70), new Vector2(540, 450));
+        AddImage(window, null, new Color32(253, 239, 220, 255), false).raycastTarget = false;
+        var mask = NewUI("photo-mask", window.transform);
+        Place(mask, Center, Center, Vector2.zero, new Vector2(532, 442));
+        AddImage(mask, Art(WinArt + "photo_mask.png", null), Color.white, false).raycastTarget = false;
+        mask.AddComponent<Mask>().showMaskGraphic = false;
+        var photo = NewUI("photo", mask.transform);
+        Stretch((RectTransform)photo.transform);
         ui.photo = photo.AddComponent<RawImage>();
+        ui.sparkleHost = card.rectTransform;
         ui.photo.color = new Color(1, 1, 1, 0);
         ui.photo.raycastTarget = false;
 

@@ -10,7 +10,9 @@ using UnityEngine.UI;
 /// <summary>
 /// Màn thắng trước popup (Design/ref/win_sequence/WIN_SEQUENCE.md):
 ///   ẩn HUD -> đồ trang trí khi thắng (LevelArtSO.winDecor) bay vào chỗ trống quanh hộp -> nút máy ảnh hiện ra, chờ
-///   người chơi bấm -> khung ngắm -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> trả ảnh cho PopupWin.
+///   người chơi bấm -> khung ngắm -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> PopupWin.
+/// Ảnh tĩnh (Photo) dùng để lưu Sticker Book; ô ảnh của PopupWin hiện LiveTexture: camera phụ render realtime đúng vùng
+/// chụp, chạy tới khi Cleanup() (level mới / về Home).
 /// Art trang trí không kèm vị trí: tự xếp sát quanh hộp, không đè hộp/lưới, không ra ngoài khung camera.
 /// Mọi object tạo ra được dọn trong Cleanup() (gọi khi bắt đầu level mới / tắt scene).
 /// </summary>
@@ -42,6 +44,14 @@ public class WinSequence : MonoBehaviour
 
     /// <summary>Ảnh vừa chụp (giữ tới level sau để PopupWin hiển thị).</summary>
     public Texture2D Photo { get; private set; }
+
+    /// <summary>Hình realtime của vùng chụp (camera phụ render vào), null khi không có màn thắng.</summary>
+    public RenderTexture LiveTexture { get; private set; }
+
+    [Tooltip("Chiều cao (px) của RenderTexture realtime cho ô ảnh PopupWin")]
+    public int liveHeight = 900;
+
+    Camera liveCam;
 
     /// <summary>Bot / công cụ kiểm: bỏ qua bước chờ bấm nút chụp.</summary>
     public static bool AutoShoot;
@@ -81,6 +91,7 @@ public class WinSequence : MonoBehaviour
         ReleasePhoto();
         Photo = Capture(cam, photoWorld);
         SavePhoto(Photo, stageId);
+        StartLive(cam, photoWorld);
         HideViewfinder();
         yield return Flash();
     }
@@ -91,6 +102,7 @@ public class WinSequence : MonoBehaviour
     public void Cleanup()
     {
         HideShutter();
+        StopLive();
         foreach (var go in spawned)
         {
             if (go == null) continue;
@@ -303,6 +315,47 @@ public class WinSequence : MonoBehaviour
         img.raycastTarget = false;
         return img;
     }
+
+    #region Hình realtime
+
+    /// <summary>Camera phụ chép thiết lập camera chính, khung đúng vùng chụp, render liên tục vào LiveTexture.</summary>
+    void StartLive(Camera cam, Rect world)
+    {
+        StopLive();
+        if (cam == null || world.height <= 0f) return;
+        int h = Mathf.Max(64, liveHeight);
+        int w = Mathf.Max(64, Mathf.RoundToInt(h * world.width / world.height));
+        LiveTexture = new RenderTexture(w, h, 24, RenderTextureFormat.ARGB32) { name = "WinLive" };
+        LiveTexture.Create();
+
+        var go = new GameObject("WinLiveCamera");
+        liveCam = go.AddComponent<Camera>();
+        liveCam.CopyFrom(cam);
+        liveCam.orthographic = true;
+        liveCam.orthographicSize = world.height * 0.5f;
+        liveCam.targetTexture = LiveTexture;
+        liveCam.depth = cam.depth - 1;
+        go.transform.SetPositionAndRotation(new Vector3(world.center.x, world.center.y, cam.transform.position.z),
+            cam.transform.rotation);
+    }
+
+    void StopLive()
+    {
+        if (liveCam != null)
+        {
+            liveCam.targetTexture = null;
+            Destroy(liveCam.gameObject);
+            liveCam = null;
+        }
+        if (LiveTexture != null)
+        {
+            LiveTexture.Release();
+            Destroy(LiveTexture);
+            LiveTexture = null;
+        }
+    }
+
+    #endregion
 
     #region Nút chụp
 
