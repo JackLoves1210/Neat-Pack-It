@@ -5,8 +5,9 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Màn thắng (GDD 1, 2.4; Design/ref/win_sequence): ảnh chụp bức tranh, caption + hashtag, 1–3 tim. Thưởng và tiến trình
-/// đã được LevelManager.Win() lưu trước khi mở popup — popup chỉ hiển thị. Next -> level kế; Home -> về Home.
+/// Màn thắng (GDD 1, 2.4; Design/ref/win_sequence): "LEVEL COMPLETED", thẻ polaroid kiểu bài đăng (ảnh chụp + tim thích,
+/// bình luận, Share), hàng thưởng (tim + xu), nút Next. Thưởng và tiến trình đã được LevelManager.Win() lưu trước khi mở
+/// popup — popup chỉ hiển thị. Next -> level kế. Các trường chữ cũ (level, tên, caption, hashtag, Home) là tuỳ chọn.
 /// Khung ảnh hiện ảnh WinSequence vừa chụp; không có thì dùng ảnh hoàn thành vẽ sẵn của level (LevelArtSO.winPhoto).
 /// Nút Next hiện sau thẻ một nhịp; lấp lánh nhấp nháy quanh thẻ.
 /// </summary>
@@ -17,10 +18,18 @@ public class PopupWin : UICanvas
     public TMP_Text captionText;
     public TMP_Text hashtagText;
     public TMP_Text rewardText;
+    public TMP_Text starRewardText;
     public StarRow starRow;
     public RawImage photo;
     public Button btnNext;
     public Button btnHome;
+
+    [Header("Thẻ ảnh")]
+    public Button btnLike;
+    public Image likeIcon;
+    public Sprite likeOff;
+    public Sprite likeOn;
+    public Button btnShare;
 
     [Header("Lấp lánh quanh thẻ")]
     public Sprite sparkleSprite;
@@ -42,19 +51,26 @@ public class PopupWin : UICanvas
     public override void Awake()
     {
         base.Awake();
+        // GameController gọi GetUI (lấy PhotoAspect) lúc bắt đầu màn thắng: prefab sinh ra đang bật sẽ hiện popup
+        // trống đè lên đồ trang trí. Ẩn tới khi OpenUI -> Open() bật lại.
+        gameObject.SetActive(false);
         btnNext.onClick.AddListener(OnNext);
-        btnHome.onClick.AddListener(OnHome);
+        if (btnHome != null) btnHome.onClick.AddListener(OnHome);
+        if (btnLike != null) btnLike.onClick.AddListener(OnLike);
+        if (btnShare != null) btnShare.onClick.AddListener(OnShare);
     }
 
     /// <summary>Gọi ngay sau OpenUI (Open chạy trước OnInitt nên mọi thứ hiển thị refresh ở đây).</summary>
     public void OnInitt(int levelIndex, LevelInfo info, int stars, int coin, Texture2D shot = null)
     {
-        levelText.text = "Level " + (levelIndex + 1);
-        titleText.text = info.title;
-        captionText.text = info.winCaption;
-        hashtagText.text = info.winHashtags;
-        rewardText.text = coin > 0 ? "+" + coin + " coins" : "";
-        starRow.Set(stars, true);
+        if (levelText != null) levelText.text = "Level " + (levelIndex + 1);
+        if (titleText != null) titleText.text = info.title;
+        if (captionText != null) captionText.text = info.winCaption;
+        if (hashtagText != null) hashtagText.text = info.winHashtags;
+        if (rewardText != null) rewardText.text = "+" + coin;
+        if (starRewardText != null) starRewardText.text = "+" + stars;
+        if (starRow != null) starRow.Set(stars, true);
+        SetLiked(false);
 
         if (shot != null)
         {
@@ -78,9 +94,12 @@ public class PopupWin : UICanvas
         next.localScale = Vector3.zero;
         next.DOScale(1f, 0.35f).SetEase(Ease.OutBack).SetDelay(0.45f);
         next.DOScale(1.06f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetDelay(1.4f);
-        btnHome.transform.DOKill();
-        btnHome.transform.localScale = Vector3.zero;
-        btnHome.transform.DOScale(1f, 0.35f).SetEase(Ease.OutBack).SetDelay(0.55f);
+        if (btnHome != null)
+        {
+            btnHome.transform.DOKill();
+            btnHome.transform.localScale = Vector3.zero;
+            btnHome.transform.DOScale(1f, 0.35f).SetEase(Ease.OutBack).SetDelay(0.55f);
+        }
 
         StartSparkles();
     }
@@ -141,6 +160,33 @@ public class PopupWin : UICanvas
 
     #endregion
 
+    #region Thẻ ảnh
+
+    bool liked;
+
+    void SetLiked(bool on)
+    {
+        liked = on;
+        if (likeIcon != null) likeIcon.sprite = on ? likeOn : likeOff;
+    }
+
+    void OnLike()
+    {
+        SetLiked(!liked);
+        if (likeIcon == null) return;
+        var t = likeIcon.transform;
+        t.DOKill();
+        t.localScale = Vector3.one;
+        t.DOPunchScale(Vector3.one * 0.3f, 0.3f, 6, 0.6f);
+    }
+
+    void OnShare()
+    {
+        PopupNotice.Show("Share", "Sharing your photo is coming soon!");
+    }
+
+    #endregion
+
     void OnNext()
     {
         if (isClickedBtn) return;
@@ -160,7 +206,8 @@ public class PopupWin : UICanvas
     public override void CloseDirectly()
     {
         btnNext.transform.DOKill();
-        btnHome.transform.DOKill();
+        if (btnHome != null) btnHome.transform.DOKill();
+        if (likeIcon != null) likeIcon.transform.DOKill();
         StopSparkles();
         base.CloseDirectly();
     }

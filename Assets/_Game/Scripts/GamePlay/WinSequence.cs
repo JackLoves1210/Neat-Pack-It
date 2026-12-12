@@ -9,8 +9,8 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Màn thắng trước popup (Design/ref/win_sequence/WIN_SEQUENCE.md):
-///   ẩn HUD -> đồ trang trí khi thắng (LevelArtSO.winDecor) bay vào chỗ trống quanh hộp -> khung ngắm máy ảnh
-///   -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> trả ảnh cho PopupWin.
+///   ẩn HUD -> đồ trang trí khi thắng (LevelArtSO.winDecor) bay vào chỗ trống quanh hộp -> nút máy ảnh hiện ra, chờ
+///   người chơi bấm -> khung ngắm -> chụp vùng khung (render camera, không dính UI) -> chớp trắng -> trả ảnh cho PopupWin.
 /// Art trang trí không kèm vị trí: tự xếp sát quanh hộp, không đè hộp/lưới, không ra ngoài khung camera.
 /// Mọi object tạo ra được dọn trong Cleanup() (gọi khi bắt đầu level mới / tắt scene).
 /// </summary>
@@ -19,13 +19,17 @@ public class WinSequence : MonoBehaviour
     [Header("Art")]
     [Tooltip("4 góc lấy nét giữa khung ngắm (ui_screenshot_1_cropped)")]
     public Sprite focusSprite;
+    [Tooltip("Nền nút chụp (nút xanh chung)")]
+    public Sprite shutterButtonSprite;
+    [Tooltip("Icon máy ảnh trên nút chụp")]
+    public Sprite shutterIconSprite;
 
     [Header("Thời gian (s)")]
     public float hudFade = 0.2f;
     public float decorStagger = 0.08f;
     public float decorPop = 0.35f;
     public float decorHold = 0.35f;
-    public float viewfinderHold = 1.0f;
+    public float viewfinderHold = 0.45f;
     public float flashIn = 0.08f;
     public float flashOut = 0.35f;
 
@@ -39,8 +43,16 @@ public class WinSequence : MonoBehaviour
     /// <summary>Ảnh vừa chụp (giữ tới level sau để PopupWin hiển thị).</summary>
     public Texture2D Photo { get; private set; }
 
+    /// <summary>Bot / công cụ kiểm: bỏ qua bước chờ bấm nút chụp.</summary>
+    public static bool AutoShoot;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetStatics() => AutoShoot = false;
+
     readonly List<GameObject> spawned = new List<GameObject>();
     Canvas overlay;
+    RectTransform shutter;
+    bool shot;
 
     #region Luồng
 
@@ -54,6 +66,14 @@ public class WinSequence : MonoBehaviour
         float duration = SpawnDecor(board, art, frame, cam);
         if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
 
+        // Chờ người chơi bấm nút máy ảnh (không tự chụp khi đồ trang trí vừa bay xong).
+        if (!AutoShoot)
+        {
+            ShowShutter();
+            yield return new WaitUntil(() => shot || AutoShoot);
+            HideShutter();
+        }
+
         Rect photoWorld = PhotoRect(frame, photoAspect, cam);
         ShowViewfinder(photoWorld, cam);
         yield return new WaitForSeconds(viewfinderHold);
@@ -65,8 +85,12 @@ public class WinSequence : MonoBehaviour
         yield return Flash();
     }
 
+    /// <summary>Bấm nút chụp (nút trên màn hoặc công cụ kiểm gọi).</summary>
+    public void Shoot() => shot = true;
+
     public void Cleanup()
     {
+        HideShutter();
         foreach (var go in spawned)
         {
             if (go == null) continue;
@@ -257,6 +281,7 @@ public class WinSequence : MonoBehaviour
         overlay = go.AddComponent<Canvas>();
         overlay.renderMode = RenderMode.ScreenSpaceOverlay;
         overlay.sortingOrder = 500;   // trên HUD và popup (chớp trắng phủ cả popup đang hiện)
+        go.AddComponent<GraphicRaycaster>();   // cho nút chụp nhận chạm
         return overlay;
     }
 
@@ -278,6 +303,52 @@ public class WinSequence : MonoBehaviour
         img.raycastTarget = false;
         return img;
     }
+
+    #region Nút chụp
+
+    /// <summary>Nút máy ảnh xanh ở đáy màn (dưới bàn), nảy vào rồi nhấp nhô chờ bấm. Overlay không có CanvasScaler: cỡ theo pixel.</summary>
+    void ShowShutter()
+    {
+        shot = false;
+        HideShutter();
+        float f = Mathf.Min(Screen.width / 1080f, Screen.height / 1920f);
+        Vector2 size = shutterButtonSprite != null ? shutterButtonSprite.rect.size * 0.8f * f : new Vector2(300f, 150f) * f;
+        var bottom = new Vector2(0.5f, 0f);
+        var bg = NewImage("Shutter", Overlay().transform, shutterButtonSprite,
+            shutterButtonSprite != null ? Color.white : new Color(0.55f, 0.75f, 0.45f), bottom, bottom,
+            new Vector2(0f, Screen.height * 0.045f + size.y * 0.5f), size);
+        bg.raycastTarget = true;
+        shutter = bg.rectTransform;
+        if (shutterIconSprite != null)
+        {
+            var icon = NewImage("icon", shutter, shutterIconSprite, Color.white, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(0f, size.y * 0.05f), Vector2.zero);
+            float ih = size.y * 0.55f;
+            icon.rectTransform.sizeDelta = new Vector2(ih * shutterIconSprite.rect.width / shutterIconSprite.rect.height, ih);
+        }
+        var btn = bg.gameObject.AddComponent<Button>();
+        btn.targetGraphic = bg;
+        btn.onClick.AddListener(() =>
+        {
+            if (shot) return;
+            CoreServices.UIAudio.Play(UISound.Click);
+            Shoot();
+        });
+
+        shutter.localScale = Vector3.zero;
+        shutter.DOScale(1f, 0.35f).SetEase(Ease.OutBack);
+        shutter.DOScale(1.06f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetDelay(0.5f);
+    }
+
+    void HideShutter()
+    {
+        if (shutter == null) return;
+        shutter.DOKill();
+        Destroy(shutter.gameObject);
+        shutter = null;
+    }
+
+    #endregion
 
     RectTransform viewfinder;
 

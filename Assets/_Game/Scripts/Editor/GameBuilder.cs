@@ -355,6 +355,8 @@ public static partial class GameBuilder
         controller.levelRoot = levelRoot;
         controller.winSequence = core.AddComponent<WinSequence>();
         controller.winSequence.focusSprite = Art("UI/16_UI_trong_level/3_khung_popup/ui_screenshot_1_cropped.png", null);
+        controller.winSequence.shutterButtonSprite = Art("UI/03_Popup_chung/1_nut/btn_ok.png", null);
+        controller.winSequence.shutterIconSprite = Art("UI/16_UI_trong_level/2_icon/ic_camera.png", null);
 
         BuildWorld(ctx, world, controller);   // GameBuilder.Game.cs
 

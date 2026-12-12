@@ -317,35 +317,57 @@ public static partial class GameBuilder
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupLevelInfo.prefab");
     }
 
+    // Thẻ polaroid màn thắng: 600x650 px, ô ảnh x 30..570, y 30..480 (từ góc trên trái), dải dưới cao 170.
+    const string WinArt = "UI/08_Thang_Win/7_polaroid/";
+
     static void BuildPopupWin(Ctx ctx)
     {
         var ui = NewCanvasRoot<PopupWin>("PopupWin");
-        var popup = ArtPopup(ui, ctx.winPop, 1f, new Vector2(0, -20));   // 880 x 1172, tâm (0,0) -> mép trên +586
+        ui.isAnimFadeBg = false;
+        var bg = CoverImage(ui.transform, "bg", Art(WinArt + "bg_win.png", null));
+        bg.raycastTarget = true;   // chặn chạm xuống gameplay
 
-        ArtLabel(ArtImage(popup, "title", ctx.winTitle, Center, new Vector2(0, 586), 1f), "Completed", 78, 22, ctx);
-        ui.levelText = Txt(popup, "level", "Level 1", 46, ColText, new Vector2(0, 450), new Vector2(760, 60), FontStyles.Normal);
-        ui.titleText = Txt(popup, "stage", "Weekend Escape", 56, ColText, new Vector2(0, 390), new Vector2(800, 80));
+        var safe = NewSafeArea(ui.transform);
+        var content = NewUI("Container", safe);
+        Stretch((RectTransform)content.transform);
+        content.AddComponent<AnimOpenUI>();
+        var root = content.transform;
 
-        // Ảnh chụp bức tranh: WinSequence chụp bàn lúc thắng (không có thì ảnh vẽ sẵn của level)
+        var title = Txt(root, "title", "LEVEL COMPLETED", 104, new Color(0.78f, 0.42f, 0.31f), new Vector2(0, 700),
+            new Vector2(1000, 140));
+        title.textWrappingMode = TextWrappingModes.NoWrap;
+        title.characterSpacing = 4;
+
+        // Thẻ ảnh kiểu bài đăng
         ui.sparkleSprite = Art("UI/08_Thang_Win/6_hieu_ung/WinSparkle.png", null);
-        var photoFrame = ArtImage(popup, "photo-frame", ctx.winPhoto, Center, new Vector2(0, 90), 0.72f);
-        var photo = NewUI("photo", photoFrame.transform);
-        Place(photo, Center, Center, Vector2.zero, photoFrame.rectTransform.sizeDelta - new Vector2(40, 40));
+        var card = ArtImage(root, "photo-card", Art(WinArt + "win_card.png", null), Center, new Vector2(0, 170), 1f);
+        var photo = NewUI("photo", card.transform);
+        Place(photo, Center, Center, new Vector2(0, 70), new Vector2(530, 440));
         ui.photo = photo.AddComponent<RawImage>();
         ui.photo.color = new Color(1, 1, 1, 0);
         ui.photo.raycastTarget = false;
 
-        ui.starRow = BuildStarRow(popup, "stars", new Vector2(0, -150), 110, 14, ctx);
-        ui.captionText = Txt(popup, "caption", "Packed with love and little dreams!", 40, ColText, new Vector2(0, -265),
-            new Vector2(780, 70), FontStyles.Italic);
-        ui.hashtagText = Txt(popup, "hashtags", "#WeekendEscape #NeatPack", 36, ColHashtag, new Vector2(0, -320),
-            new Vector2(780, 60));
-        ui.rewardText = Txt(popup, "reward", "+10 coins", 36, ColText, new Vector2(0, -370), new Vector2(500, 50),
-            FontStyles.Normal);
+        ui.likeOff = Art(WinArt + "ic_heart_line.png", null);
+        ui.likeOn = Art(WinArt + "ic_heart_fill.png", null);
+        ui.btnLike = ArtButton(card.transform, "btn-like", ui.likeOff, Center, new Vector2(-228, -240), 0.9f, ctx, null, out _);
+        ui.likeIcon = (Image)ui.btnLike.targetGraphic;
+        ArtImage(card.transform, "comment", Art(WinArt + "ic_comment.png", null), Center, new Vector2(-150, -240), 0.9f);
+        ui.btnShare = ArtButton(card.transform, "btn-share", Art(WinArt + "btn_share.png", null), Center,
+            new Vector2(162, -240), 0.95f, ctx, "SHARE", out var shareLabel, 40);
+        shareLabel.color = ColText;
+        shareLabel.fontSharedMaterial = shareLabel.font.material;
 
-        ui.btnHome = IconButton(popup, "btn-home", ctx.btnHomeFrame, ctx.homeIcon, Center, new Vector2(-250, -480), 1.2f,
-            1.1f, ctx);
-        ui.btnNext = ArtButton(popup, "btn-next", ctx.btnNextBaked, Center, new Vector2(90, -480), 1f, ctx, "Next", out _, 72);
+        // Hàng thưởng: tim (sao) + xu
+        var heart = ArtImage(root, "reward-heart", ctx.heartOn, Center, new Vector2(-215, -330), 1f);
+        heart.preserveAspect = true;
+        heart.rectTransform.sizeDelta = new Vector2(100, 100);
+        ui.starRewardText = AddTextAt(root, "reward-heart-text", "+3", 72, ColText, Center, new Vector2(-70, -330),
+            new Vector2(180, 100), TextAlignmentOptions.Left, FontStyles.Bold);
+        ArtImage(root, "reward-coin", Art(WinArt + "ic_coin.png", null), Center, new Vector2(75, -330), 0.9f);
+        ui.rewardText = AddTextAt(root, "reward-coin-text", "+10", 72, ColText, Center, new Vector2(235, -330),
+            new Vector2(200, 100), TextAlignmentOptions.Left, FontStyles.Bold);
+
+        ui.btnNext = ArtButton(root, "btn-next", ctx.btnNextBaked, Center, new Vector2(0, -560), 1f, ctx, "Next", out _, 72);
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupWin.prefab");
     }
