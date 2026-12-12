@@ -188,9 +188,9 @@ public static partial class GameBuilder
         card.defaultThumb = ctx.thumbDefault;
         card.grayMaterial = ctx.grayMaterial;
 
-        // Ảnh level nằm SAU khung: ô ảnh của khung trong suốt, ảnh tràn 8 px dưới viền ô.
+        // Ảnh level nằm SAU khung: ô ảnh của khung trong suốt, ảnh tràn 2 px dưới viền ô.
         var thumbGo = NewUI("thumb", root.transform);
-        Place(thumbGo, Center, Center, CardWindowCenterPx * CardScale, CardWindowPx * CardScale + new Vector2(8, 8));
+        Place(thumbGo, Center, Center, CardWindowCenterPx * CardScale, CardWindowPx * CardScale + new Vector2(2, 2));
         card.thumb = AddImage(thumbGo, ctx.thumbDefault, Color.white, false);
         card.thumb.raycastTarget = false;
 
@@ -206,16 +206,16 @@ public static partial class GameBuilder
         tape.rectTransform.localRotation = Quaternion.Euler(0, 0, slot % 2 == 0 ? -4f : 3f);
 
         var tag = ArtImage(root.transform, "tag", ctx.cardTag, TopLeft, new Vector2(42, -38), 0.5f);
-        card.numberText = AddTextAt(tag.transform, "number", "1", 46, ColText, Center, new Vector2(0, -2),
+        card.numberText = AddTextAt(tag.transform, "number", "1", 40, ColText, Center, new Vector2(0, -2),
             new Vector2(80, 60), TextAlignmentOptions.Center, FontStyles.Bold);
 
         Vector2 windowBR = (CardWindowCenterPx + new Vector2(CardWindowPx.x / 2f, -CardWindowPx.y / 2f)) * CardScale;
-        card.badge = ArtImage(root.transform, "badge", ctx.badgeAdLock, Center, windowBR + new Vector2(-20, 24), 0.5f);
+        card.badge = ArtImage(root.transform, "badge", ctx.badgeAdLock, Center, windowBR + new Vector2(-34, 30), 0.44f);
         card.badge.preserveAspect = true;
 
         // Chữ trong dải dưới của khung (y 370..497 px)
-        float captionY = -(257.5f - 433f) * -1f * CardScale;   // = -(433 - 257.5) * CardScale
-        card.titleText = Txt(root.transform, "title", "WEEKEND ESCAPE", 30, ColText, new Vector2(0, -captionY - 0f),
+        float captionY = -(433f - 257.5f) * CardScale;   // tâm dải chữ thấp hơn tâm khung
+        card.titleText = Txt(root.transform, "title", "WEEKEND ESCAPE", 30, ColText, new Vector2(0, captionY),
             new Vector2(frameSize.x * 0.82f, 50));
         card.titleText.enableAutoSizing = true;
         card.titleText.fontSizeMin = 18;
