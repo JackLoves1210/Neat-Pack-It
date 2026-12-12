@@ -25,7 +25,8 @@ public static partial class GameBuilder
         public Sprite homeBg, homeScreenBg, gameBg, logo, loadingText, loadingBarBg, loadingBarFill;
 
         // Home
-        public Sprite page, chapterUnderline, cardLocked, cardCurrent, cardDone, cardBadge, lockIcon;
+        public Sprite cardFrame, cardFrameCurrent, cardTag, badgeDone, badgePlay, badgeAdLock, chapterRibbon, tapePink, tapeMint, thumbDefault;
+        public Material grayMaterial;
         public Sprite btnPlay, btnPlayLocked, btnPrev, btnNext, btnSettingGear, btnSticker, heartPill;
 
         // Sao (tim)
@@ -57,13 +58,18 @@ public static partial class GameBuilder
         ctx.loadingBarBg = UI(ctx, "00_Khoi_dong_Loading/6_hieu_ung/ui_loadingbar_1.png");
         ctx.loadingBarFill = UI(ctx, "00_Khoi_dong_Loading/6_hieu_ung/ui_loadingbar_2.png");
 
-        ctx.page = UI(ctx, "10_Trang_chu_Home/3_khung_popup/Ui_page_1.png");
-        ctx.chapterUnderline = UI(ctx, "10_Trang_chu_Home/5_chu_logo/ui_title.png");
-        ctx.cardLocked = UI(ctx, "10_Trang_chu_Home/3_khung_popup/ui_lock_level_nolock.png");
-        ctx.cardCurrent = UI(ctx, "10_Trang_chu_Home/3_khung_popup/thumbnail_level_unlock.png");
-        ctx.cardDone = UI(ctx, "10_Trang_chu_Home/3_khung_popup/ui_photo.png");
-        ctx.cardBadge = UI(ctx, "10_Trang_chu_Home/3_khung_popup/ui_lv_holder.png");
-        ctx.lockIcon = UI(ctx, "10_Trang_chu_Home/1_nut/ic_lock_btn.png");
+        // Home 6 thẻ / chapter (khung polaroid + ảnh level phía sau ô ảnh)
+        ctx.cardFrame = UI(ctx, "10_Trang_chu_Home/6_home6/card_frame.png");
+        ctx.cardFrameCurrent = UI(ctx, "10_Trang_chu_Home/6_home6/card_frame_current.png");
+        ctx.cardTag = UI(ctx, "10_Trang_chu_Home/6_home6/card_tag.png");
+        ctx.badgeDone = UI(ctx, "10_Trang_chu_Home/6_home6/badge_check.png");
+        ctx.badgePlay = UI(ctx, "10_Trang_chu_Home/6_home6/badge_play.png");
+        ctx.badgeAdLock = UI(ctx, "10_Trang_chu_Home/6_home6/badge_adlock.png");
+        ctx.chapterRibbon = UI(ctx, "10_Trang_chu_Home/6_home6/ribbon.png");
+        ctx.tapePink = UI(ctx, "10_Trang_chu_Home/6_home6/tape_pink.png");
+        ctx.tapeMint = UI(ctx, "10_Trang_chu_Home/6_home6/tape_mint.png");
+        ctx.thumbDefault = UI(ctx, "10_Trang_chu_Home/7_thumb/thumb_default.png");
+        ctx.grayMaterial = GrayMaterial();
         ctx.btnPlay = UI(ctx, "10_Trang_chu_Home/1_nut/btn_play.png");
         ctx.btnPlayLocked = UI(ctx, "10_Trang_chu_Home/1_nut/btn_play_locked.png");
         ctx.btnPrev = UI(ctx, "10_Trang_chu_Home/1_nut/btn_prev.png");
@@ -112,11 +118,37 @@ public static partial class GameBuilder
         ctx.noticePop = UI(ctx, "03_Popup_chung/2_icon/ui_notice.png");
     }
 
+    const string ThumbDir = "10_Trang_chu_Home/7_thumb";
+    const string GrayMaterialPath = GameRoot + "/Materials/UIGrayscale.mat";
+
+    /// <summary>Vật liệu xám cho ảnh level đang khoá (shader NeatPack/UIGrayscale); tạo asset nếu chưa có.</summary>
+    static Material GrayMaterial()
+    {
+        var mat = AssetDatabase.LoadAssetAtPath<Material>(GrayMaterialPath);
+        if (mat != null) return mat;
+        var shader = Shader.Find("NeatPack/UIGrayscale");
+        if (shader == null)
+        {
+            Debug.LogWarning($"[{GameInfo.Name}] Chưa có shader NeatPack/UIGrayscale — ảnh level khoá sẽ không xám.");
+            return null;
+        }
+        Directory.CreateDirectory(Path.GetDirectoryName(GrayMaterialPath));
+        mat = new Material(shader);
+        AssetDatabase.CreateAsset(mat, GrayMaterialPath);
+        return mat;
+    }
+
     static void ConfigureGameConfig(Ctx ctx)
     {
         var cfg = ctx.gameConfig;
         cfg.levelInfos = SyncLevelInfos(cfg.levelInfos);
         SyncLevels(cfg);   // GameBuilder.Levels.cs: JSON + LevelArt theo số level
+        cfg.levelsPerChapter = HomeCardsPerPage;
+        cfg.levelThumbs = new Sprite[cfg.levels.Length];
+        for (int i = 0; i < cfg.levelThumbs.Length; i++)
+        {
+            cfg.levelThumbs[i] = AssetDatabase.LoadAssetAtPath<Sprite>($"{ArtDir}/UI/{ThumbDir}/thumb_{i + 1:000}.png");
+        }
         cfg.backgroundColor = ColBg;
         EditorUtility.SetDirty(cfg);
     }

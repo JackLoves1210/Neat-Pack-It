@@ -50,7 +50,7 @@ public class LevelManager : Singleton<LevelManager>
         }
     }
 
-    public int LevelsPerChapter => config != null ? Mathf.Max(1, config.levelsPerChapter) : 4;
+    public int LevelsPerChapter => config != null ? Mathf.Max(1, config.levelsPerChapter) : 6;
     public int ChapterCount => Mathf.Max(1, (LevelCount + LevelsPerChapter - 1) / LevelsPerChapter);
     public int ChapterOf(int levelIndex) => levelIndex / LevelsPerChapter;
 
@@ -64,6 +64,13 @@ public class LevelManager : Singleton<LevelManager>
         if (config != null && config.levelInfos != null && levelIndex >= 0 && levelIndex < config.levelInfos.Length)
             return config.levelInfos[levelIndex];
         return new LevelInfo { stageId = "level-" + (levelIndex + 1), title = "Level " + (levelIndex + 1), theme = "" };
+    }
+
+    /// <summary>Ảnh thẻ level ở Home; null nếu level chưa có ảnh riêng.</summary>
+    public Sprite GetThumbnail(int levelIndex)
+    {
+        if (config == null || config.levelThumbs == null || levelIndex < 0 || levelIndex >= config.levelThumbs.Length) return null;
+        return config.levelThumbs[levelIndex];
     }
 
     public LevelArtSO GetLevelArt(int levelIndex)

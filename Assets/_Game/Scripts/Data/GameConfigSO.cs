@@ -19,8 +19,8 @@ public class GameConfigSO : ScriptableObject
     public float[] starMilestones = { 0.66f, 0.33f };
 
     [Header("Meta (GDD 2.6)")]
-    [Tooltip("ChapterConfigSO: mỗi chapter 4 stage")]
-    public int levelsPerChapter = 4;
+    [Tooltip("Số level mỗi chapter = số thẻ trên trang Home (builder đặt theo HomeCardsPerPage)")]
+    public int levelsPerChapter = 6;
 
     [Tooltip("Thông tin stage theo thứ tự chơi (lineup AB1). Builder đồng bộ từ Design/merge_book.md.")]
     public LevelInfo[] levelInfos = new LevelInfo[0];
@@ -31,6 +31,9 @@ public class GameConfigSO : ScriptableObject
 
     [Tooltip("Art + bố cục theo index, song song với levels. Builder sinh từ Art/Ingame.")]
     public LevelArtSO[] levelArts = new LevelArtSO[0];
+
+    [Tooltip("Ảnh thẻ level ở Home theo index (thumb_###.png). Chỗ trống = dùng ảnh mặc định. Builder đồng bộ.")]
+    public Sprite[] levelThumbs = new Sprite[0];
 
     [Header("Màu nền camera")]
     public Color backgroundColor = new Color(0.97f, 0.80f, 0.70f);

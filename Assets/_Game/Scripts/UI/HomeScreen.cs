@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Màn Home (GDD 1, 2.6): trang Sticker Book theo chapter, mỗi trang 4 thẻ level; chuyển chapter bằng prev/next.
+/// Màn Home (GDD 1, 2.6): trang Sticker Book theo chapter, mỗi trang 6 thẻ level (lưới 2x3); chuyển chapter bằng prev/next.
 /// Nút Play = chơi level đang mở cao nhất. Màn nền: không tính là popup.
 /// </summary>
 public class HomeScreen : UICanvas

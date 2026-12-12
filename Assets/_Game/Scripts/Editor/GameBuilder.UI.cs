@@ -113,6 +113,14 @@ public static partial class GameBuilder
 
     #region Home
 
+    /// <summary>Số thẻ level trên một trang Home = số level mỗi chapter (GameConfig.levelsPerChapter).</summary>
+    const int HomeCardsPerPage = 6;
+
+    // Thẻ polaroid: khung 475x515 px, ô ảnh x 57..419, y 64..370 (tính từ góc trên trái).
+    const float CardScale = 0.7f;
+    static readonly Vector2 CardWindowPx = new Vector2(362, 306);
+    static readonly Vector2 CardWindowCenterPx = new Vector2(0, 40);   // lệch so với tâm khung (lên trên)
+
     static void BuildHome(Ctx ctx)
     {
         var ui = NewCanvasRoot<HomeScreen>("HomeScreen");
@@ -128,30 +136,35 @@ public static partial class GameBuilder
             new Vector2(160, 80), TextAlignmentOptions.Center, FontStyles.Bold);
         ui.btnSetting = ArtButton(safe, "btn-setting", ctx.btnSettingGear, TopRight, new Vector2(-90, -85), 1.1f, ctx, null, out _);
 
-        ArtImage(safe, "logo", ctx.logo, TopCenter, new Vector2(0, -265), 0.5f);
+        ArtImage(safe, "logo", ctx.logo, TopCenter, new Vector2(0, -170), 0.4f);
 
-        // Trang Sticker Book (chapter)
-        var page = ArtImage(safe, "page", ctx.page, Center, new Vector2(0, -50), 0.95f);
-        var pageT = page.transform;
-        ArtImage(pageT, "chapter-underline", ctx.chapterUnderline, TopCenter, new Vector2(0, -110), 1.1f);
-        ui.chapterText = Txt(pageT, "chapter", "Chapter 1", 56, ColText, new Vector2(0, -62), new Vector2(760, 90),
-            anchor: TopCenter);
-        ui.pageText = Txt(pageT, "page-number", "1/1", 36, ColText, new Vector2(0, 60), new Vector2(300, 60),
-            FontStyles.Normal, BottomCenter);
+        // Ruy băng tên chapter
+        var ribbon = ArtImage(safe, "chapter-ribbon", ctx.chapterRibbon, Center, new Vector2(0, 570), 0.72f);
+        ui.chapterText = Txt(ribbon.transform, "chapter", "Chapter 1 · Suitcase", 44, ColText, new Vector2(0, 4),
+            new Vector2(ribbon.rectTransform.sizeDelta.x * 0.78f, 70));
+        ui.chapterText.enableAutoSizing = true;
+        ui.chapterText.fontSizeMin = 26;
+        ui.chapterText.fontSizeMax = 44;
+        ui.chapterText.textWrappingMode = TextWrappingModes.NoWrap;
 
-        ui.cards = new HomeLevelCard[4];
-        var slots = new[] { new Vector2(-190, 185), new Vector2(190, 185), new Vector2(-190, -265), new Vector2(190, -265) };
+        // Lưới 2 cột x 3 hàng
+        ui.cards = new HomeLevelCard[HomeCardsPerPage];
+        float[] rowsY = { 290, -85, -460 };
         for (int i = 0; i < ui.cards.Length; i++)
         {
-            ui.cards[i] = BuildLevelCard(pageT, "card" + i, slots[i], ctx);
+            var pos = new Vector2(i % 2 == 0 ? -185 : 185, rowsY[i / 2]);
+            ui.cards[i] = BuildLevelCard(safe, "card" + i, pos, i, ctx);
         }
 
-        ui.btnPrev = ArtButton(safe, "btn-prev", ctx.btnPrev, Center, new Vector2(-470, -50), 1f, ctx, null, out _);
-        ui.btnNext = ArtButton(safe, "btn-next", ctx.btnNext, Center, new Vector2(470, -50), 1f, ctx, null, out _);
+        ui.pageText = Txt(safe, "page-number", "1/1", 30, ColText, new Vector2(0, -672), new Vector2(300, 44),
+            FontStyles.Bold);
+
+        ui.btnPrev = ArtButton(safe, "btn-prev", ctx.btnPrev, Center, new Vector2(-470, -85), 1f, ctx, null, out _);
+        ui.btnNext = ArtButton(safe, "btn-next", ctx.btnNext, Center, new Vector2(470, -85), 1f, ctx, null, out _);
 
         // Dưới: Sticker Book + Play
-        ui.btnSticker = ArtButton(safe, "btn-sticker", ctx.btnSticker, BottomLeft, new Vector2(130, 190), 0.8f, ctx, null, out _);
-        ui.btnPlay = ArtButton(safe, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(40, 190), 1f, ctx, "Level 1",
+        ui.btnSticker = ArtButton(safe, "btn-sticker", ctx.btnSticker, BottomLeft, new Vector2(130, 150), 0.8f, ctx, null, out _);
+        ui.btnPlay = ArtButton(safe, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(40, 150), 1f, ctx, "Level 1",
             out ui.playLabel, 64);
         ui.playImage = (Image)ui.btnPlay.targetGraphic;
         ui.playSprite = ctx.btnPlay;
@@ -160,32 +173,56 @@ public static partial class GameBuilder
         SavePrefab(ui.gameObject, UICanvasDir + "/HomeScreen.prefab");
     }
 
-    static HomeLevelCard BuildLevelCard(Transform parent, string name, Vector2 pos, Ctx ctx)
+    static HomeLevelCard BuildLevelCard(Transform parent, string name, Vector2 pos, int slot, Ctx ctx)
     {
         var root = NewUI(name, parent);
-        Place(root, Center, Center, pos, new Vector2(300, 420));
+        Vector2 frameSize = ctx.cardFrame != null ? ctx.cardFrame.rect.size * CardScale : new Vector2(332, 360);
+        Place(root, Center, Center, pos, frameSize);
+        root.transform.localRotation = Quaternion.Euler(0, 0, slot % 2 == 0 ? 1.5f : -1.5f);
         var card = root.AddComponent<HomeLevelCard>();
-        card.lockedSprite = ctx.cardLocked;
-        card.currentSprite = ctx.cardCurrent;
-        card.doneSprite = ctx.cardDone;
+        card.frameSprite = ctx.cardFrame;
+        card.currentFrameSprite = ctx.cardFrameCurrent;
+        card.doneBadge = ctx.badgeDone;
+        card.playBadge = ctx.badgePlay;
+        card.adLockBadge = ctx.badgeAdLock;
+        card.defaultThumb = ctx.thumbDefault;
+        card.grayMaterial = ctx.grayMaterial;
 
-        var frame = ArtImage(root.transform, "frame", ctx.cardCurrent, Center, new Vector2(0, 30), 1.05f, true);
-        frame.preserveAspect = true;
-        card.frame = frame;
-        card.button = frame.gameObject.AddComponent<Button>();
-        card.button.targetGraphic = frame;
+        // Ảnh level nằm SAU khung: ô ảnh của khung trong suốt, ảnh tràn 8 px dưới viền ô.
+        var thumbGo = NewUI("thumb", root.transform);
+        Place(thumbGo, Center, Center, CardWindowCenterPx * CardScale, CardWindowPx * CardScale + new Vector2(8, 8));
+        card.thumb = AddImage(thumbGo, ctx.thumbDefault, Color.white, false);
+        card.thumb.raycastTarget = false;
 
-        var badge = ArtImage(frame.transform, "badge", ctx.cardBadge, TopLeft, new Vector2(40, -40), 0.9f);
-        card.numberText = AddTextAt(badge.transform, "number", "1", 46, ColText, Center, new Vector2(0, -8),
+        var frameGo = NewUI("frame", root.transform);
+        Stretch((RectTransform)frameGo.transform);
+        card.frame = AddImage(frameGo, ctx.cardFrame, Color.white, false);
+        card.frame.raycastTarget = true;
+        card.button = frameGo.AddComponent<Button>();
+        card.button.targetGraphic = card.frame;
+
+        var tape = ArtImage(root.transform, "tape", slot % 2 == 0 ? ctx.tapePink : ctx.tapeMint, TopCenter,
+            new Vector2(20, 0), 0.36f);
+        tape.rectTransform.localRotation = Quaternion.Euler(0, 0, slot % 2 == 0 ? -4f : 3f);
+
+        var tag = ArtImage(root.transform, "tag", ctx.cardTag, TopLeft, new Vector2(42, -38), 0.5f);
+        card.numberText = AddTextAt(tag.transform, "number", "1", 46, ColText, Center, new Vector2(0, -2),
             new Vector2(80, 60), TextAlignmentOptions.Center, FontStyles.Bold);
 
-        card.lockIcon = ArtImage(frame.transform, "lock", ctx.lockIcon, Center, new Vector2(0, 10), 1.2f).gameObject;
-        card.starRow = BuildStarRow(frame.transform, "stars", new Vector2(0, 30), 62, 6, ctx, BottomCenter);
-        card.titleText = Txt(root.transform, "title", "Weekend Escape", 38, ColText, new Vector2(0, 26), new Vector2(340, 56),
-            anchor: BottomCenter);
+        Vector2 windowBR = (CardWindowCenterPx + new Vector2(CardWindowPx.x / 2f, -CardWindowPx.y / 2f)) * CardScale;
+        card.badge = ArtImage(root.transform, "badge", ctx.badgeAdLock, Center, windowBR + new Vector2(-20, 24), 0.5f);
+        card.badge.preserveAspect = true;
+
+        // Chữ trong dải dưới của khung (y 370..497 px)
+        float captionY = -(257.5f - 433f) * -1f * CardScale;   // = -(433 - 257.5) * CardScale
+        card.titleText = Txt(root.transform, "title", "WEEKEND ESCAPE", 30, ColText, new Vector2(0, -captionY - 0f),
+            new Vector2(frameSize.x * 0.82f, 50));
+        card.titleText.enableAutoSizing = true;
+        card.titleText.fontSizeMin = 18;
+        card.titleText.fontSizeMax = 30;
+        card.titleText.textWrappingMode = TextWrappingModes.NoWrap;
         return card;
     }
-
     #endregion
 
     #region HUD
