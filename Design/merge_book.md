@@ -2310,7 +2310,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #2: kéo `daongan_1x2` lên `duiheomuoi_3x2` — daongan_1x2 hết lượt
   → còn 8 món lên bảng: `banhphomaicatgoc_1x1`[1], `batduachuotcatlat_1x1`[1], `battraicay_1x1`[1], `diabanhmadeline_1x2`[2], `diabanhmicatlat_1x2`[2], `diabanhsconemini_1x2`[2], `lomutdau01_1x1`[1], `nhieubonghoathitheomuoi_2x2`[4] — 14/16 ô (dư 2)
 
-## L123 · afternoonbreak-c — "Matcha, Cafe & Croissant" (Afternoon Break)
+## L123 · afternoonbreak-c — "Matcha Cafe" (Afternoon Break)
 - **Bảng:** 4 ô — Grid_1 3x2 (4 ô)
 - **Khay 4x4:** `mayphacafe_2x2`[4] (KHÓA), `batbotcafe_1x1`[1], `batbotmatcha_1x1`[1], `amnuoc_2x2`[4], `hopsuaoatmilk_1x2`[2], `cocthuytinh01_1x1`[1], `maydanhcafecamtay_1x2`[2]  → tổng 15 ô
 - **Công thức (5/5 dùng được):**
