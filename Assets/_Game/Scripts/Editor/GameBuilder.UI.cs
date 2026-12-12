@@ -323,9 +323,10 @@ public static partial class GameBuilder
     static void BuildPopupWin(Ctx ctx)
     {
         var ui = NewCanvasRoot<PopupWin>("PopupWin");
-        ui.isAnimFadeBg = false;
-        var bg = CoverImage(ui.transform, "bg", Art(WinArt + "bg_win.png", null));
-        bg.raycastTarget = true;   // chặn chạm xuống gameplay
+        // Nền đen mờ như các popup khác (thấy màn game phía sau); raycast chặn chạm xuống gameplay.
+        var bg = NewUI("bg", ui.transform);
+        Stretch((RectTransform)bg.transform);
+        AddImage(bg, null, ColOverlay, false);
 
         var safe = NewSafeArea(ui.transform);
         var content = NewUI("Container", safe);
@@ -337,6 +338,7 @@ public static partial class GameBuilder
             new Vector2(1000, 140));
         title.textWrappingMode = TextWrappingModes.NoWrap;
         title.characterSpacing = 4;
+        if (ctx.outlineFont != null) title.fontSharedMaterial = ctx.outlineFont;
 
         // Thẻ ảnh kiểu bài đăng
         ui.sparkleSprite = Art("UI/08_Thang_Win/6_hieu_ung/WinSparkle.png", null);
@@ -370,11 +372,13 @@ public static partial class GameBuilder
         var heart = ArtImage(root, "reward-heart", ctx.heartOn, Center, new Vector2(-215, -330), 1f);
         heart.preserveAspect = true;
         heart.rectTransform.sizeDelta = new Vector2(100, 100);
-        ui.starRewardText = AddTextAt(root, "reward-heart-text", "+3", 72, ColText, Center, new Vector2(-70, -330),
+        ui.starRewardText = AddTextAt(root, "reward-heart-text", "+3", 72, ColLight, Center, new Vector2(-70, -330),
             new Vector2(180, 100), TextAlignmentOptions.Left, FontStyles.Bold);
+        if (ctx.outlineFont != null) ui.starRewardText.fontSharedMaterial = ctx.outlineFont;
         ArtImage(root, "reward-coin", Art(WinArt + "ic_coin.png", null), Center, new Vector2(75, -330), 0.9f);
-        ui.rewardText = AddTextAt(root, "reward-coin-text", "+10", 72, ColText, Center, new Vector2(235, -330),
+        ui.rewardText = AddTextAt(root, "reward-coin-text", "+10", 72, ColLight, Center, new Vector2(235, -330),
             new Vector2(200, 100), TextAlignmentOptions.Left, FontStyles.Bold);
+        if (ctx.outlineFont != null) ui.rewardText.fontSharedMaterial = ctx.outlineFont;
 
         ui.btnNext = ArtButton(root, "btn-next", ctx.btnNextBaked, Center, new Vector2(0, -560), 1f, ctx, "Next", out _, 72);
 
