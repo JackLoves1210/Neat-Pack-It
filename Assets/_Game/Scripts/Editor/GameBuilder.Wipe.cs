@@ -18,9 +18,24 @@ public static partial class GameBuilder
         Stretch((RectTransform)coverGo.transform);
         wipe.cover = AddImage(coverGo, null, Color.white, false);
         wipe.cover.raycastTarget = true;
+        coverGo.SetActive(false);   // chỉ bật lúc đang chuyển cảnh; để bật thì màn trắng che hết scene trong Editor
         wipe.shader = Shader.Find("NeatPack/UIShapeWipe");
         if (wipe.shader == null) Debug.LogWarning($"[{GameInfo.Name}] Chưa có shader NeatPack/UIShapeWipe — chuyển cảnh sẽ chỉ mờ dần.");
         wipe.shape = UnityEditor.AssetDatabase.LoadAssetAtPath<Texture2D>(ArtDir + "/UI/" + WipeArtDir + "wipe_cat.png");
+        // Mọi ảnh pattern_*.png trong thư mục đều thành một hoạ tiết nền (thêm ảnh mới là có hoạ tiết mới).
+        var patterns = new System.Collections.Generic.List<Texture2D>();
+        string wipeDir = ArtDir + "/UI/" + WipeArtDir.TrimEnd('/');
+        if (System.IO.Directory.Exists(wipeDir))
+        {
+            var files = System.IO.Directory.GetFiles(wipeDir, "pattern_*.png");
+            System.Array.Sort(files, System.StringComparer.Ordinal);
+            foreach (string f in files)
+            {
+                var tex = UnityEditor.AssetDatabase.LoadAssetAtPath<Texture2D>(f.Replace('\\', '/'));
+                if (tex != null) patterns.Add(tex);
+            }
+        }
+        wipe.patterns = patterns.ToArray();
 
         // Ads break: nền nâu tối, mèo, bảng chữ, vòng chấm xoay
         var ads = NewUI("ads-break", canvasGo.transform);

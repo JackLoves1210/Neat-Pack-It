@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// Level mở khoá sớm bằng xem quảng cáo (popup PopupUnlock). Lưu theo stageId nên đổi thứ tự level không lệch.
+/// Level mở khoá sớm bằng xem quảng cáo (PopupLevelInfo ở trạng thái khoá). Lưu theo stageId nên đổi thứ tự level không lệch.
 /// Lưu riêng ở PlayerPrefs để không đụng cấu trúc PlayerData.
 /// </summary>
 public static class EarlyUnlock

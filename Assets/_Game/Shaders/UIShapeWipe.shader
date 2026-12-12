@@ -9,6 +9,8 @@ Shader "NeatPack/UIShapeWipe"
         _MaskTex ("Hole Shape (alpha)", 2D) = "white" {}
         _Hole ("Hole: centre x, centre y, height (screen heights), shape aspect", Vector) = (0.5, 0.5, 0, 1)
         _Aspect ("Screen width / height", Float) = 0.5625
+        _PatternTex ("Pattern tile (alpha)", 2D) = "black" {}
+        _Pattern ("Pattern: tiles per screen height, offset x, offset y, strength", Vector) = (4.5, 0, 0, 0)
 
         _StencilComp ("Stencil Comparison", Float) = 8
         _Stencil ("Stencil ID", Float) = 0
@@ -82,6 +84,8 @@ Shader "NeatPack/UIShapeWipe"
             sampler2D _MaskTex;
             float4 _Hole;
             float _Aspect;
+            sampler2D _PatternTex;
+            float4 _Pattern;
 
             v2f vert(appdata_t v)
             {
@@ -98,6 +102,9 @@ Shader "NeatPack/UIShapeWipe"
             fixed4 frag(v2f i) : SV_Target
             {
                 half4 c = i.color;
+                // Hoạ tiết lặp, sáng hơn nền một chút, trôi chéo (frac: ảnh không cần wrap Repeat; mép ô trong suốt nên không lộ đường nối)
+                float2 puv = float2(i.texcoord.x * _Aspect, i.texcoord.y) * _Pattern.x + _Pattern.yz;
+                c.rgb = lerp(c.rgb, half3(1, 1, 1), tex2D(_PatternTex, frac(puv)).a * _Pattern.w);
                 float2 p = i.texcoord - _Hole.xy;
                 p.x *= _Aspect;                                  // về đơn vị "chiều cao màn" để hình không méo
                 p /= max(_Hole.z, 0.0001);

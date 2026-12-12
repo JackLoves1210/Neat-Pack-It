@@ -145,6 +145,8 @@ public class HomeScreen : UICanvas
             LevelManager.Ins.PlayProgressOrNotify();
             return;
         }
-        UIManager.Ins.OpenUI<PopupLevelInfo>().OnInitt(LevelManager.Ins.ProgressIndex);
+        // Nút "Level N" vào chơi thẳng, không qua popup thông tin (popup chỉ mở khi bấm vào thẻ level).
+        isClickedBtn = true;
+        LevelManager.Ins.PlayLevel(LevelManager.Ins.ProgressIndex);
     }
 }

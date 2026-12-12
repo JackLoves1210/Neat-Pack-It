@@ -6,7 +6,7 @@ using UnityEngine.UI;
 /// Thẻ polaroid một level trên trang chapter ở Home (6 thẻ / chapter):
 ///   đã thắng   : ảnh người chơi chụp lúc thắng (WinPhotoStore; chưa có thì ảnh vẽ sẵn) + huy hiệu tick xanh;
 ///   đang mở    : khung sáng vàng + ảnh màu + huy hiệu play;
-///   đang khoá  : ảnh che bí ẩn + tên "? ? ?" (thiếu ảnh che thì ảnh xám) + ổ khoá; bấm -> PopupUnlock (xem quảng cáo để mở sớm).
+///   đang khoá  : ảnh che bí ẩn + tên "? ? ?" (thiếu ảnh che thì ảnh xám) + ổ khoá; bấm -> PopupLevelInfo ở trạng thái khoá (xem quảng cáo để mở sớm).
 /// Bấm thẻ đã mở -> popup LevelInfo.
 /// </summary>
 public class HomeLevelCard : MonoBehaviour
@@ -77,7 +77,7 @@ public class HomeLevelCard : MonoBehaviour
     {
         if (!EarlyUnlock.IsOpen(levelIndex))
         {
-            PopupUnlock.Show(levelIndex, () => Setup(levelIndex));
+            UIManager.Ins.OpenUI<PopupLevelInfo>().OnInitt(levelIndex, () => Setup(levelIndex));
             return;
         }
         UIManager.Ins.OpenUI<PopupLevelInfo>().OnInitt(levelIndex);

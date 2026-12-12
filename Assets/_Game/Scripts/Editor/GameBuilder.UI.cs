@@ -21,7 +21,6 @@ public static partial class GameBuilder
         BuildPopupSetting(ctx);
         BuildPopupNotice(ctx);
         BuildWinOverlay(ctx);
-        BuildPopupUnlock(ctx);   // GameBuilder.Unlock.cs
         CreateGameUIPrefabs(ctx);   // GameBuilder.Game.cs
     }
 
@@ -436,6 +435,11 @@ public static partial class GameBuilder
         // 3 sao nằm trong dải dưới của polaroid (tâm dải thấp hơn tâm khung 175.5 px ảnh gốc), nghiêng theo ảnh.
         ui.starRow = BuildStarRow(photo.transform, "stars", new Vector2(0, -175.5f * photoScale), 66, 12, ctx, null,
             Art("UI/08_Thang_Win/2_icon/ic_star_slot.png", ctx.heartOff), 65f / 66f);
+        // Level đang khoá: ổ khoá nằm ở chỗ hàng sao (PopupLevelInfo bật/tắt).
+        var padlock = ArtImage(photo.transform, "lock", UI(ctx, "10_Trang_chu_Home/8_unlock/unlock_padlock.png"), Center,
+            new Vector2(0, -170f * photoScale), 0.34f);
+        ui.lockIcon = padlock.gameObject;
+        ui.lockIcon.SetActive(false);
 
         // Sticker nhỏ quanh ảnh (tim, sao dùng chung mọi level)
         Sprite heart = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>($"{ArtDir}/UI/{HomeChapterDir}/ch01/decor_5.png");
@@ -463,8 +467,17 @@ public static partial class GameBuilder
 
 
         ui.btnClose = ArtButton(popup, "btn-close", ctx.btnClose, TopRight, new Vector2(-18, -22), 0.85f, ctx, null, out _);
-        ui.btnPlay = ArtButton(popup, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(0, 128), 0.86f, ctx, "Play", out _, 76);
+        ui.btnPlay = ArtButton(popup, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(0, 128), 0.86f, ctx, "Play", out TMP_Text playLabel, 76);
         ((RectTransform)ui.btnPlay.transform).sizeDelta = new Vector2(390.44f, 163.3f);   // nút dẹt hơn tỉ lệ gốc của ảnh
+        ui.playLabel = playLabel;
+        playLabel.enableAutoSizing = true;   // "Unlock" dài hơn "Play"
+        playLabel.fontSizeMin = 40;
+        playLabel.fontSizeMax = 76;
+        // Icon video ở góc phải nút, chỉ bật khi nút là Unlock.
+        var adIcon = ArtImage(ui.btnPlay.transform, "ad-icon", UI(ctx, "10_Trang_chu_Home/8_unlock/unlock_video.png"), TopRight,
+            new Vector2(-34, -30), 0.42f);
+        ui.adIcon = adIcon.gameObject;
+        ui.adIcon.SetActive(false);
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupLevelInfo.prefab");
     }

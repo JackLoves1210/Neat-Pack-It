@@ -18,7 +18,23 @@ public class ScreenWipe : MonoBehaviour
     public Image cover;
     public Shader shader;
     public Texture2D shape;
-    public Color color = new Color(0.95f, 0.72f, 0.76f, 1f);
+    [Tooltip("Bảng màu nền; mỗi lần chuyển cảnh lấy màu kế tiếp")]
+    public Color[] colors =
+    {
+        new Color32(242, 184, 194, 255),   // hồng phấn
+        new Color32(246, 201, 168, 255),   // đào
+        new Color32(245, 222, 156, 255),   // vàng bơ
+        new Color32(188, 215, 176, 255),   // xanh lá xô thơm
+        new Color32(181, 211, 232, 255),   // xanh trời nhạt
+        new Color32(205, 191, 230, 255),   // tím oải hương
+    };
+    [Tooltip("Hoạ tiết lặp trên nền; mỗi lần chuyển cảnh chọn ngẫu nhiên một cái")]
+    public Texture2D[] patterns;
+    [Tooltip("Số ô hoạ tiết theo chiều cao màn")]
+    public float patternTiles = 4.5f;
+    [Range(0f, 1f)] public float patternStrength = 0.28f;
+    [Tooltip("Tốc độ trôi của hoạ tiết (ô / giây)")]
+    public Vector2 patternSpeed = new Vector2(0.10f, 0.07f);
     [Tooltip("Cỡ lỗ lúc mở hết, tính theo chiều cao màn (đủ lớn để lỗ rộng hơn cả màn)")]
     public float openSize = 3.4f;
     public float closeTime = 0.38f;
@@ -36,9 +52,15 @@ public class ScreenWipe : MonoBehaviour
     static readonly int HoleId = Shader.PropertyToID("_Hole");
     static readonly int AspectId = Shader.PropertyToID("_Aspect");
     static readonly int MaskId = Shader.PropertyToID("_MaskTex");
+    static readonly int PatternTexId = Shader.PropertyToID("_PatternTex");
+    static readonly int PatternId = Shader.PropertyToID("_Pattern");
 
     Material mat;
     bool busy;
+    Color color = Color.white;
+    int colorIndex = -1;
+    int patternIndex = -1;
+    bool hasPattern;
 
     public static bool Busy => Ins != null && Ins.busy;
 
@@ -54,7 +76,6 @@ public class ScreenWipe : MonoBehaviour
             mat.SetTexture(MaskId, shape);
             cover.material = mat;
         }
-        cover.color = color;
         cover.gameObject.SetActive(false);
         if (adsGroup != null) adsGroup.gameObject.SetActive(false);
     }
@@ -84,6 +105,7 @@ public class ScreenWipe : MonoBehaviour
     IEnumerator IERun(Action<Action> swap, bool adsBreak)
     {
         busy = true;
+        NextLook();
         cover.gameObject.SetActive(true);
         yield return Hole(openSize, 0f, closeTime, true);
 
@@ -113,6 +135,26 @@ public class ScreenWipe : MonoBehaviour
         yield return Hole(0f, openSize, openTime, false);
         cover.gameObject.SetActive(false);
         busy = false;
+    }
+
+    /// <summary>Đổi màu nền (xoay vòng, bắt đầu ngẫu nhiên) và hoạ tiết (ngẫu nhiên, không lặp lại cái vừa dùng).</summary>
+    void NextLook()
+    {
+        if (colors != null && colors.Length > 0)
+        {
+            colorIndex = colorIndex < 0 ? UnityEngine.Random.Range(0, colors.Length) : (colorIndex + 1) % colors.Length;
+            color = colors[colorIndex];
+        }
+        cover.color = color;
+
+        hasPattern = false;
+        if (mat == null || patterns == null || patterns.Length == 0) return;
+        int pick = UnityEngine.Random.Range(0, patterns.Length);
+        if (pick == patternIndex && patterns.Length > 1) pick = (pick + 1) % patterns.Length;
+        patternIndex = pick;
+        if (patterns[pick] == null) return;
+        mat.SetTexture(PatternTexId, patterns[pick]);
+        hasPattern = true;
     }
 
     IEnumerator Hole(float from, float to, float time, bool closing)
@@ -159,6 +201,11 @@ public class ScreenWipe : MonoBehaviour
 
     void Update()
     {
+        if (mat != null && cover.gameObject.activeSelf)
+        {
+            Vector2 o = patternSpeed * Time.unscaledTime;
+            mat.SetVector(PatternId, new Vector4(patternTiles, o.x % 1f, o.y % 1f, hasPattern ? patternStrength : 0f));
+        }
         if (adsGroup == null || !adsGroup.gameObject.activeSelf) return;
         float time = Time.unscaledTime;
         // Vòng chấm xoay từng nấc 45 độ; mèo nhún nhẹ.
