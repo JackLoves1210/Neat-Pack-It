@@ -163,7 +163,7 @@ MonoBehaviour:
   wrongMarkSprite: {fileID: 21300000, guid: 9fffd910f00deca4aa6c983853331e0d, type: 3}
   cellColor: {r: 1, g: 1, b: 1, a: 0.18}
   slotColor: {r: 0.32, g: 0.27, b: 0.22, a: 0.3}
-  slotInset: 0.03
+  slotInset: 0.01
   validColor: {r: 0.45, g: 0.9, b: 0.45, a: 0.55}
   invalidColor: {r: 0.95, g: 0.35, b: 0.35, a: 0.55}
   trashBinSprite: {fileID: 21300000, guid: 35be8a70eeac85f4891072b8a08de301, type: 3}

@@ -209,6 +209,7 @@ public class WinSequence : MonoBehaviour
         float k = art.container != null && art.container.bounds.size.x > 0f
             ? art.containerWidth / art.container.bounds.size.x
             : 0.5f;
+        k *= art.winDecorScale > 0f ? art.winDecorScale : 1f;
         float maxSide = board.CellSize * decorMaxCells;
 
         float halfH = cam.orthographicSize, halfW = halfH * cam.aspect;
@@ -228,12 +229,16 @@ public class WinSequence : MonoBehaviour
         items.Sort((a, b) => (b.size.x * b.size.y).CompareTo(a.size.x * a.size.y));   // món to xếp trước
 
         var placed = new List<(Sprite sprite, Rect rect)>();
-        foreach (var it in items)
+        // Mỗi món có một điểm neo trên chu vi hộp, rải đều theo tỉ lệ vàng (món to không dồn một phía) -> đồ bao quanh hộp.
+        for (int n = 0; n < items.Count; n++)
         {
+            var it = items[n];
             Vector2 size = it.size;
+            float frac = Mathf.Repeat(0.08f + n * 0.618034f, 1f);
             for (int attempt = 0; attempt < 3; attempt++, size *= 0.8f)
             {
-                if (TryPlace(size, view, block, placed, out var r)) { placed.Add((it.sprite, r)); break; }
+                Vector2 anchor = PerimeterPoint(block, frac, size);
+                if (TryPlace(size, view, block, placed, anchor, out var r)) { placed.Add((it.sprite, r)); break; }
             }
         }
 
@@ -277,8 +282,22 @@ public class WinSequence : MonoBehaviour
         return Mathf.Repeat(135f - a, 360f);
     }
 
-    /// <summary>Chọn chỗ sát hộp nhất, không đè hộp/món khác, ưu tiên tản đều.</summary>
-    static bool TryPlace(Vector2 size, Rect view, Rect block, List<(Sprite sprite, Rect rect)> placed, out Rect best)
+    /// <summary>Chọn chỗ gần điểm neo và sát hộp nhất, không đè hộp/món khác, ưu tiên tản đều.</summary>
+    /// <summary>Điểm trên chu vi hộp (nới ra nửa cỡ món), frac 0..1 đi theo chiều kim đồng hồ từ góc trên-trái.</summary>
+    static Vector2 PerimeterPoint(Rect block, float frac, Vector2 size)
+    {
+        var r = Rect.MinMaxRect(block.xMin - size.x * 0.5f, block.yMin - size.y * 0.5f, block.xMax + size.x * 0.5f, block.yMax + size.y * 0.5f);
+        float d = frac * 2f * (r.width + r.height);
+        if (d < r.width) return new Vector2(r.xMin + d, r.yMax);
+        d -= r.width;
+        if (d < r.height) return new Vector2(r.xMax, r.yMax - d);
+        d -= r.height;
+        if (d < r.width) return new Vector2(r.xMax - d, r.yMin);
+        d -= r.width;
+        return new Vector2(r.xMin, r.yMin + d);
+    }
+
+    static bool TryPlace(Vector2 size, Rect view, Rect block, List<(Sprite sprite, Rect rect)> placed, Vector2 anchor, out Rect best)
     {
         best = default;
         float bestScore = float.MaxValue;
@@ -300,7 +319,7 @@ public class WinSequence : MonoBehaviour
                 spread = Mathf.Min(spread, Vector2.Distance(r.center, p.rect.center));
             }
             if (clash) continue;
-            float score = Gap(r, block) - 0.15f * spread;
+            float score = Vector2.Distance(r.center, anchor) + 0.6f * Gap(r, block) - 0.15f * spread;
             if (score < bestScore) { bestScore = score; best = r; }
         }
         return bestScore < float.MaxValue;

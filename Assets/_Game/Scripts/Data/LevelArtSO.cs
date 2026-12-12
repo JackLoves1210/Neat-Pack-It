@@ -65,6 +65,9 @@ public class LevelArtSO : ScriptableObject
     [Tooltip("Đồ trang trí bay vào quanh bàn lúc thắng (art 4_trang_tri_khi_thang). Vị trí do WinSequence tự xếp.")]
     public Sprite[] winDecor = new Sprite[0];
 
+    [Tooltip("Hệ số phóng đồ trang trí lúc thắng. Khung có ảnh to (tỉ lệ world/pixel nhỏ) thì tăng lên để món không bị bé.")]
+    public float winDecorScale = 1f;
+
     public Sprite GetBlockSprite(string defId)
     {
         foreach (var b in blocks) if (b.defId == defId) return b.sprite;

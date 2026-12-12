@@ -20,7 +20,8 @@ tpl=open(sys.argv[3] if len(sys.argv)>3 else os.path.join(TOOLS,'unity','drag.cs
 def run(*a): return subprocess.run(M+list(a),capture_output=True,text=True,encoding='utf-8',cwd=ROOT).stdout.strip()
 def code(src):
     open(TMP,'w',encoding='utf-8').write(src); return run('code',TMP)
-def snap(name): run('snapshot','540','960',os.path.join(OUT,name).replace('\\','/'))
+SW,SH=os.environ.get('SNAP','540x960').split('x')
+def snap(name): run('snapshot',SW,SH,os.path.join(OUT,name).replace('\\','/'))
 n=int(sys.argv[1]); sol=open(sys.argv[2],encoding='utf-8').read().splitlines()[1:]
 print(code(f'LevelManager.Ins.PlayLevel({n-1}); return "play";')); time.sleep(7)   # chờ intro level
 # Tắt đọc chuột thật để chuột/Editor không chen vào thao tác giả lập

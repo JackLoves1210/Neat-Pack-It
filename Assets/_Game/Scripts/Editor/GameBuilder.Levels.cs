@@ -52,6 +52,8 @@ public static partial class GameBuilder
         public string containerName;
         /// <summary>Tên file phần trước (vẽ đè đồ, căn đáy-giữa + frontPx). null = file "*_top*" đầu tiên; "" = không có.</summary>
         public string frontName;
+        /// <summary>Hệ số phóng đồ trang trí lúc thắng (0 = 1). Tăng khi ảnh khung to khiến món trang trí bị bé.</summary>
+        public float decorScale;
     }
 
     /// <summary>
@@ -139,8 +141,8 @@ public static partial class GameBuilder
         {
             containerName = "valiconvit",
             containerCenter = new Vector2(0f, 2.5f),
-            cellPx = 202f,
-            grids = { ["Grid_1"] = new Vector2(0f, 86f) },
+            cellPx = 196f,   // 196 (trước 202): 4 hàng ô vừa chiều cao đáy vali, hàng trên không chờm lên thành sau
+            grids = { ["Grid_1"] = new Vector2(2.5f, 71f) },
             frontPx = new Vector2(0f, 28f),
             underlays = { ["BG22_2"] = new Vector2(-40f, -60f) },
         },
@@ -389,6 +391,7 @@ public static partial class GameBuilder
             cellPx = 225f,
             grids = { ["Grid_1"] = new Vector2(-6.5f, 274.5f), ["Grid_2"] = new Vector2(-20f, -333.5f) },
             frontPx = new Vector2(19f, 43f),
+            decorScale = 1.25f,
         },
         // validulich 1899x1367 mở ngang: nửa trái (680x905, tâm (-458.5, -19)), nửa phải (686x906, tâm (440.5, -8.5)) -> 2 lưới 3x4 ô 226 px.
         // BG24_2 = khăn lót dưới vali.
@@ -400,6 +403,7 @@ public static partial class GameBuilder
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(-458.5f, -19f), ["Grid_2"] = new Vector2(440.5f, -8.5f) },
             frontPx = new Vector2(-8.5f, 37f),
+            decorScale = 1.6f,
             underlays = { ["BG24_2"] = new Vector2(0f, -40f) },
         },
         // hopgodungcongcu 1255x1464: lòng 1078x1031 tâm (-2.5, 140.5) -> 4x4 ô 255 px.
@@ -493,6 +497,7 @@ public static partial class GameBuilder
     {
         TryGetLayout(model.stageId, out var ov);
         if (ov != null && ov.cellSize > 0f) art.cellSize = ov.cellSize;
+        art.winDecorScale = ov != null && ov.decorScale > 0f ? ov.decorScale : 1f;
         float pitch = art.cellSize + art.cellGap;
         var boardGrids = new List<GridModel>();
         GridModel tray = null;

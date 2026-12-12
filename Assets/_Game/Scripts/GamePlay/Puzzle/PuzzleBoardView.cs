@@ -49,7 +49,7 @@ public class PuzzleBoardView : MonoBehaviour
     [Tooltip("Màu ô trống trong hộp: khối bo góc tối mờ. Trường mới, scene level cũ chưa lưu nên lấy giá trị này.")]
     public Color slotColor = new Color(0.32f, 0.27f, 0.22f, 0.3f);
     [Tooltip("Phần cạnh ô thu vào (tỉ lệ cạnh ô) để giữa các ô có khe rõ")]
-    [Range(0f, 0.2f)] public float slotInset = 0.03f;
+    [Range(0f, 0.2f)] public float slotInset = 0.01f;
     [Tooltip("Rê món lại gần món ghép được thì món đích phồng/phát sáng. Tắt = không gợi ý, người chơi tự tìm cặp ghép")]
     public bool showCombineHint = false;
 
