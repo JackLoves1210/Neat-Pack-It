@@ -117,13 +117,16 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(-173f, -8f), ["Grid_2"] = new Vector2(248f, -8f) },
             trayCenter = new Vector2(0f, -3.7f),
         },
-        // valinhohaingan 1231x960: 2 ngăn, đáy ngăn trái x 90..530, phải x 665..1108, y 140..780 (từ đỉnh).
+        // valinhohaingan 1219x1030 (vali kéo xanh tím mở đôi, nhìn thẳng có chiều sâu): 2 nửa 2x3 ô 215 px,
+        // nửa trái x 87..517, nửa phải x 642..1072, y 212..857 (từ đỉnh) -> tâm lưới (-307.5, -19.5) và (247.5, -19.5).
+        // valinhohaingan_top 1219x173 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô lát vào lưới.
         ["suitcase-b"] = new LayoutOverride
         {
+            containerName = "valinhohaingan",
             containerCenter = new Vector2(0f, 2.3f),
+            itemScale = 1.07f,   // đồ to hơn ô một chút, trông chật kín vali
             cellPx = 215f,
-            grids = { ["Grid_1"] = new Vector2(-305f, 20f), ["Grid_2"] = new Vector2(271f, 20f) },
-            frontPx = new Vector2(-10f, 30f),
+            grids = { ["Grid_1"] = new Vector2(-307.5f, -19.5f), ["Grid_2"] = new Vector2(247.5f, -19.5f) },
         },
         // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x208, túi ~225 px), ngăn dưới 5x3.
         // 3 túi phải chứa Grid_2/4/5 (túi 1-2 để trống như ảnh thắng). Khung cao -> ô nhỏ hơn.
@@ -142,16 +145,18 @@ public static partial class GameBuilder
             },
             overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 338f) },
         },
-        // valiconvit 953x1041: vali chữ L, lòng 4x4 bỏ góc trên-trái 2x2 (ô ~202 px), tâm lưới (0, 86).
-        // valiconvit_top khớp ở dy 783 (mặc định 811) -> lệch lên 28 px. BG22_2 = thảm lót dưới vali.
+        // valiconvit 1151x1317 (vali vàng chữ L, nhìn thẳng có chiều sâu): lưới 4x4 bỏ góc trên-trái 2x2, ô 240 px,
+        // cả lưới x 92..1052, y 146..1106 (từ đỉnh) -> tâm lưới (-3.5, 32.5). valiconvit_top 1151x211 căn đáy-giữa khớp sẵn.
+        // khung_o = ảnh một ô lát vào lưới. BG22_2 = thảm lót dưới vali (phóng 1.22 để giữ cỡ cũ khi ảnh vali to hơn).
         ["suitcase-d"] = new LayoutOverride
         {
             containerName = "valiconvit",
-            containerCenter = new Vector2(0f, 2.5f),
-            cellPx = 196f,   // 196 (trước 202): 4 hàng ô vừa chiều cao đáy vali, hàng trên không chờm lên thành sau
-            grids = { ["Grid_1"] = new Vector2(2.5f, 71f) },
-            frontPx = new Vector2(0f, 28f),
-            underlays = { ["BG22_2"] = new Vector2(-40f, -60f) },
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,   // đồ to hơn ô một chút, trông chật kín vali
+            cellSize = 1.2f,     // vali mới cao hơn: thu nhỏ chút để không chạm thanh thời gian và khay đồ
+            cellPx = 240f,
+            grids = { ["Grid_1"] = new Vector2(-3.5f, 32.5f) },
+            underlays = { ["BG22_2"] = new Vector3(-49f, -73f, 1.22f) },
         },
         // hopquasinhnhat 1121x994: lòng hộp (giấy rơm) x 84..1036, y 112..770 (từ đỉnh) -> 4x3 ô ~228 px, tâm (0, 56).
         // _top khớp ở dy 741 (mặc định 791). Thiệp "Happy" (3_trang_tri, 2x1) nằm cố định ở 2 ô dưới-phải (inactive).
@@ -383,35 +388,41 @@ public static partial class GameBuilder
             frontPx = new Vector2(0.5f, 58f),
             overlays = { ["tuiskincare_top"] = new Vector2(-2.5f, 330f) },
         },
-        // valimuadong 1150x1187: lòng 925x819 tâm (15.5, 50) -> 4x4 ô 205 px.
+        // valimuadong 1081x1257 (vali hồng đất, nhìn thẳng có chiều sâu): lưới 4x4 ô 204 px, đáy x 154..970, y 245..1061 (từ đỉnh)
+        // -> tâm lưới (21.5, -24.5). valimuadong_top 1081x196 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô lát vào lưới.
         ["travel-f"] = new LayoutOverride
         {
+            containerName = "valimuadong",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 205f,
-            grids = { ["Grid_1"] = new Vector2(15f, 45f) },
-            frontPx = new Vector2(-3.5f, 29f),
+            itemScale = 1.07f,   // đồ to hơn ô một chút, trông chật kín vali
+            cellSize = 1.2f,     // vali mới cao hơn: thu nhỏ chút để không chạm thanh thời gian và khay đồ
+            cellPx = 204f,
+            grids = { ["Grid_1"] = new Vector2(21.5f, -24.5f) },
         },
-        // validulich2 1363x1385: nắp (906x456, tâm (-6.5, 274.5)) + ngăn dưới (907x474, tâm (-20, -333.5)) -> 2 lưới 4x2 ô 225 px.
+        // validulich2 1221x1242 (vali xanh bạc hà, hai ngăn xếp dọc có chiều sâu): 2 lưới 4x2 ô 210 px,
+        // Grid_1 tâm (14.5, 268), Grid_2 tâm (14.5, -323). validulich2_top 1221x88 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
         ["travel-c"] = new LayoutOverride
         {
+            containerName = "validulich2",
             containerCenter = new Vector2(0f, 2.5f),
-            cellPx = 225f,
-            grids = { ["Grid_1"] = new Vector2(-6.5f, 274.5f), ["Grid_2"] = new Vector2(-20f, -333.5f) },
-            frontPx = new Vector2(19f, 43f),
+            itemScale = 1.07f,
+            cellPx = 210f,
+            grids = { ["Grid_1"] = new Vector2(14.5f, 268f), ["Grid_2"] = new Vector2(14.5f, -323f) },
             decorScale = 1.25f,
         },
-        // validulich 1899x1367 mở ngang: nửa trái (680x905, tâm (-458.5, -19)), nửa phải (686x906, tâm (440.5, -8.5)) -> 2 lưới 3x4 ô 226 px.
-        // BG24_2 = khăn lót dưới vali.
+        // validulich 1425x1027 (vali cam đào mở ngang, có chiều sâu): 2 lưới 3x4 ô 176 px,
+        // Grid_1 tâm (-343.5, -21.5), Grid_2 tâm (343.5, -21.5). validulich_top 1425x140 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // BG24_2 = khăn lót dưới vali (thu 0.78 để giữ cỡ cũ khi ảnh vali nhỏ hơn).
         ["travel-d"] = new LayoutOverride
         {
             containerName = "validulich",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 226f,
+            itemScale = 1.07f,
+            cellPx = 176f,
             cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-458.5f, -19f), ["Grid_2"] = new Vector2(440.5f, -8.5f) },
-            frontPx = new Vector2(-8.5f, 37f),
+            grids = { ["Grid_1"] = new Vector2(-343.5f, -21.5f), ["Grid_2"] = new Vector2(343.5f, -21.5f) },
             decorScale = 1.6f,
-            underlays = { ["BG24_2"] = new Vector2(0f, -40f) },
+            underlays = { ["BG24_2"] = new Vector3(0f, -31f, 0.78f) },
         },
         // hopgodungcongcu 1255x1464: lòng 1078x1031 tâm (-2.5, 140.5) -> 4x4 ô 255 px.
         ["drawingspace-a"] = new LayoutOverride
@@ -536,7 +547,7 @@ public static partial class GameBuilder
             }
             var overlays = new List<LevelArtSO.Overlay>();
             var layers = new List<(string sub, string name, Vector3 px, int order)>();
-            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -70));
+            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75));   // dưới đồ trang trí lúc thắng (-70)
             foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45));
             foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40));
             string levelDir = art.container != null

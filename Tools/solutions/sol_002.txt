@@ -1,6 +1,8 @@
-level_002.json (suitcase-b): THẮNG sau 6 bước, duyệt 563 trạng thái
+level_002.json (suitcase-b): THẮNG sau 8 bước, duyệt 11644 trạng thái
     ghép: kéo giaythethaobenphai_1x2 lên hopgiaythethaothieumotchiec_2x2
+    ghép: kéo hopphanma_1x1 lên dotrangdiemthieuphan_2x1
     ghép: kéo dotrangdiem_2x1 lên tuivaidungdotrangdiemmo_2x1
+    ghép: kéo napchaixit_1x1 lên chaixitkhumuigiaykhongnap_2x1
     đặt hopgiaythethaodu_2x2 vào Grid_1(0,1)
     đặt tuivaidungdotrangdiem_2x1 vào Grid_1(0,0)
     đặt chongaovay_2x2 vào Grid_2(0,1)

@@ -16,17 +16,40 @@
     {
       "id": "inventory",
       "width": 6,
-      "height": 6,
+      "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "mayanh_1x2",
-      "width": 1,
+      "id": "chongquanao_2x2",
+      "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
+    },
+    {
+      "id": "munantron_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "hoacaimu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "munan_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "tuidungdotrangdiem_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
     },
     {
       "id": "mayxaytoc_2x2",
@@ -36,174 +59,111 @@
         "0,1",
         "1,1",
         "1,0"
-      ],
-      "usableTimes": 0
+      ]
     },
     {
-      "id": "hopkhanuot_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tuidotrangdiemmo_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "nhieudotrangdiem_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "hopdungtrangsuc_1x2",
+      "id": "mayanhkhongday_1x2",
       "width": 1,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
-      "id": "chongao_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "chongquan_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cuclens_1x1",
+      "id": "daydeomayanh_1x1",
       "width": 1,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
-      "id": "munan_2x2",
-      "width": 2,
+      "id": "mayanh_1x2",
+      "width": 1,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "khancuon_1x2",
       "width": 1,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
+    },
+    {
+      "id": "hopdungtrangsuc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
     },
     {
       "id": "hopytemo_1x1",
       "width": 1,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "nhieuthuoc_1x1",
       "width": 1,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tuidungdotrangdiem_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "chongquanao_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "hopyte_1x1",
       "width": 1,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
+    },
+    {
+      "id": "hopkhanuot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "cuclens_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
     }
   ],
   "blocks": [
     {
-      "def": "mayanh_1x2",
+      "def": "chongquanao_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "munantron_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "tuidungdotrangdiem_2x2",
       "grid": "inventory",
       "x": 4,
-      "y": 2
+      "y": 3
     },
     {
       "def": "mayxaytoc_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 4
+      "y": 1
     },
     {
-      "def": "hopkhanuot_1x1",
+      "def": "mayanhkhongday_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "khancuon_1x2",
       "grid": "inventory",
       "x": 3,
       "y": 1
     },
     {
-      "def": "tuidotrangdiemmo_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 4
-    },
-    {
-      "def": "nhieudotrangdiem_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
       "def": "hopdungtrangsuc_1x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 2
-    },
-    {
-      "def": "chongao_2x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 4
-    },
-    {
-      "def": "chongquan_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 2
-    },
-    {
-      "def": "cuclens_1x1",
-      "grid": "inventory",
       "x": 4,
       "y": 1
-    },
-    {
-      "def": "munan_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 2
-    },
-    {
-      "def": "khancuon_1x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
     },
     {
       "def": "hopytemo_1x1",
@@ -214,41 +174,35 @@
     {
       "def": "nhieuthuoc_1x1",
       "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "hopkhanuot_1x1",
+      "grid": "inventory",
       "x": 0,
+      "y": 0
+    },
+    {
+      "def": "cuclens_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "hoacaimu_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "daydeomayanh_1x1",
+      "grid": "inventory",
+      "x": 4,
       "y": 0
     }
   ],
   "rules": [
-    {
-      "inputs": [
-        "nhieudotrangdiem_2x1",
-        "tuidotrangdiemmo_2x2"
-      ],
-      "outputs": [
-        "tuidungdotrangdiem_2x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "chongao_2x2",
-        "chongquan_2x2"
-      ],
-      "outputs": [
-        "chongquanao_2x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "chongquan_2x2",
-        "chongao_2x2"
-      ],
-      "outputs": [
-        "chongquanao_2x2"
-      ],
-      "isBidirectional": false
-    },
     {
       "inputs": [
         "nhieuthuoc_1x1",
@@ -256,6 +210,26 @@
       ],
       "outputs": [
         "hopyte_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hoacaimu_1x1",
+        "munantron_2x2"
+      ],
+      "outputs": [
+        "munan_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daydeomayanh_1x1",
+        "mayanhkhongday_1x2"
+      ],
+      "outputs": [
+        "mayanh_1x2"
       ],
       "isBidirectional": false
     }

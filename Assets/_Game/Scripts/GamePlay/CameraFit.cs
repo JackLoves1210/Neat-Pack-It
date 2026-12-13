@@ -18,9 +18,9 @@ public class CameraFit : MonoBehaviour
 
     [Header("Focus level (tỉ lệ viewport)")]
     [Tooltip("Phần trên bị HUD che")]
-    public float insetTop = 0.13f;
+    public float insetTop = 0.145f;
     [Tooltip("Phần dưới bị nút/booster che")]
-    public float insetBottom = 0.075f;
+    public float insetBottom = 0.085f;
     public float insetSide = 0.025f;
     [Tooltip("Zoom tối đa so với khung thiết kế")]
     public float maxZoom = 1.4f;

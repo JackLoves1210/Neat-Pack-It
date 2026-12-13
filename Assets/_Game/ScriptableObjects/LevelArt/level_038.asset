@@ -23,11 +23,11 @@ MonoBehaviour:
   overlays:
   - sprite: {fileID: 21300000, guid: 8e64b8138ccfd9c429239ea332debb02, type: 3}
     center: {x: -6.694866, y: 3.0101786}
-    sortingOrder: -70
+    sortingOrder: -75
     scale: 1
   - sprite: {fileID: 21300000, guid: a66412e996ddbc149b93cddbacd35f76, type: 3}
     center: {x: 6.5915627, y: 3.0101786}
-    sortingOrder: -70
+    sortingOrder: -75
     scale: 1
   - sprite: {fileID: 21300000, guid: 67aa91d5239e1924b9356e63d377cb85, type: 3}
     center: {x: 2.519018, y: 3.2684376}

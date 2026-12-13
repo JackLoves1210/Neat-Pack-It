@@ -20,13 +20,17 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L2 · suitcase-b — "Dreamy Getaway" (Suitcase)
 - **Bảng:** 12 ô — Grid_1 2x3; Grid_2 2x3
-- **Khay 5x4:** `hopgiaythethaothieumotchiec_2x2`[4], `giaythethaobenphai_1x2`[2], `chongaovay_2x2`[4], `tuivaidungdotrangdiemmo_2x1`[2], `dotrangdiem_2x1`[2], `chaixitkhumuigiay_2x1`[2]  → tổng 16 ô
-- **Công thức (2/2 dùng được):**
+- **Khay 5x4:** `hopgiaythethaothieumotchiec_2x2`[4], `chongaovay_2x2`[4], `giaythethaobenphai_1x2`[2], `tuivaidungdotrangdiemmo_2x1`[2], `dotrangdiemthieuphan_2x1`[2], `hopphanma_1x1`[1], `chaixitkhumuigiaykhongnap_2x1`[2], `napchaixit_1x1`[1]  → tổng 18 ô
+- **Công thức (4/4 dùng được):**
   1. `giaythethaobenphai_1x2`[2] → `hopgiaythethaothieumotchiec_2x2`[4] ⇒ `hopgiaythethaodu_2x2`[4]
-  2. `dotrangdiem_2x1`[2] → `tuivaidungdotrangdiemmo_2x1`[2] ⇒ `tuivaidungdotrangdiem_2x1`[2]
-- **Lời giải (2 lần ghép, 4 trạng thái khả dĩ):**
+  2. `hopphanma_1x1`[1] → `dotrangdiemthieuphan_2x1`[2] ⇒ `dotrangdiem_2x1`[2]
+  3. `dotrangdiem_2x1`[2] → `tuivaidungdotrangdiemmo_2x1`[2] ⇒ `tuivaidungdotrangdiem_2x1`[2]
+  4. `napchaixit_1x1`[1] → `chaixitkhumuigiaykhongnap_2x1`[2] ⇒ `chaixitkhumuigiay_2x1`[2]
+- **Lời giải (4 lần ghép; #2 rồi #3 là chuỗi hai bước):**
   1. #1: kéo `giaythethaobenphai_1x2` lên `hopgiaythethaothieumotchiec_2x2`
-  2. #2: kéo `dotrangdiem_2x1` lên `tuivaidungdotrangdiemmo_2x1`
+  2. #2: kéo `hopphanma_1x1` lên `dotrangdiemthieuphan_2x1`
+  3. #3: kéo `dotrangdiem_2x1` lên `tuivaidungdotrangdiemmo_2x1`
+  4. #4: kéo `napchaixit_1x1` lên `chaixitkhumuigiaykhongnap_2x1`
   → còn 4 món lên bảng: `chaixitkhumuigiay_2x1`[2], `chongaovay_2x2`[4], `hopgiaythethaodu_2x2`[4], `tuivaidungdotrangdiem_2x1`[2] — 12/12 ô (khít)
 
 ## L3 · suitcase-c — "Makeup Box" (Suitcase)
@@ -39,14 +43,14 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L4 · suitcase-d — "Airport Ready" (Suitcase)
 - **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 6x4:** `tainghechuptai_2x2`[4], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `hopdungkinhmo_2x1`[2], `gimbal_1x2`[2], `vidamo_2x1`[2], `nhieutienle_2x1`[2], `chonggiaytohochieu_1x1`[1]  → tổng 19 ô
+- **Khay 6x4:** `tainghechuptai_2x2`[4], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `hopdungkinhmo_2x1`[2], `gimbal_2x1`[2], `binhnuoc_1x2`[2], `vidamo_2x1`[2], `nhieutienle_2x1`[2], `chonggiaytohochieu_1x1`[1]  → tổng 21 ô
 - **Công thức (3/3 dùng được):**
   1. `kinhram_2x1`[2] → `hopdungkinhmo_2x1`[2] ⇒ `hopdungkinh_2x1`[2]
   2. `nhieutienle_2x1`[2] → `vidamo_2x1`[2] ⇒ `vida_1x1`[1]
   3. `tainghechuptai_2x2`[4] → `hopdungtainghenapkinhmo_2x2`[4] ⇒ `hopdungtainghenapkinh_2x2`[4]
 - **Lời giải (1 lần ghép, 8 trạng thái khả dĩ):**
   1. #2: kéo `nhieutienle_2x1` lên `vidamo_2x1`
-  → còn 7 món lên bảng: `chonggiaytohochieu_1x1`[1], `gimbal_1x2`[2], `hopdungkinhmo_2x1`[2], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `tainghechuptai_2x2`[4], `vida_1x1`[1] — 16/16 ô (khít)
+  → còn 7 món lên bảng: `chonggiaytohochieu_1x1`[1], `gimbal_2x1`[2], `hopdungkinhmo_2x1`[2], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `tainghechuptai_2x2`[4], `vida_1x1`[1] — 16/16 ô (khít)
 
 ## L5 · sweetgifts-a — "Gift With Love" (Sweet Gifts)
 - **Bảng:** 12 ô — Grid_1 4x3
@@ -292,46 +296,34 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L22 · travel-f — "Long Flight" (Travel)
 - **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 6x5:** `goingumaybay_2x2`[4], `tuivaidunggiaytrong_2x2`[4], `doigiaythethao_2x2`[4], `khanquangcogap_2x1`[2], `tuidungdoskincaremo_2x2`[4], `doskincare_2x1`[2], `tatxanhtrai_1x2`[2], `tatxanhphai_1x2`[2], `cuondoitatdo_1x1`[1]  → tổng 25 ô
-- **Công thức (3/3 dùng được):**
-  1. `tatxanhtrai_1x2`[2] ⇄ `tatxanhphai_1x2`[2] ⇒ `cuondoitatxanh_1x1`[1]
+- **Khay 6x4:** `tuivaidunggiaytrong_2x2`[4], `doigiaythethao_2x2`[4], `goingumaybayxephoi_2x2`[4], `bomhoi_1x1`[1], `sachdulich_1x2`[2], `kepdanhdausach_1x1`[1], `khanquangcogap_2x1`[2], `doigangtay_2x1`[2], `cuondoitatxanh_1x1`[1], `cuondoitatdo_1x1`[1]  → tổng 22 ô
+- **Công thức (3/3 dùng được, cả 3 đều bắt buộc vì bảng chỉ vừa 16 ô):**
+  1. `bomhoi_1x1`[1] → `goingumaybayxephoi_2x2`[4] ⇒ `goingumaybay_2x2`[4]
   2. `doigiaythethao_2x2`[4] ⇄ `tuivaidunggiaytrong_2x2`[4] ⇒ `tuivaidunggiay_2x2`[4]
-  3. `doskincare_2x1`[2] → `tuidungdoskincaremo_2x2`[4] ⇒ `tuidungdoskincare_2x1`[2]
-- **Lời giải (3 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `tatxanhtrai_1x2` lên `tatxanhphai_1x2`
-  2. #2: kéo `doigiaythethao_2x2` lên `tuivaidunggiaytrong_2x2`
-  3. #3: kéo `doskincare_2x1` lên `tuidungdoskincaremo_2x2`
-  → còn 6 món lên bảng: `cuondoitatdo_1x1`[1], `cuondoitatxanh_1x1`[1], `goingumaybay_2x2`[4], `khanquangcogap_2x1`[2], `tuidungdoskincare_2x1`[2], `tuivaidunggiay_2x2`[4] — 14/16 ô (dư 2)
+  3. `kepdanhdausach_1x1`[1] → `sachdulich_1x2`[2] ⇒ `sachdulichcokep_1x2`[2]
+- **Lời giải (3 lần ghép):** #2, #3, #1 rồi xếp
+  → còn 7 món lên bảng: `goingumaybay_2x2`[4], `tuivaidunggiay_2x2`[4], `khanquangcogap_2x1`[2], `doigangtay_2x1`[2], `sachdulichcokep_1x2`[2], `cuondoitatxanh_1x1`[1], `cuondoitatdo_1x1`[1] — 16/16 ô (khít)
 
 ## L23 · travel-c — "Summer Trip" (Travel)
 - **Bảng:** 16 ô — Grid_1 4x2; Grid_2 4x2
-- **Khay 6x5:** `giaybupbetrai_1x2`[2], `hopgiaybupbethieu_2x2`[4], `doisneakerthieuday_2x2`[4], `daygiay_1x1`[1], `aonhan_2x2`[4], `banla_1x2`[2], `vaygap_2x2`[4], `chongaoquangap_2x2`[4]  → tổng 25 ô
-- **Công thức (5/5 dùng được):**
-  1. `giaybupbetrai_1x2`[2] → `hopgiaybupbethieu_2x2`[4] ⇒ `hopgiaybupbesamba_2x2`[4]
-  2. `daygiay_1x1`[1] → `doisneakerthieuday_2x2`[4] ⇒ `hopgiaysneaker_2x2`[4]
-  3. `banla_1x2`[2] → `aonhan_2x2`[4] ⇒ `aogap_2x2`[4]
-  4. `vaygap_2x2`[4] → `aogap_2x2`[4] ⇒ `chongaovaygap_2x2`[4]
-  5. `aogap_2x2`[4] → `vaygap_2x2`[4] ⇒ `chongvayaogap_2x2`[4]
-- **Lời giải (4 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `giaybupbetrai_1x2` lên `hopgiaybupbethieu_2x2`
-  2. #2: kéo `daygiay_1x1` lên `doisneakerthieuday_2x2`
-  3. #3: kéo `banla_1x2` lên `aonhan_2x2`
-  4. #4: kéo `vaygap_2x2` lên `aogap_2x2`
-  → còn 4 món lên bảng: `chongaoquangap_2x2`[4], `chongaovaygap_2x2`[4], `hopgiaybupbesamba_2x2`[4], `hopgiaysneaker_2x2`[4] — 16/16 ô (khít)
+- **Khay 6x4:** `aonhan_2x2`[4], `doisneakerthieuday_2x2`[4], `hopquachuathatno_2x2`[4], `chongaoquangap_2x2`[4], `banlahetnuoc_1x2`[2], `cocnuoc_1x1`[1], `daygiay_1x1`[1], `ruybang_1x1`[1]  → tổng 21 ô
+- **Công thức (4/4 dùng được, cả 4 đều bắt buộc):**
+  1. `cocnuoc_1x1`[1] → `banlahetnuoc_1x2`[2] ⇒ `banla_1x2`[2]
+  2. `banla_1x2`[2] → `aonhan_2x2`[4] ⇒ `aogap_2x2`[4]
+  3. `daygiay_1x1`[1] → `doisneakerthieuday_2x2`[4] ⇒ `hopgiaysneaker_2x2`[4]
+  4. `ruybang_1x1`[1] → `hopquachuathatno_2x2`[4] ⇒ `hopquathatno_2x2`[4]
+- **Lời giải (4 lần ghép; #1 rồi #2 là chuỗi hai bước):** #1, #2, #3, #4 rồi xếp
+  → còn 4 món lên bảng: `aogap_2x2`[4], `hopgiaysneaker_2x2`[4], `hopquathatno_2x2`[4], `chongaoquangap_2x2`[4] — 16/16 ô (khít)
 
 ## L24 · travel-d — "The Big Trip" (Travel)
 - **Bảng:** 24 ô — Grid_1 3x4; Grid_2 3x4
-- **Khay 6x6:** `mayanh_1x2`[2], `mayxaytoc_2x2`[3], `hopkhanuot_1x1`[1], `tuidotrangdiemmo_2x2`[4], `nhieudotrangdiem_2x1`[2], `hopdungtrangsuc_1x2`[2], `chongao_2x2`[4], `chongquan_2x2`[4], `cuclens_1x1`[1], `munan_2x2`[4], `khancuon_1x2`[2], `hopytemo_1x1`[1], `nhieuthuoc_1x1`[1]  → tổng 31 ô
-- **Công thức (4/4 dùng được):**
-  1. `nhieudotrangdiem_2x1`[2] → `tuidotrangdiemmo_2x2`[4] ⇒ `tuidungdotrangdiem_2x2`[4]
-  2. `chongao_2x2`[4] → `chongquan_2x2`[4] ⇒ `chongquanao_2x2`[4]
-  3. `chongquan_2x2`[4] → `chongao_2x2`[4] ⇒ `chongquanao_2x2`[4]
-  4. `nhieuthuoc_1x1`[1] → `hopytemo_1x1`[1] ⇒ `hopyte_1x1`[1]
-- **Lời giải (3 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `nhieudotrangdiem_2x1` lên `tuidotrangdiemmo_2x2`
-  2. #2: kéo `chongao_2x2` lên `chongquan_2x2`
-  3. #4: kéo `nhieuthuoc_1x1` lên `hopytemo_1x1`
-  → còn 10 món lên bảng: `chongquanao_2x2`[4], `cuclens_1x1`[1], `hopdungtrangsuc_1x2`[2], `hopkhanuot_1x1`[1], `hopyte_1x1`[1], `khancuon_1x2`[2], `mayanh_1x2`[2], `mayxaytoc_2x2`[3], `munan_2x2`[4], `tuidungdotrangdiem_2x2`[4] — 24/24 ô (khít)
+- **Khay 6x5:** `chongquanao_2x2`[4], `munantron_2x2`[4], `tuidungdotrangdiem_2x2`[4], `mayxaytoc_2x2`[3, chữ L], `mayanhkhongday_1x2`[2], `khancuon_1x2`[2], `hopdungtrangsuc_1x2`[2], `hopytemo_1x1`[1], `nhieuthuoc_1x1`[1], `hopkhanuot_1x1`[1], `cuclens_1x1`[1], `hoacaimu_1x1`[1], `daydeomayanh_1x1`[1]  → tổng 27 ô
+- **Công thức (3/3 dùng được, cả 3 đều bắt buộc):**
+  1. `nhieuthuoc_1x1`[1] → `hopytemo_1x1`[1] ⇒ `hopyte_1x1`[1]
+  2. `hoacaimu_1x1`[1] → `munantron_2x2`[4] ⇒ `munan_2x2`[4]
+  3. `daydeomayanh_1x1`[1] → `mayanhkhongday_1x2`[2] ⇒ `mayanh_1x2`[2]
+- **Lời giải (3 lần ghép):** #1, #2, #3 rồi xếp (xem `Tools/solutions/sol_024.txt`)
+  → còn 10 món lên bảng: `chongquanao_2x2`[4], `munan_2x2`[4], `tuidungdotrangdiem_2x2`[4], `mayxaytoc_2x2`[3], `mayanh_1x2`[2], `khancuon_1x2`[2], `hopdungtrangsuc_1x2`[2], `hopyte_1x1`[1], `hopkhanuot_1x1`[1], `cuclens_1x1`[1] — 24/24 ô (khít)
 
 ## L25 · drawingspace-a — "Drawing Set" (Drawing Space)
 - **Bảng:** 16 ô — Grid_1 4x4

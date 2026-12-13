@@ -23,7 +23,7 @@ MonoBehaviour:
   overlays:
   - sprite: {fileID: 21300000, guid: 4abba813e05064340829d05f0461e073, type: 3}
     center: {x: 0, y: 2.6}
-    sortingOrder: -70
+    sortingOrder: -75
     scale: 0.62
   cellSize: 1.4
   cellGap: 0.04

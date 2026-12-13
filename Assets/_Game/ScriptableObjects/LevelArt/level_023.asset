@@ -18,45 +18,43 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: e5cd262a6fb594448a1b0fb9698c24a5, type: 3}
   containerFront: {fileID: 21300000, guid: 89d3208a1c944a447ac62d48a00c4be2, type: 3}
   containerCenter: {x: 0, y: 2.5}
-  containerWidth: 7.8145328
-  containerFrontOffset: {x: 0.10893333, y: 0.24653332}
+  containerWidth: 7.500428
+  containerFrontOffset: {x: 0, y: 0}
   overlays: []
   cellSize: 1.25
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.037266664, y: 4.0738}
+    center: {x: 0.08907143, y: 4.1462855}
   - gridId: Grid_2
-    center: {x: -0.11466666, y: 0.5879334}
+    center: {x: 0.08907143, y: 0.5158572}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: giaybupbetrai_1x2
-    sprite: {fileID: 21300000, guid: e0d2cd9ac6097b440ad88504a0750c70, type: 3}
-  - defId: hopgiaybupbethieu_2x2
-    sprite: {fileID: 21300000, guid: 109dcfafeda5cfa4f96541742249e8fe, type: 3}
+  - defId: aonhan_2x2
+    sprite: {fileID: 21300000, guid: dd81d4f8933533e4882226f7b01f02b1, type: 3}
+  - defId: banlahetnuoc_1x2
+    sprite: {fileID: 21300000, guid: ee1fad1ea43d7b84b92dd69e9520690a, type: 3}
+  - defId: cocnuoc_1x1
+    sprite: {fileID: 21300000, guid: 4edba86531fcc5f4296980675ae47697, type: 3}
+  - defId: banla_1x2
+    sprite: {fileID: 21300000, guid: d73efbe3a622e9f4fa98bd6b344e596b, type: 3}
+  - defId: aogap_2x2
+    sprite: {fileID: 21300000, guid: 9f16d3c8ddf0c1a45a8456de859828a0, type: 3}
   - defId: doisneakerthieuday_2x2
     sprite: {fileID: 21300000, guid: dcd581dd6c92ddb48961eb15a14084d6, type: 3}
   - defId: daygiay_1x1
     sprite: {fileID: 21300000, guid: 9450ba4898b17e64382d2bbe8de93a34, type: 3}
-  - defId: aonhan_2x2
-    sprite: {fileID: 21300000, guid: dd81d4f8933533e4882226f7b01f02b1, type: 3}
-  - defId: banla_1x2
-    sprite: {fileID: 21300000, guid: d73efbe3a622e9f4fa98bd6b344e596b, type: 3}
-  - defId: vaygap_2x2
-    sprite: {fileID: 21300000, guid: 43a6d921aed7d8a4ba150bf7ad22dfb5, type: 3}
-  - defId: chongaoquangap_2x2
-    sprite: {fileID: 21300000, guid: bb1fe064e35354841bb8935802b757d4, type: 3}
-  - defId: hopgiaybupbesamba_2x2
-    sprite: {fileID: 21300000, guid: 5c1d48badb03a1c43b70827edcc4a7fb, type: 3}
   - defId: hopgiaysneaker_2x2
     sprite: {fileID: 21300000, guid: aeb44eaf80dfecf4389a3ec34b7f6a34, type: 3}
-  - defId: aogap_2x2
-    sprite: {fileID: 21300000, guid: 9f16d3c8ddf0c1a45a8456de859828a0, type: 3}
-  - defId: chongaovaygap_2x2
-    sprite: {fileID: 21300000, guid: d9f93c6e049962241b6462777ece3f35, type: 3}
-  - defId: chongvayaogap_2x2
-    sprite: {fileID: 21300000, guid: 02bf79c6e2189bc4fac42a4cd9901a2e, type: 3}
+  - defId: hopquachuathatno_2x2
+    sprite: {fileID: 21300000, guid: 20400c901af982845876270e7abebf4f, type: 3}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 16bf854c17b6d9f44ad046e374a7a552, type: 3}
+  - defId: hopquathatno_2x2
+    sprite: {fileID: 21300000, guid: e571fa4817727dd449126eb64d6309cb, type: 3}
+  - defId: chongaoquangap_2x2
+    sprite: {fileID: 21300000, guid: bb1fe064e35354841bb8935802b757d4, type: 3}
   winPhoto: {fileID: 21300000, guid: 9c78f235d594a15408593b15f79d4dcb, type: 3}
   winDecor:
   - {fileID: 21300000, guid: f18025426ac311343a7c4937bcde7b73, type: 3}
@@ -65,5 +63,5 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b138327407be08f4ea949f6fa58515ba, type: 3}
   - {fileID: 21300000, guid: 50b233f3753138240af47328ea95f627, type: 3}
   winDecorScale: 1.25
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: 1960ea8f0baa9d64b8e5e39565ed498d, type: 3}
+  blockScale: 1.07

@@ -10,162 +10,162 @@
     {
       "id": "inventory",
       "width": 6,
-      "height": 5,
+      "height": 4,
       "inactive": []
     }
   ],
   "defs": [
     {
+      "id": "goingumaybayxephoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "bomhoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
       "id": "goingumaybay_2x2",
       "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "tuivaidunggiaytrong_2x2",
       "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "doigiaythethao_2x2",
       "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "khanquangcogap_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tuidungdoskincaremo_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "doskincare_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tatxanhtrai_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tatxanhphai_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cuondoitatdo_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cuondoitatxanh_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
       "id": "tuivaidunggiay_2x2",
       "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
     },
     {
-      "id": "tuidungdoskincare_2x1",
+      "id": "khanquangcogap_2x1",
       "width": 2,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
+      "cells": []
+    },
+    {
+      "id": "doigangtay_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "sachdulich_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "kepdanhdausach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "sachdulichcokep_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "cuondoitatxanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "cuondoitatdo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
     }
   ],
   "blocks": [
     {
-      "def": "goingumaybay_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 3
-    },
-    {
       "def": "tuivaidunggiaytrong_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 3
+      "x": 0,
+      "y": 2
     },
     {
       "def": "doigiaythethao_2x2",
       "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "goingumaybayxephoi_2x2",
+      "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 2
+    },
+    {
+      "def": "sachdulich_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "kepdanhdausach_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "bomhoi_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
     },
     {
       "def": "khanquangcogap_2x1",
       "grid": "inventory",
       "x": 2,
-      "y": 2
-    },
-    {
-      "def": "tuidungdoskincaremo_2x2",
-      "grid": "inventory",
-      "x": 0,
       "y": 1
     },
     {
-      "def": "doskincare_2x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 2
-    },
-    {
-      "def": "tatxanhtrai_1x2",
+      "def": "doigangtay_2x1",
       "grid": "inventory",
       "x": 2,
       "y": 0
     },
     {
-      "def": "tatxanhphai_1x2",
+      "def": "cuondoitatxanh_1x1",
       "grid": "inventory",
-      "x": 3,
-      "y": 0
+      "x": 4,
+      "y": 1
     },
     {
       "def": "cuondoitatdo_1x1",
       "grid": "inventory",
-      "x": 4,
+      "x": 5,
       "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "tatxanhtrai_1x2",
-        "tatxanhphai_1x2"
+        "bomhoi_1x1",
+        "goingumaybayxephoi_2x2"
       ],
       "outputs": [
-        "cuondoitatxanh_1x1"
+        "goingumaybay_2x2"
       ],
-      "isBidirectional": true
+      "isBidirectional": false
     },
     {
       "inputs": [
@@ -179,11 +179,11 @@
     },
     {
       "inputs": [
-        "doskincare_2x1",
-        "tuidungdoskincaremo_2x2"
+        "kepdanhdausach_1x1",
+        "sachdulich_1x2"
       ],
       "outputs": [
-        "tuidungdoskincare_2x1"
+        "sachdulichcokep_1x2"
       ],
       "isBidirectional": false
     }

@@ -17,19 +17,19 @@ MonoBehaviour:
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 58e9f1c4d14a7e84b97f72ded99b3755, type: 3}
   containerFront: {fileID: 21300000, guid: 2da547e110e80c44f9f7246c1c106059, type: 3}
-  containerCenter: {x: 0, y: 2.5}
-  containerWidth: 6.2722955
-  containerFrontOffset: {x: 0, y: 0.1842857}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 5.946833
+  containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 2ab4f0466f3510947b2d47378ebc6cad, type: 3}
-    center: {x: -0.2632653, y: 2.105102}
-    sortingOrder: -70
-    scale: 1
-  cellSize: 1.25
+    center: {x: -0.25316668, y: 2.2228332}
+    sortingOrder: -75
+    scale: 1.22
+  cellSize: 1.2
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.016454082, y: 2.967296}
+    center: {x: -0.018083334, y: 2.7679167}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -45,12 +45,14 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 800e428018c64a042afe37ef8772196d, type: 3}
   - defId: hopdungkinh_2x1
     sprite: {fileID: 21300000, guid: b9935162ef6af8e4c9eb07868a442e8e, type: 3}
-  - defId: gimbal_1x2
+  - defId: gimbal_2x1
     sprite: {fileID: 21300000, guid: ad0618a75c8afdd47a8f98df59d002ce, type: 3}
   - defId: vidamo_2x1
     sprite: {fileID: 21300000, guid: bea737242930c9a48b741f12eab33024, type: 3}
   - defId: nhieutienle_2x1
     sprite: {fileID: 21300000, guid: 34f0de26af7666f4d84f9aa663801228, type: 3}
+  - defId: binhnuoc_1x2
+    sprite: {fileID: 21300000, guid: 68cc706617e10ac4d9e6f6d9ee698c9e, type: 3}
   - defId: vida_1x1
     sprite: {fileID: 21300000, guid: 0e3178f0158f152449b9aeb32badefc0, type: 3}
   - defId: chonggiaytohochieu_1x1
@@ -67,5 +69,5 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 60a5d2ac018f5f34d8ab31065ea44976, type: 3}
   - {fileID: 21300000, guid: 0d743bd3a88751440b45abb192826049, type: 3}
   winDecorScale: 1
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: b312dd242d2263447ae021ac7adf3083, type: 3}
+  blockScale: 1.07
