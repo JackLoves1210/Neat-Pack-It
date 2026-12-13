@@ -18,34 +18,26 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: a906accfff02d8142acb8cbce2f8a9d4, type: 3}
   containerFront: {fileID: 21300000, guid: 2b6ddc9d4dc3aa041889b9f2e7c36fc6, type: 3}
   containerCenter: {x: 0, y: 2.9}
-  containerWidth: 8.059218
-  containerFrontOffset: {x: -0.0928125, y: 0.5955469}
+  containerWidth: 8.563499
+  containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 0833548590852714c84a680f9e234528, type: 3}
-    center: {x: 2.0148046, y: 1.310586}
+    center: {x: 2.25225, y: 0.66542864}
     sortingOrder: -45
-    scale: 1
-  - sprite: {fileID: 21300000, guid: 25d47b4151d4b0f4f9d6fea7eef6340d, type: 3}
-    center: {x: -0.6883594, y: 3.541953}
-    sortingOrder: 40
-    scale: 1
-  - sprite: {fileID: 21300000, guid: 641c6c0c6cebfeb448311f2feeeedfe7, type: 3}
-    center: {x: 0.32097656, y: 3.3060548}
-    sortingOrder: 40
     scale: 1
   cellSize: 0.95
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.8059766, y: 2.1923048}
+    center: {x: -1.7784643, y: 1.6554286}
   - gridId: Grid_2
-    center: {x: 0.3132422, y: 2.1923048}
+    center: {x: 0.48439285, y: 1.6554286}
   - gridId: Grid_3
-    center: {x: -1.8059766, y: 4.7601175}
+    center: {x: -1.7784643, y: 4.4132857}
   - gridId: Grid_4
-    center: {x: 0.3132422, y: 4.7601175}
+    center: {x: 0.48439285, y: 4.4132857}
   - gridId: Grid_5
-    center: {x: 2.0148046, y: 3.8242579}
+    center: {x: 2.25225, y: 3.4232857}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -95,5 +87,5 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 78d37b232603bd746b8f384a9930546c, type: 3}
   - {fileID: 21300000, guid: 96a39a2c9dd3bef44bc4162391ddbcd8, type: 3}
   winDecorScale: 1
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: 465cb0da559ddfc4fa76f61ab3697562, type: 3}
+  blockScale: 1.07

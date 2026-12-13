@@ -1,7 +1,7 @@
 {
   "stageId": "sweetgifts-d",
   "grids": [
-    { "id": "Grid_1", "width": 4, "height": 4, "inactive": ["3,0", "3,1", "2,0"] },
+    { "id": "Grid_1", "width": 4, "height": 4, "inactive": [] },
     { "id": "inventory", "width": 5, "height": 4, "inactive": [] }
   ],
   "defs": [
@@ -17,7 +17,9 @@
     { "id": "tamanhroi01_1x1", "width": 1, "height": 1, "cells": [] },
     { "id": "tamanhroi02_1x1", "width": 1, "height": 1, "cells": [] },
     { "id": "bitmat_2x1", "width": 2, "height": 1, "cells": [] },
-    { "id": "nenthom03_1x1", "width": 1, "height": 1, "cells": [] }
+    { "id": "nenthom03_1x1", "width": 1, "height": 1, "cells": [] },
+    { "id": "bohoa_1x2", "width": 1, "height": 2, "cells": [] },
+    { "id": "thiepchucmung_1x1", "width": 1, "height": 1, "cells": [] }
   ],
   "blocks": [
     { "def": "cuonlento_2x2", "grid": "inventory", "x": 0, "y": 2 },
@@ -25,9 +27,11 @@
     { "def": "2quedanlen_1x2", "grid": "inventory", "x": 4, "y": 2 },
     { "def": "bitmat_2x1", "grid": "inventory", "x": 0, "y": 1 },
     { "def": "soiruybangbuockhan_2x1", "grid": "inventory", "x": 2, "y": 1 },
-    { "def": "tamanhroi01_1x1", "grid": "inventory", "x": 4, "y": 1 },
-    { "def": "tamanhroi02_1x1", "grid": "inventory", "x": 4, "y": 0 },
-    { "def": "nenthom03_1x1", "grid": "inventory", "x": 0, "y": 0 }
+    { "def": "tamanhroi01_1x1", "grid": "inventory", "x": 1, "y": 0 },
+    { "def": "tamanhroi02_1x1", "grid": "inventory", "x": 2, "y": 0 },
+    { "def": "nenthom03_1x1", "grid": "inventory", "x": 0, "y": 0 },
+    { "def": "thiepchucmung_1x1", "grid": "inventory", "x": 3, "y": 0 },
+    { "def": "bohoa_1x2", "grid": "inventory", "x": 4, "y": 0 }
   ],
   "rules": [
     { "inputs": ["2quedanlen_1x2", "cuonlento_2x2"], "outputs": ["khanlendadanxong_2x3"], "isBidirectional": false },

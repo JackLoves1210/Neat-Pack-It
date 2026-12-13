@@ -23,11 +23,23 @@ public class PopupSetting : UICanvas
     public Sprite bgOn;
     public Sprite bgOff;
     public Button btnClose;
+    [Tooltip("Khung popup (neo mép trên): đổi chiều cao theo có/không có Home + Replay")]
+    public RectTransform panel;
+    public float panelHeightInGame;
+    public float panelHeightMenu;
 
     [Header("Chỉ khi mở trong ván chơi")]
     public GameObject inGameGroup;
     public Button btnHome;
     public Button btnReplay;
+
+    [Header("Cheat (chỉ Editor / Development build, chỉ khi mở trong ván chơi)")]
+    public GameObject cheatGroup;
+    public Button btnCheatWin;
+    public Button btnCheatLose;
+    public Button btnCheatReset;
+    [Tooltip("Chiều cao panel thêm vào khi hiện hàng cheat")]
+    public float cheatExtraHeight;
 
     static IUserSettings Settings => CoreServices.Settings;
 
@@ -40,11 +52,19 @@ public class PopupSetting : UICanvas
         btnClose.onClick.AddListener(CloseDirectly);
         btnHome.onClick.AddListener(OnHome);
         btnReplay.onClick.AddListener(OnReplay);
+        if (btnCheatWin != null) btnCheatWin.onClick.AddListener(OnCheatWin);
+        if (btnCheatLose != null) btnCheatLose.onClick.AddListener(OnCheatLose);
+        if (btnCheatReset != null) btnCheatReset.onClick.AddListener(OnCheatReset);
     }
 
     public void OnInitt(bool inGame)
     {
         inGameGroup.SetActive(inGame);
+        bool cheat = inGame && cheatGroup != null && LevelManager.CheatEnabled;
+        if (cheatGroup != null) cheatGroup.SetActive(cheat);
+        if (panel != null && panelHeightInGame > 0f)
+            panel.sizeDelta = new Vector2(panel.sizeDelta.x,
+                (inGame ? panelHeightInGame : panelHeightMenu) + (cheat ? cheatExtraHeight : 0f));
         Refresh();
     }
 
@@ -102,5 +122,31 @@ public class PopupSetting : UICanvas
         isClickedBtn = true;
         CloseDirectly();
         LevelManager.Ins.RetryLevel();
+    }
+
+    // Cheat: đóng popup (đồng hồ chạy lại) rồi thắng / thua / xoá tiến trình.
+    void OnCheatWin()
+    {
+        if (isClickedBtn || !LevelManager.CheatEnabled) return;
+        isClickedBtn = true;
+        CloseDirectly();
+        if (GameController.Ins != null) GameController.Ins.CheatWin();
+    }
+
+    void OnCheatLose()
+    {
+        if (isClickedBtn || !LevelManager.CheatEnabled) return;
+        isClickedBtn = true;
+        CloseDirectly();
+        if (LevelManager.Ins != null) LevelManager.Ins.Lose("out_of_time");
+    }
+
+    void OnCheatReset()
+    {
+        if (isClickedBtn || !LevelManager.CheatEnabled || DataManager.Ins == null) return;
+        isClickedBtn = true;
+        CloseDirectly();
+        DataManager.Ins.ResetAll();
+        LevelManager.Ins.CheatJumpToLevel(0);
     }
 }

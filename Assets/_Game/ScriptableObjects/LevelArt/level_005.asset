@@ -18,18 +18,14 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: 41fe278c01bfc7d469a642858eedf7e8, type: 3}
   containerFront: {fileID: 21300000, guid: bee0c5f960a91874bab429f63a180870, type: 3}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 6.3424997
-  containerFrontOffset: {x: 0, y: 0.28289473}
-  overlays:
-  - sprite: {fileID: 21300000, guid: b5b7b035400504d4aa0982532c3e3aea, type: 3}
-    center: {x: 1.29, y: 1.626842}
-    sortingOrder: -45
-    scale: 1
+  containerWidth: 6.455308
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
   cellSize: 1.25
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 2.916842}
+    center: {x: -0.0053086416, y: 3.024691}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -49,6 +45,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: e7781c6d8bca47141bcaca8393f21400, type: 3}
   - defId: daybuoctocscrunchie_1x1
     sprite: {fileID: 21300000, guid: c34ef99fa964a984b9464e7125adb765, type: 3}
+  - defId: thiepquatang_2x1
+    sprite: {fileID: 21300000, guid: b5b7b035400504d4aa0982532c3e3aea, type: 3}
   winPhoto: {fileID: 21300000, guid: 4731ae3e4b3f6c24a8aace65bee0317a, type: 3}
   winDecor:
   - {fileID: 21300000, guid: 0821d55d5bc265149b047b0cf08430a4, type: 3}
@@ -62,5 +60,5 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 70cacba2eee20124d8878d56ad601f88, type: 3}
   - {fileID: 21300000, guid: 8eed8b7b59d44dd4f8598c21776d673f, type: 3}
   winDecorScale: 1
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: 43c4b03710bec954484550dd77f68263, type: 3}
+  blockScale: 1.07

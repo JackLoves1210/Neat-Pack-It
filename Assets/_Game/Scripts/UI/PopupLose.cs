@@ -18,9 +18,9 @@ public class PopupLose : UICanvas
 
     public void OnInitt(int levelIndex, string reason)
     {
-        levelText.text = "Level " + (levelIndex + 1);
+        if (levelText != null) levelText.text = "Level " + (levelIndex + 1);
         reasonText.text = reason == "out_of_time" || string.IsNullOrEmpty(reason)
-            ? "You ran out of time!\nTry again?"
+            ? "Out of time!"
             : reason;
     }
 

@@ -53,18 +53,19 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   → còn 7 món lên bảng: `chonggiaytohochieu_1x1`[1], `gimbal_2x1`[2], `hopdungkinhmo_2x1`[2], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `tainghechuptai_2x2`[4], `vida_1x1`[1] — 16/16 ô (khít)
 
 ## L5 · sweetgifts-a — "Gift With Love" (Sweet Gifts)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 5x3:** `vayngudacattag_3x2`[6], `lokemduongda_1x1`[1], `chainuochoa_1x2`[2], `hopquarong_1x1`[1], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2]  → tổng 13 ô
-- **Công thức (2/2 dùng được):**
+- **Bảng:** 12 ô — Grid_1 4x3 (không còn ô khoá; thiệp nơ hồng giờ là món kéo được)
+- **Khay 5x3:** `vayngudacattag_3x2`[6], `lokemduongda_1x1`[1], `chainuochoa_1x2`[2], `hopquarong_1x1`[1], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2], `thiepquatang_2x1`[2]  → tổng 15 ô
+- **Công thức (2/2 bắt buộc):**
   1. `daydaivayngu_2x1`[2] ⇄ `vayngudacattag_3x2`[6] ⇒ `vayngudagapgon_3x2`[6]
   2. `lokemduongda_1x1`[1] → `hopquarong_1x1`[1] ⇒ `lokemduongdatronghopqua_1x1`[1]
-- **Lời giải (1 lần ghép, 4 trạng thái khả dĩ):**
-  1. #2: kéo `lokemduongda_1x1` lên `hopquarong_1x1`
-  → còn 5 món lên bảng: `chainuochoa_1x2`[2], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2], `lokemduongdatronghopqua_1x1`[1], `vayngudacattag_3x2`[6] — 12/12 ô (khít)
+- **Lời giải (2 lần ghép):**
+  1. #1: kéo `daydaivayngu_2x1` lên `vayngudacattag_3x2` (hoặc ngược lại)
+  2. #2: kéo `lokemduongda_1x1` lên `hopquarong_1x1`
+  → còn 5 món lên bảng: `vayngudagapgon_3x2`[6], `chainuochoa_1x2`[2], `thiepquatang_2x1`[2], `lokemduongdatronghopqua_1x1`[1], `daybuoctocscrunchie_1x1`[1] — 12/12 ô (khít)
 
 ## L6 · sweetgifts-d — "Cozy Sleepover" (Sweet Gifts)
-- **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 5x4:** `cuonlento_2x2`[4], `2quedanlen_1x2`[2], `tamanhroi01_1x1`[1], `tamanhroi02_1x1`[1], `bitmat_2x1`[2], `nenthom03_1x1`[1], `khung4anhcosan2anh_2x2`[4], `soiruybangbuockhan_2x1`[2]  → tổng 17 ô
+- **Bảng:** 16 ô — Grid_1 4x4 (không còn ô khoá; nước hoa + scrunchie cố định đã bỏ, thay bằng bó hoa + thiệp kéo được)
+- **Khay 5x4:** `cuonlento_2x2`[4], `2quedanlen_1x2`[2], `tamanhroi01_1x1`[1], `tamanhroi02_1x1`[1], `bitmat_2x1`[2], `nenthom03_1x1`[1], `khung4anhcosan2anh_2x2`[4], `soiruybangbuockhan_2x1`[2], `bohoa_1x2`[2], `thiepchucmung_1x1`[1]  → tổng 20 ô
 - **Công thức (6/6 dùng được):**
   1. `2quedanlen_1x2`[2] → `cuonlento_2x2`[4] ⇒ `khanlendadanxong_2x3`[6]
   2. `soiruybangbuockhan_2x1`[2] ⇄ `khanlendadanxong_2x3`[6] ⇒ `khanlendabuocruybang_2x3`[6]
@@ -72,9 +73,12 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   4. `tamanhroi01_1x1`[1] ⇄ `khung4anhcosan2anh_2x2`[4] ⇒ `khung4anhcosan3anh02_2x2`[4]
   5. `tamanhroi02_1x1`[1] ⇄ `khung4anhcosan3anh02_2x2`[4] ⇒ `khung4anhdaydu_2x2`[4]
   6. `tamanhroi01_1x1`[1] ⇄ `khung4anhcosan3anh01_2x2`[4] ⇒ `khung4anhdaydu_2x2`[4]
-- **Lời giải (1 lần ghép, 15 trạng thái khả dĩ):**
-  1. #3: kéo `tamanhroi02_1x1` lên `khung4anhcosan2anh_2x2`
-  → còn 7 món lên bảng: `2quedanlen_1x2`[2], `bitmat_2x1`[2], `cuonlento_2x2`[4], `khung4anhcosan3anh01_2x2`[4], `nenthom03_1x1`[1], `soiruybangbuockhan_2x1`[2], `tamanhroi01_1x1`[1] — 16/16 ô (khít)
+- **Lời giải (4 lần ghép, bắt buộc cả 4):**
+  1. #1: kéo `2quedanlen_1x2` lên `cuonlento_2x2`
+  2. #2: kéo `soiruybangbuockhan_2x1` lên `khanlendadanxong_2x3`
+  3. #3/#4: kéo một `tamanhroi` lên `khung4anhcosan2anh_2x2`
+  4. #5/#6: kéo `tamanhroi` còn lại lên khung 3 ảnh
+  → còn 6 món lên bảng: `khanlendabuocruybang_2x3`[6], `khung4anhdaydu_2x2`[4], `bitmat_2x1`[2], `bohoa_1x2`[2], `nenthom03_1x1`[1], `thiepchucmung_1x1`[1] — 16/16 ô (khít)
 
 ## L7 · sweetgifts-c — "Pretty in Pink" (Sweet Gifts)
 - **Bảng:** 24 ô — Grid_1 2x3; Grid_2 2x3; Grid_3 2x2; Grid_4 2x2; Grid_5 1x4
@@ -93,15 +97,16 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L8 · sweetgifts-b — "Bunny Surprise" (Sweet Gifts)
 - **Bảng:** 30 ô — Grid_1 3x5; Grid_2 3x5
-- **Khay 7x6:** `aoquanbo01_2x2`[4], `vaybinhan01_2x3`[6], `banla01_2x2`[4], `tattrai_1x2`[2], `tattphai_1x2`[2], `nuochoaxitquancao01_1x2`[2], `hopdepmo01_2x2`[4], `naphopdep01_2x2`[4], `thobong_2x3`[6]  → tổng 34 ô
+- **Khay 7x6:** `aoquanbo01_2x2`[4], `vayhoa_2x3`[6], `giayluagoiqua_2x2`[4], `thiepchucmung_1x2`[2], `phongbimo_1x2`[2], `nuochoaxitquancao01_1x2`[2], `hopdepmo01_2x2`[4], `naphopdep01_2x2`[4], `thobong_2x3`[6]  → tổng 34 ô
 - **Công thức (4/4 dùng được):**
-  1. `tattrai_1x2`[2] → `tattphai_1x2`[2] ⇒ `doitat_1x2`[2]
-  2. `tattphai_1x2`[2] → `tattrai_1x2`[2] ⇒ `doitat_1x2`[2]
+  1. `thiepchucmung_1x2`[2] → `phongbimo_1x2`[2] ⇒ `phongbicothiep_1x2`[2]
   3. `naphopdep01_2x2`[4] → `hopdepmo01_2x2`[4] ⇒ `hopdepdong01_2x2`[4]
-  4. `banla01_2x2`[4] → `vaybinhan01_2x3`[6] ⇒ `vayphanggap_2x2`[4]
+  4. `giayluagoiqua_2x2`[4] → `vayhoa_2x3`[6] ⇒ `vaygoigiaylua_2x2`[4]
 - **Lời giải (1 lần ghép, 8 trạng thái khả dĩ):**
   1. #3: kéo `naphopdep01_2x2` lên `hopdepmo01_2x2`
-  → còn 8 món lên bảng: `aoquanbo01_2x2`[4], `banla01_2x2`[4], `hopdepdong01_2x2`[4], `nuochoaxitquancao01_1x2`[2], `tattphai_1x2`[2], `tattrai_1x2`[2], `thobong_2x3`[6], `vaybinhan01_2x3`[6] — 30/30 ô (khít)
+  → còn 8 món lên bảng: `aoquanbo01_2x2`[4], `giayluagoiqua_2x2`[4], `hopdepdong01_2x2`[4], `nuochoaxitquancao01_1x2`[2], `phongbimo_1x2`[2], `thiepchucmung_1x2`[2], `thobong_2x3`[6], `vayhoa_2x3`[6] — 30/30 ô (khít)
+
+- **Ghi chú 2026-12-13:** đổi hai công thức trùng chapter 1 (tất trái + phải, bàn là) thành thiệp → phong bì (một chiều) và giấy lụa → váy; kích thước món giữ nguyên.
 
 ## L9 · grill-a — "Patio Grill Out" (Grill)
 - **Bảng:** 12 ô — Grid_1 4x3

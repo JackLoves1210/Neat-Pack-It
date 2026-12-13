@@ -18,7 +18,7 @@ public class CameraFit : MonoBehaviour
 
     [Header("Focus level (tỉ lệ viewport)")]
     [Tooltip("Phần trên bị HUD che")]
-    public float insetTop = 0.145f;
+    public float insetTop = 0.215f;   // HUD v3: nút Skip/Hint tới ~385 px (khung 1920)
     [Tooltip("Phần dưới bị nút/booster che")]
     public float insetBottom = 0.085f;
     public float insetSide = 0.025f;

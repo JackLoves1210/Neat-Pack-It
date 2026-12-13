@@ -26,7 +26,7 @@
   ],
   "defs": [
     {
-      "id": "vaybinhan01_2x3",
+      "id": "vayhoa_2x3",
       "width": 2,
       "height": 3,
       "cells": []
@@ -44,7 +44,7 @@
       "cells": []
     },
     {
-      "id": "banla01_2x2",
+      "id": "giayluagoiqua_2x2",
       "width": 2,
       "height": 2,
       "cells": []
@@ -62,13 +62,13 @@
       "cells": []
     },
     {
-      "id": "tattrai_1x2",
+      "id": "thiepchucmung_1x2",
       "width": 1,
       "height": 2,
       "cells": []
     },
     {
-      "id": "tattphai_1x2",
+      "id": "phongbimo_1x2",
       "width": 1,
       "height": 2,
       "cells": []
@@ -80,7 +80,7 @@
       "cells": []
     },
     {
-      "id": "doitat_1x2",
+      "id": "phongbicothiep_1x2",
       "width": 1,
       "height": 2,
       "cells": []
@@ -92,7 +92,7 @@
       "cells": []
     },
     {
-      "id": "vayphanggap_2x2",
+      "id": "vaygoigiaylua_2x2",
       "width": 2,
       "height": 2,
       "cells": []
@@ -100,7 +100,7 @@
   ],
   "blocks": [
     {
-      "def": "vaybinhan01_2x3",
+      "def": "vayhoa_2x3",
       "grid": "inventory",
       "x": 0,
       "y": 3
@@ -118,7 +118,7 @@
       "y": 4
     },
     {
-      "def": "banla01_2x2",
+      "def": "giayluagoiqua_2x2",
       "grid": "inventory",
       "x": 4,
       "y": 4
@@ -136,13 +136,13 @@
       "y": 2
     },
     {
-      "def": "tattrai_1x2",
+      "def": "thiepchucmung_1x2",
       "grid": "inventory",
       "x": 2,
       "y": 0
     },
     {
-      "def": "tattphai_1x2",
+      "def": "phongbimo_1x2",
       "grid": "inventory",
       "x": 3,
       "y": 0
@@ -157,21 +157,11 @@
   "rules": [
     {
       "inputs": [
-        "tattrai_1x2",
-        "tattphai_1x2"
+        "thiepchucmung_1x2",
+        "phongbimo_1x2"
       ],
       "outputs": [
-        "doitat_1x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "tattphai_1x2",
-        "tattrai_1x2"
-      ],
-      "outputs": [
-        "doitat_1x2"
+        "phongbicothiep_1x2"
       ],
       "isBidirectional": false
     },
@@ -187,11 +177,11 @@
     },
     {
       "inputs": [
-        "banla01_2x2",
-        "vaybinhan01_2x3"
+        "giayluagoiqua_2x2",
+        "vayhoa_2x3"
       ],
       "outputs": [
-        "vayphanggap_2x2"
+        "vaygoigiaylua_2x2"
       ],
       "isBidirectional": false
     }

@@ -34,7 +34,23 @@ public class WinSequence : MonoBehaviour
     public float decorTuck = 0.22f;
     [Tooltip("Bề rộng vành đồ trang trí quanh hộp, tính theo số ô. Ảnh chụp ôm hộp + vành này, đồ xếp gọn trong ảnh")]
     public float decorRingCells = 1.5f;
+    [Tooltip("Món trang trí được phóng to tối đa bao nhiêu lần để lấp chỗ của nó")]
+    public float decorGrow = 1.6f;
+    [Tooltip("Vành đồ trang trí tối thiểu, tính theo bề ngang hộp (hộp to so với ô thì vành theo hộp)")]
+    public float decorRingBox = 0.38f;
+    [Tooltip("Cạnh dài tối đa của một món, tính theo bề ngang hộp (decorMaxCells không còn dùng)")]
+    public float decorMaxBox = 0.33f;
+    [Tooltip("Cạnh dài tối thiểu mong muốn của một món, tính theo bề ngang hộp (món nhỏ được phóng tới cỡ này nếu chỗ đủ rộng)")]
+    public float decorMinBox = 0.18f;
     public int decorSortingOrder = -70;
+    [Tooltip("Order của món nằm phía dưới hộp: đè lên hộp (trên lớp mép trước 40, dưới FX 50)")]
+    public int decorFrontSortingOrder = 45;
+    [Tooltip("Món dài/mảnh (kéo, ruy băng) được nới cỡ tối thiểu thêm tối đa bấy nhiêu lần, theo căn tỉ lệ dài/rộng")]
+    public float decorThinBoost = 2f;
+    [Tooltip("Khoảng hở (world) giữa món phía dưới và mặt trước/nơ của hộp: món không đè lên mặt trước hộp")]
+    public float decorFrontGap = 0.08f;
+    [Tooltip("Hộp chiếm ít nhất bấy nhiêu bề ngang màn hình lúc thắng (camera không lùi xa hơn); đồ trang trí co lại cho vừa")]
+    public float camBoxMinView = 0.52f;
     [Tooltip("Lề quanh hộp khi chụp (world)")]
     public float photoMargin = 0.45f;
     [Tooltip("Góc nghiêng tối đa (độ) của món trang trí; mỗi món nghiêng trái/phải xen kẽ. 0 = để thẳng")]
@@ -83,9 +99,10 @@ public class WinSequence : MonoBehaviour
         yield return new WaitForSeconds(hudFade + 0.05f);
 
         Bounds frame = board.ContentBounds(false);
-        float focusTime = FocusCamera(cam, frame);
+        float ring = Mathf.Max(board.CellSize * decorRingCells, frame.size.x * decorRingBox);
+        float focusTime = FocusCamera(cam, frame, PhotoSize(frame, photoAspect, ring), board);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
-        Rect photoWorld = PhotoRect(frame, photoAspect, cam, board.CellSize * decorRingCells);
+        Rect photoWorld = PhotoRect(frame, photoAspect, cam, ring);
         float duration = SpawnDecor(board, art, frame, cam, photoWorld);
         if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
 
@@ -158,14 +175,22 @@ public class WinSequence : MonoBehaviour
     /// Lia + zoom camera về hộp: hộp nằm giữa theo chiều ngang, hơi cao hơn tâm màn để chừa chỗ cho nút chụp.
     /// Chỉ zoom vào và kẹp trong vùng nền phủ (khung thiết kế) nên không lộ mép nền. Trả về thời gian lia.
     /// </summary>
-    float FocusCamera(Camera cam, Bounds frame)
+    float FocusCamera(Camera cam, Bounds frame, Vector2 photo, PuzzleBoardView board)
     {
         if (cam == null || !cam.orthographic || camFocusTime <= 0f) return 0f;
         RestoreCamera();
         float curSize = cam.orthographicSize, aspect = cam.aspect;
         Vector3 curPos = cam.transform.position;
+        // Khung nhìn phải chứa trọn khung ảnh (hộp + vành đồ trang trí): đủ ngang, và đủ cao phía trên nút chụp.
+        // Hộp to thì camera lùi ra (nền được giãn theo cho kín), hộp nhỏ thì zoom vào như cũ.
         float size = Mathf.Max(frame.size.x * camWidthScale / (2f * aspect), frame.size.y * camHeightScale * 0.5f);
-        size = Mathf.Clamp(size, curSize * 0.6f, curSize);
+        float fitW = photo.x * 0.5f / 0.95f / aspect;
+        float fitH = photo.y * 0.5f / (2f * Mathf.Min(1f - camBoxViewportY, camBoxViewportY - 0.14f) * 0.96f);
+        size = Mathf.Max(Mathf.Min(size, curSize), fitW, fitH);
+        size = Mathf.Clamp(size, curSize * 0.6f, curSize * 1.8f);
+        // Hộp là nhân vật chính: không lùi xa tới mức hộp hẹp hơn camBoxMinView bề ngang màn (nhưng vẫn đủ cao cho hộp).
+        if (camBoxMinView > 0f)
+            size = Mathf.Max(Mathf.Min(size, frame.size.x / (2f * aspect * camBoxMinView)), frame.size.y * 0.5f / 0.8f);
         float x = frame.center.x;
         float y = frame.center.y - (camBoxViewportY - 0.5f) * 2f * size;
         // Vùng nền chắc chắn phủ: khung thiết kế (CameraFit, tâm gốc toạ độ) gộp với khung nhìn hiện tại.
@@ -176,15 +201,19 @@ public class WinSequence : MonoBehaviour
             cover = Rect.MinMaxRect(Mathf.Min(cover.xMin, -fit.minHalfWidth), Mathf.Min(cover.yMin, -fit.minHalfHeight),
                 Mathf.Max(cover.xMax, fit.minHalfWidth), Mathf.Max(cover.yMax, fit.minHalfHeight));
         float halfW = size * aspect;
-        x = Mathf.Clamp(x, Mathf.Min(cover.xMin + halfW, cover.center.x), Mathf.Max(cover.xMax - halfW, cover.center.x));
-        y = Mathf.Clamp(y, Mathf.Min(cover.yMin + size, cover.center.y), Mathf.Max(cover.yMax - size, cover.center.y));
+        if (size <= curSize)   // lùi ra thì nền tự giãn (CoverView), không cần kẹp trong vùng nền
+        {
+            x = Mathf.Clamp(x, Mathf.Min(cover.xMin + halfW, cover.center.x), Mathf.Max(cover.xMax - halfW, cover.center.x));
+            y = Mathf.Clamp(y, Mathf.Min(cover.yMin + size, cover.center.y), Mathf.Max(cover.yMax - size, cover.center.y));
+        }
         var target = new Vector3(x, y, curPos.z);
         if (Mathf.Approximately(size, curSize) && (target - curPos).sqrMagnitude < 0.0001f) return 0f;
 
         movedCam = cam;
         camHomePos = curPos;
         camHomeSize = curSize;
-        cam.DOOrthoSize(size, camFocusTime).SetEase(Ease.InOutSine).SetTarget(cam);
+        var tween = cam.DOOrthoSize(size, camFocusTime).SetEase(Ease.InOutSine).SetTarget(cam);
+        if (size > curSize && board != null) tween.OnUpdate(() => board.CoverView(cam));   // lùi ra: nền giãn theo, không lộ mép
         cam.transform.DOMove(target, camFocusTime).SetEase(Ease.InOutSine);
         return camFocusTime;
     }
@@ -214,16 +243,23 @@ public class WinSequence : MonoBehaviour
             ? art.containerWidth / art.container.bounds.size.x
             : 0.5f;
         k *= art.winDecorScale > 0f ? art.winDecorScale : 1f;
-        // Đồ nằm trong vành giữa hộp và mép ảnh (được lấn vào hộp decorTuck), nên không to hơn vành đó.
-        float ring = Mathf.Min(frame.min.x - photo.xMin, photo.xMax - frame.max.x, frame.min.y - photo.yMin, photo.yMax - frame.max.y);
-        ring = Mathf.Max(ring, board.CellSize * 0.8f);
-        float maxSide = Mathf.Min(board.CellSize * decorMaxCells, (ring + decorTuck) * 1.6f);
+        float boxW = frame.size.x;
+        float maxSide = boxW * decorMaxBox;   // món chính tối đa ~1/3 bề ngang hộp
+        // Nhiều món (≥8) thì co đều cả bộ thay vì phóng to từng món.
+        int nDecor = 0;
+        foreach (var d in art.winDecor) if (d != null) nDecor++;
+        float minSide = Mathf.Min(boxW * decorMinBox * Mathf.Min(1f, 9f / Mathf.Max(1, nDecor)), maxSide);
 
         float halfH = cam.orthographicSize, halfW = halfH * cam.aspect;
         Vector2 c = cam.transform.position;
-        var view = Rect.MinMaxRect(c.x - halfW + 0.15f, c.y - halfH + 0.15f, c.x + halfW - 0.15f, c.y + halfH - 0.15f);
+        // Vùng được bày đồ = khung ảnh (cắt theo khung nhìn), chừa mép để món nghiêng vẫn nằm trong ảnh.
+        const float edge = 0.12f;
+        var area = Rect.MinMaxRect(Mathf.Max(photo.xMin, c.x - halfW) + edge, Mathf.Max(photo.yMin, c.y - halfH) + edge,
+            Mathf.Min(photo.xMax, c.x + halfW) - edge, Mathf.Min(photo.yMax, c.y + halfH) - edge);
         // Món được lấn nhẹ vào mép hộp (nằm dưới hộp, ló ra từ sau) để ôm sát hộp.
-        var block = Rect.MinMaxRect(frame.min.x + decorTuck, frame.min.y + decorTuck, frame.max.x - decorTuck, frame.max.y - decorTuck);
+        // Món phía dưới chừa khe với mặt trước/nơ của hộp (không đè lên hộp).
+        var block = Rect.MinMaxRect(frame.min.x + decorTuck, frame.min.y - decorFrontGap,
+            frame.max.x - decorTuck, frame.max.y - decorTuck);
 
         var items = new List<(Sprite sprite, Vector2 size)>();
         foreach (var s in art.winDecor)
@@ -234,24 +270,33 @@ public class WinSequence : MonoBehaviour
             if (longest > maxSide) size *= maxSide / longest;
             items.Add((s, size));
         }
-        items.Sort((a, b) => (b.size.x * b.size.y).CompareTo(a.size.x * a.size.y));   // món to xếp trước
 
+        // Rải đều các món trên một đường vòng quanh hộp (giữa mép hộp và mép ảnh), bắt đầu ở góc trên-trái,
+        // mỗi món co lại vừa khoảng trống chỗ nó nằm: không dồn một phía, không chồng nhau, không ra ngoài ảnh.
+        var slots = DecorSlots(area, block, items.Count);
+        // Món dài nhất chọn trước, mỗi món lấy chỗ còn trống cho nó cỡ lớn nhất (món ngang vào dải trên/dưới, món đứng vào hai bên).
+        items.Sort((a, b) => Mathf.Max(b.size.x, b.size.y).CompareTo(Mathf.Max(a.size.x, a.size.y)));
         var placed = new List<(Sprite sprite, Rect rect)>();
-        // Mỗi món có một điểm neo trên chu vi hộp, rải đều theo tỉ lệ vàng (món to không dồn một phía) -> đồ bao quanh hộp.
-        for (int n = 0; n < items.Count; n++)
+        foreach (var (sprite, baseSize) in items)
         {
-            var it = items[n];
-            Vector2 size = it.size;
-            float frac = Mathf.Repeat(0.08f + n * 0.618034f, 1f);
-            for (int attempt = 0; attempt < 4; attempt++, size *= 0.82f)
+            if (slots.Count == 0) break;
+            // Món nhỏ được phóng tới ít nhất minSide; món mảnh (kéo, ruy băng) cần dài hơn mới trông cùng cỡ.
+            float longest = Mathf.Max(baseSize.x, baseSize.y), thin = longest / Mathf.Max(0.01f, Mathf.Min(baseSize.x, baseSize.y));
+            float want = Mathf.Min(maxSide, minSide * Mathf.Clamp(Mathf.Sqrt(thin), 1f, decorThinBoost));
+            float grow = Mathf.Max(decorGrow, want / longest);
+            int best = -1; float bestScale = -1f;
+            for (int j = 0; j < slots.Count; j++)
             {
-                Vector2 anchor = PerimeterPoint(block, frac, size);
-                // Xếp gọn trong khung ảnh (ôm sát hộp như ảnh bày đồ), nên ảnh chụp lấy được hết đồ trang trí.
-                const float edge = 0.08f;   // món nghiêng vẫn nằm trong ảnh
-                var area = Rect.MinMaxRect(Mathf.Max(photo.xMin, view.xMin) + edge, Mathf.Max(photo.yMin, view.yMin) + edge,
-                    Mathf.Min(photo.xMax, view.xMax) - edge, Mathf.Min(photo.yMax, view.yMax) - edge);
-                if (TryPlace(size, area, block, placed, anchor, out var r)) { placed.Add((it.sprite, r)); break; }
+                var half = slots[j].half;
+                // Vừa chỗ: chỗ rộng thì phóng to (tối đa grow lần, không quá maxSide), chỗ hẹp thì thu nhỏ.
+                float sc = Mathf.Min(grow, 2f * half.x * 0.85f / baseSize.x, 2f * half.y * 0.85f / baseSize.y, maxSide / longest);
+                if (sc > bestScale + 0.001f) { bestScale = sc; best = j; }
             }
+            var pos = slots[best].pos;
+            slots.RemoveAt(best);
+            Vector2 size = baseSize * bestScale;
+            if (size.x < 0.25f || size.y < 0.25f) continue;   // chỗ quá chật: bỏ món còn hơn vẽ tí hon
+            placed.Add((sprite, new Rect(pos - size * 0.5f, size)));
         }
 
         // Hiện lần lượt theo chiều kim đồng hồ quanh hộp, bắt đầu từ trên-trái.
@@ -270,7 +315,8 @@ public class WinSequence : MonoBehaviour
             go.transform.rotation = Quaternion.Euler(0f, 0f, tilt);
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = sprite;
-            sr.sortingOrder = decorSortingOrder;
+            // Món phía dưới hộp đứng "trước" hộp: đè lên hộp; các món khác nằm sau hộp.
+            sr.sortingOrder = r.center.y < block.yMin ? decorFrontSortingOrder : decorSortingOrder;
             Vector2 s = sprite.bounds.size;
             Vector3 target = new Vector3(r.width / s.x, r.height / s.y, 1f);
             go.transform.localScale = Vector3.zero;
@@ -294,61 +340,65 @@ public class WinSequence : MonoBehaviour
         return Mathf.Repeat(135f - a, 360f);
     }
 
-    /// <summary>Chọn chỗ gần điểm neo và sát hộp nhất, không đè hộp/món khác, ưu tiên tản đều.</summary>
-    /// <summary>Điểm trên chu vi hộp (nới ra nửa cỡ món), frac 0..1 đi theo chiều kim đồng hồ từ góc trên-trái.</summary>
-    static Vector2 PerimeterPoint(Rect block, float frac, Vector2 size)
+    /// <summary>
+    /// Chỗ đặt <paramref name="count"/> món trên đường vòng giữa hộp và mép vùng bày (chạy theo chiều kim đồng hồ từ góc trên-trái).
+    /// Mỗi chỗ có tâm và nửa cỡ lớn nhất: không lấn vào hộp, không ra ngoài vùng, không đụng chỗ bên cạnh.
+    /// </summary>
+    static List<(Vector2 pos, Vector2 half)> DecorSlots(Rect area, Rect block, int count)
     {
-        var r = Rect.MinMaxRect(block.xMin - size.x * 0.5f, block.yMin - size.y * 0.5f, block.xMax + size.x * 0.5f, block.yMax + size.y * 0.5f);
-        float d = frac * 2f * (r.width + r.height);
-        if (d < r.width) return new Vector2(r.xMin + d, r.yMax);
-        d -= r.width;
-        if (d < r.height) return new Vector2(r.xMax, r.yMax - d);
-        d -= r.height;
-        if (d < r.width) return new Vector2(r.xMax - d, r.yMin);
-        d -= r.width;
-        return new Vector2(r.xMin, r.yMin + d);
-    }
-
-    static bool TryPlace(Vector2 size, Rect view, Rect block, List<(Sprite sprite, Rect rect)> placed, Vector2 anchor, out Rect best)
-    {
-        best = default;
-        float bestScore = float.MaxValue;
-        const float step = 0.2f;
-        for (float x = view.xMin + size.x * 0.5f; x <= view.xMax - size.x * 0.5f; x += step)
-        for (float y = view.yMin + size.y * 0.5f; y <= view.yMax - size.y * 0.5f; y += step)
+        var result = new List<(Vector2, Vector2)>();
+        if (count <= 0) return result;
+        float gl = Mathf.Max(0f, block.xMin - area.xMin), gr = Mathf.Max(0f, area.xMax - block.xMax);
+        float gb = Mathf.Max(0f, block.yMin - area.yMin), gt = Mathf.Max(0f, area.yMax - block.yMax);
+        var track = Rect.MinMaxRect(area.xMin + gl * 0.5f, area.yMin + gb * 0.5f, area.xMax - gr * 0.5f, area.yMax - gt * 0.5f);
+        // Dải nào rộng (xa hộp) thì nhận nhiều món hơn: chiều dài mỗi cạnh của đường vòng được nhân với bề sâu dải đó,
+        // rồi chia đều theo chiều dài "có trọng số". Dải mỏng (trên/dưới khi hộp cao) ít món nên món không bị bóp nhỏ.
+        float maxDepth = Mathf.Max(0.01f, Mathf.Max(Mathf.Max(gt, gb), Mathf.Max(gl, gr)));
+        float[] len = { track.width, track.height, track.width, track.height };
+        float[] wgt = { gt / maxDepth, gr / maxDepth, gb / maxDepth, gl / maxDepth };
+        float per = 0f;
+        for (int k = 0; k < 4; k++) per += len[k] * Mathf.Max(0.05f, wgt[k]);
+        float spacing = per / count;
+        var pts = new List<Vector2>(count);
+        for (int i = 0; i < count; i++)
         {
-            var r = new Rect(x - size.x * 0.5f, y - size.y * 0.5f, size.x, size.y);
-            if (r.Overlaps(block)) continue;
-            bool clash = false;
-            float spread = 2f;
-            foreach (var p in placed)
-            {
-                if (OverlapArea(r, p.rect) > 0.12f * Mathf.Min(r.width * r.height, p.rect.width * p.rect.height))
-                {
-                    clash = true;
-                    break;
-                }
-                spread = Mathf.Min(spread, Vector2.Distance(r.center, p.rect.center));
-            }
-            if (clash) continue;
-            float score = 0.6f * Vector2.Distance(r.center, anchor) + 1.2f * Gap(r, block) - 0.1f * spread;
-            if (score < bestScore) { bestScore = score; best = r; }
+            float d = i * spacing;
+            int side = 0;
+            while (side < 3 && d >= len[side] * Mathf.Max(0.05f, wgt[side])) { d -= len[side] * Mathf.Max(0.05f, wgt[side]); side++; }
+            d /= Mathf.Max(0.05f, wgt[side]);
+            d = Mathf.Min(d, len[side]);
+            pts.Add(side == 0 ? new Vector2(track.xMin + d, track.yMax)
+                : side == 1 ? new Vector2(track.xMax, track.yMax - d)
+                : side == 2 ? new Vector2(track.xMax - d, track.yMin)
+                : new Vector2(track.xMin, track.yMin + d));
         }
-        return bestScore < float.MaxValue;
-    }
+        for (int i = 0; i < count; i++)
+        {
+            Vector2 p = pts[i];
+            // Nửa khoảng cách thật tới món kế bên (chừa khe giữa các món kề nhau).
+            float along = count == 1 ? 99f
+                : 0.42f * Mathf.Min(Vector2.Distance(p, pts[(i + 1) % count]), Vector2.Distance(p, pts[(i + count - 1) % count]));
 
-    static float OverlapArea(Rect a, Rect b)
-    {
-        float w = Mathf.Min(a.xMax, b.xMax) - Mathf.Max(a.xMin, b.xMin);
-        float h = Mathf.Min(a.yMax, b.yMax) - Mathf.Max(a.yMin, b.yMin);
-        return w > 0f && h > 0f ? w * h : 0f;
-    }
-
-    static float Gap(Rect a, Rect b)
-    {
-        float dx = Mathf.Max(0f, Mathf.Max(b.xMin - a.xMax, a.xMin - b.xMax));
-        float dy = Mathf.Max(0f, Mathf.Max(b.yMin - a.yMax, a.yMin - b.yMax));
-        return Mathf.Sqrt(dx * dx + dy * dy);
+            // Trong vùng bày; dọc đường vòng không quá nửa khoảng cách tới món kế bên.
+            float hx = Mathf.Min(p.x - area.xMin, area.xMax - p.x, along);
+            float hy = Mathf.Min(p.y - area.yMin, area.yMax - p.y, along);
+            // Không lấn vào hộp: ở dải trên/dưới thì giới hạn chiều cao, ở dải trái/phải thì giới hạn chiều ngang
+            // (ở góc nằm ngoài hộp cả hai phía, chọn cách cho món to hơn).
+            float byY = p.y >= block.yMax ? p.y - block.yMax : p.y <= block.yMin ? block.yMin - p.y : -1f;
+            float byX = p.x <= block.xMin ? block.xMin - p.x : p.x >= block.xMax ? p.x - block.xMax : -1f;
+            Vector2 half;
+            if (byX < 0f && byY < 0f) half = new Vector2(Mathf.Min(hx, 0.3f), Mathf.Min(hy, 0.3f));   // vùng bày quá hẹp
+            else if (byX < 0f) half = new Vector2(hx, Mathf.Min(hy, byY));
+            else if (byY < 0f) half = new Vector2(Mathf.Min(hx, byX), hy);
+            else
+            {
+                var a1 = new Vector2(hx, Mathf.Min(hy, byY));
+                var a2 = new Vector2(Mathf.Min(hx, byX), hy);
+                half = a1.x * a1.y >= a2.x * a2.y ? a1 : a2;
+            }
+            result.Add((p, half));
+        }
+        return result;
     }
 
     #endregion
@@ -356,7 +406,8 @@ public class WinSequence : MonoBehaviour
     #region Khung ngắm + chụp
 
     /// <summary>Vùng chụp: hộp + lề, nới theo tỉ lệ khung ảnh trong popup, kẹp trong khung camera.</summary>
-    Rect PhotoRect(Bounds frame, float aspect, Camera cam, float ring = 0f)
+    /// <summary>Cỡ khung ảnh: hộp + vành <paramref name="ring"/> mỗi phía, nới theo tỉ lệ khung ảnh trong popup.</summary>
+    Vector2 PhotoSize(Bounds frame, float aspect, float ring)
     {
         float pad = Mathf.Max(photoMargin, ring);
         float w = frame.size.x + pad * 2f, h = frame.size.y + pad * 2f;
@@ -365,6 +416,13 @@ public class WinSequence : MonoBehaviour
             if (w / h < aspect) w = h * aspect;
             else h = w / aspect;
         }
+        return new Vector2(w, h);
+    }
+
+    Rect PhotoRect(Bounds frame, float aspect, Camera cam, float ring = 0f)
+    {
+        var size = PhotoSize(frame, aspect, ring);
+        float w = size.x, h = size.y;
         if (cam != null)
         {
             float halfH = cam.orthographicSize, halfW = halfH * cam.aspect;

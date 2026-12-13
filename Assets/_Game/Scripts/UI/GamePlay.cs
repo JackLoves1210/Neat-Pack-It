@@ -5,42 +5,40 @@ using UnityEngine.UI;
 
 /// <summary>
 /// HUD ván chơi (màn nền, không tính là popup nên không khoá input gameplay).
-/// Trên: nút tạm dừng (mở Setting kiểu in-game), Level + tên stage, thanh đồng hồ 180s có 2 mốc sao + sao hiện tại.
-/// Dưới: nút Hint. Góc dưới: WIN / LOSE / RESET chỉ hiện ở Editor & Development build.
+/// Trên (HUD v3): nút tạm dừng (mở Setting kiểu in-game), thanh thời gian 180s có 3 sao trên mốc, đồng hồ, tên level;
+/// hàng dưới: nút Skip (trái) và Hint (phải). Góc dưới: WIN / LOSE / RESET chỉ hiện ở Editor & Development build.
 /// </summary>
 public class GamePlay : UICanvas
 {
     public override bool CountsAsOverlay => false;
 
+    [Tooltip("Tuỳ chọn: dòng \"Level N\" (HUD v3 không có, chỉ hiện tên level)")]
     public TMP_Text levelText;
     public TMP_Text titleText;
     public Button btnPause;
 
     [Header("Đồng hồ")]
+    [Tooltip("Dải thời gian: Filled thì đổi fillAmount; Sliced thì co bề ngang (giữ bo tròn hai đầu)")]
     public Image timeFill;
     public TMP_Text timeText;
     public StarRow starRow;
 
     [Header("Hint")]
     public Button btnHint;
+    public Button btnSkip;
 
-    [Header("Cheat")]
-    public GameObject cheatGroup;
-    public Button btnCheatWin;
-    public Button btnCheatLose;
-    public Button btnCheatReset;
 
     int lastStars = -1;
     int lastSeconds = -1;
+    float fillFullWidth = -1f;
 
     public override void Awake()
     {
         base.Awake();
         btnPause.onClick.AddListener(() => UIManager.Ins.OpenUI<PopupSetting>().OnInitt(true));
         btnHint.onClick.AddListener(() => PopupNotice.Show("Hint", "Hints will be available\nwith the puzzle board."));
-        btnCheatWin.onClick.AddListener(() => { if (GameController.Ins != null) GameController.Ins.CheatWin(); });
-        btnCheatLose.onClick.AddListener(() => { if (LevelManager.Ins != null) LevelManager.Ins.Lose("out_of_time"); });
-        btnCheatReset.onClick.AddListener(CheatReset);
+        if (btnSkip != null)
+            btnSkip.onClick.AddListener(() => PopupNotice.Show("Skip", "Skipping levels will be\navailable soon."));
     }
 
     void OnEnable()
@@ -62,11 +60,10 @@ public class GamePlay : UICanvas
             canvasGroup.blocksRaycasts = true;
         }
         base.Open();
-        cheatGroup.SetActive(LevelManager.CheatEnabled);
         Refresh();
     }
 
-    /// <summary>Màn thắng: ẩn đồng hồ, nút, cheat (mở lại ở Open của level sau).</summary>
+    /// <summary>Màn thắng: ẩn đồng hồ, nút (mở lại ở Open của level sau).</summary>
     public void HideForWin(float duration)
     {
         if (canvasGroup == null) return;
@@ -82,7 +79,7 @@ public class GamePlay : UICanvas
     {
         if (LevelManager.Ins == null) return;
         int index = LevelManager.Ins.PlayingIndex;
-        levelText.text = "Level " + (index + 1);
+        if (levelText != null) levelText.text = "Level " + (index + 1);
         titleText.text = LevelManager.Ins.GetInfo(index).title;
         lastStars = -1;
         lastSeconds = -1;
@@ -95,7 +92,7 @@ public class GamePlay : UICanvas
     {
         if (GameController.Ins == null) return;
         var clock = GameController.Ins.Clock;
-        timeFill.fillAmount = clock.RemainingRatio;
+        SetFill(clock.RemainingRatio);
 
         int seconds = Mathf.CeilToInt(clock.Remaining);
         if (seconds != lastSeconds)
@@ -112,10 +109,18 @@ public class GamePlay : UICanvas
         }
     }
 
-    void CheatReset()
+    void SetFill(float ratio)
     {
-        if (!LevelManager.CheatEnabled || DataManager.Ins == null) return;
-        DataManager.Ins.ResetAll();
-        LevelManager.Ins.CheatJumpToLevel(0);
+        if (timeFill.type != Image.Type.Sliced)
+        {
+            timeFill.fillAmount = ratio;
+            return;
+        }
+        var rt = timeFill.rectTransform;
+        if (fillFullWidth < 0f) fillFullWidth = rt.sizeDelta.x;
+        // Sliced hẹp hơn 2 đầu bo thì Unity tự thu nhỏ hai đầu; hết giờ thì ẩn.
+        float w = fillFullWidth * Mathf.Clamp01(ratio);
+        timeFill.enabled = w > 0.5f;
+        rt.sizeDelta = new Vector2(w, rt.sizeDelta.y);
     }
 }

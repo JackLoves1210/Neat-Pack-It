@@ -158,67 +158,66 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(-3.5f, 32.5f) },
             underlays = { ["BG22_2"] = new Vector3(-49f, -73f, 1.22f) },
         },
-        // hopquasinhnhat 1121x994: lòng hộp (giấy rơm) x 84..1036, y 112..770 (từ đỉnh) -> 4x3 ô ~228 px, tâm (0, 56).
-        // _top khớp ở dy 741 (mặc định 791). Thiệp "Happy" (3_trang_tri, 2x1) nằm cố định ở 2 ô dưới-phải (inactive).
+        // hopquasinhnhat 1216x1205 (hộp quà vàng bơ, có chiều sâu): lưới 4x3 ô 243 px, đáy x 121..1093, y 158..887 (từ đỉnh)
+        // -> tâm lưới (-1, 80). hopquasinhnhat_top 1216x318 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // Thiệp nơ hồng (2x1) là món người chơi tự kéo lên (không còn là đồ trang trí cố định).
         ["sweetgifts-a"] = new LayoutOverride
         {
+            containerName = "hopquasinhnhat",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 228f,
-            grids = { ["Grid_1"] = new Vector2(0f, 56f) },
-            frontPx = new Vector2(0f, 50f),
-            decor = { ["thiepquatang_2x1"] = new Vector2(228f, -172f) },
+            itemScale = 1.07f,
+            cellPx = 243f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 80f) },
         },
-        // hopquamotherday 1135x1384 (không có _top): lòng giấy lụa x 80..1050, y 222..1170 (từ đỉnh) -> 4x4 ô ~238 px, tâm (-2, -4).
-        // Nước hoa (1x2, ô 3,0-1) + scrunchie (ô 2,0) là đồ trang trí cố định (3_trang_tri). Khung cao -> ô nhỏ hơn.
+        // hopquamotherday 1102x1342 (hộp vuông xanh ngọc, có chiều sâu): lưới 4x4 ô 206 px, đáy x 141..965, y 177..1001 (từ đỉnh)
+        // -> tâm lưới (2, 82). hopquamotherday_top 1102x341 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // Hộp trống cả 16 ô: bó hoa (1x2) + thiệp (1x1) là món người chơi tự kéo (không còn đồ trang trí cố định).
         ["sweetgifts-d"] = new LayoutOverride
         {
+            containerName = "hopquamotherday",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 238f,
+            itemScale = 1.07f,
+            cellPx = 206f,
             cellSize = 1.12f,
             trayCenter = new Vector2(0f, -4.8f),
-            grids = { ["Grid_1"] = new Vector2(-2f, -4f) },
-            decor =
-            {
-                ["chainuochoa_1x2"] = new Vector2(355f, -242f),
-                ["daybuoctocscrunchie_1x1"] = new Vector2(117f, -361f),
-            },
+            grids = { ["Grid_1"] = new Vector2(2f, 82f) },
         },
-        // hopgiay01 1042x1045 (hộp bướm): 5 ngăn — trên-trái/trên-giữa 2x2 (y 147..417), dưới-trái/dưới-giữa 2x3 (y 430..798),
-        // cột phải 1x4 (x 708..855, dư 1 khoảng dưới cho ngôi sao Decor_90). Ô ~128 px; khung to -> ô nhỏ.
-        // top_1 = viền trước (lệch -12, +77 so với căn đáy); top_2/top_3 = vách ngăn đè lên đồ (tâm tìm bằng so khớp ảnh).
+        // hopgiay01 1211x1290 (hộp nơ tím lilac, khay 5 ngăn có chiều sâu), ô 140 px: trên-trái/trên-giữa 2x2, dưới-trái/dưới-giữa 2x3,
+        // cột phải 1x4 + 1 ô dưới cho ngôi sao Decor_90. hopgiay01_top_1 1211x259 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
         ["sweetgifts-c"] = new LayoutOverride
         {
+            containerName = "hopgiay01",
             containerCenter = new Vector2(0f, 2.9f),
-            cellPx = 128f,
+            itemScale = 1.07f,
+            cellPx = 140f,
             cellSize = 0.95f,
             grids =
             {
-                ["Grid_1"] = new Vector2(-233.5f, -91.5f),
-                ["Grid_2"] = new Vector2(40.5f, -91.5f),
-                ["Grid_3"] = new Vector2(-233.5f, 240.5f),
-                ["Grid_4"] = new Vector2(40.5f, 240.5f),
-                ["Grid_5"] = new Vector2(260.5f, 119.5f),
+                ["Grid_1"] = new Vector2(-251.5f, -176f),
+                ["Grid_2"] = new Vector2(68.5f, -176f),
+                ["Grid_3"] = new Vector2(-251.5f, 214f),
+                ["Grid_4"] = new Vector2(68.5f, 214f),
+                ["Grid_5"] = new Vector2(318.5f, 74f),
             },
-            frontPx = new Vector2(-12f, 77f),
-            overlays = { ["hopgiay01_top_2"] = new Vector2(-89f, 83f), ["hopgiay01_top_3"] = new Vector2(41.5f, 52.5f) },
-            decor = { ["Decor_90"] = new Vector2(260.5f, -205.5f) },
+            decor = { ["Decor_90"] = new Vector2(318.5f, -316f) },
         },
-        // hopquanao01 1018x1249 (nắp mở phía trên): 2 ngăn 3x5, ô ~135 px; ngăn trái tâm (-219, -155.5), phải (227.5, -155.5).
-        // _top khớp ở dy 1108 (mặc định 1130). 3 món trang trí (túi thơm, kẹp, scrunchie) chiếm cột phải ngăn phải (inactive);
-        // khăn hồng Bag_52_04 lót dưới góc trái (không chiếm ô).
+        // hopquanao01 1147x1273 (hộp xanh da trời, nắp mở phía trên, có chiều sâu): 2 ngăn 3x5 ô 141 px,
+        // ngăn trái tâm (-249, -102), phải (248, -102). hopquanao01_top_1 1147x182 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // 3 món trang trí (túi thơm, kẹp, scrunchie) chiếm cột phải ngăn phải (inactive); khăn hồng Bag_52_04 lót góc trái (không chiếm ô).
         ["sweetgifts-b"] = new LayoutOverride
         {
+            containerName = "hopquanao01",
             containerCenter = new Vector2(0f, 2.9f),
-            cellPx = 135f,
+            itemScale = 1.07f,
+            cellPx = 141f,
             cellSize = 0.8f,
-            grids = { ["Grid_1"] = new Vector2(-219f, -155.5f), ["Grid_2"] = new Vector2(227.5f, -155.5f) },
-            frontPx = new Vector2(0.5f, 22f),
+            grids = { ["Grid_1"] = new Vector2(-249f, -102f), ["Grid_2"] = new Vector2(248f, -102f) },
             decor =
             {
-                ["Bag_52_04"] = new Vector2(-286.5f, -358f),
-                ["Bag_52_03"] = new Vector2(362.5f, 114.5f),
-                ["Bag_52_02"] = new Vector2(362.5f, -20.5f),
-                ["Bag_52_01"] = new Vector2(362.5f, -155.5f),
+                ["Bag_52_04"] = new Vector2(-319.5f, -313.5f),
+                ["Bag_52_03"] = new Vector2(389f, 180f),
+                ["Bag_52_02"] = new Vector2(389f, 39f),
+                ["Bag_52_01"] = new Vector2(389f, -102f),
             },
         },
         // vinuong1 823x594: vỉ nướng x 116..699, y 43..459 (từ đỉnh) -> 4x3 ô ~143 px, tâm (-4, 46).

@@ -18,66 +18,65 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: 522bc17148524bd498bcf2ea4c4f1f66, type: 3}
   containerFront: {fileID: 21300000, guid: 9e2656dae1ecb38459bb4dfa4939920e, type: 3}
   containerCenter: {x: 0, y: 2.9}
-  containerWidth: 6.3342223
-  containerFrontOffset: {x: 0.0031111112, y: 0.13688889}
+  containerWidth: 6.833192
+  containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 0cf47a9ceeb5bc94a981ce16712a1f80, type: 3}
-    center: {x: -1.7826667, y: 0.67244434}
+    center: {x: -1.9034044, y: 1.0323404}
     sortingOrder: -45
     scale: 1
   - sprite: {fileID: 21300000, guid: d3680ad04b6361c40a1bfaa4b4f91740, type: 3}
-    center: {x: 2.2555556, y: 3.6124446}
+    center: {x: 2.317447, y: 3.9723406}
     sortingOrder: -45
     scale: 1
   - sprite: {fileID: 21300000, guid: bd77cdb49a8a1d54face4c9217db4b70, type: 3}
-    center: {x: 2.2555556, y: 2.7724445}
+    center: {x: 2.317447, y: 3.1323404}
     sortingOrder: -45
     scale: 1
   - sprite: {fileID: 21300000, guid: 06b5f87f07b392c48b56fb26218fa30e, type: 3}
-    center: {x: 2.2555556, y: 1.9324446}
+    center: {x: 2.317447, y: 2.2923405}
     sortingOrder: -45
     scale: 1
   cellSize: 0.8
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.3626667, y: 1.9324446}
+    center: {x: -1.4834043, y: 2.2923405}
   - gridId: Grid_2
-    center: {x: 1.4155556, y: 1.9324446}
+    center: {x: 1.4774468, y: 2.2923405}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: vaybinhan01_2x3
-    sprite: {fileID: 21300000, guid: e8f050a36f60a8c40936c07108d01f71, type: 3}
+  - defId: vayhoa_2x3
+    sprite: {fileID: 21300000, guid: 3cfe0a90b5d8a8b43aff7d310495cdf9, type: 3}
   - defId: thobong_2x3
     sprite: {fileID: 21300000, guid: 08a9f55c701efc94da75d950b5f3c626, type: 3}
   - defId: aoquanbo01_2x2
     sprite: {fileID: 21300000, guid: d6b2615c3e8f84f4c8ebaf475551675a, type: 3}
-  - defId: banla01_2x2
-    sprite: {fileID: 21300000, guid: 51125a6d0991cfa40943d6e912a805b4, type: 3}
+  - defId: giayluagoiqua_2x2
+    sprite: {fileID: 21300000, guid: c0cb047ea1c4654489e2938a770c6e9b, type: 3}
   - defId: hopdepmo01_2x2
     sprite: {fileID: 21300000, guid: 1cf4b09f815fff64abbceb01eb6a8c4a, type: 3}
   - defId: naphopdep01_2x2
     sprite: {fileID: 21300000, guid: 5612d107234a0ba4b9f382bb4215b705, type: 3}
-  - defId: tattrai_1x2
-    sprite: {fileID: 21300000, guid: ac1522de0398cbd45a4bf803432a3128, type: 3}
-  - defId: tattphai_1x2
-    sprite: {fileID: 21300000, guid: b7ce6df05d927824690958c2862b93f3, type: 3}
+  - defId: thiepchucmung_1x2
+    sprite: {fileID: 21300000, guid: 539b4e76b1e444346951870e53606aea, type: 3}
+  - defId: phongbimo_1x2
+    sprite: {fileID: 21300000, guid: 2846b86c332f15f42a99b9901589cd71, type: 3}
   - defId: nuochoaxitquancao01_1x2
     sprite: {fileID: 21300000, guid: 3e20368ceb6bef545bb0f8f5716ae2f2, type: 3}
-  - defId: doitat_1x2
-    sprite: {fileID: 21300000, guid: 1b821b0571c149d4a8898351d5eca261, type: 3}
+  - defId: phongbicothiep_1x2
+    sprite: {fileID: 21300000, guid: a1a3699f1b6c4744f87f31e198e63e45, type: 3}
   - defId: hopdepdong01_2x2
     sprite: {fileID: 21300000, guid: b1de37b22aa00c545811686d060eaa16, type: 3}
-  - defId: vayphanggap_2x2
-    sprite: {fileID: 21300000, guid: 83b827870afdbf64682ea56979e20137, type: 3}
+  - defId: vaygoigiaylua_2x2
+    sprite: {fileID: 21300000, guid: 45f6c4d87fa557440bae9268118ae8eb, type: 3}
   winPhoto: {fileID: 21300000, guid: 3fb08de3c06818045a1bb9899397d33d, type: 3}
   winDecor:
   - {fileID: 21300000, guid: 6560d6ad848c2064da205785c501d5e3, type: 3}
-  - {fileID: 21300000, guid: 56707cee909c9ec47954c34c3a4a675e, type: 3}
   - {fileID: 21300000, guid: 4e3d1aeabcff35e48afb608ed5b972b5, type: 3}
   - {fileID: 21300000, guid: a4be1d27addcc894cb3ff5d63eab3a9d, type: 3}
   - {fileID: 21300000, guid: ffa7daaf0861ad8479065f1a34bcf38d, type: 3}
   winDecorScale: 1
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: 840411571839e6640a5595308d79eaa0, type: 3}
+  blockScale: 1.07

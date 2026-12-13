@@ -21,3 +21,36 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-13 12:38 | 0f307c62 | 1 | L1=win L2=win L3=win L4=win L5=win L6=win | 0/0 | Tools/out/playtest_20261213_1238_*.png | Camera insetTop 0.145, insetBottom 0.085 |
 | 2026-12-13 12:50 | 0f307c62 | 1 | L6=win | 0/0 | Tools/out/playtest_20261213_1250_*.png | L6: vali cam dao moi + khung_o, cong thuc moi (hoa cai, day deo, dau tan gio), ca bo mon ve moi |
 | 2026-12-13 13:03 | 0f307c62 | 1 | L6=win | 0/0 | Tools/out/playtest_20261213_1303_*.png | L6: bo dau tan gio, may anh ve lai |
+| 2026-12-13 13:14 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1314_*.png | ch2 hien trang truoc khi lam lai |
+| 2026-12-13 13:19 | 2af7707e | 1 | L7=win | 0/0 | Tools/out/playtest_20261213_1319_*.png | L7: hop qua vang bo moi + khung_o, cellPx 243, itemScale 1.07 |
+| 2026-12-13 13:21 | 2af7707e | 1 | L8=win | 0/0 | Tools/out/playtest_20261213_1321_*.png | L8: hop xanh ngoc moi + khung_o + _top, cellPx 206, itemScale 1.07 |
+| 2026-12-13 13:26 | 2af7707e | 1 | L9=win | 0/0 | Tools/out/playtest_20261213_1326_*.png | L9: hop xanh da troi moi + khung_o, cong thuc moi (thiep, giay lua), ca bo mon ve moi |
+| 2026-12-13 13:28 | 2af7707e | 1 | L9=win | 0/0 | Tools/out/playtest_20261213_1328_*.png | L9: can luoi theo hop moi (cellPx 141) |
+| 2026-12-13 13:30 | 2af7707e | 1 | L10=win | 0/0 | Tools/out/playtest_20261213_1330_*.png | L10: hop no tim lilac moi + khung_o, mot _top, cellPx 140 |
+| 2026-12-13 13:35 | 2af7707e | 1 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1335_*.png | ch2: do trang tri luc thang da sua (khong tim/mat/chu) |
+| 2026-12-13 15:36 | 2af7707e | 1 | L7=win | 0/0 | Tools/out/playtest_20261213_1536_*.png | L7: thiệp nơ thành món kéo được |
+| 2026-12-13 15:50 | 2af7707e | 1 | L7=win | 0/0 | Tools/out/playtest_20261213_1550_*.png | L7: váy bỏ tag |
+| 2026-12-13 15:51 | 2af7707e | 1 | L7=win | 0/0 | Tools/out/playtest_20261213_1551_*.png | L7: váy bỏ tag + ending decor reskin |
+| 2026-12-13 15:52 | 2af7707e | 1 | L8=win | 0/0 | Tools/out/playtest_20261213_1552_*.png | L8: ending decor reskin |
+| 2026-12-13 15:56 | 2af7707e | 1 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1556_*.png | Chapter 2: ending decor reskin |
+| 2026-12-13 16:02 | 2af7707e | 1 | L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1602_*.png | L8-10: ending decor phóng to |
+| 2026-12-13 16:06 | 2af7707e | 1 | L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1606_*.png | L8-10: decorScale 1.5 |
+| 2026-12-13 16:09 | 2af7707e | 1 | L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1609_*.png | L8-10: bỏ decorScale 1.5 (không tác dụng) |
+| 2026-12-13 16:16 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1616_*.png | decor theo bề ngang hộp |
+| 2026-12-13 16:22 | 2af7707e | 0 | L1=win L2=win L3=win L4=win L5=win L6=win | 0/0 | Tools/out/playtest_20261213_1622_*.png | decor theo bề ngang hộp, kiểm ch1 |
+| 2026-12-13 16:29 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1629_*.png | decor mảnh to hơn, decor dưới hộp đè lên hộp |
+| 2026-12-13 16:34 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1634_*.png | decor chọn chỗ hợp dáng, lấn sâu mép dưới |
+| 2026-12-13 16:38 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1638_*.png | decorMinBox 0.25, thin 2 |
+| 2026-12-13 16:43 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1643_*.png | ring 0.42 |
+| 2026-12-13 16:49 | 2af7707e | 0 | L1=win L2=win L3=win L4=win L5=win L6=win | 0/0 | Tools/out/playtest_20261213_1649_*.png | ring 0.42, kiểm ch1 |
+| 2026-12-13 16:56 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1656_*.png | L9: ruy băng Ending_52_04 vẽ lại dạng nơ (588x388) |
+| 2026-12-13 17:04 | 2af7707e | 1 | L8=win | 0/0 | Tools/out/playtest_20261213_1704_*.png | L8: bó hoa + thiệp kéo được, bỏ nước hoa/scrunchie cố định |
+| 2026-12-13 17:09 | 2af7707e | 1 | L8=win | 0/0 | Tools/out/playtest_20261213_1709_*.png | L8: thêm 5 ending decor |
+| 2026-12-13 17:14 | 2af7707e | 1 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1714_*.png | hộp ≥52% màn, decor ≤1/3 hộp, không đè nơ |
+| 2026-12-13 17:19 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1719_*.png | ring 0.38 |
+| 2026-12-13 17:24 | 2af7707e | 0 | L7=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1724_*.png | slot theo bề sâu dải |
+| 2026-12-13 17:30 | 2af7707e | 0 | L1=win L2=win L3=win L4=win L5=win L6=win | 0/0 | Tools/out/playtest_20261213_1730_*.png | slot theo bề sâu dải, kiểm ch1 |
+| 2026-12-13 17:39 | 2af7707e | 0 | L1=win L2=win L3=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1739_*.png | HUD v3 |
+| 2026-12-13 17:46 | 2af7707e | 1 | L1=win L2=win L3=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1746_*.png | HUD v3, insetTop 0.205 |
+| 2026-12-13 17:49 | 2af7707e | 1 | L2=win L9=win | 0/0 | Tools/out/playtest_20261213_1749_*.png | insetTop 0.215 |
+| 2026-12-13 17:53 | 2af7707e | 0 | L4=win L5=win L6=win L7=win | 0/0 | Tools/out/playtest_20261213_1753_*.png | HUD v3 L4-7 |

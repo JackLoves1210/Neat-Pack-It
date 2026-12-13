@@ -34,6 +34,10 @@ public class HomeLevelCard : MonoBehaviour
     public bool mysteryGray = true;
     [Tooltip("Vật liệu NeatPack/UIGrayscale cho ảnh level đang khoá")]
     public Material grayMaterial;
+    [Tooltip("Cỡ khung level đang chơi so với khung thường (ảnh khung sáng có viền phát sáng to hơn)")]
+    public Vector2 currentFrameScale = Vector2.one;
+    [Tooltip("Viết hoa tên level")]
+    public bool uppercaseTitle = true;
 
     int levelIndex;
 
@@ -54,7 +58,9 @@ public class HomeLevelCard : MonoBehaviour
         bool unlocked = EarlyUnlock.IsOpen(index);   // mở theo tiến trình hoặc đã mở sớm bằng quảng cáo
         bool done = lm.GetStars(index) > 0;
 
-        frame.sprite = unlocked && !done ? currentFrameSprite : frameSprite;
+        bool current = unlocked && !done;
+        frame.sprite = current ? currentFrameSprite : frameSprite;
+        frame.rectTransform.localScale = current ? new Vector3(currentFrameScale.x, currentFrameScale.y, 1f) : Vector3.one;
         Sprite levelThumb = lm.GetThumbnail(index);
         if (levelThumb == null) levelThumb = defaultThumb;
         // Level đã thắng: hiện ảnh người chơi tự chụp (cắt giữa theo tỉ lệ ảnh thẻ); chưa có ảnh thì dùng ảnh vẽ sẵn.
@@ -70,7 +76,7 @@ public class HomeLevelCard : MonoBehaviour
         thumb.material = unlocked || (mystery && !mysteryGray) ? null : grayMaterial;
         badge.sprite = done ? doneBadge : unlocked ? playBadge : adLockBadge;
         numberText.text = (index + 1).ToString();
-        titleText.text = mystery ? mysteryTitle : lm.GetInfo(index).title.ToUpperInvariant();
+        titleText.text = mystery ? mysteryTitle : (uppercaseTitle ? lm.GetInfo(index).title.ToUpperInvariant() : lm.GetInfo(index).title);
     }
 
     void OnClick()

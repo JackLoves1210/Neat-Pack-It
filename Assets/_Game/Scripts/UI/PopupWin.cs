@@ -5,8 +5,8 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Màn thắng (GDD 1, 2.4; Design/ref/win_sequence): "LEVEL COMPLETED", thẻ polaroid kiểu bài đăng (ảnh chụp + tim thích,
-/// bình luận, Share), hàng thưởng (tim + xu), nút Next. Thưởng và tiến trình đã được LevelManager.Win() lưu trước khi mở
+/// Màn thắng (GDD 1, 2.4; Design/ref/win_sequence): thẻ to kiểu bài đăng — ruy băng "Completed!", tên level, ảnh chụp,
+/// 3 sao, sao thích + bình luận + Share — rồi nút Next (thưởng được cộng nhưng không hiện). Thưởng và tiến trình đã được LevelManager.Win() lưu trước khi mở
 /// popup — popup chỉ hiển thị. Next -> level kế. Các trường chữ cũ (level, tên, caption, hashtag, Home) là tuỳ chọn.
 /// Khung ảnh hiện ảnh WinSequence vừa chụp; không có thì dùng ảnh hoàn thành vẽ sẵn của level (LevelArtSO.winPhoto).
 /// Nút Next hiện sau thẻ một nhịp; lấp lánh nhấp nháy quanh thẻ.
