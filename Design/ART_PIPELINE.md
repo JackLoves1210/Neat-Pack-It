@@ -24,7 +24,7 @@ Tài liệu cho người làm tiếp phần reskin art sang style **Neat Pack**.
 
 ### Luật style và nội dung (người dùng đã chốt)
 - Cozy hand-inked sticker art: viền nâu cacao, tô phẳng 2–3 tông, pastel ấm, nhìn thẳng/từ trên xuống, vật thẳng trục. Chi tiết và bảng màu: `ArtStyle_NeatPack.md` §1.
-- **Không chữ, số, logo** trong art (game vẽ chữ bằng TMP). **Không mặt, không mắt, không người.** **Không tim** (đổi tim thành sao). Con capybara cũ thành đồng hồ cát không mặt; đồ chơi thú (thỏ bông) vẽ từ phía sau.
+- **Không chữ, số, logo** trong art (game vẽ chữ bằng TMP). **Không người.** Được vẽ mặt và mắt (người dùng bỏ luật "không mặt, không mắt" ngày 2026-12-13). **Không tim** (đổi tim thành sao). Con capybara cũ thành đồng hồ cát.
 - Ảnh trong khung ảnh: chỉ phong cảnh/đồ vật (đồi, bánh, thuyền, hoa tulip), không người.
 
 ## 2. Viết prompt
@@ -35,7 +35,7 @@ Cấu trúc theo `ArtStyle_NeatPack.md` §3.3: `STYLE` + `SHEET` + `ITEM`. Promp
 Thay vì 1 món/ảnh, xin **một ảnh ngang 1536x1024 chứa 8–12 món** xếp lưới 4 cột x 2–3 hàng, nền trắng, khe rộng. Mỗi món ghi rõ tỉ lệ rộng:cao theo số ô (`name_WxH` → W:H) và hướng đứng. Ví dụ thật (level 6):
 
 ```
-Great. Create ONE NEW image (only one), landscape 1536x1024, exactly the same item art style, outline, palette and SHEET rules as the earlier sprite sheets (pure white background, separate items, wide gaps, no labels, no shadows, flat top-down view, no text, no letters, no faces, no eyes, no hearts). 12 beauty items in a 4 columns x 3 rows layout, each filling about 75% of its cell, perfectly upright. Respect each item's width:height. ROW 1: (1) a fluffy lavender spa headband with two rounded bunny ears and a small pom-pom, 2:1; (2) a dusty-blue deodorant spray can with a lavender cap and a small pink flower on a blank label, 1:2.5; ... ROW 3: ... (12) a cream nightgown ... laid out WIDE and flat with sleeves stretched out to the sides, a small blank tag at the collar, width:height 3:2.
+Great. Create ONE NEW image (only one), landscape 1536x1024, exactly the same item art style, outline, palette and SHEET rules as the earlier sprite sheets (pure white background, separate items, wide gaps, no labels, no shadows, flat top-down view, no text, no letters, no hearts). 12 beauty items in a 4 columns x 3 rows layout, each filling about 75% of its cell, perfectly upright. Respect each item's width:height. ROW 1: (1) a fluffy lavender spa headband with two rounded bunny ears and a small pom-pom, 2:1; (2) a dusty-blue deodorant spray can with a lavender cap and a small pink flower on a blank label, 1:2.5; ... ROW 3: ... (12) a cream nightgown ... laid out WIDE and flat with sleeves stretched out to the sides, a small blank tag at the collar, width:height 3:2.
 ```
 
 Mẹo khi xếp tờ:
@@ -49,14 +49,14 @@ Mẹo khi xếp tờ:
 Một ảnh / khung, nền trắng, **mở và rỗng, nhìn thẳng từ trên**, nói rõ: hình bao + tỉ lệ tổng, độ dày từng vách (trái/phải/trên/dưới tính theo % ảnh), lòng hộp **phẳng một màu** (để flood-fill tách được lòng), số ngăn và tỉ lệ từng ngăn. Ví dụ thật (vali L4):
 
 ```
-Great. Create ONE NEW image (only one), SQUARE 1024x1024, same art style, outline and palette as the items above, plain flat pure white #ffffff background, no shadow, no text, no faces, no hearts. An open EMPTY butter-yellow (#f6d77a) hard-shell kids suitcase seen from directly above, flat top-down view, no perspective, perfectly centred and axis-aligned, filling about 88% of the image height. Its silhouette is an L-SHAPE: a near-square (width:height 11:12) with the TOP-LEFT QUARTER missing (that quarter is white background). The walls are thin butter-yellow rounded rims about 7% of the width ... Interior: one EMPTY warm cream-beige (#f0dcc0) L-shaped fabric lining, nothing inside, no dividers, no straps. The bottom (front) wall is thicker, about 16% of the total height ... two small cocoa rubber wheels ...
+Great. Create ONE NEW image (only one), SQUARE 1024x1024, same art style, outline and palette as the items above, plain flat pure white #ffffff background, no shadow, no text, no hearts. An open EMPTY butter-yellow (#f6d77a) hard-shell kids suitcase seen from directly above, flat top-down view, no perspective, perfectly centred and axis-aligned, filling about 88% of the image height. Its silhouette is an L-SHAPE: a near-square (width:height 11:12) with the TOP-LEFT QUARTER missing (that quarter is white background). The walls are thin butter-yellow rounded rims about 7% of the width ... Interior: one EMPTY warm cream-beige (#f0dcc0) L-shaped fabric lining, nothing inside, no dividers, no straps. The bottom (front) wall is thicker, about 16% of the total height ... two small cocoa rubber wheels ...
 ```
 
 Hộp nhiều ngăn (hộp bướm L7): tả từng cột theo % bề rộng khay và tỉ lệ cao các ngăn ("LEFT column (38% of the tray width): a square compartment on top and a taller compartment below (heights 2:3)"). Không cần khớp tuyệt đối, vì sẽ kéo giãn từng đoạn ở §4.2.
 
 ### 2.3 Nền và ảnh thắng
 - **Nền**: `PORTRAIT 1024x1536, filling the whole frame edge to edge (no white background)`, nhìn từ trên, tương phản thấp, **phần giữa (khoảng 80% bề rộng, 18–85% chiều cao) để trống** vì khung chứa nằm đè lên; đạo cụ nhỏ chỉ ở mép. Có thể dùng chung một nền cho cả theme rồi lật/đối xứng mỗi level (L5–L8 dùng chung một nền bàn gói quà, L9–L10 chung một sân sau).
-- **Ảnh thắng** (757x730): `SQUARE 1024x1024, filling the whole frame`, cảnh "đã xếp xong" nhìn từ trên: đúng khung chứa của level đó, nhồi các món hoàn thành, trên nền của level. Liệt kê món, ghi lại luật không chữ/mặt/tim. **Luôn soi kỹ**: ChatGPT hay tự thêm mặt (gói mặt nạ L7 có lỗ mắt/miệng, phải xoá bằng script).
+- **Ảnh thắng** (757x730): `SQUARE 1024x1024, filling the whole frame`, cảnh "đã xếp xong" nhìn từ trên: đúng khung chứa của level đó, nhồi các món hoàn thành, trên nền của level. Liệt kê món, ghi lại luật không chữ/tim. **Luôn soi kỹ**: ChatGPT hay tự thêm chữ hoặc tim.
 
 ## 3. Lấy ảnh về và cắt
 
@@ -159,7 +159,7 @@ py -I Tools/art/win_fit.py gpt_src/L4_win.png out/<rel>/suitcase-d.png         #
 | Lỗi | Cách xử lý |
 |---|---|
 | ChatGPT vẽ tỉ lệ sai (món 3:2 ra vuông) | Ghi "WIDE … width:height 3:2" và mô tả dáng trải rộng; vẽ lại ở tờ sau. |
-| Món bị tự thêm chữ, mặt, tim, người | Ghi lại luật cuối mỗi prompt; soi từng món ở cỡ lớn; xoá bằng script (đổ màu nền lên nét) hoặc vẽ lại. |
+| Món bị tự thêm chữ, tim, người | Ghi lại luật cuối mỗi prompt; soi từng món ở cỡ lớn; xoá bằng script (đổ màu nền lên nét) hoặc vẽ lại. |
 | Hai món dính nhau / một món vỡ thành nhiều mảnh | Đổi `merge_px` của `split_sheet.py`; cắt ảnh nguồn làm nhiều vùng. |
 | Lỗ trong vòng (dây, scrunchie) còn trắng | `pockets=1`. |
 | `slice` cắt vào chi tiết | Dùng `stretch`, hoặc cắt dải ở chỗ khác bằng tay. |

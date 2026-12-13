@@ -57,7 +57,6 @@ Bão hoà vừa – thấp. Đồ ăn được tươi hơn một chút nhưng v�
 
 ## 2. Luật nội dung (người dùng đã chốt)
 
-- **Không mặt**: không mắt, miệng, nụ cười, không cụm 2 chấm + 1 vạch dễ thành mặt (kể cả trên hộp, nắp).
 - **Tim tối đa 1** trong cả bộ (tính cả nắp). Mặc định prompt ghi "no hearts".
 - **Không chữ, số, logo, nhãn hiệu, địa danh thật, người.**
 - Món phải **nhận ra ngay** khi nhìn lướt, kể cả ở ~35% cỡ. Món lạ thì thay bằng món quen (bánh sando → sandwich thường).
@@ -97,7 +96,7 @@ The attached images are style references from my own game. Match their drawing s
 
 ### 4.2 STYLE — món đồ
 ```
-Create one image: a single 2D game item sprite. Art style: cozy hand-inked 2D game sticker art, like a hand-drawn storybook packing game. Cel-shaded flat vector look. OUTLINE: every shape has a dark warm-brown ink outline (#5a4038), drawn by hand with a slightly wobbly, imperfect line of fairly even thickness (about 1/90 of the object size). The outline is a little heavier on the lower-right side of each shape. Inner part divisions (folds, layers, seams, slices) use the same brown ink, a bit thinner. No black lines, no pure black anywhere. FILL: flat colour shapes only. NO smooth gradients, NO airbrush, NO soft shading, NO 3D render, NO glossy plastic, NO watercolour or paper texture, NO noise. Each part uses 2-3 flat tones only: a light tone, a main tone, and one shadow tone placed as a clean hard-edged shape on the lower/right side. HIGHLIGHT: one or two short, soft cream-white highlight strokes on the upper-left of rounded parts. No glossy specular blobs, do NOT draw pairs of diagonal shine marks. TEXTURE: suggest materials only with a few short hand-drawn strokes or small flat dots in a slightly darker tone of the same colour. Keep it sparse and clean. PALETTE: warm, cozy pastels with medium saturation; creamy whites (#fff8ec) instead of pure white; examples: terracotta #e0957a, peach #f2bf98, butter #f1d898, sage #a9c29a, mint #b9d8c6, dusty blue #9db6d3, lavender #bfb2da, rose #e6a6b3, wood #c69c78. Food may be a bit brighter but still soft and warm, never neon. VIEW: flat, straight-on front or top view, no perspective, no 3/4 view. CONTENT RULES: no faces, no eyes, no smiles, no dots-and-line pattern that could read as a face, no hearts, no text, no letters, no logos.
+Create one image: a single 2D game item sprite. Art style: cozy hand-inked 2D game sticker art, like a hand-drawn storybook packing game. Cel-shaded flat vector look. OUTLINE: every shape has a dark warm-brown ink outline (#5a4038), drawn by hand with a slightly wobbly, imperfect line of fairly even thickness (about 1/90 of the object size). The outline is a little heavier on the lower-right side of each shape. Inner part divisions (folds, layers, seams, slices) use the same brown ink, a bit thinner. No black lines, no pure black anywhere. FILL: flat colour shapes only. NO smooth gradients, NO airbrush, NO soft shading, NO 3D render, NO glossy plastic, NO watercolour or paper texture, NO noise. Each part uses 2-3 flat tones only: a light tone, a main tone, and one shadow tone placed as a clean hard-edged shape on the lower/right side. HIGHLIGHT: one or two short, soft cream-white highlight strokes on the upper-left of rounded parts. No glossy specular blobs, do NOT draw pairs of diagonal shine marks. TEXTURE: suggest materials only with a few short hand-drawn strokes or small flat dots in a slightly darker tone of the same colour. Keep it sparse and clean. PALETTE: warm, cozy pastels with medium saturation; creamy whites (#fff8ec) instead of pure white; examples: terracotta #e0957a, peach #f2bf98, butter #f1d898, sage #a9c29a, mint #b9d8c6, dusty blue #9db6d3, lavender #bfb2da, rose #e6a6b3, wood #c69c78. Food may be a bit brighter but still soft and warm, never neon. VIEW: flat, straight-on front or top view, no perspective, no 3/4 view. CONTENT RULES: no hearts, no text, no letters, no logos.
 ```
 
 ### 4.3 SHEET — luật khung ảnh món đồ
@@ -120,16 +119,16 @@ Mẹo:
 - **Hình bao** và **tỉ lệ** quyết định món xếp thế nào: luôn nói rõ ("tall rectangle", "rounded triangle", "~1:3").
 - **Hướng**: "standing perfectly straight and vertical", "tip pointing straight down".
 - Món nhiều phần: "touching each other", "stacked vertically in one column" để ra một khối liền.
-- Chỉ 2–3 chi tiết nhận dạng; nhiều hơn sẽ rối ở cỡ nhỏ. Hoạ tiết lặp xếp thành hàng/cột (tránh thành mặt).
+- Chỉ 2–3 chi tiết nhận dạng; nhiều hơn sẽ rối ở cỡ nhỏ. Hoạ tiết lặp xếp thành hàng/cột.
 - **Biến thể cùng loại**: `Object: a SECOND <món> that is a sibling of the <món> you drew earlier, same colours and same style, but a slightly different individual: <2-3 khác biệt nhỏ>.` Biến thể rẻ hơn: lật ngang ảnh, đổi cỡ ±8%.
 
 ### 4.5 Hộp đựng và nắp
 Vẽ hộp **mở, rỗng, nhìn thẳng từ trên**, rồi nắp là **cùng hộp, cùng khung, cùng vị trí** đã đóng. Đặt cả hai trong cùng cuộc trò chuyện với các món.
 ```
-BOX: Same game, same cozy hand-drawn style as the items above (STYLE block). Create ONE image, square 1024x1024, pure white background. An open, EMPTY <tên hộp> seen from directly above, flat top-down view, no perspective. Overall silhouette: <hình: rounded rectangle slightly wider than tall / oval / L-shape / hexagon ...>. Thick <chất liệu> rim about 1/10 of the width. One large EMPTY interior <lót gì, màu gì>, no dividers, nothing inside, no handles over the interior. <1-2 chi tiết ở viền ngoài>. No faces, no hearts, no text.
+BOX: Same game, same cozy hand-drawn style as the items above (STYLE block). Create ONE image, square 1024x1024, pure white background. An open, EMPTY <tên hộp> seen from directly above, flat top-down view, no perspective. Overall silhouette: <hình: rounded rectangle slightly wider than tall / oval / L-shape / hexagon ...>. Thick <chất liệu> rim about 1/10 of the width. One large EMPTY interior <lót gì, màu gì>, no dividers, nothing inside, no handles over the interior. <1-2 chi tiết ở viền ngoài>. No hearts, no text.
 ```
 ```
-LID: The SAME <tên hộp>, exactly the same silhouette, size and position in the frame, now CLOSED by one flat lid panel covering everything inside the rim, <1 chi tiết khoá/quai ở giữa>. Same style, pure white background, no text, no hearts, no faces.
+LID: The SAME <tên hộp>, exactly the same silhouette, size and position in the frame, now CLOSED by one flat lid panel covering everything inside the rim, <1 chi tiết khoá/quai ở giữa>. Same style, pure white background, no text, no hearts.
 ```
 - Hộp chữ L / U / nhiều ngăn: nói rõ ngăn bị chặn bằng gì (vách gỗ, ngăn kéo vẽ sẵn).
 - Hộp tròn / bầu dục: chấp nhận độ lấp thấp hơn (~55%); cân lại số món.
@@ -137,7 +136,7 @@ LID: The SAME <tên hộp>, exactly the same silhouette, size and position in th
 ### 4.6 UI, logo, nền
 Mở đầu `Same game, same cozy hand-drawn UI style ...`, **một ảnh mỗi lượt**, nền trắng, các phần tách rời, **để trống chữ** (game tự vẽ chữ):
 ```
-STYLE: warm pastel colours, low saturation, uniform chunky cocoa-brown outline (#5A4038), slightly wobbly hand-drawn feel, flat colour fills with at most one soft shade and one small highlight, no gradients, no glossy shine, no drop shadows. RULES: no faces, no eyes, no hearts, no text, no letters, no digits, no logos, no brand marks, no people.
+STYLE: warm pastel colours, low saturation, uniform chunky cocoa-brown outline (#5A4038), slightly wobbly hand-drawn feel, flat colour fills with at most one soft shade and one small highlight, no gradients, no glossy shine, no drop shadows. RULES: no hearts, no text, no letters, no digits, no logos, no brand marks, no people.
 ```
 - Nút: "soft rounded rectangle like a <màu> macaron cushion, dashed lighter stitch line just inside the edge, darker base lip along the bottom, cocoa-brown outline". Vẽ thêm bản PRESSED.
 - Nền màn hình: ảnh dọc 2:3 lấp kín khung, tương phản thấp, **cột giữa 70% để trống** cho logo/nút.
@@ -181,7 +180,6 @@ Script viết cứng đường dẫn cho level mẫu: sao chép rồi sửa cho 
 | Tự thêm viền trắng sticker, bóng đổ | `no drop shadow, no glow, no sticker border, no white outline around the object` |
 | Vẽ 2 phương án | `Create exactly ONE new image (only one version, not two)` |
 | Nghiêng, phối cảnh | `perfectly upright and axis-aligned`, `flat, straight-on, no perspective` |
-| Hoạ tiết thành mặt | `no dots-and-line pattern that could read as a face` |
 | Vệt lấp lánh cặp "//" | `do NOT draw pairs of diagonal shine marks` |
 | Màu đồ ăn quá rực | `warm muted cozy pastels with low-medium saturation` |
 | Món rời rạc nhiều mảnh | `one single connected shape (parts touch or overlap; nothing floating)` |
@@ -193,7 +191,7 @@ Những chỗ còn lệch sau prompt (script xử lý): viền mảnh và đều
 ## 7. Checklist duyệt trước khi đưa người dùng
 
 - [ ] Viền nâu `#5A4038`, không đen; tô phẳng 2–3 tông; không gradient/3D/bóng loáng.
-- [ ] Không mặt; tim ≤ 1 cả bộ; không chữ/số/logo.
+- [ ] Tim ≤ 1 cả bộ; không chữ/số/logo.
 - [ ] Từng món nhận ra ngay ở cỡ lớn **và** ở ~35%.
 - [ ] Các món cùng bộ đồng đều nét, cùng cách đổ bóng, cùng tỉ lệ thật với nhau.
 - [ ] Món thẳng trục, một khối liền.

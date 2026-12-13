@@ -37,7 +37,7 @@ while read r; do py -I ../../Tools/art/install.py "out/$r" "$r"; done < manual_L
 
 Quy trình đầy đủ ở `Design/ART_PIPELINE.md`. Style, luật nội dung và khối prompt ở `Design/ArtStyle_NeatPack.md`.
 
-1. Xem art gốc của level, viết prompt bảng item (5x3 ô), hộp chứa, nền, đồ trang trí. Luật: không mặt/mắt, không người, không chữ/số/logo, không địa danh thật, không tim (đổi sang sao).
+1. Xem art gốc của level, viết prompt bảng item (5x3 ô), hộp chứa, nền, đồ trang trí. Luật: không người, không chữ/số/logo, không địa danh thật, không tim (đổi sang sao).
 2. Tạo ảnh bằng ChatGPT (người dùng tự đăng nhập, tài khoản Plus có hạn mức ảnh theo giờ). Lưu ảnh vào `gpt_src/`.
 3. Cắt bảng: `split_sheet.py <sheet> cut/<L> [merge]` (item: merge 3–6, món rời nhiều mảnh: cắt crop riêng với merge 60–80). Xem `cut/<L>/_elements.png`.
 4. Ghép tên: `mkmap.py <thư mục level> map_Lxx.txt eNN=ten_WxH.png[:stretch] ...`. Script tìm trong `3_trang_tri`, `4_trang_tri_khi_thang`, `5_`, `6_`, `7_`. Sau đó `apply_map.py cut/<L> map_Lxx.txt out` và xem `out/_compare_map_Lxx.png`.

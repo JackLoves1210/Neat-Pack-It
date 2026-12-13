@@ -20,11 +20,7 @@ MonoBehaviour:
   containerCenter: {x: 0, y: 2.9}
   containerWidth: 8.563499
   containerFrontOffset: {x: 0, y: 0}
-  overlays:
-  - sprite: {fileID: 21300000, guid: 0833548590852714c84a680f9e234528, type: 3}
-    center: {x: 2.25225, y: 0.66542864}
-    sortingOrder: -45
-    scale: 1
+  overlays: []
   cellSize: 0.95
   cellGap: 0.04
   grids:
@@ -38,6 +34,8 @@ MonoBehaviour:
     center: {x: 0.48439285, y: 4.4132857}
   - gridId: Grid_5
     center: {x: 2.25225, y: 3.4232857}
+  - gridId: Grid_6
+    center: {x: 2.25225, y: 0.66542864}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -65,6 +63,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 24fefcc61dc1f264f981339a850478a4, type: 3}
   - defId: doimigia_1x1
     sprite: {fileID: 21300000, guid: 4378fb00bac18ea41a13f52db658be7b, type: 3}
+  - defId: lonsonmongtaymo_1x1
+    sprite: {fileID: 21300000, guid: 2f546ee069f7b76429384d7aaf2156aa, type: 3}
+  - defId: napcoson_1x1
+    sprite: {fileID: 21300000, guid: 74ff5d641f8777b44ae13a92da4d9929, type: 3}
   - defId: bangphanhong01_2x2
     sprite: {fileID: 21300000, guid: 55f9c9830ece32c449f74b9a4ed7cfa1, type: 3}
   - defId: bangphando01_2x2
@@ -73,6 +75,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: ba5dee973bf7f7249b37b7b99ac9631e, type: 3}
   - defId: khaydungmigia_2x2
     sprite: {fileID: 21300000, guid: 50a098bd0e85d9f42b4c9ffcf145940b, type: 3}
+  - defId: lonsonmongtay_1x1
+    sprite: {fileID: 21300000, guid: 20a25d3a0ba5bcc4f8cd6bae16824c9e, type: 3}
   winPhoto: {fileID: 21300000, guid: a3e9be87ec07c714ca8aff2cdb187e2b, type: 3}
   winDecor:
   - {fileID: 21300000, guid: 63c69228defa23148990ae2c6a2dfaa4, type: 3}
@@ -88,4 +92,4 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 96a39a2c9dd3bef44bc4162391ddbcd8, type: 3}
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 465cb0da559ddfc4fa76f61ab3697562, type: 3}
-  blockScale: 1.07
+  blockScale: 1.1

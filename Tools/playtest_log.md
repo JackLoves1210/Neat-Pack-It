@@ -54,3 +54,8 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-13 17:46 | 2af7707e | 1 | L1=win L2=win L3=win L8=win L9=win L10=win | 0/0 | Tools/out/playtest_20261213_1746_*.png | HUD v3, insetTop 0.205 |
 | 2026-12-13 17:49 | 2af7707e | 1 | L2=win L9=win | 0/0 | Tools/out/playtest_20261213_1749_*.png | insetTop 0.215 |
 | 2026-12-13 17:53 | 2af7707e | 0 | L4=win L5=win L6=win L7=win | 0/0 | Tools/out/playtest_20261213_1753_*.png | HUD v3 L4-7 |
+| 2026-12-13 19:05 | 07384740 | 0 | L9=win | 0/0 | Tools/out/playtest_20261213_1905_*.png | L9 bỏ decor trong hộp |
+| 2026-12-13 19:33 | 07384740 | 1 | L11=FAIL | 1/0 | Tools/out/playtest_20261213_1933_*.png | L11 Sweet Valentine: level mới, hộp tim |
+| 2026-12-13 19:35 | 07384740 | 1 | L11=win | 1/0 | Tools/out/playtest_20261213_1935_*.png | L11 Sweet Valentine: level mới, hộp tim |
+| 2026-12-13 19:39 | 07384740 | 1 | L11=win L12=win | 0/0 | Tools/out/playtest_20261213_1939_*.png | L11 Valentine + L12 Noel: level mới |
+| 2026-12-13 19:45 | 07384740 | 1 | L12=win | 0/0 | Tools/out/playtest_20261213_1945_*.png | L12 Noel: sửa nhựa ruồi, món to hơn |

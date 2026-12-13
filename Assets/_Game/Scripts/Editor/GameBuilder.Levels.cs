@@ -182,13 +182,36 @@ public static partial class GameBuilder
             trayCenter = new Vector2(0f, -4.8f),
             grids = { ["Grid_1"] = new Vector2(2f, 82f) },
         },
+        // hoptraitim 1159x1144 (hộp trái tim cong, hai thuỳ tròn, có chiều sâu): lưới 5x5 ô 144 px, đáy x 218..938, y 151..871 (từ đỉnh)
+        // -> tâm lưới (-1.5, 61). 7 ô inactive tạo hình tim. hoptraitim_top 1159x272 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        ["sweetgifts-e"] = new LayoutOverride
+        {
+            containerName = "hoptraitim",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.12f,
+            cellPx = 144f,
+            cellSize = 0.75f,
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 61f) },
+        },
+        // hopquanoel 1206x1006 (hộp chữ nhật đỏ viền xanh, có chiều sâu): lưới 6x4 ô 175 px, đáy x 84..1134, y 123..823 (từ đỉnh)
+        // -> tâm lưới (6.5, 30). hopquanoel_top 1206x182 căn đáy-giữa (mặt trước dưới đáy lưới, nơ + nhựa ruồi hai bên). khung_o = ảnh một ô.
+        ["sweetgifts-f"] = new LayoutOverride
+        {
+            containerName = "hopquanoel",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 175f,
+            cellSize = 0.9f,
+            grids = { ["Grid_1"] = new Vector2(6.5f, 30f) },
+        },
         // hopgiay01 1211x1290 (hộp nơ tím lilac, khay 5 ngăn có chiều sâu), ô 140 px: trên-trái/trên-giữa 2x2, dưới-trái/dưới-giữa 2x3,
-        // cột phải 1x4 + 1 ô dưới cho ngôi sao Decor_90. hopgiay01_top_1 1211x259 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // cột phải 1x4 + ngăn nhỏ 1x1 dưới (Grid_6; trước là ngôi sao Decor_90, đã bỏ).
+        // hopgiay01_top_1 1211x259 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
         ["sweetgifts-c"] = new LayoutOverride
         {
             containerName = "hopgiay01",
             containerCenter = new Vector2(0f, 2.9f),
-            itemScale = 1.07f,
+            itemScale = 1.1f,
             cellPx = 140f,
             cellSize = 0.95f,
             grids =
@@ -198,27 +221,20 @@ public static partial class GameBuilder
                 ["Grid_3"] = new Vector2(-251.5f, 214f),
                 ["Grid_4"] = new Vector2(68.5f, 214f),
                 ["Grid_5"] = new Vector2(318.5f, 74f),
+                ["Grid_6"] = new Vector2(318.5f, -316f),   // ngăn nhỏ dưới cột phải (lọ sơn móng tay)
             },
-            decor = { ["Decor_90"] = new Vector2(318.5f, -316f) },
         },
         // hopquanao01 1147x1273 (hộp xanh da trời, nắp mở phía trên, có chiều sâu): 2 ngăn 3x5 ô 141 px,
         // ngăn trái tâm (-249, -102), phải (248, -102). hopquanao01_top_1 1147x182 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
-        // 3 món trang trí (túi thơm, kẹp, scrunchie) chiếm cột phải ngăn phải (inactive); khăn hồng Bag_52_04 lót góc trái (không chiếm ô).
+        // Hộp trống: không còn món trang trí đặt sẵn (Bag_52_01..04 trong 3_trang_tri không dùng).
         ["sweetgifts-b"] = new LayoutOverride
         {
             containerName = "hopquanao01",
             containerCenter = new Vector2(0f, 2.9f),
-            itemScale = 1.07f,
+            itemScale = 1.2f,    // đồ to hơn ô một chút: mép đồ đè lên vách, như dựa vào thành hộp
             cellPx = 141f,
             cellSize = 0.8f,
             grids = { ["Grid_1"] = new Vector2(-249f, -102f), ["Grid_2"] = new Vector2(248f, -102f) },
-            decor =
-            {
-                ["Bag_52_04"] = new Vector2(-319.5f, -313.5f),
-                ["Bag_52_03"] = new Vector2(389f, 180f),
-                ["Bag_52_02"] = new Vector2(389f, 39f),
-                ["Bag_52_01"] = new Vector2(389f, -102f),
-            },
         },
         // vinuong1 823x594: vỉ nướng x 116..699, y 43..459 (từ đỉnh) -> 4x3 ô ~143 px, tâm (-4, 46).
         ["grill-a"] = new LayoutOverride

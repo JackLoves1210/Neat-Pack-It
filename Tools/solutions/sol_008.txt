@@ -1,10 +1,15 @@
-level_008.json (sweetgifts-b): THẮNG sau 9 bước, duyệt 97849 trạng thái
-    ghép: kéo giayluagoiqua_2x2 lên vayhoa_2x3
-    ghép: kéo naphopdep01_2x2 lên hopdepmo01_2x2
-    ghép: kéo thiepchucmung_1x2 lên phongbimo_1x2
-    đặt vaygoigiaylua_2x2 vào Grid_1(0,3)
-    đặt phongbicothiep_1x2 vào Grid_1(2,3)
-    đặt thobong_2x3 vào Grid_1(0,0)
-    đặt nuochoaxitquancao01_1x2 vào Grid_1(2,1)
-    đặt aoquanbo01_2x2 vào Grid_2(0,3)
-    đặt hopdepdong01_2x2 vào Grid_2(0,1)
+level_008.json (sweetgifts-b): THẮNG sau 14 bước (packsol: ghép theo dãy cho trước + xếp bảng)
+    ghép: kéo nohong_1x1 lên thobong_2x3
+    ghép: kéo giaygoihoa_1x2 lên hoatulip_2x2
+    ghép: kéo thiepnho_1x1 lên phongbimo_1x2
+    ghép: kéo giaylua_2x2 lên aolen_3x2
+    ghép: kéo chainuochoa_1x2 lên hopquamo_2x2
+    đặt thobongno_2x3 vào Grid_1(0,0)
+    đặt hoatulipbo_1x3 vào Grid_1(2,0)
+    đặt aolengoi_3x2 vào Grid_1(0,3)
+    đặt hopsocola_2x2 vào Grid_2(0,0)
+    đặt nenthom_1x2 vào Grid_2(2,0)
+    đặt hopnuochoa_2x2 vào Grid_2(0,2)
+    đặt phongbicothiep_1x2 vào Grid_2(2,2)
+    đặt hopmacaron_2x1 vào Grid_2(0,4)
+    đặt keomut_1x1 vào Grid_2(2,4)

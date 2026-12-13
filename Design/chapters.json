@@ -23,9 +23,11 @@
     { "stageId": "sweetgifts-a", "file": "level_005", "name": "Gift With Love", "difficulty": 5.3 },
     { "stageId": "sweetgifts-d", "file": "level_006", "name": "Cozy Sleepover", "difficulty": 6.9 },
     { "stageId": "sweetgifts-b", "file": "level_008", "name": "Bunny Surprise", "difficulty": 7.8 },
-    { "stageId": "sweetgifts-c", "file": "level_007", "name": "Pretty in Pink", "difficulty": 15.6 }
+    { "stageId": "sweetgifts-c", "file": "level_007", "name": "Pretty in Pink", "difficulty": 15.6 },
+    { "stageId": "sweetgifts-e", "file": "level_170", "name": "Sweet Valentine", "difficulty": 8.5 },
+    { "stageId": "sweetgifts-f", "file": "level_171", "name": "Christmas Morning", "difficulty": 12 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 3,

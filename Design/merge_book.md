@@ -52,7 +52,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   1. #2: kéo `nhieutienle_2x1` lên `vidamo_2x1`
   → còn 7 món lên bảng: `chonggiaytohochieu_1x1`[1], `gimbal_2x1`[2], `hopdungkinhmo_2x1`[2], `hopdungtainghenapkinhmo_2x2`[4], `kinhram_2x1`[2], `tainghechuptai_2x2`[4], `vida_1x1`[1] — 16/16 ô (khít)
 
-## L5 · sweetgifts-a — "Gift With Love" (Sweet Gifts)
+## L5 · sweetgifts-a — "Birthday Surprise" (Sweet Gifts)
 - **Bảng:** 12 ô — Grid_1 4x3 (không còn ô khoá; thiệp nơ hồng giờ là món kéo được)
 - **Khay 5x3:** `vayngudacattag_3x2`[6], `lokemduongda_1x1`[1], `chainuochoa_1x2`[2], `hopquarong_1x1`[1], `daybuoctocscrunchie_1x1`[1], `daydaivayngu_2x1`[2], `thiepquatang_2x1`[2]  → tổng 15 ô
 - **Công thức (2/2 bắt buộc):**
@@ -63,7 +63,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   2. #2: kéo `lokemduongda_1x1` lên `hopquarong_1x1`
   → còn 5 món lên bảng: `vayngudagapgon_3x2`[6], `chainuochoa_1x2`[2], `thiepquatang_2x1`[2], `lokemduongdatronghopqua_1x1`[1], `daybuoctocscrunchie_1x1`[1] — 12/12 ô (khít)
 
-## L6 · sweetgifts-d — "Cozy Sleepover" (Sweet Gifts)
+## L6 · sweetgifts-d — "For Mom, With Love" (Sweet Gifts)
 - **Bảng:** 16 ô — Grid_1 4x4 (không còn ô khoá; nước hoa + scrunchie cố định đã bỏ, thay bằng bó hoa + thiệp kéo được)
 - **Khay 5x4:** `cuonlento_2x2`[4], `2quedanlen_1x2`[2], `tamanhroi01_1x1`[1], `tamanhroi02_1x1`[1], `bitmat_2x1`[2], `nenthom03_1x1`[1], `khung4anhcosan2anh_2x2`[4], `soiruybangbuockhan_2x1`[2], `bohoa_1x2`[2], `thiepchucmung_1x1`[1]  → tổng 20 ô
 - **Công thức (6/6 dùng được):**
@@ -3261,3 +3261,25 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   6. `goitra_1x1`[1] → `binhgiunhietmo_1x2`[2] ⇒ `binhtra_1x2`[2]
 - **Lời giải (6 lần ghép):** xem `Tools/solutions/sol_169.txt`
   → còn 8 món lên bảng: `bodolen_2x2`[4], `chongaoam_2x2`[4], `doibot_2x2`[4], `hopkinhtruottuyet_2x1`[2], `binhtra_1x2`[2], `sotaydulich_1x2`[2], `mayanhchupngay_1x1`[1], `hopkeo_1x1`[1] — 20/20 ô (khít)
+
+## L170 · sweetgifts-e — "Sweet Valentine" (Sweet Gifts)
+- **Bảng:** 18 ô — Grid_1 5x5 hình trái tim (inactive: 2,4; 0,1; 4,1; 0,0; 1,0; 3,0; 4,0)
+- **Khay 6x4:** `khaysocolathieu_2x2`[4], `viensocola_1x1`[1], `nenthomchuathap_1x2`[2], `hopdiem_1x1`[1], `phongbithu_2x1`[2], `condausap_1x1`[1], `bohoahong_2x2`[4], `banhmacaron_2x1`[2], `thanhsocola_2x1`[2], `keongoisao_1x1`[1], `nuhoahong_1x1`[1]  → tổng 21 ô
+- **Công thức (3/3 dùng được, đều bắt buộc):**
+  1. `viensocola_1x1`[1] → `khaysocolathieu_2x2`[4] ⇒ `hopsocola_2x2`[4]
+  2. `hopdiem_1x1`[1] → `nenthomchuathap_1x2`[2] ⇒ `nenthomdathap_1x2`[2]
+  3. `condausap_1x1`[1] → `phongbithu_2x1`[2] ⇒ `phongbidaniem_2x1`[2]
+- **Lời giải (3 lần ghép):** xem `Tools/solutions/sol_170.txt`
+  → còn 8 món lên bảng: `hopsocola_2x2`[4], `bohoahong_2x2`[4], `nenthomdathap_1x2`[2], `phongbidaniem_2x1`[2], `banhmacaron_2x1`[2], `thanhsocola_2x1`[2], `keongoisao_1x1`[1], `nuhoahong_1x1`[1] — 18/18 ô (khít)
+
+## L171 · sweetgifts-f — "Christmas Morning" (Sweet Gifts)
+- **Bảng:** 24 ô — Grid_1 6x4
+- **Khay 6x5:** `caythongnho_2x3`[6], `cuondenled_1x1`[1], `ngoisaodinh_1x1`[1], `tatnoel_2x2`[4], `keogay_1x2`[2], `vongnguyetque_2x2`[4], `chuongvang_1x1`[1], `coccacao_1x2`[2], `keodeo_1x1`[1], `munoel_2x2`[4], `daykimtuyen_2x1`[2], `quathong_1x1`[1], `quachau_1x1`[1]  → tổng 30 ô
+- **Công thức (5/5 dùng được, đều bắt buộc):**
+  1. `cuondenled_1x1`[1] → `caythongnho_2x3`[6] ⇒ `caythongcoden_2x3`[6]
+  2. `ngoisaodinh_1x1`[1] → `caythongcoden_2x3`[6] ⇒ `caythonghoanchinh_2x3`[6] (nối tiếp #1)
+  3. `keogay_1x2`[2] → `tatnoel_2x2`[4] ⇒ `tatnoelcokeo_2x2`[4]
+  4. `chuongvang_1x1`[1] → `vongnguyetque_2x2`[4] ⇒ `vongnguyetquecochuong_2x2`[4]
+  5. `keodeo_1x1`[1] → `coccacao_1x2`[2] ⇒ `coccacaokeodeo_1x2`[2]
+- **Lời giải (5 lần ghép):** xem `Tools/solutions/sol_171.txt`
+  → còn 8 món lên bảng: `caythonghoanchinh_2x3`[6], `tatnoelcokeo_2x2`[4], `vongnguyetquecochuong_2x2`[4], `munoel_2x2`[4], `coccacaokeodeo_1x2`[2], `daykimtuyen_2x1`[2], `quathong_1x1`[1], `quachau_1x1`[1] — 24/24 ô (khít)

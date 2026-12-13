@@ -32,6 +32,12 @@
       "inactive": []
     },
     {
+      "id": "Grid_6",
+      "width": 1,
+      "height": 1,
+      "inactive": []
+    },
+    {
       "id": "inventory",
       "width": 6,
       "height": 5,
@@ -112,6 +118,18 @@
       "cells": []
     },
     {
+      "id": "lonsonmongtaymo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "napcoson_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
       "id": "bangphanhong01_2x2",
       "width": 2,
       "height": 2,
@@ -133,6 +151,12 @@
       "id": "khaydungmigia_2x2",
       "width": 2,
       "height": 2,
+      "cells": []
+    },
+    {
+      "id": "lonsonmongtay_1x1",
+      "width": 1,
+      "height": 1,
       "cells": []
     }
   ],
@@ -208,6 +232,18 @@
       "grid": "inventory",
       "x": 2,
       "y": 0
+    },
+    {
+      "def": "lonsonmongtaymo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "napcoson_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
     }
   ],
   "rules": [
@@ -258,6 +294,16 @@
       ],
       "outputs": [
         "khaydungmigia_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "napcoson_1x1",
+        "lonsonmongtaymo_1x1"
+      ],
+      "outputs": [
+        "lonsonmongtay_1x1"
       ],
       "isBidirectional": false
     }
