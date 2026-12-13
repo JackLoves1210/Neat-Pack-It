@@ -909,13 +909,18 @@ public static partial class GameBuilder
             cellSize = 0.95f,
             grids = { ["Grid_1"] = new Vector2(-2f, 9.5f) },
         },
+        // hopcompicnic 1123x839 (hộp cơm gỗ mở nắp, 2 ngăn, dây caro mint + nơ): mỗi ngăn 3x3 ô 144 px,
+        // ngăn trái đáy x 104..535, phải x 582..1013, y 162..593 (từ đỉnh) -> tâm (-241.5, 41.5) và (236.5, 41.5).
+        // hopcompicnic_top 1123x245 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
         ["picnic-b"] = new LayoutOverride
         {
+            containerName = "hopcompicnic",
+            frontName = "hopcompicnic_top",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 230f,
-            cellSize = 2.3f,
-            frontPx = new Vector2(1f, 23f),
-            grids = { ["Grid_1"] = new Vector2(0f, 62f) },
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-241.5f, 41.5f), ["Grid_2"] = new Vector2(236.5f, 41.5f) },
         },
         ["picnic-c"] = new LayoutOverride
         {

@@ -1,5 +1,14 @@
-level_163.json (picnic-b): THẮNG sau 4 bước, duyệt 33 trạng thái
-    ghép: kéo diaxalach_2x2 lên hailatsandwich_2x2
-    ghép: kéo diathitnguoi_2x2 lên sandwichxalach_2x2
-    đặt chainuocchanh_1x2 vào Grid_1(0,0)
-    đặt sandwich_2x2 vào Grid_1(1,0)
+level_163.json (picnic-b): THẮNG sau 13 bước (4 lần ghép), bot nhanh
+    ghép: kéo daongan_1x2 lên osandwich_3x2
+    ghép: kéo laxalach_1x1 lên hailatsandwich_2x2
+    ghép: kéo latthitnguoi_1x1 lên sandwichxalach_2x2
+    ghép: kéo onghut_1x1 lên hopnuocep_1x1
+    đặt sandwich_2x2 vào Grid_1(0,1)
+    đặt hopsalad_2x2 vào Grid_2(0,1)
+    đặt chainuocchanh_1x2 vào Grid_1(2,1)
+    đặt tuikhoaitay_1x2 vào Grid_2(2,1)
+    đặt chuoi_2x1 vào Grid_1(0,0)
+    đặt hopnuocepcoong_1x1 vào Grid_1(2,0)
+    đặt banhcupcake_1x1 vào Grid_2(0,0)
+    đặt trungluoc_1x1 vào Grid_2(1,0)
+    đặt khangiay_1x1 vào Grid_2(2,0)
