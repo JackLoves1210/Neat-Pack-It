@@ -27,6 +27,9 @@ public class PopupSetting : UICanvas
     public RectTransform panel;
     public float panelHeightInGame;
     public float panelHeightMenu;
+    [Tooltip("Khung vẽ tay đúng tỉ lệ cho từng chiều cao (trống = giữ sprite đang gắn)")]
+    public Sprite panelSpriteInGame;
+    public Sprite panelSpriteMenu;
 
     [Header("Chỉ khi mở trong ván chơi")]
     public GameObject inGameGroup;
@@ -65,6 +68,8 @@ public class PopupSetting : UICanvas
         if (panel != null && panelHeightInGame > 0f)
             panel.sizeDelta = new Vector2(panel.sizeDelta.x,
                 (inGame ? panelHeightInGame : panelHeightMenu) + (cheat ? cheatExtraHeight : 0f));
+        Sprite frame = inGame ? panelSpriteInGame : panelSpriteMenu;
+        if (panel != null && frame != null && panel.TryGetComponent(out Image panelImage)) panelImage.sprite = frame;
         Refresh();
     }
 

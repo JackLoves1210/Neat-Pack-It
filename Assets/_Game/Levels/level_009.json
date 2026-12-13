@@ -107,5 +107,13 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:xiengo_1x2>nhieungocat_2x1",
+    "place:suontomahawkgiavi_1x2@Grid_1:0,1",
+    "place:suontomahawknguocgiavi_1x2@Grid_1:1,1",
+    "place:nhieumangtay_1x2@Grid_1:2,1",
+    "place:ngoxien_1x2@Grid_1:3,1",
+    "place:suonlon_2x1@Grid_1:0,0"
   ]
 }

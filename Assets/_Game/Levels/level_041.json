@@ -291,5 +291,20 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:khantam01_2x2>khantam02_2x2",
+    "combine:nhieubongtai_1x2>hopbongtaimo_1x2",
+    "combine:binhnuocruatayto_2x2>chairuataytrong_1x2",
+    "combine:napchainuocruatay_1x2>chairuatayday_1x2",
+    "place:chongkhantam_2x2@Grid_1:0,0",
+    "place:chaidaugoi_1x2@Grid_1:2,0",
+    "place:chaidauxa_1x2@Grid_1:3,0",
+    "place:cuongiay_1x1@Grid_1:4,1",
+    "place:hopbongtaidong_1x2@Grid_2:0,0",
+    "place:hoptamnhakhoa_1x2@Grid_2:1,0",
+    "place:chairuataydong_1x2@Grid_2:2,0",
+    "place:cocnhua_1x1@Grid_2:3,1",
+    "place:banchai_1x2@Grid_2:4,0"
   ]
 }

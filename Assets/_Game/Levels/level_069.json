@@ -211,5 +211,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:caywasabi_1x2>thotbaowasabi_1x2",
+    "combine:batgao_1x1>noicommo_2x2",
+    "combine:batnuoc_1x1>noicomcogao_2x2",
+    "combine:batgiamtrang_1x1>khaygodungcom_2x2",
+    "combine:batvungden_1x1>khaygodungcomgiam_2x2",
+    "place:diawasabi_1x1@Grid_1:0,2",
+    "place:khaygodungcomvung_2x2@Grid_1:1,1",
+    "place:hoptrungcahoi_1x1@Grid_1:0,1"
   ]
 }

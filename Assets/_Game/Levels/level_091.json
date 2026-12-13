@@ -230,5 +230,18 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:laptopdong_2x2>giadelaptop_2x2",
+    "combine:bohoatulipvang_1x2>lothuytinh_1x1",
+    "combine:bucanhgiadinh_1x1>khungtranhtrongdeban_1x1",
+    "combine:haibentainghe_1x1>hoptainghemo_1x1",
+    "place:laptopdentrengia_2x2@Grid_1:0,1",
+    "place:loamarshall_2x1@Grid_1:2,2",
+    "place:lohoatulip_1x1@Grid_1:2,1",
+    "place:khungtranhdeban_1x1@Grid_1:0,0",
+    "place:sogiaynote_1x1@Grid_1:1,0",
+    "place:chuotkempad_1x2@Grid_1:3,0",
+    "place:hoptainghedong_1x1@Grid_1:2,0"
   ]
 }

@@ -213,5 +213,16 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:xiengo_1x2>batthitbootcat_1x1",
+    "combine:diaxucxichsong_2x1>xiengo01_2x1",
+    "combine:sotphetcocayphet_1x1>gasong_2x2",
+    "combine:cucbo_1x1>khaykhoaitaycat_2x2",
+    "place:gaphetsot_2x2@Grid_1:0,2",
+    "place:khoaitaycatbo_2x2@Grid_1:2,2",
+    "place:xienraucu_1x2@Grid_1:0,0",
+    "place:xienxucxich_2x1@Grid_1:1,1",
+    "place:xienthitdaydu_1x2@Grid_1:3,0"
   ]
 }

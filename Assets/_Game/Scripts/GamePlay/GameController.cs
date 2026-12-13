@@ -37,6 +37,15 @@ public class GameController : Singleton<GameController>
     public LevelClock Clock { get; } = new LevelClock();
     public LevelInfo Info { get; private set; }
 
+    /// <summary>Dữ liệu level đang chơi (có lời giải mẫu cho Hint / Complete Level).</summary>
+    LevelModel model;
+
+    /// <summary>Đang tự chơi nốt level (Complete Level): chặn input người chơi.</summary>
+    public bool AutoPlaying { get; private set; }
+
+    [Tooltip("Complete Level: nghỉ giữa hai nước tự chơi (s)")]
+    public float autoMoveDelay = 0.15f;
+
     /// <param name="fileIndex">Index file (level_001 -> 0), xem LevelManager.FileIndex.</param>
     public static string LevelSceneName(int fileIndex) => $"Level_{fileIndex + 1:000}";
 
@@ -63,6 +72,8 @@ public class GameController : Singleton<GameController>
     {
         DOTween.Kill(this);
         IsBusy = false;
+        AutoPlaying = false;
+        model = null;
         Info = info;
         WrongCombineCount = 0;
 
@@ -109,7 +120,7 @@ public class GameController : Singleton<GameController>
             IsBusy = false;
             yield break;
         }
-        var model = JsonUtility.FromJson<LevelModel>(levelJson.text);
+        model = JsonUtility.FromJson<LevelModel>(levelJson.text);
         Board.Load(model, LevelManager.Ins.GetLevelArt(levelIndex));
         var fit = Camera.main != null ? Camera.main.GetComponent<CameraFit>() : null;
         if (fit != null) { fit.Focus(Board.ContentBounds()); Board.CoverView(Camera.main); }
@@ -153,7 +164,7 @@ public class GameController : Singleton<GameController>
                            && LevelManager.Ins != null && LevelManager.Ins.IsPlaying
                            && !GameCoreBindings.IsInputLocked;
 
-    bool CanInput => !IsBusy
+    bool CanInput => !IsBusy && !AutoPlaying
                      && LevelManager.Ins != null && LevelManager.Ins.IsPlaying
                      && !GameCoreBindings.IsInputLocked;
 
@@ -189,6 +200,71 @@ public class GameController : Singleton<GameController>
         IsBusy = false;
         LevelManager.Ins.Win(stars, photo);
     }
+
+    #region Hint + Complete Level
+
+    /// <summary>Đang chơi được (có bàn, không animation, không tự chơi): mới cho Hint / Complete Level.</summary>
+    public bool CanUseHelper => HasBoard && model != null && !IsBusy && !AutoPlaying && !Board.IsBusy
+                                && LevelManager.Ins != null && LevelManager.Ins.IsPlaying;
+
+    /// <summary>Kế hoạch thắng từ trạng thái hiện tại (null nếu không tìm được).</summary>
+    public System.Collections.Generic.List<PuzzleSolver.Move> FindPlan() =>
+        CanUseHelper ? PuzzleSolver.Plan(Board.Rules, model.solution) : null;
+
+    /// <summary>Có gợi ý cho trạng thái hiện tại không (kiểm trước khi bắt xem quảng cáo).</summary>
+    public bool HasHint()
+    {
+        var plan = FindPlan();
+        return plan != null && plan.Count > 0;
+    }
+
+    /// <summary>Hiện gợi ý nước tiếp theo. false nếu không tìm được.</summary>
+    public bool ShowHint()
+    {
+        var plan = FindPlan();
+        if (plan == null || plan.Count == 0) return false;
+        Board.ShowHint(plan[0]);
+        return true;
+    }
+
+    /// <summary>
+    /// Tự chơi nốt level với animation rồi thắng như thường (sao theo đồng hồ).
+    /// Bế tắc (ghép nhầm thành món không dùng được) thì đặt lại bàn về đầu level rồi chơi theo lời giải mẫu.
+    /// </summary>
+    public bool CompleteLevel()
+    {
+        if (!CanUseHelper) return false;
+        var plan = FindPlan();
+        if (plan == null)
+        {
+            Board.Load(model, Board.Art);
+            plan = PuzzleSolver.FollowSolution(Board.Rules, model.solution);
+            if (plan == null) return false;
+        }
+        StartCoroutine(AutoPlayRoutine(plan));
+        return true;
+    }
+
+    IEnumerator AutoPlayRoutine(System.Collections.Generic.List<PuzzleSolver.Move> plan)
+    {
+        AutoPlaying = true;
+        Board.HideHint();
+        foreach (var m in plan)
+        {
+            while (Board != null && Board.IsBusy) yield return null;
+            if (Board == null || IsBusy) break;   // đã thắng / rời level
+            yield return new WaitForSeconds(autoMoveDelay);
+            if (!Board.PlayMove(m))
+            {
+                Debug.LogWarning($"[{GameInfo.Name}] Complete Level: nước '{m}' không làm được, dừng.");
+                break;
+            }
+        }
+        while (Board != null && Board.IsBusy) yield return null;
+        AutoPlaying = false;
+    }
+
+    #endregion
 
     /// <summary>Cheat trên HUD: thắng với số sao theo đồng hồ hiện tại (có bàn thì chạy cả màn thắng).</summary>
     public void CheatWin()

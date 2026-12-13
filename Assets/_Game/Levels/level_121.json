@@ -192,5 +192,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_1x2>vaiquatao_2x2",
+    "combine:battaodacatlat_2x2>batbothonhop_1x1",
+    "combine:batnhanbanhtao_2x2>khuonbanhtaodacolopbotduoi_2x2",
+    "combine:banhapplepiesong_2x2>lonuongvuong03_2x2",
+    "place:diacinnamonroll_1x2@Grid_1:0,1",
+    "place:diacinnamonscone_2x1@Grid_1:1,2",
+    "place:batcaramelmuoi_1x1@Grid_1:3,2",
+    "place:banhapplepiedanuong_2x2@Grid_1:1,0"
   ]
 }

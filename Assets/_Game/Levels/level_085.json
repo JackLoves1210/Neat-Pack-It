@@ -225,5 +225,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:nhieubutlong_1x2>cuonvaidungbut_3x2",
+    "combine:chainuocrua_1x2>khaynhuaphamauban_2x1",
+    "combine:butmuccaocap_1x2>hopdungbutcaocapmo_2x2",
+    "place:cuonvaidungbutcuon_1x2@Grid_1:0,1",
+    "place:hopdungbangmau_2x2@Grid_1:1,1",
+    "place:hopkhanlau_1x1@Grid_1:3,2",
+    "place:hopdungbutcaocap_1x2@Grid_1:3,0",
+    "place:khaynhuaphamaudonuoc_2x1@Grid_1:0,0",
+    "place:sovemong_3x2@Grid_2:0,0"
   ]
 }

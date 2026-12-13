@@ -676,5 +676,17 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:chaidauan01_1x1>chaoganggkembep_3x3",
+    "combine:goisoipadthaikho_1x2>batnuocngam_2x2",
+    "combine:keothucpham_2x1>chautomtuoi_2x2",
+    "combine:diatomtuoibocvo_2x1>chaogangdauan_3x3",
+    "combine:khaytrunghaiqua_2x1>chaogangtom_3x3",
+    "combine:batgiadohe_2x1>chaogangtomtrung_3x3",
+    "combine:sotpatthai_1x1>chaogangtomtrungrau_3x3",
+    "combine:diamidangam_2x2>chaogangtomtrungsotrau_3x3",
+    "combine:batlacnguyen_1x1>diapadthai_3x3",
+    "place:diapadthaidauphong_3x3@Grid_1:0,0"
   ]
 }

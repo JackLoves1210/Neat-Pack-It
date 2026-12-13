@@ -6,7 +6,7 @@ using UnityEngine.UI;
 /// <summary>
 /// HUD ván chơi (màn nền, không tính là popup nên không khoá input gameplay).
 /// Trên (HUD v3): nút tạm dừng (mở Setting kiểu in-game), thanh thời gian 180s có 3 sao trên mốc, đồng hồ, tên level;
-/// hàng dưới: nút Skip (trái) và Hint (phải). Góc dưới: WIN / LOSE / RESET chỉ hiện ở Editor & Development build.
+/// hàng dưới: nút Skip = Complete Level (trái, tự xếp nốt rồi thắng) và Hint (phải, chỉ nước tiếp theo); cả hai qua quảng cáo thưởng. Góc dưới: WIN / LOSE / RESET chỉ hiện ở Editor & Development build.
 /// </summary>
 public class GamePlay : UICanvas
 {
@@ -36,9 +36,29 @@ public class GamePlay : UICanvas
     {
         base.Awake();
         btnPause.onClick.AddListener(() => UIManager.Ins.OpenUI<PopupSetting>().OnInitt(true));
-        btnHint.onClick.AddListener(() => PopupNotice.Show("Hint", "Hints will be available\nwith the puzzle board."));
-        if (btnSkip != null)
-            btnSkip.onClick.AddListener(() => PopupNotice.Show("Skip", "Skipping levels will be\navailable soon."));
+        btnHint.onClick.AddListener(OnHint);
+        if (btnSkip != null) btnSkip.onClick.AddListener(OnCompleteLevel);
+    }
+
+    /// <summary>Hint (quảng cáo thưởng): chỉ nước tiếp theo. Không có gợi ý thì báo, không bắt xem quảng cáo.</summary>
+    void OnHint()
+    {
+        var gc = GameController.Ins;
+        if (gc == null || !gc.CanUseHelper) return;
+        if (!gc.HasHint())
+        {
+            PopupNotice.Show("Hint", "No hint from here.\nTry moving some items\nback to the tray.");
+            return;
+        }
+        AdService.ShowRewarded("hint", ok => { if (ok && GameController.Ins != null) GameController.Ins.ShowHint(); });
+    }
+
+    /// <summary>Complete Level (nút Skip, quảng cáo thưởng): tự xếp nốt level rồi thắng.</summary>
+    void OnCompleteLevel()
+    {
+        var gc = GameController.Ins;
+        if (gc == null || !gc.CanUseHelper) return;
+        AdService.ShowRewarded("complete_level", ok => { if (ok && GameController.Ins != null) GameController.Ins.CompleteLevel(); });
     }
 
     void OnEnable()

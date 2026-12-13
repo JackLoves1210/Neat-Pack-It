@@ -151,5 +151,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_2x1>haicuhanhtay_2x1",
+    "combine:nhieuhanhtaycatvong_2x2>batbotuotchien_2x2",
+    "combine:nhieuhanhtaycatvongtambot_2x2>noidausoibepcamping_2x2",
+    "place:roonionrings_2x2@Grid_1:0,0",
+    "place:batsottuongca_1x1@Grid_1:2,1",
+    "place:batsotmayo_1x1@Grid_1:2,0"
   ]
 }

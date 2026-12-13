@@ -180,5 +180,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:maydohuyepap_2x2>tuidungmaydohuyetapmo_2x2",
+    "combine:nhieuthuocgiamdau_1x1>lothuocgiamdautrongkemnap_2x1",
+    "combine:nhietke01_2x1>hopdungnhietkemo01_2x1",
+    "place:tuidungmaydohuyetap_2x2@Grid_1:0,0",
+    "place:hopgangtay_2x2@Grid_1:2,0",
+    "place:cuongbanggac_1x2@Grid_2:0,0",
+    "place:lothuocgiamdau_1x2@Grid_2:1,0",
+    "place:hopdungnhietke_2x1@Grid_2:2,1"
   ]
 }

@@ -187,5 +187,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:caygiongnhokemdat_2x2>chaucay_2x2",
+    "combine:baophanbonmo_3x3>tuigiay_2x2",
+    "combine:cuondayvai_2x1>nhieubangotencaylungtung_2x2",
+    "place:chaucaygiongnho_2x2@Grid_1:0,2",
+    "place:tuihatgionglon_2x2@Grid_1:2,2",
+    "place:chaithuocchocay_1x2@Grid_1:4,2",
+    "place:sachhuongdantrongcay_2x2@Grid_1:0,0",
+    "place:tuiphanbon_2x2@Grid_1:2,0",
+    "place:nhieubanggotencaybuoc_1x2@Grid_1:4,0"
   ]
 }

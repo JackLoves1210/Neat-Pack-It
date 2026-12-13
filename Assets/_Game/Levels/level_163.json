@@ -156,5 +156,11 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:diaxalach_2x2>hailatsandwich_2x2",
+    "combine:diathitnguoi_2x2>sandwichxalach_2x2",
+    "place:chainuocchanh_1x2@Grid_1:0,0",
+    "place:sandwich_2x2@Grid_1:1,0"
   ]
 }

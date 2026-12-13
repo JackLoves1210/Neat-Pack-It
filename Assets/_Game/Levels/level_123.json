@@ -199,5 +199,14 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:batbotcafe_1x1>mayphacafe_2x2",
+    "combine:coccafe_1x1>hopsuaoatmilk_1x2",
+    "combine:amnuoc_2x2>cocthuytinh01_1x1",
+    "combine:batbotmatcha_1x1>cocthuytinhconuoc_1x1",
+    "combine:maydanhcafecamtay_1x2>cocnuoccobotmatcha_1x1",
+    "place:coccafecosua_1x1@Grid_1:1,1",
+    "place:cocmatcha_1x1@Grid_1:0,0"
   ]
 }

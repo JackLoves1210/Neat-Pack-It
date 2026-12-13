@@ -227,5 +227,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:rodungquacaphetrong_2x2>mayxatcaphe_3x3",
+    "combine:rodunghatcaphetuoi_2x2>chaokepbepkhongdau_2x2",
+    "combine:chaocapherang_2x2>lothuytinhtrong_1x2",
+    "combine:tuibatnhanbanhsukem_1x2>khaybanhsukemkhongnhanrachday_2x2",
+    "combine:batrayduongtrang_2x1>hopbanhchurroskemsotchocola_2x1",
+    "place:binhmokalaphinhchuL_2x1@Grid_1:0,1",
+    "place:lothuytinhhatcaphe_1x2@Grid_1:0,0",
+    "place:hopbanhsukembomnhan_2x2@Grid_1:2,1",
+    "place:hopbanhchurrosracduongkemsotchocola_2x1@Grid_1:1,0"
   ]
 }

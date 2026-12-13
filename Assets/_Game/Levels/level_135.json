@@ -493,5 +493,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:khaythitbonuongxesoi_2x1>tambanhtortilla_3x3",
+    "combine:khaysotguacamole_2x1>tambanhthit_3x3",
+    "combine:khaypicodegallo_2x1>tambanhthitsot_3x3",
+    "combine:losotsourcream_1x1>tambanhthitsotpico_3x3",
+    "combine:cuonbanhburritos_3x2>chaorankembep_3x3",
+    "place:cuonbanhburritosapchao_3x2@Grid_1:0,1"
   ]
 }

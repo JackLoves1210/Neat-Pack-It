@@ -529,5 +529,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:batcarotdauhanh_2x2>chaorangtokembep_2x2",
+    "combine:hopcomnguoi_2x2>chaorangrau_2x2",
+    "combine:battrungvunnho_2x2>chaorangraucom_2x2",
+    "combine:thitthantambot_2x2>noidauchiencu_2x2",
+    "combine:daocanngan_1x2>thitchienxu_2x2",
+    "combine:nuocsotthit_1x1>thitchienxucat_2x2",
+    "place:khaycomrang_2x2@Grid_1:0,0",
+    "place:thitchienxusot_2x2@Grid_1:2,0"
   ]
 }

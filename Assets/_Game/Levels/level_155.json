@@ -277,5 +277,19 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:phanhong_1x1>bangphanthieu_2x2",
+    "combine:phando_1x1>bangphanhong_2x2",
+    "combine:doimigia_2x1>khaydungmigiathieu_2x2",
+    "place:bangphandohong_2x2@Grid_1:0,0",
+    "place:goimatna_2x2@Grid_2:0,0",
+    "place:luocgoto_1x2@Grid_3:0,1",
+    "place:chailankhumui_1x2@Grid_3:1,1",
+    "place:bangdo_2x1@Grid_3:0,0",
+    "place:kepmi_2x1@Grid_4:0,2",
+    "place:khaydungmigia_2x2@Grid_4:0,0",
+    "place:damassage_1x2@Grid_5:0,3",
+    "place:son01_1x2@Grid_5:0,1"
   ]
 }

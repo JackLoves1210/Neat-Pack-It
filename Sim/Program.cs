@@ -18,6 +18,12 @@ static class Program
             return BookCheck.Run(args.Length > 1 ? args[1] : Path.Combine(root, "Design/merge_book.md"),
                 args.Length > 2 ? args[2] : Path.Combine(root, "Design/merge_book_check.md"));
         }
+        if (args.Length > 0 && (args[0] == "--bake" || args[0] == "--solvertest"))
+        {
+            var list = args.Length > 1 ? args.Skip(1).ToArray()
+                : Directory.GetFiles(Path.Combine(FindRoot(), "Assets/_Game/Levels"), "*.json").OrderBy(f => f).ToArray();
+            return args[0] == "--bake" ? Bake.Run(list, FindRoot()) : Bake.Test(list);
+        }
         var files = args.Length > 0 ? args : Directory.GetFiles(Path.Combine(FindRoot(), "Assets/_Game/Levels"), "*.json").OrderBy(f => f).ToArray();
         int fail = 0;
         var opt = new JsonSerializerOptions { IncludeFields = true, PropertyNameCaseInsensitive = true };
@@ -54,6 +60,15 @@ static class Program
         .OrderBy(s => s)) + "|" + string.Join(",", n.Skipped.OrderBy(s => s));
 
     static readonly int MaxStates = int.TryParse(Environment.GetEnvironmentVariable("SIM_MAX_STATES"), out var m) ? m : 500000;
+
+    /// <summary>Bot BFS cho một level (Bake dùng khi thiếu lời giải mẫu).</summary>
+    public static List<string> SolveLevel(LevelModel level, out int visited)
+    {
+        ruleIds = new HashSet<string>(level.rules.SelectMany(r => r.inputs.Concat(r.outputs)));
+        var rules = new PuzzleRules();
+        rules.Reset(level);
+        return Solve(rules, out visited);
+    }
 
     static List<string> Solve(PuzzleRules start, out int visited)
     {

@@ -211,5 +211,18 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:keo01_2x1>anhlon_3x3",
+    "place:hoababykho_1x2@Grid_1:0,3",
+    "place:buomtieuban_2x2@Grid_1:1,3",
+    "place:anhphimdangdai_1x4@Grid_1:3,1",
+    "place:keo01_2x1@Grid_1:4,4",
+    "place:anhlondacat_1x3@Grid_1:6,2",
+    "place:no_1x1@Grid_1:0,2",
+    "place:laphongkho_2x2@Grid_1:4,2",
+    "place:canhduongxi_1x2@Grid_1:0,0",
+    "place:phongbithunho_2x2@Grid_1:1,1",
+    "place:anhhoalon_2x2@Grid_1:4,0"
   ]
 }

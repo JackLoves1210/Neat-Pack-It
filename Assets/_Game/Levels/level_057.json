@@ -496,5 +496,19 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:thoisaptrang_2x2>bepkemnoidunsap_2x2",
+    "combine:daynencotton_2x1>khuonsiliconhinhtru_3x3",
+    "combine:noidunsaptrang_2x2>khuonnenday_3x3",
+    "combine:lomauhongnhuomnen_1x1>khuonnendaysaptrang_3x3",
+    "combine:noidunsapconnua_2x2>khuonnenkhodayhong_3x3",
+    "combine:noidunsapconnua_2x2>khuonsilicontraitimgauthanhchoco_2x2",
+    "combine:lomauhongnhuomnen_1x1>khuonnenhinh_2x2",
+    "combine:lomaunaunhuomnen_1x1>khuonenmauhong_2x2",
+    "combine:nenhinhchoco_1x1>khuonnendebanhphukem_3x3",
+    "combine:nenhinhgau_1x1>nenbanhchoco_3x3",
+    "combine:nenhinhtraitim_1x1>nenbanhgauchoco_3x3",
+    "place:nenbanhhoanthien_3x3@Grid_1:0,0"
   ]
 }

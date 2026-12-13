@@ -191,5 +191,15 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:binhnuoclon_2x3>khaylamdatrong_3x2",
+    "combine:khuonlamkem_3x2>chaikemsua_2x2",
+    "combine:nhieuquelamkem_2x2>khuonlamkemdokemsua_3x2",
+    "combine:pizza_2x2>tuihutchankhong_2x2",
+    "place:hopkem03_2x2@Grid_1:0,2",
+    "place:khuonlamdadonuoc_3x2@Grid_1:2,2",
+    "place:khuonlamkemhoanthien_3x2@Grid_1:0,0",
+    "place:pizzachankhong_2x2@Grid_1:3,0"
   ]
 }

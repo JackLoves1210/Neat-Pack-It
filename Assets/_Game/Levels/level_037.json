@@ -304,5 +304,21 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:chaydapvo_2x1>nhieuhatocchonguyenvo_2x1",
+    "combine:nhieuhatochodapvo_2x1>lokinhnho_1x2",
+    "combine:hopyenmachmo01_2x3>lokinhcao_1x3",
+    "combine:goibanhchocochipcookiesmo_2x2>lokinhthap_2x2",
+    "combine:hopmigoimo_2x3>vatmygoi_2x2",
+    "place:lokinhcaoyenmach_1x3@Grid_3:0,0",
+    "place:lokinhthapcookies_2x2@Grid_1:0,0",
+    "place:lokinhhatoccho_1x2@Grid_1:2,0",
+    "place:lokinhbanhcracker_2x2@Grid_2:0,0",
+    "place:lokinhngucoc01_1x3@Grid_3:1,0",
+    "place:lokinhnhohanhnhan_1x2@Grid_1:3,0",
+    "place:lonngodonghop_1x2@Grid_2:2,0",
+    "place:londauxanhdonghop_1x2@Grid_2:3,0",
+    "place:hopmigoidong_2x2@Grid_4:0,0"
   ]
 }

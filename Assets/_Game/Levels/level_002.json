@@ -34,5 +34,15 @@
     { "inputs": ["hopphanma_1x1", "dotrangdiemthieuphan_2x1"], "outputs": ["dotrangdiem_2x1"], "isBidirectional": false },
     { "inputs": ["dotrangdiem_2x1", "tuivaidungdotrangdiemmo_2x1"], "outputs": ["tuivaidungdotrangdiem_2x1"], "isBidirectional": false },
     { "inputs": ["napchaixit_1x1", "chaixitkhumuigiaykhongnap_2x1"], "outputs": ["chaixitkhumuigiay_2x1"], "isBidirectional": false }
+  ],
+  "solution": [
+    "combine:giaythethaobenphai_1x2>hopgiaythethaothieumotchiec_2x2",
+    "combine:hopphanma_1x1>dotrangdiemthieuphan_2x1",
+    "combine:dotrangdiem_2x1>tuivaidungdotrangdiemmo_2x1",
+    "combine:napchaixit_1x1>chaixitkhumuigiaykhongnap_2x1",
+    "place:hopgiaythethaodu_2x2@Grid_1:0,1",
+    "place:tuivaidungdotrangdiem_2x1@Grid_1:0,0",
+    "place:chongaovay_2x2@Grid_2:0,1",
+    "place:chaixitkhumuigiay_2x1@Grid_2:0,0"
   ]
 }

@@ -11,5 +11,6 @@
     <Compile Include="../Assets/_Game/Scripts/Core/Rules/PuzzleModel.cs" />
     <Compile Include="../Assets/_Game/Scripts/Core/Rules/PuzzleRules.cs" />
     <Compile Include="../Assets/_Game/Scripts/Core/Rules/LevelClock.cs" />
+    <Compile Include="../Assets/_Game/Scripts/Core/Rules/PuzzleSolver.cs" />
   </ItemGroup>
 </Project>

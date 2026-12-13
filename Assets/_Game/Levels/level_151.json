@@ -743,5 +743,19 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_2x1>monggiolon_2x1",
+    "combine:monggiocat_2x1>noinuocsoi_4x4",
+    "combine:batgiavi_1x1>noinuocmonggio_4x4",
+    "combine:daongan_2x1>cuonthitheobaoroi_2x1",
+    "combine:maykholua01_1x2>diathitheocat_2x1",
+    "combine:diamiramentuoi_2x1>tokieunhat_3x3",
+    "combine:tovatmi_3x3>noinuocgiavi_4x4",
+    "combine:diathitheokholua_2x1>tominuoc_3x3",
+    "combine:batnarutomakivahanhla_2x1>tominuocthit_3x3",
+    "combine:diatrungngamtuongcatdoi_1x1>tominuocthithanhmaki_3x3",
+    "combine:dialarongbienkho_1x1>tominuocthittrunghanhmaki_3x3",
+    "place:toramenhoanthien_3x3@Grid_1:0,0"
   ]
 }

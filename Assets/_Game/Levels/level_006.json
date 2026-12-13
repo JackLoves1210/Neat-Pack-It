@@ -40,5 +40,17 @@
     { "inputs": ["tamanhroi01_1x1", "khung4anhcosan2anh_2x2"], "outputs": ["khung4anhcosan3anh02_2x2"], "isBidirectional": true },
     { "inputs": ["tamanhroi02_1x1", "khung4anhcosan3anh02_2x2"], "outputs": ["khung4anhdaydu_2x2"], "isBidirectional": true },
     { "inputs": ["tamanhroi01_1x1", "khung4anhcosan3anh01_2x2"], "outputs": ["khung4anhdaydu_2x2"], "isBidirectional": true }
+  ],
+  "solution": [
+    "combine:khung4anhcosan2anh_2x2>tamanhroi01_1x1",
+    "combine:2quedanlen_1x2>cuonlento_2x2",
+    "combine:khanlendadanxong_2x3>soiruybangbuockhan_2x1",
+    "combine:khung4anhcosan3anh02_2x2>tamanhroi02_1x1",
+    "place:bitmat_2x1@Grid_1:0,3",
+    "place:khanlendabuocruybang_2x3@Grid_1:0,0",
+    "place:khung4anhdaydu_2x2@Grid_1:2,2",
+    "place:nenthom03_1x1@Grid_1:2,1",
+    "place:thiepchucmung_1x1@Grid_1:2,0",
+    "place:bohoa_1x2@Grid_1:3,0"
   ]
 }

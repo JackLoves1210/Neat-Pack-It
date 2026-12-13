@@ -188,5 +188,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "place:daongan_1x2@Grid_1:3,0",
+    "place:miengnambo_2x2@Grid_1:0,2",
+    "place:cusen_2x1@Grid_1:2,3",
+    "place:bapngonguyenla_1x2@Grid_1:0,0",
+    "place:haiquatrung_1x1@Grid_1:1,0",
+    "place:batmotquatrung_1x1@Grid_1:1,1"
   ]
 }

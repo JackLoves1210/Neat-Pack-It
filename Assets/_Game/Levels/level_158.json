@@ -191,5 +191,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:conmeongu_2x1>giuongdemchomeo_2x2",
+    "combine:tuidoanchomeo_1x1>khaydoanchomeotrong_1x1",
+    "combine:conmeodoi_1x2>khaydoanday_1x1",
+    "combine:cuonlen_1x1>conmeobeocuontron_2x2",
+    "place:giuongdemmeongu_2x2@Grid_1:0,2",
+    "place:ghesofacomeo_3x2@Grid_1:2,2",
+    "place:conmeoan_1x2@Grid_1:0,0",
+    "place:conmeocuonlen_2x2@Grid_1:1,0"
   ]
 }

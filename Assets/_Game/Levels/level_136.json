@@ -331,5 +331,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:khaythitbobamsong_2x2>chaorankembepcodauan_3x3",
+    "combine:keocat_2x1>goibanhtortillachips_1x2",
+    "combine:goibanhtortillachipsmo_1x2>diasu_3x3",
+    "combine:khaysotphomai_2x1>diatortillachips_3x3",
+    "combine:chaothitbobam_2x2>diachipphomai_3x3",
+    "combine:khayhanhtaycachuaotchuongcat_2x1>diatortillachipbophomai_3x3",
+    "place:dianachos_3x3@Grid_1:0,0"
   ]
 }

@@ -293,5 +293,20 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:caynento_1x3>quabingokhachinhmaa_3x3",
+    "combine:napbingo_2x2>quabingokhachinhmacocaynen_3x3",
+    "combine:figurebodyboxuong_1x2>figurebase_1x1",
+    "combine:khanhalloweenmauvangcam_3x3>khanhalloweenmauvangcam_3x3",
+    "place:quabingokhachinhmaconap_3x3@Grid_1:0,2",
+    "place:nenthom_1x1@Grid_1:3,4",
+    "place:mottuikeocandycorn_1x1@Grid_1:4,4",
+    "place:2caykeomuteyeball_1x2@Grid_1:3,2",
+    "place:bongmanhoibong_2x2@Grid_1:0,0",
+    "place:vongtayphatsang_1x1@Grid_1:4,3",
+    "place:figuredaulau_1x1@Grid_1:4,2",
+    "place:figurebodyboxuongcobase_1x2@Grid_1:2,0",
+    "place:khanhalloweenmauvangcamdagap_2x2@Grid_1:3,0"
   ]
 }

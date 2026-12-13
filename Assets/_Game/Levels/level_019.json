@@ -163,5 +163,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:thenho_1x1>khaydungthenhomo_3x1",
+    "combine:haitainghe_1x1>casetainghemo01_1x1",
+    "place:ocungssddidong_1x2@Grid_1:0,0",
+    "place:cucsacduphong_2x2@Grid_1:1,0",
+    "place:khaydungthenhodong_3x1@Grid_2:0,1",
+    "place:camhanhtrinhgopro_1x1@Grid_2:0,0",
+    "place:casetainghedong01_1x1@Grid_2:1,0",
+    "place:cuondaysac_1x1@Grid_2:2,0"
   ]
 }

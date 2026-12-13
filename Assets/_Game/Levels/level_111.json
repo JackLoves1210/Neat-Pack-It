@@ -195,5 +195,18 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daocanngan_1x2>tuibaduigadonglanh_2x2",
+    "combine:daocanngan_1x2>rohauchuatachvo_2x2",
+    "discard:nhieuvohau_1x1",
+    "discard:votuiga_1x1",
+    "place:diabaduiga_2x1@Grid_1:0,3",
+    "place:diarauxanh_2x1@Grid_1:2,3",
+    "place:sotottieucay_1x1@Grid_1:0,2",
+    "place:diabovien_2x1@Grid_1:1,2",
+    "place:diathanhcua_2x1@Grid_1:0,1",
+    "place:diabapbothailat_1x2@Grid_1:3,1",
+    "place:diahautachvotren1_1x2@Grid_1:2,0"
   ]
 }

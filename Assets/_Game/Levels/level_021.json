@@ -133,5 +133,14 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:loduongdamatmo_1x1>naploduongdaongbopnhogiot_1x2",
+    "place:bangdoskincare_2x1@Grid_1:0,2",
+    "place:keptoccangcua_1x2@Grid_1:2,1",
+    "place:loxitkhoangchoda_1x3@Grid_1:3,0",
+    "place:hopkhanlautrangdiem_2x2@Grid_1:0,0",
+    "place:daybuoctoc01_1x1@Grid_1:2,0",
+    "place:loduongdamatdong_1x2@Grid_2:0,0"
   ]
 }

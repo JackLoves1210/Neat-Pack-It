@@ -164,5 +164,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:bongdanhphan_1x1>hopphanmo_1x2",
+    "place:luoc_1x2@Grid_1:0,1",
+    "place:binhxitkhoang_1x2@Grid_1:1,1",
+    "place:bangphannhieumaudong_2x3@Grid_1:2,0",
+    "place:binhxitkhumui_1x2@Grid_1:4,1",
+    "place:hopphandong_1x1@Grid_1:4,0",
+    "place:chainuochoa_1x2@Grid_2:0,0",
+    "place:tuypkemtrangda_1x2@Grid_4:0,0",
+    "place:tuypkemnen_1x2@Grid_5:0,0"
   ]
 }

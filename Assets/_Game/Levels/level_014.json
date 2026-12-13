@@ -409,5 +409,21 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:daobep_1x2>nhanbanhlon_2x2",
+    "combine:nhanbanhcat_1x1>khuonhinhmeo_1x1",
+    "combine:nhanbanhcat_1x1>khuonhinhla_1x1",
+    "combine:tosocolatrangchay_2x2>nhanhinhmeo_1x1",
+    "combine:tosocolatrangchay_2x2>nhanhinhla_1x1",
+    "combine:tonhieuthanhsocoladen_2x2>noinuocsoi_2x2",
+    "combine:khuonhinhtraitim_1x1>nhanbanhcat_1x1",
+    "combine:tosocoladenchay_2x2>nhanhinhtraitim_1x1",
+    "combine:khuonhinhtaymeo_1x1>nhanbanhcat_1x1",
+    "combine:tosocoladenchay_2x2>nhanhinhtaymeo_1x1",
+    "place:viensocolatranghinhmeo_1x1@Grid_1:0,0",
+    "place:viensocolatranghinhla_1x1@Grid_1:2,0",
+    "place:viensocoladentraitimhanhnhan_1x1@Grid_2:1,0",
+    "place:viensocoladentaymeo_1x1@Grid_3:3,0"
   ]
 }

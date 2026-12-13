@@ -37,5 +37,18 @@
     { "inputs": ["viensocola_1x1", "khaysocolathieu_2x2"], "outputs": ["hopsocola_2x2"], "isBidirectional": false },
     { "inputs": ["hopdiem_1x1", "nenthomchuathap_1x2"], "outputs": ["nenthomdathap_1x2"], "isBidirectional": false },
     { "inputs": ["condausap_1x1", "phongbithu_2x1"], "outputs": ["phongbidaniem_2x1"], "isBidirectional": false }
+  ],
+  "solution": [
+    "combine:hopdiem_1x1>nenthomchuathap_1x2",
+    "combine:condausap_1x1>phongbithu_2x1",
+    "combine:viensocola_1x1>khaysocolathieu_2x2",
+    "place:hopsocola_2x2@Grid_1:0,3",
+    "place:bohoahong_2x2@Grid_1:3,3",
+    "place:nenthomdathap_1x2@Grid_1:2,2",
+    "place:phongbidaniem_2x1@Grid_1:0,2",
+    "place:banhmacaron_2x1@Grid_1:3,2",
+    "place:thanhsocola_2x1@Grid_1:1,1",
+    "place:keongoisao_1x1@Grid_1:3,1",
+    "place:nuhoahong_1x1@Grid_1:2,0"
   ]
 }

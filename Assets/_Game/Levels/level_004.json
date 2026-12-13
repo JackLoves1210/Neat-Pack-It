@@ -33,5 +33,16 @@
     { "inputs": ["kinhram_2x1", "hopdungkinhmo_2x1"], "outputs": ["hopdungkinh_2x1"], "isBidirectional": false },
     { "inputs": ["nhieutienle_2x1", "vidamo_2x1"], "outputs": ["vida_1x1"], "isBidirectional": false },
     { "inputs": ["tainghechuptai_2x2", "hopdungtainghenapkinhmo_2x2"], "outputs": ["hopdungtainghenapkinh_2x2"], "isBidirectional": false }
+  ],
+  "solution": [
+    "combine:tainghechuptai_2x2>hopdungtainghenapkinhmo_2x2",
+    "combine:kinhram_2x1>hopdungkinhmo_2x1",
+    "combine:nhieutienle_2x1>vidamo_2x1",
+    "place:hopdungtainghenapkinh_2x2@Grid_1:2,2",
+    "place:gimbal_2x1@Grid_1:0,1",
+    "place:binhnuoc_1x2@Grid_1:2,0",
+    "place:chonggiaytohochieu_1x1@Grid_1:3,1",
+    "place:hopdungkinh_2x1@Grid_1:0,0",
+    "place:vida_1x1@Grid_1:3,0"
   ]
 }

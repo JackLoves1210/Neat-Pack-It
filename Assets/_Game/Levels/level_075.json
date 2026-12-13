@@ -247,5 +247,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:miengthanloibo_2x1>chaokembep01_2x2",
+    "combine:batmutatvangkemcayphet_1x1>khaytthanloiboapchao_2x2",
+    "combine:khaybophetmutat_2x2>botbanhthitnamxay_2x2",
+    "combine:daongan_1x2>khaybowellington_2x2",
+    "combine:khaybowellingtonrach_2x2>lonuongvuong01_2x2",
+    "combine:daocatthitbo_1x2>khaybowellingtonnuong_2x2",
+    "combine:miengbowellingtonnuong_1x1>diaphucvukemkhoainghienraucucat_2x2",
+    "place:diabowellingtonphuvukemkhoainghien_2x2@Grid_1:0,2"
   ]
 }

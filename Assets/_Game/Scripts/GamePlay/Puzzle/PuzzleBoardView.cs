@@ -192,6 +192,7 @@ public class PuzzleBoardView : MonoBehaviour
 
     public void Clear()
     {
+        HideHint();
         DOTween.Kill(this);
         foreach (var v in views.Values) if (v != null) Release(v);
         views.Clear();
@@ -545,6 +546,7 @@ public class PuzzleBoardView : MonoBehaviour
     {
         if (cam == null) cam = Camera.main;
         if (!CanInput) return;
+        HideHint();   // người chơi bắt đầu thao tác: tắt gợi ý
         var v = ViewAt(world);
         if (v == null) return;
         if (Rules.Blocks[v.Uid].Locked) { ShakeNo(v); return; }   // thiết bị cố định: không nhấc lên được
@@ -1113,6 +1115,164 @@ public class PuzzleBoardView : MonoBehaviour
         t.position = home;
         t.DOPunchPosition(Vector3.right * 0.18f, 0.4f, 14, 0.6f).OnComplete(() => t.position = home);
         t.DOPunchRotation(new Vector3(0f, 0f, 6f), 0.4f, 10, 0.6f);
+    }
+
+    #endregion
+
+    #region Hint + tự chơi (PuzzleSolver)
+
+    [Header("Hint")]
+    [Tooltip("Màu ô đích khi gợi ý đặt món")]
+    public Color hintCellColor = new Color(1f, 0.85f, 0.3f, 0.6f);
+    [Tooltip("Độ đậm bóng món chạy từ chỗ cũ tới đích")]
+    [Range(0f, 1f)] public float hintGhostAlpha = 0.75f;
+
+    SpriteRenderer hintGhost;
+    readonly List<SpriteRenderer> hintCells = new List<SpriteRenderer>();
+    readonly List<BlockView> hintPulsed = new List<BlockView>();
+    bool hintShowsBin;
+
+    public bool HasHint => hintGhost != null && hintGhost.gameObject.activeSelf;
+
+    /// <summary>
+    /// Gợi ý một nước: bóng mờ của món chạy lặp từ chỗ cũ tới đích, món (và món đích khi ghép) nhịp nhẹ,
+    /// đặt món thì tô các ô đích. Tắt khi người chơi chạm bàn, khi tự chơi hoặc khi dọn level.
+    /// </summary>
+    public void ShowHint(PuzzleSolver.Move m)
+    {
+        HideHint();
+        if (!views.TryGetValue(m.Uid, out var src)) return;
+        Vector3 from = src.transform.position, to;
+        switch (m.Kind)
+        {
+            case PuzzleSolver.MoveKind.Combine:
+                if (!views.TryGetValue(m.TargetUid, out var target)) return;
+                to = target.transform.position;
+                Pulse(target);
+                break;
+            case PuzzleSolver.MoveKind.Place:
+                if (Origin(m.GridId) == null) return;
+                to = BlockCenter(m.GridId, m.Pos, src.Def);
+                int i = 0;
+                foreach (var c in src.Def.Cells)
+                {
+                    var sr = HintCell(i++);
+                    sr.sprite = GridCellSprite;
+                    FitSprite(sr, PreviewSize);
+                    sr.transform.position = CellCenter(m.GridId, m.Pos + c);
+                    sr.color = hintCellColor;
+                    sr.gameObject.SetActive(true);
+                    sr.DOKill();
+                    sr.DOFade(hintCellColor.a * 0.35f, 0.5f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+                }
+                break;
+            case PuzzleSolver.MoveKind.Return:
+            {
+                var probe = Rules.Clone();
+                if (!probe.ReturnToInventory(m.Uid, null)) return;
+                var b = probe.Blocks[m.Uid];
+                to = BlockCenter(b.GridId, b.Pos, b.Def);
+                break;
+            }
+            default:
+                ShowTrashBin();
+                hintShowsBin = trashBin != null;
+                to = hintShowsBin ? trashBin.transform.position : from + Vector3.up * Pitch;
+                break;
+        }
+
+        // Bóng mờ: cùng sprite, cùng cỡ thật với món (tính trước khi món bắt đầu nhịp).
+        if (hintGhost == null) hintGhost = NewFxRenderer("HintGhost");
+        hintGhost.sprite = src.sprite.sprite;
+        hintGhost.sortingOrder = 62;
+        Vector3 ws = src.transform.lossyScale, ps = transform.lossyScale;
+        hintGhost.transform.localScale = new Vector3(ws.x / ps.x, ws.y / ps.y, 1f);
+        hintGhost.transform.rotation = Quaternion.identity;
+        hintGhost.gameObject.SetActive(true);
+        Pulse(src);
+
+        Color baseCol = new Color(1f, 1f, 1f, 0f);
+        hintGhost.transform.DOKill(); hintGhost.DOKill();
+        DOTween.Sequence().SetTarget(hintGhost)
+            .AppendCallback(() => { hintGhost.transform.position = from + Vector3.back * 0.1f; hintGhost.color = baseCol; })
+            .Append(hintGhost.DOFade(hintGhostAlpha, 0.2f))
+            .Append(hintGhost.transform.DOMove(to + Vector3.back * 0.1f, 0.75f).SetEase(Ease.InOutSine))
+            .AppendInterval(0.25f)
+            .Append(hintGhost.DOFade(0f, 0.25f))
+            .AppendInterval(0.35f)
+            .SetLoops(-1);
+    }
+
+    public void HideHint()
+    {
+        if (hintGhost != null)
+        {
+            DOTween.Kill(hintGhost); hintGhost.transform.DOKill(); hintGhost.DOKill();
+            hintGhost.gameObject.SetActive(false);
+        }
+        foreach (var c in hintCells) { c.DOKill(); c.gameObject.SetActive(false); }
+        foreach (var v in hintPulsed)
+        {
+            if (v == null || !views.ContainsValue(v)) continue;
+            v.transform.DOKill();
+            v.transform.localScale = Vector3.one * v.BaseScale;
+        }
+        hintPulsed.Clear();
+        if (hintShowsBin) { hintShowsBin = false; HideTrashBin(); }
+    }
+
+    void Pulse(BlockView v)
+    {
+        v.transform.DOKill();
+        v.transform.localScale = Vector3.one * v.BaseScale;
+        v.transform.DOScale(v.BaseScale * 1.08f, 0.4f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+        hintPulsed.Add(v);
+    }
+
+    SpriteRenderer HintCell(int index)
+    {
+        while (hintCells.Count <= index)
+        {
+            var sr = NewFxRenderer("hint-cell");
+            sr.sortingOrder = -29;   // như bóng chỗ thả: trên ô lưới, dưới mọi món
+            hintCells.Add(sr);
+        }
+        return hintCells[index];
+    }
+
+    /// <summary>
+    /// Làm một nước của bộ giải kèm animation như người chơi tự làm (Complete Level). Bàn bận cho tới khi animation xong;
+    /// nước cuối làm khay trống thì bàn tự báo OnWin. false nếu luật không cho (không làm gì).
+    /// </summary>
+    public bool PlayMove(PuzzleSolver.Move m)
+    {
+        HideHint();
+        if (!views.TryGetValue(m.Uid, out var v)) return false;
+        events.Clear();
+        droppedUid = m.Uid;
+        switch (m.Kind)
+        {
+            case PuzzleSolver.MoveKind.Combine:
+                if (!views.TryGetValue(m.TargetUid, out var target)) return false;
+                if (Rules.TryCombine(m.Uid, m.TargetUid, events) != PuzzleRules.CombineResult.Combined) return false;
+                OnPicked?.Invoke();
+                PlayCombine(v, target);
+                return true;
+            case PuzzleSolver.MoveKind.Place:
+                if (!Rules.TryPlace(m.Uid, m.GridId, m.Pos, events)) return false;
+                OnPlaced?.Invoke();
+                PlayEvents();
+                return true;
+            case PuzzleSolver.MoveKind.Return:
+                if (!Rules.ReturnToInventory(m.Uid, events)) return false;
+                PlayEvents();
+                return true;
+            default:
+                ShowTrashBin();
+                if (!Rules.TryDiscard(m.Uid, events)) { HideTrashBin(); return false; }
+                if (trashBin != null) PlayDiscard(v); else PlayEvents();
+                return true;
+        }
     }
 
     #endregion

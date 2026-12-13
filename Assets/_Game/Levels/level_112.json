@@ -209,5 +209,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "place:cabasanguyencon_3x1@Grid_1:0,3",
+    "place:dauphunonnguyen_2x1@Grid_1:3,3",
+    "place:daocanngan_1x2@Grid_1:5,2",
+    "place:goithalau_2x2@Grid_1:0,1",
+    "place:diathitlonbachi_2x2@Grid_1:2,1",
+    "place:diatomsong_1x2@Grid_1:4,1",
+    "place:diasodiepnguyenvo_1x2@Grid_1:5,0",
+    "place:dianamhuong_2x1@Grid_1:0,0",
+    "place:diarausong_2x1@Grid_1:2,0"
   ]
 }

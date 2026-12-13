@@ -228,5 +228,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_1x2>cahongsong_3x1",
+    "combine:logiavicanuong_1x1>cahongkhua_3x1",
+    "combine:latchanhvang_1x1>cahongtamgiavi_3x1",
+    "place:cahongtamgiavichanh_3x1@Grid_1:0,2",
+    "place:tomhumcatnua_1x2@Grid_1:3,1",
+    "place:tomhumcatnua_1x2@Grid_1:4,1",
+    "place:sotbotoikemcayquet_1x1@Grid_1:5,2",
+    "place:sodiepnuong_1x1@Grid_1:0,1",
+    "place:khayraucunuong_2x2@Grid_1:1,0"
   ]
 }

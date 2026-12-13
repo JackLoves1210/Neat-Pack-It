@@ -509,5 +509,12 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:londaudomo_1x1>noigangnuocsoi_3x3",
+    "combine:loncachuamo01_1x1>noidau_3x3",
+    "combine:batotchuongxanhdo_2x1>noidaucachua_3x3",
+    "combine:diatthitbobam_2x1>noidaucachuaot_3x3",
+    "place:noichilli_3x3@Grid_1:0,0"
   ]
 }

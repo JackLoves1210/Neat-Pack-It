@@ -25,5 +25,12 @@
     { "inputs": ["chongao_2x2", "chongquan_2x2"], "outputs": ["chongaoquan_2x2"], "isBidirectional": false },
     { "inputs": ["chongquan_2x2", "chongao_2x2"], "outputs": ["chongquanao_2x2"], "isBidirectional": false },
     { "inputs": ["tatdaile1_1x2", "tatdaile2_1x2"], "outputs": ["doitatdaico_2x2"], "isBidirectional": true }
+  ],
+  "solution": [
+    "combine:chongao_2x2>chongquan_2x2",
+    "combine:tatdaile1_1x2>tatdaile2_1x2",
+    "place:chongaoquan_2x2@Grid_1:0,0",
+    "place:mayanhchupngay_1x1@Grid_1:2,1",
+    "place:doitatdaico_2x2@Grid_1:2,0"
   ]
 }

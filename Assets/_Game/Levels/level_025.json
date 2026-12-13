@@ -322,5 +322,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:sovemo_4x3>giayvesketchlungtung_2x3",
+    "combine:butchi_2x1>tuidungbutmo_3x1",
+    "combine:cuctay_1x1>tudungbutchi_3x1",
+    "combine:nambutlong_1x3>tudungbutchitay_3x1",
+    "place:tuypmaudo_2x1@Grid_1:0,3",
+    "place:sovedong_2x3@Grid_1:2,1",
+    "place:tuypmauxanhduong_2x1@Grid_1:0,2",
+    "place:tuypmauvang_2x1@Grid_1:0,1",
+    "place:tuidungbutdong_3x1@Grid_1:0,0"
   ]
 }

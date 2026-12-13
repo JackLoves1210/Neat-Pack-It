@@ -136,5 +136,12 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:keothucpham_2x1>tuiucgacatvuong_2x2",
+    "combine:nhieumienggacatmiengvuong_2x2>tobotuot_2x2",
+    "combine:nhieumiengucgatambot_2x2>chaodausoi01_3x3",
+    "place:hopdungganugget_2x2@Grid_1:0,0",
+    "place:banhcheeseburger_2x2@Grid_1:2,0"
   ]
 }

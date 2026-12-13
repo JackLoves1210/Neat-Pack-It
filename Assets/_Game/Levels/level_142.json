@@ -224,5 +224,21 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:miengcahoi_2x2>daobepnhat_1x3",
+    "combine:batcom_2x2>miengsushicahoi_2x1",
+    "combine:batcom_2x2>miengsushicahoi_2x1",
+    "place:miengsushicahoicocom_2x1@Grid_1:0,2",
+    "place:miengsushicangucocom_2x1@Grid_1:2,2",
+    "place:miengsushicangucocom_2x1@Grid_1:4,2",
+    "place:cuoncommaki_2x1@Grid_1:0,1",
+    "place:cuoncommuramaki_2x1@Grid_1:2,1",
+    "place:batgungngam_1x1@Grid_1:4,1",
+    "place:batnuoctuong_1x1@Grid_1:5,1",
+    "place:miengsushicatrichcocom_2x1@Grid_1:0,0",
+    "place:miengsushicatrichcocom_2x1@Grid_1:2,0",
+    "place:daobepnhat_1x3@Grid_1:6,0",
+    "place:miengsushicahoicocom_2x1@Grid_1:4,0"
   ]
 }

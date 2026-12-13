@@ -572,5 +572,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:canbot_2x1>cucbotmi_1x1",
+    "combine:daocatbot_2x1>botmicandet_2x2",
+    "combine:haibotbanhsungbo_2x1>lonuongvuong02_3x3",
+    "combine:nhieubanhmacaron_1x2>khaygiaytrong_1x2",
+    "place:banhsungbo_2x1@Grid_1:0,2",
+    "place:banhsungbo_2x1@Grid_1:2,2",
+    "place:khaybanhmacaron_1x2@Grid_1:4,1",
+    "place:banhngotdanmach_2x2@Grid_1:0,0"
   ]
 }

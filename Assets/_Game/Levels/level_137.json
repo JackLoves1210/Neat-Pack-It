@@ -149,5 +149,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daocatbot_1x1>khaydungnhieucucbot_2x2",
+    "combine:khaybotbanhhinhcontho_2x2>lonuongvuong_2x2",
+    "combine:bangmauvabutmauve_2x2>rotrungtrang_2x2",
+    "place:diakeohinhcucarot_2x2@Grid_1:0,0",
+    "place:robanhnuonghinhcontho_2x2@Grid_1:2,0",
+    "place:rorungtrungeaster_2x2@Grid_1:4,0"
   ]
 }

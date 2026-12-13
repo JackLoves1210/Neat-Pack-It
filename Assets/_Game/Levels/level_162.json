@@ -88,5 +88,11 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:diaxucxich_2x1>banhbun_2x1",
+    "place:hotdog_2x1@Grid_1:0,1",
+    "place:hopsotcachua_1x1@Grid_1:0,0",
+    "place:khoaitaychien_1x1@Grid_1:1,0"
   ]
 }

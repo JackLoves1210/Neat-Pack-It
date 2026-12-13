@@ -162,5 +162,12 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:sotmayonnaise_1x2>banhmixalachcachua_3x1",
+    "combine:diajambon_2x1>banhmiruoisot_3x1",
+    "combine:diakiwicat_1x1>hopxoaiberrydau_2x2",
+    "place:banhmikep_3x1@Grid_1:0,2",
+    "place:hopxoaiberrydaukiwi_2x2@Grid_1:0,0"
   ]
 }

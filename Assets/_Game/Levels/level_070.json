@@ -310,5 +310,17 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cuontrecuoncom_2x2>saplarongbien_2x2",
+    "combine:khaygodungcomvung_2x2>cuontrelarongbien_2x2",
+    "combine:miengcahoicatdoc_1x2>cuonlacom_2x2",
+    "combine:diabocat_2x1>cuonlacomcahoi_2x2",
+    "combine:hoptrungcahoi_1x1>sushiuramakicahoi_1x1",
+    "combine:daonhatngan_1x2>cuonlacomcahoibo_2x1",
+    "place:sushimakibocahoicat_1x1@Grid_1:0,1",
+    "place:daonhatngan_1x2@Grid_1:2,0",
+    "place:sushiurumakicahoitrungcahoi_1x1@Grid_1:1,1",
+    "place:cuoncomlacacarot_2x1@Grid_1:0,0"
   ]
 }

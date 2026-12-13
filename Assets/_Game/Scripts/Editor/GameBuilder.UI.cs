@@ -11,17 +11,70 @@ public static partial class GameBuilder
 {
     static readonly Color ColHashtag = new Color(0.25f, 0.55f, 0.85f);
 
+    /// <summary>
+    /// true khi chạy menu "Rebuild UI (overwrite)": dựng lại mọi prefab UI từ code.
+    /// Build Game thường (false) giữ nguyên prefab UI đã có (không mất chỉnh tay), chỉ tạo prefab còn thiếu.
+    /// </summary>
+    static bool overwriteUI;
+
+    /// <summary>Prefab UICanvases/&lt;name&gt;.prefab đã có và không bị yêu cầu dựng lại -> bỏ qua.</summary>
+    /// <summary>Tên prefab UI dựng lại ở lần Build kế (các prefab khác vẫn giữ); null = không có. Đặt qua RebuildUIOnly.</summary>
+    static System.Collections.Generic.HashSet<string> rebuildUIOnly;
+
+    /// <summary>Dựng lại riêng các prefab UI có tên cho trước (vd "PopupWin"), giữ nguyên mọi prefab UI khác.</summary>
+    public static void RebuildUIOnly(params string[] names)
+    {
+        rebuildUIOnly = new System.Collections.Generic.HashSet<string>(names);
+        try { BuildAll(); }
+        finally { rebuildUIOnly = null; }
+    }
+
+    static bool KeepUI(string name)
+    {
+        bool keep = !overwriteUI && !(rebuildUIOnly != null && rebuildUIOnly.Contains(name))
+                    && System.IO.File.Exists($"{UICanvasDir}/{name}.prefab");
+        if (keep) Debug.Log($"[{GameInfo.Name}] Giữ prefab UI {name} (chạy Rebuild UI (overwrite) để dựng lại từ code).");
+        return keep;
+    }
+
     static void CreateUIPrefabs(Ctx ctx)
     {
-        BuildHome(ctx);
-        BuildHud(ctx);
-        BuildPopupLevelInfo(ctx);
-        BuildPopupWin(ctx);
-        BuildPopupLose(ctx);
-        BuildPopupSetting(ctx);
-        BuildPopupNotice(ctx);
-        BuildWinOverlay(ctx);
+        if (KeepUI("HomeScreen")) RefreshHomeData();
+        else BuildHome(ctx);
+        if (!KeepUI("GamePlay")) BuildHud(ctx);
+        if (!KeepUI("PopupLevelInfo")) BuildPopupLevelInfo(ctx);
+        if (!KeepUI("PopupWin")) BuildPopupWin(ctx);
+        if (!KeepUI("PopupLose")) BuildPopupLose(ctx);
+        if (!KeepUI("PopupSetting")) BuildPopupSetting(ctx);
+        if (!KeepUI("PopupNotice")) BuildPopupNotice(ctx);
+        if (!KeepUI("WinOverlay")) BuildWinOverlay(ctx);
         CreateGameUIPrefabs(ctx);   // GameBuilder.Game.cs
+    }
+
+    /// <summary>Home giữ nguyên bố cục, chỉ nạp lại decor theo chapter (chapter mới có art là hiện).</summary>
+    static void RefreshHomeData()
+    {
+        string path = UICanvasDir + "/HomeScreen.prefab";
+        var root = UnityEditor.PrefabUtility.LoadPrefabContents(path);
+        try
+        {
+            var home = root.GetComponent<HomeScreen>();
+            if (home != null && home.decorSlots != null) home.chapterDecor = LoadChapterDecor(home.decorSlots.Length);
+            UnityEditor.PrefabUtility.SaveAsPrefabAsset(root, path);
+        }
+        finally { UnityEditor.PrefabUtility.UnloadPrefabContents(root); }
+    }
+
+    [UnityEditor.MenuItem(GameInfo.MenuRoot + "/Rebuild UI (overwrite)", priority = 4)]
+    static void RebuildUIMenu()
+    {
+        if (UnityEditor.EditorApplication.isPlaying) return;
+        if (!UnityEditor.EditorUtility.DisplayDialog(GameInfo.Name,
+                "Dựng lại TOÀN BỘ prefab UI (Home, thẻ level, HUD, các popup) từ code?\nChỉnh tay trong các prefab đó sẽ mất.",
+                "Dựng lại", "Huỷ")) return;
+        overwriteUI = true;
+        try { BuildAll(); }
+        finally { overwriteUI = false; }
     }
 
     #region Khung chung
@@ -134,6 +187,10 @@ public static partial class GameBuilder
     const float CardScale = 0.9f;
     static readonly Vector2 CardWindowPx = new Vector2(265, 227);
     static readonly Vector2 CardWindowCenterPx = new Vector2(0, 43.5f);   // lệch so với tâm thẻ (lên trên)
+    // Chỉnh tay trên prefab (đã đưa vào code): ô ảnh và huy hiệu, toạ độ trong thẻ.
+    static readonly Vector2 CardThumbPos = new Vector2(0f, 36f), CardThumbSize = new Vector2(250f, 205f);
+    static readonly Vector2 CardBadgePos = new Vector2(106.5f, -50.3f);
+    const float CardBadgeSize = 60f;
     const string HomeArt = "10_Trang_chu_Home/9_home_moi/";
     const string HomeChapterDir = "10_Trang_chu_Home/8_chapter";
 
@@ -153,16 +210,15 @@ public static partial class GameBuilder
         Vector2 P(float x, float y) => new Vector2(x - 540f, 960f - y);
         float Fit(Sprite sp, float width) => sp != null ? width / sp.rect.width : 1f;
 
-        // Trang sổ: x 65..1020, y 300..1600 (9-slice)
+        // Trang sổ: x 65..1020, y 300..1600. Khung vẽ tay đúng tỉ lệ 955x1300, dùng nguyên ảnh (giữ nét lệch tay).
         var pageGo = NewUI("chapter-panel", safe);
         Place(pageGo, Center, Center, P(542.5f, 950f), new Vector2(955, 1300));
-        var pageImg = AddImage(pageGo, UI(ctx, HomeArt + "home_page_panel.png"), Color.white, true);
-        pageImg.pixelsPerUnitMultiplier = 0.6f;
+        var pageImg = AddImage(pageGo, UI(ctx, HomeArt + "home_page_panel_hand.png"), Color.white, false);
         pageImg.raycastTarget = false;
 
         // Băng dính washi ở các góc trang
         var tapeSpr = UI(ctx, HomeArt + "home_tape.png");
-        foreach (var (pos, rot) in new[] { (P(770, 300), -25f), (P(80, 1505), 30f), (P(1020, 1520), -30f) })
+        foreach (var (pos, rot) in new[] { (new Vector2(-5f, 642f), -72.3f), (P(80, 1505), 30f), (new Vector2(466f, -580f), -74f) })
         {
             var t = ArtImage(safe, "tape", tapeSpr, Center, pos, Fit(tapeSpr, 95f));
             t.rectTransform.localRotation = Quaternion.Euler(0, 0, rot);
@@ -178,13 +234,17 @@ public static partial class GameBuilder
 
         // Ruy băng tên chapter (ruy băng trống + TMP)
         var ribbonSpr = Art(WinArt + "win_header_blank.png", null);
-        var ribbon = ArtImage(safe, "chapter-ribbon", ribbonSpr, Center, P(540, 200), Fit(ribbonSpr, 790f));
-        ui.chapterText = Txt(ribbon.transform, "chapter", "Chapter 1 · Travel", 60, ColText, new Vector2(0, 14),
-            new Vector2(ribbon.rectTransform.sizeDelta.x * 0.66f, 90));
+        var ribbon = ArtImage(safe, "chapter-ribbon", ribbonSpr, Center, new Vector2(0f, 706f), Fit(ribbonSpr, 790f));
+        ui.chapterText = Txt(ribbon.transform, "chapter", "Chapter 1 · Travel", 72, ColText, new Vector2(0, 38), new Vector2(560, 90));
         ui.chapterText.enableAutoSizing = true;
-        ui.chapterText.fontSizeMin = 30;
-        ui.chapterText.fontSizeMax = 60;
+        ui.chapterText.fontSizeMin = 40;
+        ui.chapterText.fontSizeMax = 72;
         ui.chapterText.textWrappingMode = TextWrappingModes.NoWrap;
+        // Chữ uốn cong theo ruy băng (TextTitleArcAngle của _Core; trường private nên gán qua SerializedObject).
+        var arc = new UnityEditor.SerializedObject(ui.chapterText.gameObject.AddComponent<TextTitleArcAngle>());
+        arc.FindProperty("_titleText").objectReferenceValue = ui.chapterText;
+        arc.FindProperty("_titleArcAngle").floatValue = 28f;   // theo chỉnh tay 2026-12-13
+        arc.ApplyModifiedPropertiesWithoutUndo();
 
         // Lưới 2 cột x 3 hàng. Thẻ level là prefab riêng (Prefabs/UI/HomeLevelCard.prefab); Home đặt 6 bản.
         GameObject cardPrefab = BuildLevelCardPrefab(ctx);
@@ -199,7 +259,7 @@ public static partial class GameBuilder
             ui.cards[i] = go.GetComponent<HomeLevelCard>();
         }
 
-        ui.pageText = Txt(safe, "page-number", "1/1", 48, ColText, P(540, 1535), new Vector2(300, 64), FontStyles.Bold);
+        ui.pageText = Txt(safe, "page-number", "1/1", 48, ColText, new Vector2(0, -559), new Vector2(300, 64), FontStyles.Bold);
 
         // Đồ trang trí theo chapter (Chapter 1 = bộ trong 9_home_moi): sticker quanh trang, nằm trên thẻ, dưới nút.
         var decorBoxes = new (string name, Vector2 pos, float size, float tilt)[]
@@ -235,11 +295,17 @@ public static partial class GameBuilder
         var sticker = UI(ctx, HomeArt + "home_btn_sticker.png");
         ui.btnSticker = ArtButton(safe, "btn-sticker", sticker, Center, P(320, 1730), Fit(sticker, 150f), ctx, null, out _);
         var green = UI(ctx, SettingArt + "set_btn_green.png");
-        ui.btnPlay = PillButton(safe, "btn-play", green, UI(ctx, HomeArt + "home_ic_play.png"), "Level 1", P(620, 1730), ctx,
-            400f, 130f, fontSize: 64f, iconH: 0.5f);
+        // Chỉ chữ "Level N" giữa nút (không icon), màu xanh ô liu đậm, chữ đậm khít.
+        ui.btnPlay = PillButton(safe, "btn-play", green, null, "Level 1", P(620, 1730), ctx,
+            400f, 130f, fontSize: 80f, iconH: 0.5f);
         ui.playLabel = ui.btnPlay.transform.Find("label").GetComponent<TMP_Text>();
-        ui.playLabel.color = ColLight;
-        if (ctx.outlineFont != null) ui.playLabel.fontSharedMaterial = ctx.outlineFont;
+        Stretch(ui.playLabel.rectTransform);
+        ui.playLabel.color = new Color(0.3529412f, 0.4156863f, 0.10196079f, 1f);
+        ui.playLabel.fontStyle = FontStyles.Bold;
+        ui.playLabel.enableAutoSizing = true;
+        ui.playLabel.fontSizeMin = 60;
+        ui.playLabel.fontSizeMax = 80;
+        ui.playLabel.characterSpacing = -8.6f;
         ui.playImage = (Image)ui.btnPlay.targetGraphic;
         ui.playSprite = green;
         ui.playLockedSprite = UI(ctx, SettingArt + "set_btn_yellow.png");
@@ -288,6 +354,9 @@ public static partial class GameBuilder
         string dir = System.IO.Path.GetDirectoryName(HomeCardPrefabPath).Replace('\\', '/');
         if (!UnityEditor.AssetDatabase.IsValidFolder(dir))
             UnityEditor.AssetDatabase.CreateFolder(System.IO.Path.GetDirectoryName(dir).Replace('\\', '/'), System.IO.Path.GetFileName(dir));
+        // Thẻ đã có và không Rebuild UI -> dùng lại prefab (giữ chỉnh tay).
+        if (!overwriteUI && System.IO.File.Exists(HomeCardPrefabPath))
+            return UnityEditor.AssetDatabase.LoadAssetAtPath<GameObject>(HomeCardPrefabPath);
         var card = BuildLevelCard(null, "HomeLevelCard", ctx);
         return SavePrefab(card.gameObject, HomeCardPrefabPath);
     }
@@ -325,7 +394,7 @@ public static partial class GameBuilder
 
         // Ảnh level đặt lên ô ảnh be (bo góc bằng photo_mask)
         var window = NewUI("thumb-mask", root.transform);
-        Place(window, Center, Center, CardWindowCenterPx * CardScale, CardWindowPx * CardScale - new Vector2(6, 6));
+        Place(window, Center, Center, CardThumbPos, CardThumbSize);
         AddImage(window, Art(WinArt + "photo_mask.png", null), Color.white, false).raycastTarget = false;
         window.AddComponent<Mask>().showMaskGraphic = false;
         var thumbGo = NewUI("thumb", window.transform);
@@ -341,20 +410,19 @@ public static partial class GameBuilder
             new Vector2(80, 70), TextAlignmentOptions.Center, FontStyles.Bold);
 
         // Huy hiệu góc dưới-phải ô ảnh (~85)
-        Vector2 windowBR = (CardWindowCenterPx + new Vector2(CardWindowPx.x / 2f, -CardWindowPx.y / 2f)) * CardScale;
         var badgeGo = NewUI("badge", root.transform);
-        Place(badgeGo, Center, Center, windowBR + new Vector2(-18, 18), new Vector2(85, 85));
+        Place(badgeGo, Center, Center, CardBadgePos, Vector2.one * CardBadgeSize);
         card.badge = AddImage(badgeGo, card.playBadge, Color.white, false);
         card.badge.raycastTarget = false;
         card.badge.preserveAspect = true;
 
         // Tên level ở dải dưới (y 270..400 px), tối đa 2 dòng
         float captionY = -(335f - 200f) * CardScale;
-        card.titleText = Txt(root.transform, "title", "Weekend Escape", 40, ColText, new Vector2(0, captionY),
+        card.titleText = Txt(root.transform, "title", "Weekend Escape", 46, ColText, new Vector2(0, captionY),
             new Vector2(frameSize.x * 0.86f, 100));
         card.titleText.enableAutoSizing = true;
-        card.titleText.fontSizeMin = 24;
-        card.titleText.fontSizeMax = 40;
+        card.titleText.fontSizeMin = 32;
+        card.titleText.fontSizeMax = 46;
         card.titleText.lineSpacing = -18;
         card.uppercaseTitle = false;
         return card;
@@ -490,7 +558,7 @@ public static partial class GameBuilder
     {
         var ui = NewCanvasRoot<PopupLevelInfo>("PopupLevelInfo");
         const string dir = "UI/12_Thong_tin_level_LevelInfo/3_khung_popup/";
-        Sprite cardSprite = Art(dir + "popup_card.png", ctx.levelInfoTape);
+        Sprite cardSprite = Art(dir + "popup_card.png", null);
         const float cardScale = 0.9f;
         var popup = ArtPopup(ui, cardSprite, cardScale, new Vector2(0, 40));
         popup.localRotation = Quaternion.Euler(0, 0, -1.2f);
@@ -559,7 +627,7 @@ public static partial class GameBuilder
 
 
         ui.btnClose = ArtButton(popup, "btn-close", ctx.btnClose, TopRight, new Vector2(-18, -22), 0.85f, ctx, null, out _);
-        ui.btnPlay = ArtButton(popup, "btn-play", ctx.btnPlay, BottomCenter, new Vector2(0, 128), 0.86f, ctx, "Play", out TMP_Text playLabel, 76);
+        ui.btnPlay = ArtButton(popup, "btn-play", UI(ctx, SettingArt + "set_btn_green.png"), BottomCenter, new Vector2(0, 128), 0.86f, ctx, "Play", out TMP_Text playLabel, 76);
         ((RectTransform)ui.btnPlay.transform).sizeDelta = new Vector2(390.44f, 163.3f);   // nút dẹt hơn tỉ lệ gốc của ảnh
         ui.playLabel = playLabel;
         playLabel.enableAutoSizing = true;   // "Unlock" dài hơn "Play"
@@ -597,17 +665,18 @@ public static partial class GameBuilder
         const float cardW = 880f, cardH = 1200f;
         var cardGo = NewUI("photo-card", root);
         Place(cardGo, Center, Center, new Vector2(0, 60), new Vector2(cardW, cardH));
-        var cardImg = AddImage(cardGo, UI(ctx, SettingArt + "set_panel.png"), Color.white, true);
-        cardImg.pixelsPerUnitMultiplier = 1.35f;
+        var cardImg = AddImage(cardGo, null, Color.white, false);
+        UseHandDrawnPanel(cardImg, "popup_win_panel");
         cardImg.raycastTarget = false;
         var card = cardGo.transform;
         float top = cardH * 0.5f;
 
         // Tên level (thay "Level N")
-        ui.titleText = Txt(card, "title", "Bunny Surprise", 56, ColText, new Vector2(0, top - 145), new Vector2(760, 76));
+        // (Tên, Share, ruy băng, nút Next: số theo prefab người dùng chỉnh tay ngày 2026-12-13.)
+        ui.titleText = Txt(card, "title", "Bunny Surprise", 64, ColText, new Vector2(0, top - 125), new Vector2(760, 126.3f));
         ui.titleText.enableAutoSizing = true;
-        ui.titleText.fontSizeMin = 32;
-        ui.titleText.fontSizeMax = 56;
+        ui.titleText.fontSizeMin = 33.03f;
+        ui.titleText.fontSizeMax = 64;
         ui.titleText.textWrappingMode = TextWrappingModes.NoWrap;
 
         // Ảnh chụp: khung win_photo_frame (viền ~38/600) đè lên ảnh; ảnh (bo góc bằng photo_mask) thụt vào dưới viền.
@@ -659,21 +728,33 @@ public static partial class GameBuilder
         ArtImage(card, "comment", Art(WinArt + "ic_comment.png", null), Center, new Vector2(-225, iconY), 0.95f);
         ui.btnShare = PillButton(card, "btn-share", UI(ctx, SettingArt + "set_btn_blue.png"),
             Art(WinArt + "ic_share_cream.png", null), "Share", new Vector2(255, iconY), ctx, 250f, 90f, fontSize: 40f);
+        var shareLabel = ui.btnShare.transform.Find("label").GetComponent<RectTransform>();
+        shareLabel.offsetMin = new Vector2(shareLabel.offsetMin.x, -6.95f);
+        shareLabel.offsetMax = new Vector2(shareLabel.offsetMax.x, 5.95f);
+        PopupStickers(card, ctx,
+            ("star", Center, new Vector2(-400, top - 300), 76f, -14f),
+            ("heart", Center, new Vector2(402, frameY - 120), 76f, 12f),
+            ("tape", Center, new Vector2(cardW * 0.5f - 30, -top + 30), 115f, -40f));
 
-        // Ruy băng "Completed!" (chữ vẽ sẵn): rộng ~102% thẻ, đè xuống mép trên thẻ 1/3 bề cao ruy băng.
+        // Ruy băng "Completed!" (ruy băng trống + chữ cong như Home): rộng ~102% thẻ, đè lên mép trên thẻ.
         // Con cuối của thẻ lúc dựng -> nằm trên thẻ; lấp lánh sinh lúc chạy (cũng con của thẻ) nằm trên ruy băng.
-        var header = Art(WinArt + "win_header_completed.png", null);
-        if (header != null)
-        {
-            float hs = cardW * 1.02f / header.rect.width, hh = header.rect.height * hs;
-            ArtImage(card, "header", header, Center, new Vector2(0, top + hh * 0.5f - hh / 3f), hs);
-        }
+        TitleRibbon(card, "header", "Completed!", Center, new Vector2(0, cardH * 0.5f - 8f), 620f);
 
         // Không hiện hàng thưởng (+sao / +xu): thưởng vẫn được LevelManager.Win() cộng vào dữ liệu.
 
         // Next: thân xanh lá + mũi tên kem bên phải chữ (mũi tên xanh để dự phòng: đặt lên nút xanh sẽ chìm).
         ui.btnNext = PillButton(root, "btn-next", UI(ctx, SettingArt + "set_btn_green.png"), Art(WinArt + "ic_next_cream.png", null),
-            "Next", new Vector2(0, -690), ctx, 440f, 160f, iconRight: true, fontSize: 70f, iconH: 0.6f);
+            "Next", new Vector2(0, -651), ctx, 440f, 160f, iconRight: true, fontSize: 70f, iconH: 0.6f);
+        // Chỉ chữ "Next" ô liu giữa nút (icon tắt), như nút Level N ở Home.
+        ui.btnNext.transform.Find("icon").gameObject.SetActive(false);
+        var nextLabel = ui.btnNext.transform.Find("label").GetComponent<TMP_Text>();
+        Stretch(nextLabel.rectTransform);
+        nextLabel.rectTransform.offsetMin = new Vector2(0, 12.8f);
+        nextLabel.color = new Color(0.3647059f, 0.40784317f, 0.18823531f, 1f);
+        nextLabel.enableAutoSizing = true;
+        nextLabel.fontSizeMin = 18;
+        nextLabel.fontSizeMax = 104.6f;
+        nextLabel.margin = new Vector4(0, 0, 0, -14.419388f);
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupWin.prefab");
     }
@@ -686,10 +767,10 @@ public static partial class GameBuilder
     {
         var ui = NewCanvasRoot<PopupLose>("PopupLose");
         const string dir = "09_Thua_Lose/9_lose_moi/";
-        var panel = SheetPopup(ui, UI(ctx, SettingArt + "set_panel.png"), 880f, 830f);
+        var panel = SheetPopup(ui, null, 880f, 830f);
+        UseHandDrawnPanel(panel.GetComponent<Image>(), "popup_lose_panel");
 
-        var header = UI(ctx, dir + "lose_header_timesup.png");
-        ArtImage(panel, "title", header, TopCenter, new Vector2(0, 20), 700f / header.rect.width);
+        TitleRibbon(panel, "title", "Time's Up!", TopCenter, new Vector2(0, -8), 560f);
         var art = UI(ctx, dir + "lose_timeup_art.png");
         ArtImage(panel, "timeup", art, TopCenter, new Vector2(0, -300), 0.55f * 880f / art.rect.width);
         ui.levelText = null;
@@ -700,6 +781,10 @@ public static partial class GameBuilder
             "Home", new Vector2(-205, -720), ctx, anchor: TopCenter);
         ui.btnRetry = PillButton(panel, "btn-replay", UI(ctx, SettingArt + "set_btn_yellow.png"),
             UI(ctx, SettingArt + "set_ic_replay_yellow.png"), "Replay", new Vector2(205, -720), ctx, anchor: TopCenter);
+        PopupStickers(panel, ctx,
+            ("heart", TopCenter, new Vector2(-370, -260), 76f, -12f),
+            ("star", TopCenter, new Vector2(372, -430), 70f, 14f),
+            ("tape", new Vector2(1, 0), new Vector2(-16, 20), 110f, -40f));
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupLose.prefab");
     }
@@ -715,16 +800,17 @@ public static partial class GameBuilder
     {
         var ui = NewCanvasRoot<PopupSetting>("PopupSetting");
         const float panelW = 880f, hInGame = 930f, hMenu = 735f;
-        var panel = SheetPopup(ui, UI(ctx, SettingArt + "set_panel.png"), panelW, hInGame);
+        var panel = SheetPopup(ui, null, panelW, hInGame);
         ui.panel = panel;
+        UseHandDrawnPanel(panel.GetComponent<Image>(), "popup_setting_panel_ingame");
+        ui.panelSpriteInGame = PopupPanelArt("popup_setting_panel_ingame");
+        ui.panelSpriteMenu = PopupPanelArt("popup_setting_panel_menu");
         ui.panelHeightInGame = hInGame;
         ui.panelHeightMenu = hMenu;
 
-        var ribbon = ArtImage(panel, "title", UI(ctx, SettingArt + "set_title_ribbon.png"), TopCenter, new Vector2(0, 5), 640f / 660f);
-        var title = Txt(ribbon.transform, "label", "Settings", 76, ColText, new Vector2(0, 14), new Vector2(460, 100));
-        title.textWrappingMode = TextWrappingModes.NoWrap;
-        var close = UI(ctx, SettingArt + "set_btn_close.png");
-        ui.btnClose = ArtButton(panel, "btn-close", close, TopRight, new Vector2(-30, -25), 125f / close.rect.width, ctx, null, out _);
+        TitleRibbon(panel, "title", "Settings", TopCenter, new Vector2(0, -8), 560f);
+        // Nút X giống popup Level Info.
+        ui.btnClose = ArtButton(panel, "btn-close", ctx.btnClose, TopRight, new Vector2(-18, -22), 0.85f, ctx, null, out _);
 
         var toggleOn = UI(ctx, SettingArt + "set_toggle_on.png");
         ui.bgOn = toggleOn;
@@ -757,12 +843,88 @@ public static partial class GameBuilder
 
         AddTextAt(panel, "privacy", "Privacy Policy", 38, ColText, new Vector2(0.5f, 0f), new Vector2(0, 62), new Vector2(500, 60),
             TextAlignmentOptions.Center, FontStyles.Bold);
+        // Băng dính + sticker ở hai góc dưới (neo góc dưới: đi theo khi khung đổi chiều cao).
+        PopupStickers(panel, ctx,
+            ("tape", new Vector2(0, 0), new Vector2(18, 22), 110f, 40f),
+            ("star", new Vector2(1, 0), new Vector2(-22, 40), 74f, 14f));
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupSetting.prefab");
     }
 
+    // ---- Style sổ dán chung (theo màn Home và popup Level Info) ----
+
+    /// <summary>Khung popup vẽ tay đúng tỉ lệ (03_Popup_chung/9_popup_moi), dùng nguyên ảnh; null nếu chưa có art.</summary>
+    static Sprite PopupPanelArt(string file) =>
+        UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>($"{ArtDir}/UI/03_Popup_chung/9_popup_moi/{file}.png");
+
+    /// <summary>Gắn khung vẽ tay (Simple, không 9-slice: giữ nét lệch tay).</summary>
+    static void UseHandDrawnPanel(Image img, string file)
+    {
+        var spr = PopupPanelArt(file);
+        if (spr == null) return;
+        img.sprite = spr;
+        img.type = Image.Type.Simple;
+        img.pixelsPerUnitMultiplier = 1f;
+    }
+
+    /// <summary>
+    /// Ruy băng hồng thẳng có chỉ khâu, giống nhãn "Level N" của popup Level Info (ribbon.png, kéo cao như ở đó: 520x120).
+    /// width = bề rộng ruy băng; pos là tâm ruy băng.
+    /// </summary>
+    static TMP_Text TitleRibbon(Transform parent, string name, string text, Vector2 anchor, Vector2 pos, float width)
+    {
+        var spr = Art("UI/10_Trang_chu_Home/6_home6/ribbon.png", null);
+        var ribbon = ArtImage(parent, name, spr, anchor, pos, 1f);
+        float h = width * 120f / 520f;
+        ribbon.rectTransform.sizeDelta = new Vector2(width, h);
+        // Vùng chữ như nhãn Level Info: 341x82 trong ruy băng 520x120, lệch lên 2.
+        var t = Txt(ribbon.transform, "label", text, 0.6f * h, ColText, new Vector2(0, 2f * h / 120f),
+            new Vector2(width * 341f / 520f, h * 82f / 120f));
+        t.enableAutoSizing = true;
+        t.fontSizeMin = 0.25f * h;
+        t.fontSizeMax = 0.6f * h;
+        t.textWrappingMode = TextWrappingModes.NoWrap;
+        return t;
+    }
+
+    /// <summary>Sticker dán quanh popup (tim, sao như popup Level Info; băng dính washi như Home). Bỏ qua sticker thiếu art.</summary>
+    static void PopupStickers(Transform parent, Ctx ctx, params (string kind, Vector2 anchor, Vector2 pos, float size, float tilt)[] list)
+    {
+        Sprite heart = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>($"{ArtDir}/UI/{HomeChapterDir}/ch01/decor_5.png");
+        Sprite star = UnityEditor.AssetDatabase.LoadAssetAtPath<Sprite>($"{ArtDir}/UI/{HomeChapterDir}/ch01/decor_6.png");
+        Sprite tape = UI(ctx, HomeArt + "home_tape.png");
+        foreach (var st in list)
+        {
+            Sprite sp = st.kind == "heart" ? heart : st.kind == "star" ? star : tape;
+            if (sp == null) continue;
+            var go = NewUI("sticker-" + st.kind, parent);
+            Vector2 size = st.kind == "tape" ? new Vector2(st.size, st.size * sp.rect.height / sp.rect.width) : Vector2.one * st.size;
+            Place(go, st.anchor, st.anchor, st.pos, size);
+            go.transform.localRotation = Quaternion.Euler(0, 0, st.tilt);
+            AddDecor(go, sp, Color.white).preserveAspect = true;
+        }
+    }
+
+    /// <summary>Nút xanh lá chỉ có chữ (như nút Level N ở Home): chữ ô liu đậm giữa nút, tự co chữ.</summary>
+    static Button GreenTextButton(Transform parent, string name, string label, Vector2 pos, Ctx ctx, float width, float height,
+        Vector2? anchor = null, float fontMax = 80f, float fontMin = 40f)
+    {
+        var btn = PillButton(parent, name, UI(ctx, SettingArt + "set_btn_green.png"), null, label, pos, ctx,
+            width, height, anchor, fontSize: fontMax);
+        var lbl = btn.transform.Find("label").GetComponent<TMP_Text>();
+        Stretch(lbl.rectTransform);
+        lbl.rectTransform.offsetMin = new Vector2(0, height * 0.08f);
+        lbl.color = ColOlive;
+        lbl.enableAutoSizing = true;
+        lbl.fontSizeMin = fontMin;
+        lbl.fontSizeMax = fontMax;
+        return btn;
+    }
+
+    static readonly Color ColOlive = new Color(0.3529412f, 0.4156863f, 0.10196079f, 1f);
+
     /// <summary>Popup khung 9-slice (rộng x cao cho trước), neo mép trên để đổi chiều cao không xê dịch nội dung.</summary>
-    static RectTransform SheetPopup(UICanvas ui, Sprite frame, float width, float height)
+    static RectTransform SheetPopup(UICanvas ui, Sprite frame, float width, float height, float ppu = 1.35f)
     {
         var bg = NewUI("bg", ui.transform);
         Stretch((RectTransform)bg.transform);
@@ -776,7 +938,7 @@ public static partial class GameBuilder
         rt.pivot = new Vector2(0.5f, 1f);
         rt.anchoredPosition = new Vector2(0, height * 0.5f + 30f);
         var img = AddImage(go, frame, Color.white, true);
-        img.pixelsPerUnitMultiplier = 1.35f;   // góc bo ~70 px
+        img.pixelsPerUnitMultiplier = ppu;   // set_panel 1.35: góc bo ~70 px
         go.AddComponent<AnimOpenUI>();
         return rt;
     }
@@ -816,37 +978,28 @@ public static partial class GameBuilder
         float side = height * 0.18f, slot = height * 0.95f;
         lbl.rectTransform.offsetMin = new Vector2(iconRight ? side : slot, height * 0.08f);
         lbl.rectTransform.offsetMax = new Vector2(iconRight ? -slot : -side, 0);
+        if (icon == null) return btn;   // nút chỉ có chữ (caller tự căn chữ)
         var ic = ArtImage(btn.transform, "icon", icon, new Vector2(iconRight ? 1f : 0f, 0.5f),
             new Vector2((iconRight ? -1f : 1f) * height * 0.58f, height * 0.04f), height * iconH / icon.rect.height);
         ic.preserveAspect = true;
         return btn;
     }
 
-    static PopupSetting.SettingToggle BuildToggle(Transform parent, string name, Vector2 pos, Sprite iconOn, Sprite iconOff, Ctx ctx)
-    {
-        var btn = ArtButton(parent, "btn-" + name, ctx.toggleOn, Center, pos, 1.05f, ctx, null, out _);
-        var icon = ArtImage(btn.transform, "icon", iconOn, Center, new Vector2(0, 8), 1.1f);
-        icon.preserveAspect = true;
-        return new PopupSetting.SettingToggle
-        {
-            button = btn,
-            background = (Image)btn.targetGraphic,
-            icon = icon,
-            iconOn = iconOn,
-            iconOff = iconOff,
-        };
-    }
-
     static void BuildPopupNotice(Ctx ctx)
     {
         var ui = NewCanvasRoot<PopupNotice>("PopupNotice");
-        var popup = ArtPopup(ui, ctx.noticePop, 1f, new Vector2(0, 60));   // 868 x 730, tab vàng ở giữa mép trên
-        var tab = Txt(popup, "tab-title", "Notice", 70, ColLight, new Vector2(0, 285), new Vector2(400, 100));
-        if (ctx.outlineFont != null) tab.fontSharedMaterial = ctx.outlineFont;
+        // Trang sổ kem viền chỉ khâu + ruy băng hồng "Notice" + nút OK xanh lá (style Home / Level Info).
+        const float w = 820f, h = 640f;
+        var popup = SheetPopup(ui, null, w, h);
+        UseHandDrawnPanel(popup.GetComponent<Image>(), "popup_notice_panel");
+        TitleRibbon(popup, "tab-title", "Notice", TopCenter, new Vector2(0, -8), 520f);
 
-        ui.titleText = Txt(popup, "title", "Coming soon", 62, ColText, new Vector2(0, 100), new Vector2(720, 80));
-        ui.messageText = Txt(popup, "message", "", 46, ColText, new Vector2(0, -60), new Vector2(720, 220), FontStyles.Normal);
-        ui.btnOk = ArtButton(popup, "btn-ok", ctx.btnGreen, Center, new Vector2(0, -250), 0.9f, ctx, "OK", out _, 64);
+        ui.titleText = Txt(popup, "title", "Coming soon", 62, ColText, new Vector2(0, -185), new Vector2(700, 80), anchor: TopCenter);
+        ui.messageText = Txt(popup, "message", "", 46, ColText, new Vector2(0, -330), new Vector2(700, 200), FontStyles.Normal, TopCenter);
+        ui.btnOk = GreenTextButton(popup, "btn-ok", "OK", new Vector2(0, -(h - 115f)), ctx, 340f, 130f, TopCenter);
+        PopupStickers(popup, ctx,
+            ("star", TopCenter, new Vector2(-w * 0.5f + 40, -170), 70f, -12f),
+            ("heart", TopCenter, new Vector2(w * 0.5f - 40, -300), 72f, 12f));
 
         SavePrefab(ui.gameObject, UICanvasDir + "/PopupNotice.prefab");
     }

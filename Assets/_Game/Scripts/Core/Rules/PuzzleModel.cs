@@ -13,6 +13,8 @@ public class LevelModel
     public BlockDefModel[] defs = new BlockDefModel[0];
     public BlockModel[] blocks = new BlockModel[0];
     public CombineRuleModel[] rules = new CombineRuleModel[0];
+    /// <summary>Lời giải mẫu cho Hint / Complete Level (PuzzleSolver), Sim --bake ghi vào. Trống = game tự tìm.</summary>
+    public string[] solution = new string[0];
 }
 
 [Serializable]

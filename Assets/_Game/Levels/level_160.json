@@ -225,5 +225,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:bua_1x2>nhieutamgo_3x3",
+    "combine:thungsondo_1x1>chuongsonvang_3x2",
+    "combine:concholonngu_1x2>chuongchogo_3x2",
+    "combine:khanquangtamgiac_1x1>conshibangoi_1x1",
+    "combine:cucxuong_1x1>conchodoi_1x2",
+    "place:chuongchongu_3x3@Grid_1:0,0",
+    "place:concorginamhinhchuL_2x2@Grid_1:3,1",
+    "place:conchogapxuong_1x2@Grid_1:3,0",
+    "place:conshibangoibuockhan_1x1@Grid_1:4,0"
   ]
 }

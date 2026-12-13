@@ -218,5 +218,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cucdatsettranglon_1x2>banxoay_2x2",
+    "combine:giaynham_1x1>binhnuocgommautrangnham_2x2",
+    "combine:quaidatsetmautrang_1x2>binhnuocgommautrang_2x2",
+    "combine:binhnuocgomganquai_2x2>xodungmenxanh_2x2",
+    "combine:binhnuocgomphumenxanh_2x2>khaynung_2x2",
+    "combine:khaydungbinh_2x2>lonung_2x2",
+    "place:binhnuocgom_2x2@Grid_1:0,0"
   ]
 }

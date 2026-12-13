@@ -357,5 +357,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:goiyenmachanlien_2x2>tosulon_3x3",
+    "combine:hopsuachuhylap_2x1>toyenmach_3x3",
+    "combine:nhieuquablueberry_1x1>toyenmachsuachua_3x3",
+    "combine:daongan_1x2>quachuoiconvo_1x2",
+    "place:toyenmachsuaberry_3x3@Grid_1:0,0",
+    "place:nhieuchuoicat_1x2@Grid_1:3,1",
+    "place:nhieuquadautaycatdoi_1x1@Grid_1:3,0"
   ]
 }

@@ -85,7 +85,9 @@ public static partial class GameBuilder
         EnsureFont(ctx);                  // GameBuilder.Font.cs (sau LoadGameArt: thay material viền)
         ConfigureGameConfig(ctx);         // GameBuilder.Game.cs
         CreatePoolPrefabs(ctx);           // GameBuilder.Game.cs
+        EnsureTextPrefab();               // GameBuilder.Text.cs: prefab chữ dùng chung
         CreateUIPrefabs(ctx);             // GameBuilder.UI.cs (+ CreateGameUIPrefabs ở Game.cs)
+        LinkUITexts();                    // GameBuilder.Text.cs: chữ trong prefab UI giữ lại -> bản của UIText
         GameObject managerPrefab = CreateManagerPrefab(ctx);
         CreateLoadingScene(ctx, managerPrefab);
         CreateHomeScene(ctx);
@@ -492,13 +494,15 @@ public static partial class GameBuilder
     static TMP_Text AddText(Transform parent, string name, string text, float size, Color color,
         TextAlignmentOptions align, FontStyles style = FontStyles.Normal)
     {
-        var go = NewUI(name, parent);
-        var tmp = go.AddComponent<TextMeshProUGUI>();
+        var tmp = NewTextObject(parent, name);   // bản của Prefabs/UI/UIText.prefab (GameBuilder.Text.cs)
+        bool fromPrefab = PrefabUtility.IsPartOfPrefabInstance(tmp);
         if (gameFont != null)
         {
             tmp.font = gameFont;
             style &= ~FontStyles.Bold;     // font đã ExtraBold, không làm đậm giả thêm
         }
+        // Chữ là bản của UIText.prefab: giữ kiểu chữ chung đặt trên prefab (đang Bold), chỉ thêm kiểu riêng (nghiêng...).
+        if (fromPrefab) style |= tmp.fontStyle;
         tmp.text = text;
         tmp.fontSize = size;
         tmp.color = color;

@@ -200,5 +200,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "place:tangthitbolon_2x2@Grid_1:0,2",
+    "place:diahacao_2x1@Grid_1:2,3",
+    "place:goicavien_1x2@Grid_1:4,2",
+    "place:daocanngan_1x2@Grid_1:2,1",
+    "place:tuidauphunon_1x2@Grid_1:3,1",
+    "place:tuinamhuong_2x2@Grid_1:0,0"
   ]
 }

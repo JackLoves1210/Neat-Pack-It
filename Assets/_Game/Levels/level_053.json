@@ -123,5 +123,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cahoisong_2x1>chaoranvuong_2x2",
+    "combine:haiquatrung_1x1>chaoranvuong_2x2",
+    "place:cahoiapchao_2x1@Grid_1:0,2",
+    "place:miengtrungcuon_1x1@Grid_1:2,2",
+    "place:miengtrungcuon_1x1@Grid_1:3,2",
+    "place:carothaidet_2x1@Grid_1:0,1",
+    "place:duachuotthaidet_2x1@Grid_1:2,1"
   ]
 }

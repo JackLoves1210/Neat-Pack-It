@@ -92,5 +92,10 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:tocanhgasong_2x2>noidausoibepcamping_3x3",
+    "combine:chaisotcay_1x2>tocanhgachien_2x2",
+    "place:diabuffalowings_2x2@Grid_1:0,0"
   ]
 }

@@ -121,5 +121,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:keo03_1x2>hopbanhgrahamcrackers_2x2",
+    "combine:keo03_1x2>tuikeomarshmellowlon_2x2",
+    "place:diabanhquygrahamcrackers_1x2@Grid_1:0,1",
+    "place:diakeomarshmellowlon_2x1@Grid_1:1,2",
+    "place:diabanhoreomixvi_1x2@Grid_1:2,0",
+    "place:diathanhsocola_2x1@Grid_1:0,0"
   ]
 }

@@ -173,5 +173,16 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:dungcumonapchairuou_1x1>chairuouvang_1x3",
+    "combine:chairuouvangmo_1x3>lyruoutrong_1x2",
+    "place:nhieumiengkhoaitaychien_2x1@Grid_1:1,4",
+    "place:jacketpotato_2x2@Grid_1:3,3",
+    "place:nhieumiengnamapchao_3x2@Grid_1:0,2",
+    "place:lyruoucoruou_1x2@Grid_1:5,2",
+    "place:mangtay_2x1@Grid_1:3,2",
+    "place:miengthitbolon_3x2@Grid_1:0,0",
+    "place:daovania_2x1@Grid_1:3,1"
   ]
 }

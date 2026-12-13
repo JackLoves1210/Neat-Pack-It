@@ -126,5 +126,12 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:sotbbqkemcayphet_1x1>suonheo_2x1",
+    "combine:suonheolonphetsot_2x1>vinuongbepthan_2x2",
+    "combine:mangtaysong_2x1>vinuongbepthan_2x2",
+    "place:suonheolonphetsotnuong_2x1@Grid_1:0,1",
+    "place:mangtaynuong_2x1@Grid_1:2,1"
   ]
 }

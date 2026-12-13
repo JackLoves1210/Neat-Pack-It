@@ -27,5 +27,14 @@
   "rules": [
     { "inputs": ["daydaivayngu_2x1", "vayngudacattag_3x2"], "outputs": ["vayngudagapgon_3x2"], "isBidirectional": true },
     { "inputs": ["lokemduongda_1x1", "hopquarong_1x1"], "outputs": ["lokemduongdatronghopqua_1x1"], "isBidirectional": false }
+  ],
+  "solution": [
+    "combine:vayngudacattag_3x2>daydaivayngu_2x1",
+    "combine:lokemduongda_1x1>hopquarong_1x1",
+    "place:chainuochoa_1x2@Grid_1:0,1",
+    "place:lokemduongdatronghopqua_1x1@Grid_1:1,2",
+    "place:thiepquatang_2x1@Grid_1:2,2",
+    "place:vayngudagapgon_3x2@Grid_1:1,0",
+    "place:daybuoctocscrunchie_1x1@Grid_1:0,0"
   ]
 }

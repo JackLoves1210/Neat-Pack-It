@@ -221,5 +221,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:goinui_1x2>khaybac1_2x2",
+    "combine:chaikemsua_1x2>khaybacnui1_2x2",
+    "combine:batphomai_1x1>khaynuikem_2x2",
+    "combine:daocanngan_1x2>khaydungcahoi_2x1",
+    "place:khaynuiphomaihoanthien_2x2@Grid_1:2,1",
+    "place:tangsuonlongiavi_2x1@Grid_1:0,1",
+    "place:thitboburger_1x1@Grid_1:0,0",
+    "place:miengfilletcahoi_2x1@Grid_1:1,0"
   ]
 }

@@ -223,5 +223,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:diaraucunhoiga_2x2>khaythitgataynguyencon_3x2",
+    "combine:batsotga_1x1>cayphetga_1x2",
+    "combine:cayphetsotga_1x2>khaythitgataynhoi_3x2",
+    "combine:khaythitgatayphet_3x2>lonuongvuong02_3x3",
+    "combine:tuibatkemtrang02_2x1>diabanhbingo01_2x2",
+    "place:diagataynuongnguyencon_3x2@Grid_1:0,2",
+    "place:diabanhbingokem_2x2@Grid_1:0,0"
   ]
 }

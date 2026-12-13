@@ -181,5 +181,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:miengluonsong_2x2>beplothan_2x2",
+    "combine:daonhatngan_1x2>nhieunhimbienconnap_2x1",
+    "combine:nhieunhimbiencontrung_2x1>hopgodungdalanh_2x2",
+    "combine:daonhatngan_1x2>bachtuoclon_2x2",
+    "place:hopdungtrungnhimbien_2x2@Grid_1:0,1",
+    "place:miengluonnuong_2x2@Grid_1:2,1",
+    "place:duoibachtuoclon_2x1@Grid_1:0,0",
+    "place:hoptrungcaalmascaviarvang_1x1@Grid_1:2,0"
   ]
 }

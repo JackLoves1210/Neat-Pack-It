@@ -196,5 +196,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:rongbientrangtri_2x1>comnamdau_2x2",
+    "combine:nhieutomtambot_2x2>noidauchien_2x2",
+    "place:comnamrongbienmeo_2x2@Grid_1:0,1",
+    "place:comnamtai_1x1@Grid_1:2,2",
+    "place:nhieutomchientempura_1x2@Grid_1:3,1",
+    "place:nhieutomchientempura_1x2@Grid_1:2,0",
+    "place:nhieudaubap_1x1@Grid_1:0,0",
+    "place:nuaquatrungluoclongdao_1x1@Grid_1:1,0",
+    "place:nuaquatrungluoclongdao_1x1@Grid_1:3,0"
   ]
 }

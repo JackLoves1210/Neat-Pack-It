@@ -740,5 +740,20 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cuonvaitrang_4x1>khunggolon_4x4",
+    "combine:butchivevai_1x2>khunggovai_4x4",
+    "combine:cuonlentrang_1x1>sungbanlen_2x2",
+    "combine:sungbanlentrang_2x2>khungvaiveconmeo_4x4",
+    "combine:cuonlencam_1x1>sungbanlen_2x2",
+    "combine:sungbanlencam_2x2>khungvaitrang_4x4",
+    "combine:cuonlennau_1x1>sungbanlen_2x2",
+    "combine:sungbanlennau_2x2>khungvaitrangcam_4x4",
+    "combine:cuonlenbe_1x1>sungbanlen_2x2",
+    "combine:sungbanlenbe_2x2>khungvaitrangcamnau_4x4",
+    "combine:keo02_1x2>khungvaixongvun_4x4",
+    "combine:tongdo_1x2>tamthamcattronvun_4x4",
+    "place:tamthamhoanthien_4x4@Grid_1:0,0"
   ]
 }

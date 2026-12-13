@@ -182,5 +182,16 @@
       ],
       "isBidirectional": true
     }
+  ],
+  "solution": [
+    "combine:thungtraicaytrong01_2x2>rotraicay_2x2",
+    "combine:khaytrungmo_3x2>nhieutrungga_2x1",
+    "place:thungrauday01_2x2@Grid_1:0,0",
+    "place:thungtraicayday01_2x2@Grid_1:2,0",
+    "place:khaytrungdong_3x1@Grid_3:0,0",
+    "place:loduachuotmuoi_1x2@Grid_2:0,0",
+    "place:looliungam_1x2@Grid_2:1,0",
+    "place:hopsuachualon_2x2@Grid_2:2,0",
+    "place:hopbo_1x1@Grid_3:3,0"
   ]
 }

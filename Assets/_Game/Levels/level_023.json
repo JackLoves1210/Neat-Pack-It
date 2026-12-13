@@ -185,5 +185,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cocnuoc_1x1>banlahetnuoc_1x2",
+    "combine:banla_1x2>aonhan_2x2",
+    "combine:daygiay_1x1>doisneakerthieuday_2x2",
+    "combine:ruybang_1x1>hopquachuathatno_2x2",
+    "place:aogap_2x2@Grid_1:0,0",
+    "place:hopgiaysneaker_2x2@Grid_1:2,0",
+    "place:hopquathatno_2x2@Grid_2:0,0",
+    "place:chongaoquangap_2x2@Grid_2:2,0"
   ]
 }

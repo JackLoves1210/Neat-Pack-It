@@ -583,5 +583,21 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:tuihatgiongcachua_1x1>thunggodat_3x1",
+    "combine:tuihatgiongduachuot_1x1>thunggodat_3x1",
+    "combine:baodatmo_3x3>chaudattrong_2x2",
+    "combine:baodatmo_3x3>chaudattrong_2x2",
+    "place:thunggohatcachua_3x1@Grid_1:0,1",
+    "place:thunggohatduachuot_3x1@Grid_1:0,0",
+    "place:tuihatgionghoahuongduong_1x1@Grid_2:0,2",
+    "place:caycamnon_1x1@Grid_2:1,0",
+    "place:chaudat_2x2@Grid_1:3,0",
+    "place:chaudat_2x2@Grid_2:1,1",
+    "place:chautuoicaynho_2x2@Grid_2:3,1",
+    "place:tuiphanbon_1x2@Grid_2:0,0",
+    "place:toong_1x1@Grid_2:2,0",
+    "place:nhipbatsau_2x1@Grid_2:3,0"
   ]
 }

@@ -195,5 +195,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_1x2>miengthitnguoilon_2x2",
+    "place:rotaoxanhtaodo_2x2@Grid_1:0,2",
+    "place:daongan_1x2@Grid_1:3,0",
+    "place:robanhmibaguette_1x3@Grid_1:2,1",
+    "place:diaxucxichcat_2x1@Grid_1:3,3",
+    "place:diakhoaitaybinuong_1x2@Grid_1:5,2",
+    "place:diathitnguoicatmiengvuong_2x1@Grid_1:3,2",
+    "place:phomaitamgiac_2x2@Grid_1:0,0",
+    "place:noisukembepnen_2x2@Grid_1:4,0"
   ]
 }

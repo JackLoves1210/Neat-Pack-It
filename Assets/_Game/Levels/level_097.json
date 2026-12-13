@@ -232,5 +232,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:chaygo_2x1>coigobotmochihong_2x2",
+    "combine:daocatmochi_1x2>khaybotmichihong_2x2",
+    "combine:gangtay_2x2>botmichicat_2x2",
+    "place:banmochihong_1x1@Grid_1:0,2",
+    "place:hopbanhmochibavi_2x2@Grid_1:1,1",
+    "place:nhieuquego_1x2@Grid_1:0,0",
+    "place:diabanhdangobamau_2x2@Grid_1:3,1",
+    "place:khaycomnamrongbien_2x1@Grid_1:1,0"
   ]
 }

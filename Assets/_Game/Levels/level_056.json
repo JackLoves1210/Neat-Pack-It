@@ -157,5 +157,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:khayhaicaiduigasong_2x2>batbotuotchien_2x2",
+    "combine:daongan_1x2>nhieukhoaitaygotvo_1x1",
+    "combine:nhieukhoaitaycatlat_2x1>chaodaukembep_2x2",
+    "combine:khayduigatambot_2x2>chaodaukembep_2x2",
+    "place:goikhoaitaychien_1x2@Grid_1:0,0",
+    "place:goihaiduigachien_2x2@Grid_1:1,0"
   ]
 }

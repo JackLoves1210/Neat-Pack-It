@@ -308,5 +308,13 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:batnuiluoc01_2x2>noibepkhong_2x2",
+    "combine:nhieuloaiphomainguyen_2x1>caybaophomai_1x2",
+    "combine:dianhieuloaiphomaibaosoi_2x1>noinui_2x2",
+    "combine:chaikemsua_1x1>noinuiphomai_2x2",
+    "combine:khaynuisotphomai_3x2>lonuongvuong02_3x3",
+    "place:khaymacncheese_3x2@Grid_1:0,0"
   ]
 }

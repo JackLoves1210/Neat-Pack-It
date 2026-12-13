@@ -261,5 +261,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:nhieuduachuotcarotsoi_1x2>larongbiencom_3x3",
+    "combine:nhieuduachuotcarotsoi_1x2>larongbiencom_3x3",
+    "combine:nhieubothaisoi_1x2>larongbiencomduachuotcarot_3x3",
+    "combine:nhieucalatnho_1x2>larongbiencomduachuotcarot_3x3",
+    "place:comcuonchay_1x3@Grid_1:0,0",
+    "place:comcuonca_1x3@Grid_1:1,0",
+    "place:nhieubongcailuoc_1x1@Grid_1:2,2",
+    "place:daodai02_1x3@Grid_1:3,0"
   ]
 }

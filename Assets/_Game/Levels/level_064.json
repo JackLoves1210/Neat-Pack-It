@@ -164,5 +164,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:napchairuou_1x1>ruouvangtrong_1x3",
+    "place:ruouvangdong_1x3@Grid_1:0,0",
+    "place:banhsungbo_1x2@Grid_1:1,1",
+    "place:miengbanhmi01_1x1@Grid_1:2,2",
+    "place:lomutdaumo_1x1@Grid_1:2,1",
+    "combine:daophet_1x2>lomutdaumo_1x1",
+    "place:suadau_1x1@Grid_1:1,0"
   ]
 }

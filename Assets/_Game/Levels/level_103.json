@@ -197,5 +197,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:thutaytrang_3x2>phongbimo_3x3",
+    "combine:giaybohoa_3x3>daybuocbohoa_3x1",
+    "combine:bonghoa01_3x3>giaybobuocday_3x3",
+    "combine:nenthom_2x2>hopdungnenmo_2x3",
+    "place:thutay_3x2@Grid_1:0,0",
+    "place:bohoa02_3x3@Grid_2:0,0",
+    "place:hopdungnen_2x2@Grid_1:3,0",
+    "place:sonmoi03_2x1@Grid_2:3,2"
   ]
 }

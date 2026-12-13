@@ -226,5 +226,17 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "place:ghegodai_2x1@Grid_1:0,3",
+    "place:bangonhococonmeongu_2x2@Grid_1:2,2",
+    "place:ghegonho_1x1@Grid_1:4,3",
+    "place:ghegonho_1x1@Grid_1:0,2",
+    "place:khaytradaydu_2x1@Grid_1:1,0",
+    "place:cayvonmeo_1x2@Grid_1:1,1",
+    "place:chauhoalonhinhchuLramrap_2x2@Grid_1:3,1",
+    "place:keotiacay_2x1@Grid_1:3,0",
+    "place:chaucaycanhnhoheo_1x2@Grid_1:0,0",
+    "place:binhtuoicay_1x1@Grid_1:2,1"
   ]
 }

@@ -178,5 +178,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:tuibatkemxoai_2x1>cotbanhxoai_1x2",
+    "combine:tuibatsotdautay_2x1>cotbanhdau_1x2",
+    "combine:nhieudautay_1x1>banhphukemdau_1x2",
+    "combine:batxoaicatvuong_1x1>banhphukemxoai_1x2",
+    "place:banhkemdautay_1x2@Grid_1:0,0",
+    "place:banhkemxoai_1x2@Grid_1:1,0",
+    "place:miengbanhkemvietquat_1x2@Grid_1:2,0"
   ]
 }

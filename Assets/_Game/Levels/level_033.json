@@ -174,5 +174,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:nhieucachuabi_1x1>hopnhuamo_1x1",
+    "combine:duachuotcatlatdoc_2x1>lothuytinhnuocngam_1x2",
+    "combine:xengdao_1x2>chaukhoaitay_3x2",
+    "place:bocarotconla_2x1@Grid_1:0,3",
+    "place:bongcaixanhlon_2x2@Grid_1:2,2",
+    "place:hopcachuabi_1x1@Grid_1:4,3",
+    "place:giokhoaitay_2x2@Grid_1:0,1",
+    "place:huduachuotmuoi_1x2@Grid_1:4,1"
   ]
 }

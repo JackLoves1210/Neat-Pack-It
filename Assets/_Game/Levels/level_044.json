@@ -233,5 +233,18 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:miengjigsaw_1x1>tamjigsawthieu_2x2",
+    "combine:khoitron_1x1>hopdochoivuongtrontamgiac_2x2",
+    "combine:khoitamgiac_1x1>hopdochoivuongtrontamgiac_2x2",
+    "combine:vaybupbe_1x1>bupbethieu_1x2",
+    "place:tamjigsawdu_2x2@Grid_1:0,2",
+    "place:hopdochoivuongtrontamgiac_2x2@Grid_1:2,2",
+    "place:bupbemacvay_1x2@Grid_1:4,2",
+    "place:gaubong_2x2@Grid_1:0,0",
+    "place:dochoithapvongthieu_1x3@Grid_1:5,1",
+    "place:vongthap_1x1@Grid_1:5,0",
+    "place:hopdunglego_3x2@Grid_1:2,0"
   ]
 }

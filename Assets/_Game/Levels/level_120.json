@@ -8787,5 +8787,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:daongan_1x2>cucphomaicheddarlon_2x1",
+    "combine:daongan_1x2>duilonmuoi_2x2",
+    "place:daongan_1x2@Grid_1:0,1",
+    "place:binhquaoliungam_1x2@Grid_1:1,1",
+    "place:batkhong_1x1@Grid_1:2,2",
+    "place:nhieuphomaicheddarcatvuongnho_1x1@Grid_1:2,1",
+    "place:nhieubanhcrackervuong_1x2@Grid_1:3,1",
+    "place:cayxucxichsalami_2x1@Grid_1:0,0",
+    "place:nhieumiengthitmuoicat_2x1@Grid_1:2,0"
   ]
 }

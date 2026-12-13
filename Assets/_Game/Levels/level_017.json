@@ -180,5 +180,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:haicaydanlendon_1x2>tuidungcaydancosan_2x2",
+    "combine:naphopdungghim_1x1>hopdungghimnhieumaumo_1x1",
+    "combine:daybuoclen_1x1>cuonlenvangchuabuoc_1x2",
+    "place:cuonlenhong_1x2@Grid_1:0,0",
+    "place:tuidungcaydancosandaydu_2x2@Grid_1:1,0",
+    "place:hopdungghimnhieumau_1x1@Grid_1:3,1",
+    "place:thuocdaycuon_1x1@Grid_1:3,0",
+    "place:cuonlenvang_1x2@Grid_2:0,0"
   ]
 }

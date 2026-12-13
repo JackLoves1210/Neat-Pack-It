@@ -368,5 +368,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:nhieusenmotla_2x2>chaudalonnuoica_3x3",
+    "combine:nhieucaytieucanh_2x1>chaudanhieusen_3x3",
+    "combine:xodasoi_2x2>chaudanhieusencay_3x3",
+    "combine:tuicakoi_2x2>chaudalonhoanthien_3x3",
+    "combine:khungtochimbanggo_2x2>cotgo_1x2",
+    "combine:chimse_1x1>tochim_2x3",
+    "place:tochimse_2x3@Grid_2:0,0"
   ]
 }

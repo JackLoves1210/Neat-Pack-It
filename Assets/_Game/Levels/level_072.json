@@ -196,5 +196,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:miengtrungnhimbien_2x1>phancomlamsushi_1x2",
+    "combine:daonhatngan_1x2>miengluonnuong_2x2",
+    "combine:miengluoncat_1x2>phancomlamsushi_1x2",
+    "combine:daonhatngan_1x2>duoibachtuoclon_2x1",
+    "combine:bachtuocrach_1x2>phancomlamsushi_1x2",
+    "place:sushitrungnhimbien_1x2@Grid_1:0,0",
+    "place:sushiluon_1x2@Grid_2:0,0",
+    "place:sushibachtuoc_1x2@Grid_3:0,0"
   ]
 }

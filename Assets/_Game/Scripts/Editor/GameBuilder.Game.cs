@@ -22,25 +22,17 @@ public static partial class GameBuilder
         public Material outlineFont;
 
         // Nền + logo + loading
-        public Sprite homeBg, homeScreenBg, gameBg, logo, loadingText, loadingBarBg, loadingBarFill;
+        public Sprite homeBg, logo, loadingBarBg, loadingBarFill;
 
         // Home
-        public Sprite cardFrame, cardFrameCurrent, cardTag, badgeDone, badgePlay, badgeAdLock, chapterRibbon, tapePink, tapeMint, thumbDefault;
+        public Sprite cardFrame, chapterRibbon, thumbDefault;
         public Material grayMaterial;
-        public Sprite btnPlay, btnPlayLocked, btnPrev, btnNext, btnSettingGear, btnSticker, heartPill;
 
         // Sao (tim)
         public Sprite heartOn, heartOff;
 
-        // HUD
-        public Sprite timeHolder, timeFill, timeMark, timerIcon, btnHintFrame, hintIcon;
-
         // Popup
-        public Sprite winPop, winTitle, winPhoto, btnNextBaked, btnHomeFrame, homeIcon;
-        public Sprite losePop, loseTitle, capyTimeUp, btnReplayBaked, btnOrange, btnGreen;
-        public Sprite settingPop, settingTitle, btnClose, toggleOn, toggleOff;
-        public Sprite icMusicOn, icMusicOff, icSoundOn, icSoundOff, icVibrateOn, icVibrateOff;
-        public Sprite levelInfoTape, noticePop;
+        public Sprite btnGreen, btnClose;
     }
 
     static Sprite UI(Ctx ctx, string relativePath) => Art("UI/" + relativePath, ctx.uiSliced);
@@ -51,71 +43,23 @@ public static partial class GameBuilder
             "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat");
 
         ctx.homeBg = UI(ctx, "00_Khoi_dong_Loading/4_nen/ui_BG.png");
-        ctx.homeScreenBg = UI(ctx, "10_Trang_chu_Home/4_nen/bg_home.png");
-        ctx.gameBg = UI(ctx, "10_Trang_chu_Home/4_nen/BG32.png");
         ctx.logo = UI(ctx, "00_Khoi_dong_Loading/5_chu_logo/ui_logo.png");
-        ctx.loadingText = UI(ctx, "00_Khoi_dong_Loading/5_chu_logo/ui_loading_text.png");
         ctx.loadingBarBg = UI(ctx, "00_Khoi_dong_Loading/6_hieu_ung/ui_loadingbar_1.png");
         ctx.loadingBarFill = UI(ctx, "00_Khoi_dong_Loading/6_hieu_ung/ui_loadingbar_2.png");
 
         // Home 6 thẻ / chapter (khung polaroid + ảnh level phía sau ô ảnh)
         ctx.cardFrame = UI(ctx, "10_Trang_chu_Home/6_home6/card_frame.png");
-        ctx.cardFrameCurrent = UI(ctx, "10_Trang_chu_Home/6_home6/card_frame_current.png");
-        ctx.cardTag = UI(ctx, "10_Trang_chu_Home/6_home6/card_tag.png");
-        ctx.badgeDone = UI(ctx, "10_Trang_chu_Home/6_home6/badge_check.png");
-        ctx.badgePlay = UI(ctx, "10_Trang_chu_Home/6_home6/badge_play.png");
-        ctx.badgeAdLock = UI(ctx, "10_Trang_chu_Home/6_home6/badge_adlock.png");
         ctx.chapterRibbon = UI(ctx, "10_Trang_chu_Home/6_home6/ribbon.png");
-        ctx.tapePink = UI(ctx, "10_Trang_chu_Home/6_home6/tape_pink.png");
-        ctx.tapeMint = UI(ctx, "10_Trang_chu_Home/6_home6/tape_mint.png");
         ctx.thumbDefault = UI(ctx, "10_Trang_chu_Home/7_thumb/thumb_default.png");
         ctx.grayMaterial = GrayMaterial();
-        ctx.btnPlay = UI(ctx, "10_Trang_chu_Home/1_nut/btn_play.png");
-        ctx.btnPlayLocked = UI(ctx, "10_Trang_chu_Home/1_nut/btn_play_locked.png");
-        ctx.btnPrev = UI(ctx, "10_Trang_chu_Home/1_nut/btn_prev.png");
-        ctx.btnNext = UI(ctx, "10_Trang_chu_Home/1_nut/btn_next.png");
-        ctx.btnSettingGear = UI(ctx, "10_Trang_chu_Home/1_nut/btn_setting.png");
-        ctx.btnSticker = UI(ctx, "10_Trang_chu_Home/1_nut/btn_sticker.png");
-        ctx.heartPill = UI(ctx, "08_Thang_Win/2_icon/ui_heart_currency.png");
 
         ctx.heartOn = UI(ctx, "08_Thang_Win/2_icon/ic_heart.png");
         ctx.heartOff = UI(ctx, "08_Thang_Win/2_icon/ic_heart_grey.png");
 
-        ctx.timeHolder = UI(ctx, "04_Man_choi_Gameplay/2_icon/ui_time_holder.png");
-        ctx.timeFill = UI(ctx, "04_Man_choi_Gameplay/2_icon/ui_time_green.png");
-        ctx.timeMark = UI(ctx, "04_Man_choi_Gameplay/2_icon/ui_time_count.png");
-        ctx.timerIcon = UI(ctx, "16_UI_trong_level/2_icon/ui_timer_1_0.png");
-        ctx.btnHintFrame = UI(ctx, "04_Man_choi_Gameplay/1_nut/btn_hint.png");
-        ctx.hintIcon = UI(ctx, "13_Qua_hang_ngay_DailyGift/2_icon/ic_hint.png");
-
-        ctx.winPop = UI(ctx, "08_Thang_Win/3_khung_popup/ui_win_pop.png");
-        ctx.winTitle = UI(ctx, "08_Thang_Win/5_chu_logo/ui_win_title.png");
-        ctx.winPhoto = UI(ctx, "08_Thang_Win/3_khung_popup/ui_screenshot_1.png");
-        ctx.btnNextBaked = UI(ctx, "08_Thang_Win/1_nut/btn_next.png");
-        ctx.btnHomeFrame = UI(ctx, "04_Man_choi_Gameplay/1_nut/btn_home_hint.png");
-        ctx.homeIcon = UI(ctx, "04_Man_choi_Gameplay/2_icon/ic_home.png");
-
-        ctx.losePop = UI(ctx, "09_Thua_Lose/3_khung_popup/ui_lose_pop.png");
-        ctx.loseTitle = UI(ctx, "09_Thua_Lose/5_chu_logo/ui_lose_title.png");
-        ctx.capyTimeUp = UI(ctx, "09_Thua_Lose/2_icon/ic_capy_timeup.png");
-        ctx.btnReplayBaked = UI(ctx, "09_Thua_Lose/1_nut/ui_replay.png");
-        ctx.btnOrange = UI(ctx, "03_Popup_chung/1_nut/btn_no.png");
         ctx.btnGreen = UI(ctx, "03_Popup_chung/1_nut/btn_ok.png");
 
-        ctx.settingPop = UI(ctx, "01_Cai_dat_Setting/3_khung_popup/ui_setting_1.png");
-        ctx.settingTitle = UI(ctx, "01_Cai_dat_Setting/5_chu_logo/ui_setting_title.png");
         ctx.btnClose = UI(ctx, "01_Cai_dat_Setting/1_nut/btn_x.png");
-        ctx.toggleOn = UI(ctx, "01_Cai_dat_Setting/1_nut/btn_setting_common.png");
-        ctx.toggleOff = UI(ctx, "01_Cai_dat_Setting/1_nut/btn_setting_off.png");
-        ctx.icMusicOn = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_music_on.png");
-        ctx.icMusicOff = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_music_off.png");
-        ctx.icSoundOn = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_sound_on.png");
-        ctx.icSoundOff = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_soundoff.png");
-        ctx.icVibrateOn = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_vibration_on.png");
-        ctx.icVibrateOff = UI(ctx, "01_Cai_dat_Setting/2_icon/ic_vibration_off.png");
 
-        ctx.levelInfoTape = UI(ctx, "12_Thong_tin_level_LevelInfo/3_khung_popup/popup_replay.png");
-        ctx.noticePop = UI(ctx, "03_Popup_chung/2_icon/ui_notice.png");
     }
 
     const string ThumbDir = "10_Trang_chu_Home/7_thumb";

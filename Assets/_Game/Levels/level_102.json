@@ -193,5 +193,16 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:cothomphong_1x2>hopdungmo01_3x2",
+    "combine:naphopdungmo01_3x2>hopdungcothom02_3x2",
+    "combine:hoakho_1x3>giayep_1x3",
+    "place:lonennho01_1x1@Grid_1:0,4",
+    "place:hopdungdong01_3x2@Grid_1:0,0",
+    "place:binhgiunhiet_2x3@Grid_2:0,2",
+    "place:donghobaothuc_2x2@Grid_1:0,2",
+    "place:bangdeongu_2x1@Grid_2:0,1",
+    "place:hoaep_1x3@Grid_1:2,2"
   ]
 }

@@ -187,5 +187,10 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "place:hopgiaohangto_4x4@Grid_1:0,0",
+    "combine:daorocgiay_1x2>hopgiaohangto_4x4",
+    "combine:daorocgiay_1x2>hopgiaygiaohang_2x2"
   ]
 }

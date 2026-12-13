@@ -151,5 +151,14 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:chaidauoliu_1x1>chaokembepkieuanh_3x3",
+    "combine:khaytrungsong_2x2>chaorandauan_3x3",
+    "combine:nhieumiengbaconsong_3x1>chaorandauan_3x3",
+    "place:latbanhminuong_2x2@Grid_1:0,2",
+    "place:nhieumiengbaconchin_2x1@Grid_1:2,3",
+    "place:motquatrungopla_2x2@Grid_1:2,1",
+    "place:xucxichran_1x2@Grid_1:0,0"
   ]
 }

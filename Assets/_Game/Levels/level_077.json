@@ -478,5 +478,18 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:batnuocmen_1x1>tobotmi_2x2",
+    "combine:chaidauoliunho_1x2>tobotmen_2x2",
+    "combine:batmuoi01_1x1>tobotmenoliu_2x2",
+    "combine:caylanbot_3x1>cucbotpizza_2x2",
+    "combine:khaykimloaisotcachua_1x2>debanhpizza_3x3",
+    "combine:khaydungphomaibaosoi_1x2>pizzasotcachua_3x3",
+    "combine:batxucxichcat_1x1>pizzasotcachuaphomai_3x3",
+    "combine:batlathomkho_1x1>pizzasotcachuaxucxichphomai_3x3",
+    "combine:banhpizzachuanuong_3x3>lonuonggachkieuy_4x3",
+    "combine:daocatpizza_2x1>banhpizzanuong_3x3",
+    "place:banhpizzacat_3x3@Grid_1:0,0"
   ]
 }

@@ -194,5 +194,15 @@
       ],
       "isBidirectional": false
     }
+  ],
+  "solution": [
+    "combine:losotmatong_1x2>banhpancake_2x2",
+    "combine:nhieuquadautay_2x2>battrong_2x2",
+    "combine:nhieuquavietquat_2x2>batdautay_2x2",
+    "place:banhpancakesotmatong_2x2@Grid_1:0,2",
+    "place:batdautayvietquat_2x2@Grid_1:2,2",
+    "place:nia_1x2@Grid_1:4,2",
+    "place:nhieumiengthitxongkhoi_2x1@Grid_1:0,1",
+    "place:nhieumiengthitxongkhoi_2x1@Grid_1:2,1"
   ]
 }
