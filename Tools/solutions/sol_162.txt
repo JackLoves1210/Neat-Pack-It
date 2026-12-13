@@ -1,5 +1,13 @@
-level_162.json (picnic-a): THẮNG sau 4 bước, duyệt 21 trạng thái
+level_162.json (picnic-a): THẮNG sau 12 bước (3 lần ghép), bot nhanh
     ghép: kéo diaxucxich_2x1 lên banhbun_2x1
-    đặt hotdog_2x1 vào Grid_1(0,1)
-    đặt hopsotcachua_1x1 vào Grid_1(0,0)
-    đặt khoaitaychien_1x1 vào Grid_1(1,0)
+    ghép: kéo latchanh_1x1 lên binhnuocrong_1x2
+    ghép: kéo batdautay_1x1 lên hopsuachua_1x1
+    đặt diatraicay_2x2 vào Grid_1(0,1)
+    đặt binhnuocchanh_1x2 vào Grid_1(2,1)
+    đặt hotdog_2x1 vào Grid_1(3,2)
+    đặt suachuadautay_1x1 vào Grid_1(3,1)
+    đặt banhsandwich_2x1 vào Grid_1(0,0)
+    đặt khoaitaychien_1x1 vào Grid_1(4,1)
+    đặt hopsotcachua_1x1 vào Grid_1(2,0)
+    đặt hopbanhquy_1x1 vào Grid_1(3,0)
+    đặt quatao_1x1 vào Grid_1(4,0)

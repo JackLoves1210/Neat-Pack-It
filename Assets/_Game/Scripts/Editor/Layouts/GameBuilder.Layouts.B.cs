@@ -897,13 +897,17 @@ public static partial class GameBuilder
                 ["Grid_2"] = new Vector2(180f, 0f),
             },
         },
+        // giopicnic 1130x791 (giỏ mây đan nằm ngang, viền vải caro hồng, có chiều sâu; lòng giỏ ép vừa lưới): lưới 5x3 ô 144 px, đáy x 203..923, y 170..602 (từ đỉnh)
+        // -> tâm lưới (-2, 9.5). giopicnic_top 1130x188 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
         ["picnic-a"] = new LayoutOverride
         {
+            containerName = "giopicnic",
+            frontName = "giopicnic_top",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 280f,
-            cellSize = 2.2f,
-            frontPx = new Vector2(12f, 57f),
-            grids = { ["Grid_1"] = new Vector2(10f, 81f) },
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-2f, 9.5f) },
         },
         ["picnic-b"] = new LayoutOverride
         {

@@ -15,38 +15,61 @@ MonoBehaviour:
   stageId: picnic-a
   background: {fileID: 21300000, guid: 3822950e1d5158f429d75154195d4b60, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 90699062fe084ef49a29394b45888f96, type: 3}
-  containerFront: {fileID: 21300000, guid: 46c77043ed1ef75479382eb3580e6783, type: 3}
+  container: {fileID: 21300000, guid: 84bfdf3306f5e354482165f57be3305b, type: 3}
+  containerFront: {fileID: 21300000, guid: 09e249bc1a0c6104b8dee26f6bb61df8, type: 3}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 7.9200006
-  containerFrontOffset: {x: 0.096, y: 0.45600003}
+  containerWidth: 7.76875
+  containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 2.2
+  cellSize: 0.95
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.080000006, y: 3.248}
+    center: {x: -0.01375, y: 2.6653123}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: diaxucxich_2x1
-    sprite: {fileID: 21300000, guid: 317b7ec3237d2c94e889a75efadd0257, type: 3}
   - defId: banhbun_2x1
     sprite: {fileID: 21300000, guid: b0a8b047812f0994389e4d41582dfc1f, type: 3}
-  - defId: hopsotcachua_1x1
-    sprite: {fileID: 21300000, guid: c6cfe3e7f4725e24a8f4723db3ac4fa1, type: 3}
-  - defId: khoaitaychien_1x1
-    sprite: {fileID: 21300000, guid: c6152740021174b4fa847bc916929680, type: 3}
+  - defId: diaxucxich_2x1
+    sprite: {fileID: 21300000, guid: 317b7ec3237d2c94e889a75efadd0257, type: 3}
   - defId: hotdog_2x1
     sprite: {fileID: 21300000, guid: 94b2d957ddb2ee54fbcb0a1eedda5b6a, type: 3}
+  - defId: binhnuocrong_1x2
+    sprite: {fileID: 21300000, guid: ad585bbf32a99164abad091281e21108, type: 3}
+  - defId: latchanh_1x1
+    sprite: {fileID: 21300000, guid: e54176ca3fe5c0b43bbd915ccf90d1ff, type: 3}
+  - defId: binhnuocchanh_1x2
+    sprite: {fileID: 21300000, guid: 98a39204cb9c23e42add96da1f88fec6, type: 3}
+  - defId: batdautay_1x1
+    sprite: {fileID: 21300000, guid: b9174e80b60b55340a36e95491d39e9c, type: 3}
+  - defId: hopsuachua_1x1
+    sprite: {fileID: 21300000, guid: faa5568218d1e294c9d7cc1cf6a8adca, type: 3}
+  - defId: suachuadautay_1x1
+    sprite: {fileID: 21300000, guid: 519708a9152f8334ba03186180c0d3dd, type: 3}
+  - defId: khoaitaychien_1x1
+    sprite: {fileID: 21300000, guid: c6152740021174b4fa847bc916929680, type: 3}
+  - defId: hopsotcachua_1x1
+    sprite: {fileID: 21300000, guid: c6cfe3e7f4725e24a8f4723db3ac4fa1, type: 3}
+  - defId: diatraicay_2x2
+    sprite: {fileID: 21300000, guid: e2ed3f20adcbaa1409c3aa4d2e69c4ad, type: 3}
+  - defId: banhsandwich_2x1
+    sprite: {fileID: 21300000, guid: 29a0544c97cda3d48adc65786c23d623, type: 3}
+  - defId: hopbanhquy_1x1
+    sprite: {fileID: 21300000, guid: f4ebf00ccced6334da01b0869be37518, type: 3}
+  - defId: quatao_1x1
+    sprite: {fileID: 21300000, guid: 36f47819b84b7e84fb8c2dd1b613e493, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
-  - {fileID: 21300000, guid: ce661e21594788d47b19ece740d669b5, type: 3}
-  - {fileID: 21300000, guid: 2b509627f2514374caa80cbaae470a87, type: 3}
-  - {fileID: 21300000, guid: 4200b44aa4364de45aa9b6e11b5d0518, type: 3}
-  - {fileID: 21300000, guid: f4a5c765d1ea0d14bbc64d67f894441b, type: 3}
-  - {fileID: 21300000, guid: e94d72b0b464fcf4ebe2d1b9282822ec, type: 3}
-  - {fileID: 21300000, guid: 26eb7dd5c50737649aef7899349069bb, type: 3}
+  - {fileID: 21300000, guid: f8c19630cf59872468c6ffe61110e1ae, type: 3}
+  - {fileID: 21300000, guid: ae4aabde6ebfc304499d4b86ac96bf65, type: 3}
+  - {fileID: 21300000, guid: 3eb4a366e70d83e4da5f67aa38face15, type: 3}
+  - {fileID: 21300000, guid: 461b2bf0c12bc3d49a0e4fd86b704ef1, type: 3}
+  - {fileID: 21300000, guid: 82a861e4c04a2214ca13f6b82b36c106, type: 3}
+  - {fileID: 21300000, guid: bb0edfdabc8bbde44a6a37bc64454710, type: 3}
+  - {fileID: 21300000, guid: 05730ab469e7ee045999e3f4c1d6e2c8, type: 3}
+  - {fileID: 21300000, guid: 8b6d4b6a5b0d5e846af02d697a958f35, type: 3}
+  - {fileID: 21300000, guid: b1ccbc02fed73ca4f9d7b1a43ffb8750, type: 3}
   winDecorScale: 1
-  slotSprite: {fileID: 0}
-  blockScale: 1
+  slotSprite: {fileID: 21300000, guid: bb05cc6173e1cd548ab4650df8ca3988, type: 3}
+  blockScale: 1.36
