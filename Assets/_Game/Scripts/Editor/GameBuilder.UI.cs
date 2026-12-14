@@ -504,10 +504,11 @@ public static partial class GameBuilder
         }
         ui.starRow = row;
 
-        // Đồng hồ: tâm (945,90), rộng ~150, đè lên đầu phải thanh. Giờ bằng TMP giữa mặt đồng hồ.
+        // Đồng hồ: tâm (794,90), rộng ~150 rồi thu 0.8 (chỉnh tay của người dùng), đè lên đầu phải thanh. Giờ bằng TMP giữa mặt đồng hồ.
         var timerSpr = UI(ctx, hud + "hud_timer_badge.png");
         float timerScale = 150f / timerSpr.rect.width;
-        var timer = ArtImage(top.transform, "timer", timerSpr, TopRight, R(945, 90), timerScale);
+        var timer = ArtImage(top.transform, "timer", timerSpr, TopRight, R(794, 90), timerScale);
+        timer.rectTransform.localScale = Vector3.one * 0.8f;
         Vector2 ts = timer.rectTransform.sizeDelta;
         ui.timeText = AddTextAt(timer.transform, "time", "3:00", 42, ColText, Center, new Vector2(-ts.x * 0.02f, -ts.y * 0.07f),
             new Vector2(ts.x * 0.7f, ts.y * 0.4f), TextAlignmentOptions.Center, FontStyles.Bold);
