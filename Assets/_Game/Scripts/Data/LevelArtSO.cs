@@ -71,6 +71,9 @@ public class LevelArtSO : ScriptableObject
     [Tooltip("Ảnh một ô của lưới (2_khung_chua/khung_o.png). Có thì lát vào từng ô thay cho ô xám mặc định.")]
     public Sprite slotSprite;
 
+    [Tooltip("Dấu hiệu món có tag, VD bông tuyết cho món lạnh (2_khung_chua/tag_badge.png). Hiện ở góc trên-phải món có tag.")]
+    public Sprite tagBadge;
+
     [Tooltip("Hệ số phóng món đồ so với ô. > 1 = đồ to hơn một chút, trông chật kín khung.")]
     public float blockScale = 1f;
 

@@ -23,6 +23,7 @@ public static partial class GameBuilder
     const float LevelCellGap = 0.04f;
     /// <summary>Tên file ảnh một ô trong 2_khung_chua (không phải khung chứa).</summary>
     const string SlotArtName = "khung_o";
+    const string TagBadgeArtName = "tag_badge";
     static readonly Vector2 DefaultTrayCenter = new Vector2(0f, -4.3f);
     const float DefaultBoardCenterY = 3.18f;
 
@@ -499,8 +500,9 @@ public static partial class GameBuilder
         art.backgroundBottom = SecondSprite(dir, "1_nen");
         TryGetLayout(model.stageId, out var lov);
         string cname = lov?.containerName;
-        art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top") && n != SlotArtName);
+        art.container = FirstSprite(dir, "2_khung_chua", n => cname != null ? n == cname : !n.Contains("_top") && n != SlotArtName && n != TagBadgeArtName);
         art.slotSprite = FirstSprite(dir, "2_khung_chua", n => n == SlotArtName);
+        art.tagBadge = FirstSprite(dir, "2_khung_chua", n => n == TagBadgeArtName);
         string fname = lov?.frontName;
         art.containerFront = fname == "" ? null : FirstSprite(dir, "2_khung_chua", n => fname != null ? n == fname : n.Contains("_top"));
         art.overlays = new LevelArtSO.Overlay[0];

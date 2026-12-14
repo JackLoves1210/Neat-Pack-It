@@ -357,6 +357,8 @@ public class PuzzleBoardView : MonoBehaviour
         if (art == null) Debug.LogWarning($"[Puzzle] Thiếu sprite cho block {b.Def.Id}");
         float bs = Art != null && Art.blockScale > 0f ? Art.blockScale : 1f;
         v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap) * bs, OrderFor(b));
+        if (!string.IsNullOrEmpty(b.Def.Tag) && Art != null && Art.tagBadge != null)
+            v.SetBadge(Art.tagBadge, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap));
         v.transform.position = BlockCenter(b.GridId, b.Pos, b.Def);
         views[b.Uid] = v;
         return v;

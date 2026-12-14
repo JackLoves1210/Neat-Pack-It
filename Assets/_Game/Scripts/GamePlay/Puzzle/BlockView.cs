@@ -24,9 +24,44 @@ public class BlockView : MonoBehaviour
         BaseScale = size.x > 0f && size.y > 0f ? Mathf.Min(footprint.x / size.x, footprint.y * 1.2f / size.y) : 1f;
         transform.localScale = Vector3.one * BaseScale;
         gameObject.name = $"Block#{uid}_{def.Id}";
+        SetBadge(null);
     }
 
-    public void SetOrder(int order) => sprite.sortingOrder = order;
+    public void SetOrder(int order)
+    {
+        sprite.sortingOrder = order;
+        if (badge != null) badge.sortingOrder = order + 1;
+    }
+
+    // ---- Dấu hiệu món có tag (VD bông tuyết = món lạnh, chỉ vào ngăn lạnh), góc trên-phải ô của món ----
+    SpriteRenderer badge;
+    /// <summary>Cỡ dấu hiệu theo đơn vị world (không đổi theo cỡ món).</summary>
+    const float BadgeWorldSize = 0.38f;
+
+    /// <summary>art != null: hiện dấu hiệu ở góc trên-phải khung ô (footprint, world); null = ẩn.</summary>
+    public void SetBadge(Sprite art, Vector2 footprint = default)
+    {
+        if (art == null)
+        {
+            if (badge != null) badge.gameObject.SetActive(false);
+            return;
+        }
+        if (badge == null)
+        {
+            var go = new GameObject("tag-badge");
+            go.transform.SetParent(transform, false);
+            badge = go.AddComponent<SpriteRenderer>();
+        }
+        badge.gameObject.SetActive(true);
+        badge.sprite = art;
+        badge.sortingOrder = sprite.sortingOrder + 1;
+        float inv = BaseScale > 0f ? 1f / BaseScale : 1f;
+        float s = BadgeWorldSize / Mathf.Max(art.bounds.size.x, art.bounds.size.y);
+        badge.transform.localScale = Vector3.one * s * inv;
+        // Góc trên-phải khung ô, lùi vào nửa cỡ dấu hiệu (toạ độ local = world / BaseScale)
+        float h = BadgeWorldSize * 0.5f;
+        badge.transform.localPosition = new Vector3((footprint.x * 0.5f - h) * inv, (footprint.y * 0.5f - h) * inv, 0f);
+    }
 
     public Tween MoveTo(Vector3 pos, float duration)
     {
