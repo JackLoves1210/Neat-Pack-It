@@ -897,8 +897,7 @@ public static partial class GameBuilder
                 ["Grid_2"] = new Vector2(180f, 0f),
             },
         },
-        // giopicnic 1130x791 (giỏ mây đan nằm ngang, viền vải caro hồng, có chiều sâu; lòng giỏ ép vừa lưới): lưới 5x3 ô 144 px, đáy x 203..923, y 170..602 (từ đỉnh)
-        // -> tâm lưới (-2, 9.5). giopicnic_top 1130x188 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // giopicnic 1054x736 (ChatGPT, lấy từ hộp thumbnail 13): lưới 5x3 ô 144 px, tâm (-5, 13). _top 1054x165.
         ["picnic-a"] = new LayoutOverride
         {
             containerName = "giopicnic",
@@ -907,11 +906,9 @@ public static partial class GameBuilder
             itemScale = 1.36f,
             cellPx = 144f,
             cellSize = 0.95f,
-            grids = { ["Grid_1"] = new Vector2(-2f, 9.5f) },
+            grids = { ["Grid_1"] = new Vector2(-5f, 13f) },
         },
-        // hopcompicnic 1123x839 (hộp cơm gỗ mở nắp, 2 ngăn, dây caro mint + nơ): mỗi ngăn 3x3 ô 144 px,
-        // ngăn trái đáy x 104..535, phải x 582..1013, y 162..593 (từ đỉnh) -> tâm (-241.5, 41.5) và (236.5, 41.5).
-        // hopcompicnic_top 1123x245 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+        // hopcompicnic 1094x744 (ChatGPT, lấy từ hộp thumbnail 14, khay gỗ 2 ngăn): ngăn 3x3 tâm (-244, 46), (243, 46). _top 1094x202.
         ["picnic-b"] = new LayoutOverride
         {
             containerName = "hopcompicnic",
@@ -920,24 +917,58 @@ public static partial class GameBuilder
             itemScale = 1.36f,
             cellPx = 144f,
             cellSize = 0.95f,
-            grids = { ["Grid_1"] = new Vector2(-241.5f, 41.5f), ["Grid_2"] = new Vector2(236.5f, 41.5f) },
+            grids = { ["Grid_1"] = new Vector2(-244f, 46f), ["Grid_2"] = new Vector2(243f, 46f) },
         },
+        // thunggiulanh 1083x964 (ChatGPT, lấy từ hộp thumbnail 15): lưới 5x4 tâm (-1, -1). _top 1083x193.
         ["picnic-c"] = new LayoutOverride
         {
+            containerName = "thunggiulanh",
+            frontName = "thunggiulanh_top",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 235f,
-            cellSize = 1.75f,
-            frontPx = new Vector2(0f, 25f),
-            grids = { ["Grid_1"] = new Vector2(0f, 96f) },
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-1f, -1f) },
         },
-        // Bag04_top rộng hơn khung -> bỏ, viền trước đã có sẵn trong ảnh khung.
+        // hoptrangmieng 942x923 (ChatGPT, lấy từ hộp thumbnail 16): lưới 5x4 tâm (-4, 25). _top 942x198.
         ["picnic-d"] = new LayoutOverride
         {
+            containerName = "hoptrangmieng",
+            frontName = "hoptrangmieng_top",
             containerCenter = new Vector2(0f, 2.6f),
-            frontName = "",
-            cellPx = 175f,
-            cellSize = 1.6f,
-            grids = { ["Grid_1"] = new Vector2(2f, 54f) },
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-4f, 25f) },
+        },
+        // L17. khaypicnic 1116x866 (ChatGPT, lấy từ hộp thumbnail 17; khối đựng cốc che 3 ô inactive góc trên-phải):
+        // lưới 6x4 tâm (-2, 40). _top 1116x185.
+        ["picnic-i"] = new LayoutOverride
+        {
+            containerName = "khaypicnic",
+            frontName = "khaypicnic_top",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.95f,
+            grids = { ["Grid_1"] = new Vector2(-2f, 40f) },
+        },
+        // L18. balopicnic 1053x1363 (ChatGPT, lấy từ hộp thumbnail 18), _top 1053x306. Ảnh cao nên ô 0.85.
+        // Grid_1 ngăn chính 4x4 (-92, 299); Grid_2 ngăn lạnh 3x2 (-142, -231); Grid_3 túi hông 1x4 (310, 299).
+        ["picnic-j"] = new LayoutOverride
+        {
+            containerName = "balopicnic",
+            frontName = "balopicnic_top",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.36f,
+            cellPx = 144f,
+            cellSize = 0.85f,
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-92f, 299f),
+                ["Grid_2"] = new Vector2(-142f, -231f),
+                ["Grid_3"] = new Vector2(310f, 299f),
+            },
         },
         // Cùng ảnh với suitcase-c (L3).
         ["travel-a"] = new LayoutOverride

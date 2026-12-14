@@ -2266,6 +2266,10 @@ PrefabInstance:
       propertyPath: m_enableAutoSizing
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4279921242
+      objectReference: {fileID: 0}
     - target: {fileID: 4106244251837548960, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2615,7 +2619,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSize
-      value: 72
+      value: 56.15
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSizeMin
@@ -2659,7 +2663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4106244251837548960, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 560
+      value: 510
       objectReference: {fileID: 0}
     - target: {fileID: 4106244251837548960, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_SizeDelta.y

@@ -452,16 +452,17 @@ public static partial class GameBuilder
         Vector2 R(float x, float y) => new Vector2(x - 1080f, -y);    // neo phải-trên (bám mép phải khi màn rộng)
         Vector2 C(float x, float y) => new Vector2(x - 540f, -y);     // neo giữa-trên
 
-        // Tạm dừng: tâm (105,125), đường kính ~145
+        // HUD gọn (thu nhỏ ~0.75, dồn lên trên) để CameraFit.insetTop nhỏ lại, vật thể ingame to hơn.
+        // Tạm dừng: tâm (80,90), đường kính ~110
         var pauseSpr = UI(ctx, hud + "hud_btn_pause.png");
-        ui.btnPause = ArtButton(top.transform, "btn-pause", pauseSpr, TopLeft, L(105, 125), 145f / pauseSpr.rect.height, ctx, null, out _);
+        ui.btnPause = ArtButton(top.transform, "btn-pause", pauseSpr, TopLeft, L(80, 90), 110f / pauseSpr.rect.height, ctx, null, out _);
 
-        // Thanh thời gian: x 210..850, tâm y 140, cao 85. Khung + dải xanh đều 9-slice (bo tròn hai đầu).
+        // Thanh thời gian: x 165..875, tâm y 100, cao 64. Khung + dải xanh đều 9-slice (bo tròn hai đầu).
         var frameSpr = UI(ctx, hud + "hud_bar_frame.png");
         var fillSpr = UI(ctx, hud + "hud_bar_fill.png");
-        const float barW = 640f, barH = 85f;
+        const float barW = 600f, barH = 64f;
         var bar = NewUI("timebar", top.transform);
-        Place(bar, TopCenter, TopCenter, C(530, 140), new Vector2(barW, barH));
+        Place(bar, TopCenter, TopCenter, C(510, 100), new Vector2(barW, barH));
         var frameImg = AddImage(bar, frameSpr, Color.white, false);
         frameImg.type = Image.Type.Sliced;
         frameImg.pixelsPerUnitMultiplier = frameSpr.rect.height / barH;
@@ -497,38 +498,38 @@ public static partial class GameBuilder
         for (int i = 0; i < 3; i++)
         {
             var st = ArtImage(bar.transform, "star-" + (i + 1), starOn, new Vector2(0f, 0.5f),
-                new Vector2(inset + trackW * at[i], barH * 0.38f), 70f / starOn.rect.height);
+                new Vector2(inset + trackW * at[i], barH * 0.38f), 54f / starOn.rect.height);
             st.preserveAspect = true;
             row.stars[i] = st;
         }
         ui.starRow = row;
 
-        // Đồng hồ: tâm (930,125), rộng ~195, đè lên đầu phải thanh. Giờ bằng TMP giữa mặt đồng hồ.
+        // Đồng hồ: tâm (945,90), rộng ~150, đè lên đầu phải thanh. Giờ bằng TMP giữa mặt đồng hồ.
         var timerSpr = UI(ctx, hud + "hud_timer_badge.png");
-        float timerScale = 195f / timerSpr.rect.width;
-        var timer = ArtImage(top.transform, "timer", timerSpr, TopRight, R(930, 125), timerScale);
+        float timerScale = 150f / timerSpr.rect.width;
+        var timer = ArtImage(top.transform, "timer", timerSpr, TopRight, R(945, 90), timerScale);
         Vector2 ts = timer.rectTransform.sizeDelta;
-        ui.timeText = AddTextAt(timer.transform, "time", "3:00", 54, ColText, Center, new Vector2(-ts.x * 0.02f, -ts.y * 0.07f),
+        ui.timeText = AddTextAt(timer.transform, "time", "3:00", 42, ColText, Center, new Vector2(-ts.x * 0.02f, -ts.y * 0.07f),
             new Vector2(ts.x * 0.7f, ts.y * 0.4f), TextAlignmentOptions.Center, FontStyles.Bold);
         var adSpr = UI(ctx, hud + "hud_badge_ad.png");
         AdBadge(timer.transform, adSpr, ts.x);
 
-        // Tên level (thay cho "Level N"): giữa màn, y 250
+        // Tên level (thay cho "Level N"): giữa màn, y 180
         ui.levelText = null;
-        ui.titleText = Txt(top.transform, "title", "Bunny Surprise", 60, ColText, C(540, 250), new Vector2(760, 80),
+        ui.titleText = Txt(top.transform, "title", "Bunny Surprise", 46, ColText, C(540, 180), new Vector2(640, 64),
             FontStyles.Bold, TopCenter);
         ui.titleText.enableAutoSizing = true;
-        ui.titleText.fontSizeMin = 36;
-        ui.titleText.fontSizeMax = 60;
+        ui.titleText.fontSizeMin = 30;
+        ui.titleText.fontSizeMax = 46;
         ui.titleText.textWrappingMode = TextWrappingModes.NoWrap;
 
-        // Skip (trái) và Hint (phải), đường kính ~160, có huy hiệu quảng cáo ở góc dưới-phải.
+        // Skip (trái) và Hint (phải), đường kính ~115, sát mép, có huy hiệu quảng cáo ở góc dưới-phải.
         var skipSpr = UI(ctx, hud + "hud_btn_skip.png");
-        ui.btnSkip = ArtButton(top.transform, "btn-skip", skipSpr, TopLeft, L(110, 305), 160f / skipSpr.rect.height, ctx, null, out _);
-        AdBadge(ui.btnSkip.transform, adSpr, 160f);
+        ui.btnSkip = ArtButton(top.transform, "btn-skip", skipSpr, TopLeft, L(80, 225), 115f / skipSpr.rect.height, ctx, null, out _);
+        AdBadge(ui.btnSkip.transform, adSpr, 115f);
         var hintSpr = UI(ctx, hud + "hud_btn_hint.png");
-        ui.btnHint = ArtButton(top.transform, "btn-hint", hintSpr, TopRight, R(960, 315), 160f / hintSpr.rect.height, ctx, null, out _);
-        AdBadge(ui.btnHint.transform, adSpr, 160f);
+        ui.btnHint = ArtButton(top.transform, "btn-hint", hintSpr, TopRight, R(995, 225), 115f / hintSpr.rect.height, ctx, null, out _);
+        AdBadge(ui.btnHint.transform, adSpr, 115f);
 
         // Cheat WIN / LOSE / RESET nằm trong popup Setting (BuildPopupSetting).
 

@@ -18,16 +18,16 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: 749c6eb40e1baa247855edd29102143e, type: 3}
   containerFront: {fileID: 21300000, guid: b8ec05e8d1370cc45b680ec8ed2735e1, type: 3}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 7.720625
+  containerWidth: 7.52125
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
   cellSize: 0.95
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.6603125, y: 2.8853123}
+    center: {x: -1.6775, y: 2.91625}
   - gridId: Grid_2
-    center: {x: 1.6259375, y: 2.8853123}
+    center: {x: 1.670625, y: 2.91625}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:

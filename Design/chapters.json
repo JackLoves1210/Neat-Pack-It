@@ -32,14 +32,16 @@
   {
    "chapter": 3,
    "id": "picnic1",
-   "title": "Picnic Day",
+   "title": "Picnic Time",
    "levels": [
-    { "stageId": "picnic-a", "file": "level_162", "name": "Garden Picnic", "difficulty": 4.2 },
-    { "stageId": "picnic-b", "file": "level_163", "name": "Homemade Sandwich", "difficulty": 6.8 },
-    { "stageId": "picnic-c", "file": "level_164", "name": "Beach Brunch", "difficulty": 7.3 },
-    { "stageId": "picnic-d", "file": "level_165", "name": "Sweet Sunset", "difficulty": 13.3 }
+    { "stageId": "picnic-a", "file": "level_162", "name": "Picnic Basket", "difficulty": 4.2 },
+    { "stageId": "picnic-b", "file": "level_163", "name": "Lunch Break", "difficulty": 6.8 },
+    { "stageId": "picnic-c", "file": "level_164", "name": "Chill Cooler", "difficulty": 7.3 },
+    { "stageId": "picnic-d", "file": "level_165", "name": "Sunset Treats", "difficulty": 13.3 },
+    { "stageId": "picnic-i", "file": "level_172", "name": "Picnic Tray", "difficulty": 14 },
+    { "stageId": "picnic-j", "file": "level_173", "name": "Hiking Backpack", "difficulty": 16 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 4,

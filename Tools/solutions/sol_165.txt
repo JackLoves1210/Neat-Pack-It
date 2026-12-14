@@ -1,9 +1,16 @@
-level_165.json (picnic-d): THẮNG sau 8 bước, duyệt 78829 trạng thái
+level_165.json (picnic-d): THẮNG sau 15 bước (6 lần ghép), bot nhanh
+    ghép: kéo tuibatkem_1x2 lên banhbonglan_2x2
     ghép: kéo canbot_2x1 lên cucbotmi_1x1
     ghép: kéo daocatbot_2x1 lên botmicandet_2x2
     ghép: kéo haibotbanhsungbo_2x1 lên lonuongvuong02_3x3
     ghép: kéo nhieubanhmacaron_1x2 lên khaygiaytrong_1x2
+    ghép: kéo tuitraloc_1x1 lên amtra_1x2
+    đặt banhsungbo_2x1 vào Grid_1(0,3)
+    đặt banhkemtrangtri_2x2 vào Grid_1(2,2)
     đặt banhsungbo_2x1 vào Grid_1(0,2)
-    đặt banhsungbo_2x1 vào Grid_1(2,2)
-    đặt khaybanhmacaron_1x2 vào Grid_1(4,1)
     đặt banhngotdanmach_2x2 vào Grid_1(0,0)
+    đặt khaybanhmacaron_1x2 vào Grid_1(4,2)
+    đặt amtrapha_1x2 vào Grid_1(2,0)
+    đặt hopdautay_2x1 vào Grid_1(3,1)
+    đặt banhtart_1x1 vào Grid_1(3,0)
+    đặt hopmatong_1x1 vào Grid_1(4,0)

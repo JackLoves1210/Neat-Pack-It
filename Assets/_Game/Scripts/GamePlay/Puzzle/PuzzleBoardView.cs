@@ -327,7 +327,8 @@ public class PuzzleBoardView : MonoBehaviour
     void BuildGridCells(PuzzleRules.Grid g)
     {
         if (g.IsInventory && !showTrayPanel) return;   // khay không vẽ ô
-        if (g.Tag != null) return;                      // khe có tag: hình khe đã vẽ sẵn trong art
+        // Khe có tag: level cũ vẽ sẵn hình khe trong art -> không lát ô. Level có ảnh ô riêng (khung_o) thì vẫn lát ô như lưới thường.
+        if (g.Tag != null && (Art == null || Art.slotSprite == null)) return;
         var origin = Origin(g.Id);
         if (origin == null) { Debug.LogWarning($"[Puzzle] Thiếu anchor cho lưới {g.Id}"); return; }
         for (int x = 0; x < g.Width; x++)

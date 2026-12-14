@@ -521,6 +521,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Game/Scenes/Levels/Level_171.unity
     guid: d5e5cbc489f21b84f856376e46da4e17
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_172.unity
+    guid: f3c2fa1a969c3744aa4fff0678334535
+  - enabled: 1
+    path: Assets/_Game/Scenes/Levels/Level_173.unity
+    guid: 917455110ed58c44483d6b395acfa6eb
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

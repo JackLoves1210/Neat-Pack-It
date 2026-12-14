@@ -3129,56 +3129,50 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   6. #16: kéo `chimse_1x1` lên `tochim_2x3`
   → còn 2 món lên bảng: `chaudalonthacakoi_3x3`[9], `tochimse_2x3`[6] — 15/15 ô (khít)
 
-## L162 · picnic-a — "Garden Picnic" (Picnic)
-- **Bảng:** 4 ô — Grid_1 2x2
-- **Khay 3x2:** `diaxucxich_2x1`[2], `banhbun_2x1`[2], `hopsotcachua_1x1`[1], `khoaitaychien_1x1`[1]  → tổng 6 ô
-- **Công thức (1/1 dùng được):**
-  1. `diaxucxich_2x1`[2] → `banhbun_2x1`[2] ⇒ `hotdog_2x1`[2]  _[hotdog Visual]_
-- **Lời giải (1 lần ghép, 2 trạng thái khả dĩ):**
-  1. #1: kéo `diaxucxich_2x1` lên `banhbun_2x1`
-  → còn 3 món lên bảng: `hopsotcachua_1x1`[1], `hotdog_2x1`[2], `khoaitaychien_1x1`[1] — 4/4 ô (khít)
-
-## L163 · picnic-b — "Homemade Sandwich" (Picnic)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 4x4:** `diaxalach_2x2`[4], `diathitnguoi_2x2`[4], `chainuocchanh_1x2`[2], `hailatsandwich_2x2`[4]  → tổng 14 ô
-- **Công thức (4/5 dùng được):**
-  1. ✗ `daongan_1x2`[2] → `osandwich_3x2`[6] ⇒ `hailatsandwich_2x2`[4]  _[banhmicat Visual Set]_
-  2. `diaxalach_2x2`[4] → `hailatsandwich_2x2`[4] ⇒ `sandwichxalach_2x2`[4]  _[banhmikep Visual Set]_
-  3. `diathitnguoi_2x2`[4] → `sandwichxalach_2x2`[4] ⇒ `sandwich_2x2`[4]  _[banhmikep Visual Set]_
-  4. `diathitnguoi_2x2`[4] → `hailatsandwich_2x2`[4] ⇒ `sandwichthitnguoi_2x2`[4]  _[banhmikep Visual Set]_
-  5. `diaxalach_2x2`[4] → `sandwichthitnguoi_2x2`[4] ⇒ `sandwich_2x2`[4]  _[banhmikep Visual Set]_
-- **Lời giải (2 lần ghép, 5 trạng thái khả dĩ):**
-  1. #2: kéo `diaxalach_2x2` lên `hailatsandwich_2x2`
-  2. #3: kéo `diathitnguoi_2x2` lên `sandwichxalach_2x2`
-  → còn 2 món lên bảng: `chainuocchanh_1x2`[2], `sandwich_2x2`[4] — 6/6 ô (khít)
-
-## L164 · picnic-c — "Beach Brunch" (Picnic)
-- **Bảng:** 9 ô — Grid_1 3x3
-- **Khay 4x3:** `hopxoaiberrydau_2x2`[4], `sotmayonnaise_1x2`[2], `banhmixalachcachua_3x1`[3], `diajambon_2x1`[2], `diakiwicat_1x1`[1]  → tổng 12 ô
-- **Công thức (5/5 dùng được):**
-  1. `diakiwicat_1x1`[1] → `hopxoaiberrydau_2x2`[4] ⇒ `hopxoaiberrydaukiwi_2x2`[4]
-  2. `sotmayonnaise_1x2`[2] → `banhmixalachcachua_3x1`[3] ⇒ `banhmiruoisot_3x1`[3]
-  3. `diajambon_2x1`[2] → `banhmixalachcachua_3x1`[3] ⇒ `banhminhandaydu_3x1`[3]
-  4. `sotmayonnaise_1x2`[2] → `banhminhandaydu_3x1`[3] ⇒ `banhmikep_3x1`[3]
-  5. `diajambon_2x1`[2] → `banhmiruoisot_3x1`[3] ⇒ `banhmikep_3x1`[3]
-- **Lời giải (2 lần ghép, 10 trạng thái khả dĩ):**
-  1. #1: kéo `diakiwicat_1x1` lên `hopxoaiberrydau_2x2`
-  2. #2: kéo `sotmayonnaise_1x2` lên `banhmixalachcachua_3x1`
-  → còn 3 món lên bảng: `banhmiruoisot_3x1`[3], `diajambon_2x1`[2], `hopxoaiberrydaukiwi_2x2`[4] — 9/9 ô (khít)
-
-## L165 · picnic-d — "Sweet Sunset" (Picnic)
+## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3
-- **Khay 5x5:** `cucbotmi_1x1`[1], `canbot_2x1`[2], `daocatbot_2x1`[2], `lonuongvuong02_3x3`[9] (KHÓA), `nhieubanhmacaron_1x2`[2], `khaygiaytrong_1x2`[2], `banhngotdanmach_2x2`[4]  → tổng 22 ô
-- **Công thức (4/4 dùng được):**
-  1. `canbot_2x1`[2] → `cucbotmi_1x1`[1] ⇒ `botmicandet_2x2`[4]  _[canbotpizza Visual]_
-  2. `daocatbot_2x1`[2] → `botmicandet_2x2`[4] ⇒ `haibotbanhsungbo_2x1`[2]  _[chatga Visual]_
-  3. `haibotbanhsungbo_2x1`[2] → `lonuongvuong02_3x3`[9] ⇒ `banhsungbo_2x1`[2] + `banhsungbo_2x1`[2]
-  4. `nhieubanhmacaron_1x2`[2] ⇄ `khaygiaytrong_1x2`[2] ⇒ `khaybanhmacaron_1x2`[2]
-- **Lời giải (3 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `canbot_2x1` lên `cucbotmi_1x1`
-  2. #2: kéo `daocatbot_2x1` lên `botmicandet_2x2`
-  3. #3: kéo `haibotbanhsungbo_2x1` lên `lonuongvuong02_3x3`
-  → còn 5 món lên bảng: `banhngotdanmach_2x2`[4], `banhsungbo_2x1`[2], `banhsungbo_2x1`[2], `khaygiaytrong_1x2`[2], `nhieubanhmacaron_1x2`[2] — 12/15 ô (dư 3)
+- **Khay 6x4:** `diatraicay_2x2`[4], `binhnuocrong_1x2`[2], `banhbun_2x1`[2], `diaxucxich_2x1`[2], `hopsuachua_1x1`[1], `banhsandwich_2x1`[2], `latchanh_1x1`[1], `batdautay_1x1`[1], `khoaitaychien_1x1`[1], `hopsotcachua_1x1`[1], `hopbanhquy_1x1`[1], `quatao_1x1`[1]  → tổng 19 ô
+- **Công thức (3):**
+  1. `diaxucxich_2x1` → `banhbun_2x1` ⇒ `hotdog_2x1`
+  2. `latchanh_1x1` → `binhnuocrong_1x2` ⇒ `binhnuocchanh_1x2`
+  3. `batdautay_1x1` → `hopsuachua_1x1` ⇒ `suachuadautay_1x1`
+- **Lời giải (3 lần ghép, 12 bước):** xem `Tools/solutions/sol_162.txt`
+
+## L163 · picnic-b — "Lunch Break" (Picnic)
+- **Bảng:** 18 ô — Grid_1 3x3, Grid_2 3x3
+- **Khay 6x5:** `osandwich_3x2`[6], `hopsalad_2x2`[4], `daongan_1x2`[2], `chainuocchanh_1x2`[2], `tuikhoaitay_1x2`[2], `chuoi_2x1`[2], `laxalach_1x1`[1], `latthitnguoi_1x1`[1], `hopnuocep_1x1`[1], `onghut_1x1`[1], `banhcupcake_1x1`[1], `trungluoc_1x1`[1], `khangiay_1x1`[1]  → tổng 25 ô
+- **Công thức (6):**
+  1. `daongan_1x2` → `osandwich_3x2` ⇒ `hailatsandwich_2x2`
+  2. `laxalach_1x1` → `hailatsandwich_2x2` ⇒ `sandwichxalach_2x2`
+  3. `latthitnguoi_1x1` → `sandwichxalach_2x2` ⇒ `sandwich_2x2`
+  4. `latthitnguoi_1x1` → `hailatsandwich_2x2` ⇒ `sandwichthitnguoi_2x2`
+  5. `laxalach_1x1` → `sandwichthitnguoi_2x2` ⇒ `sandwich_2x2`
+  6. `onghut_1x1` → `hopnuocep_1x1` ⇒ `hopnuocepcoong_1x1`
+- **Lời giải (4 lần ghép, 13 bước):** xem `Tools/solutions/sol_163.txt`
+
+## L164 · picnic-c — "Chill Cooler" (Picnic)
+- **Bảng:** 20 ô — Grid_1 5x4
+- **Khay 6x5:** `hopxoaiberrydau_2x2`[4], `binhtradao_1x2`[2], `sotmayonnaise_1x2`[2], `chaisoda_1x2`[2], `chainuocsuoi_1x2`[2], `banhmixalachcachua_3x1`[3], `diajambon_2x1`[2], `diakiwicat_1x1`[1], `miengduahau_2x1`[2], `xientraicay_2x1`[2], `khayda_1x1`[1], `kemque_1x1`[1], `lonnuocngot_1x1`[1], `hopsuachuauong_1x1`[1]  → tổng 26 ô
+- **Công thức (6):**
+  1. `diakiwicat_1x1` → `hopxoaiberrydau_2x2` ⇒ `hopxoaiberrydaukiwi_2x2`
+  2. `sotmayonnaise_1x2` → `banhmixalachcachua_3x1` ⇒ `banhmiruoisot_3x1`
+  3. `diajambon_2x1` → `banhmixalachcachua_3x1` ⇒ `banhminhandaydu_3x1`
+  4. `sotmayonnaise_1x2` → `banhminhandaydu_3x1` ⇒ `banhmikep_3x1`
+  5. `diajambon_2x1` → `banhmiruoisot_3x1` ⇒ `banhmikep_3x1`
+  6. `khayda_1x1` → `binhtradao_1x2` ⇒ `binhtradaoda_1x2`
+- **Lời giải (4 lần ghép, 14 bước):** xem `Tools/solutions/sol_164.txt`
+
+## L165 · picnic-d — "Sunset Treats" (Picnic)
+- **Bảng:** 20 ô — Grid_1 5x4
+- **Khay 6x6:** `lonuongvuong02_3x3`[9] (KHÓA), `banhbonglan_2x2`[4], `tuibatkem_1x2`[2], `canbot_2x1`[2], `cucbotmi_1x1`[1], `banhngotdanmach_2x2`[4], `daocatbot_2x1`[2], `nhieubanhmacaron_1x2`[2], `khaygiaytrong_1x2`[2], `amtra_1x2`[2], `tuitraloc_1x1`[1], `hopdautay_2x1`[2], `banhtart_1x1`[1], `hopmatong_1x1`[1]  → tổng 35 ô
+- **Công thức (6):**
+  1. `canbot_2x1` → `cucbotmi_1x1` ⇒ `botmicandet_2x2`
+  2. `daocatbot_2x1` → `botmicandet_2x2` ⇒ `haibotbanhsungbo_2x1`
+  3. `haibotbanhsungbo_2x1` → `lonuongvuong02_3x3` ⇒ `banhsungbo_2x1` + `banhsungbo_2x1`
+  4. `nhieubanhmacaron_1x2` → `khaygiaytrong_1x2` ⇒ `khaybanhmacaron_1x2`
+  5. `tuitraloc_1x1` → `amtra_1x2` ⇒ `amtrapha_1x2`
+  6. `tuibatkem_1x2` → `banhbonglan_2x2` ⇒ `banhkemtrangtri_2x2`
+- **Lời giải (6 lần ghép, 15 bước):** xem `Tools/solutions/sol_165.txt`
 
 ## stage_scenes_remote_scenes_assets__project_stagescenes_ab-newlevel_stage_ab-newlevel-bm.unity.bundle — "" ((ngoài lineup))
 - **Bảng:** 9 ô — Grid_1 3x3
@@ -3283,3 +3277,29 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   5. `keodeo_1x1`[1] → `coccacao_1x2`[2] ⇒ `coccacaokeodeo_1x2`[2]
 - **Lời giải (5 lần ghép):** xem `Tools/solutions/sol_171.txt`
   → còn 8 món lên bảng: `caythonghoanchinh_2x3`[6], `tatnoelcokeo_2x2`[4], `vongnguyetquecochuong_2x2`[4], `munoel_2x2`[4], `coccacaokeodeo_1x2`[2], `daykimtuyen_2x1`[2], `quathong_1x1`[1], `quachau_1x1`[1] — 24/24 ô (khít)
+
+## L172 · picnic-i — "Picnic Tray" (Picnic)
+- **Bảng:** 21 ô — Grid_1 6x4 (inactive: 4,3; 5,3; 5,2)
+- **Khay 6x5:** `banhwaffle_2x2`[4], `banhpie_2x2`[4], `binhnuoccam_1x2`[2] (dùng 2 lần), `binhgiunhiet_1x2`[2], `diabanhquygion_2x1`[2], `chumnho_2x1`[2], `cuondaonia_1x2`[2], `coctrong_1x1`[1], `coctrong_1x1`[1], `latphomai_1x1`[1], `lomutvietquat_1x1`[1], `hopkemtuoi_1x1`[1], `quaanhdao_1x1`[1], `banhpretzel_1x1`[1], `quale_1x1`[1], `quacam_1x1`[1]  → tổng 27 ô
+- **Công thức (5):**
+  1. `binhnuoccam_1x2` → `coctrong_1x1` ⇒ `cocnuoccam_1x1` + `binhnuoccam_1x2`
+  2. `latphomai_1x1` → `diabanhquygion_2x1` ⇒ `banhquyphomai_2x1`
+  3. `lomutvietquat_1x1` → `banhwaffle_2x2` ⇒ `banhwafflemut_2x2`
+  4. `hopkemtuoi_1x1` → `banhpie_2x2` ⇒ `banhpiekem_2x2`
+  5. `quaanhdao_1x1` → `banhpiekem_2x2` ⇒ `banhpieanhdao_2x2`
+- **Lời giải (6 lần ghép, 17 bước):** xem `Tools/solutions/sol_172.txt`
+
+## L173 · picnic-j — "Hiking Backpack" (Picnic)
+- **Bảng:** 26 ô — Grid_1 4x4, Grid_2 3x2 tag lanh, Grid_3 1x4
+- **Khay 6x6:** `hopcomnam_2x2`[4], `totsalad_2x2`[4], `tuikeodeo_2x2`[4], `cuongiaybac_1x2`[2] (dùng 3 lần), `quexien_1x2`[2], `binhlacsua_1x2`[2], `binhnuocthethao_1x2`[2], `ongnhom_1x2`[2], `quaxoai_1x1`[1], `viensui_1x1`[1], `banhburrito_2x1`[2], `banhmibotoi_2x1`[2], `thanhnangluong_2x1`[2], `khoailang_1x1`[1], `quabo_1x1`[1], `laronbien_1x1`[1], `lohatme_1x1`[1], `chaisottron_1x1`[1]  → tổng 35 ô
+- **Công thức (9):**
+  1. `laronbien_1x1` → `hopcomnam_2x2` ⇒ `hopcomnamrongbien_2x2`
+  2. `lohatme_1x1` → `hopcomnamrongbien_2x2` ⇒ `hopcomnamhoanchinh_2x2`
+  3. `cuongiaybac_1x2` → `banhburrito_2x1` ⇒ `burritogoi_2x1` + `cuongiaybac_1x2`
+  4. `cuongiaybac_1x2` → `banhmibotoi_2x1` ⇒ `banhmibotoigoi_2x1` + `cuongiaybac_1x2`
+  5. `cuongiaybac_1x2` → `khoailang_1x1` ⇒ `khoailanggoi_1x1` + `cuongiaybac_1x2`
+  6. `quexien_1x2` → `tuikeodeo_2x2` ⇒ `xienkeodeo_1x2` + `xienkeodeo_1x2`
+  7. `chaisottron_1x1` → `totsalad_2x2` ⇒ `totsaladtron_2x2`
+  8. `quaxoai_1x1` → `binhlacsua_1x2` ⇒ `binhsinhtoxoai_1x2`
+  9. `viensui_1x1` → `binhnuocthethao_1x2` ⇒ `binhnuocsui_1x2`
+- **Lời giải (9 lần ghép, 21 bước):** xem `Tools/solutions/sol_173.txt`
