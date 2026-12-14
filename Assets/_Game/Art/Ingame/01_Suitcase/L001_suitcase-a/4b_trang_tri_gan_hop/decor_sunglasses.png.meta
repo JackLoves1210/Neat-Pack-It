@@ -1,10 +1,7 @@
 fileFormatVersion: 2
-guid: caf574cdad4ca304abeb09bece456862
+guid: a7de78527dfb446d9ae808d484987cac
 TextureImporter:
-  internalIDToNameTable:
-  - first:
-      213: 1040275753803240924
-    second: decor_sunglasses_0
+  internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -111,34 +108,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites:
-    - serializedVersion: 2
-      name: decor_sunglasses_0
-      rect:
-        serializedVersion: 2
-        x: 1
-        y: 1
-        width: 373
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd5d4e5594dcf6e00800000000000000
-      internalID: 1040275753803240924
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
+    sprites: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: f3d9942c578d498a8484ae29f3e2ba04
     internalID: 0
     vertices: []
     indices: 

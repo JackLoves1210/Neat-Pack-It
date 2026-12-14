@@ -80,7 +80,71 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7cbec0d8b53b02d4e876af7343d15582, type: 3}
   - {fileID: 21300000, guid: 7799823b73452a14cac817a9240c2010, type: 3}
   - {fileID: 21300000, guid: 6c75d4ee55d8b7b468c925d32188582d, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: a1b58354de604fe1a9e2ee24097dcd58, type: 3}
+    pos: {x: -0.424, y: 0.403}
+    width: 0.514
+    rotation: 0
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 320a9d3874be4288911b9c6265857f31, type: 3}
+    pos: {x: -0.02, y: 0.519}
+    width: 0.31
+    rotation: 0
+    front: 0
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 0f126acfae364792916872eafb523706, type: 3}
+    pos: {x: 0.292, y: 0.533}
+    width: 0.312
+    rotation: 0
+    front: 0
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e6ff3e063c5e4860848c63c1b20a2ff1, type: 3}
+    pos: {x: 0.57, y: 0.2}
+    width: 0.267
+    rotation: 0
+    front: 0
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 584bf9f26206436e95b84e3cf6e670c0, type: 3}
+    pos: {x: -0.607, y: 0.08}
+    width: 0.203
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 163a96d347a44c72b71f512ca914af0b, type: 3}
+    pos: {x: -0.62, y: -0.161}
+    width: 0.278
+    rotation: 0
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 8a0905e86bb24237becaee0bfd4af4e5, type: 3}
+    pos: {x: 0.618, y: -0.029}
+    width: 0.306
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: f4cff98a8d50441f83bdd9a206937143, type: 3}
+    pos: {x: 0.565, y: -0.3}
+    width: 0.32
+    rotation: -45
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: be3b3629947bcdb4188df1de3497f776, type: 3}
   tagBadge: {fileID: 0}

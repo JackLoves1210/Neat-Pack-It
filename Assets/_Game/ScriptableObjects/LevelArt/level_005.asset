@@ -59,7 +59,55 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 0b3a6f43a9ac4f94bbc6efe75d1d575e, type: 3}
   - {fileID: 21300000, guid: 70cacba2eee20124d8878d56ad601f88, type: 3}
   - {fileID: 21300000, guid: 8eed8b7b59d44dd4f8598c21776d673f, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: ecf5a83b68ee4ee5916e60a0eaee4cda, type: 3}
+    pos: {x: -0.38, y: 0.5}
+    width: 0.62
+    rotation: 5
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 1ad63a3928174268a2ec9056fd142084, type: 3}
+    pos: {x: 0.55, y: 0.4}
+    width: 0.24
+    rotation: -20
+    front: 0
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 58d1a45038174cd49970324815ac2db9, type: 3}
+    pos: {x: 0.58, y: -0.05}
+    width: 0.3
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 7336ca9bc1844a31aa929c49452162a5, type: 3}
+    pos: {x: -0.6, y: -0.38}
+    width: 0.34
+    rotation: 0
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 49b83a477d214cab84ef9de7615aa1dd, type: 3}
+    pos: {x: 0.56, y: -0.42}
+    width: 0.26
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e88acbc98ea94f319ca0deb5bb9b9bec, type: 3}
+    pos: {x: 0.2, y: -0.58}
+    width: 0.25
+    rotation: -10
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 43c4b03710bec954484550dd77f68263, type: 3}
   tagBadge: {fileID: 0}

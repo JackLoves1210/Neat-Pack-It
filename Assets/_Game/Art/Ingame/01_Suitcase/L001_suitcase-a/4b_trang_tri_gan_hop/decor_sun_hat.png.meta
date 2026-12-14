@@ -1,10 +1,7 @@
 fileFormatVersion: 2
-guid: 67283db3d21ed9d4e91dd8df27fc04e5
+guid: eab30404a0b94f6ea37b81ca769f841b
 TextureImporter:
-  internalIDToNameTable:
-  - first:
-      213: 6585444547323063407
-    second: decor_sun_hat_0
+  internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -111,34 +108,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites:
-    - serializedVersion: 2
-      name: decor_sun_hat_0
-      rect:
-        serializedVersion: 2
-        x: 1
-        y: 1
-        width: 378
-        height: 356
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6c6933bce2346b50800000000000000
-      internalID: 6585444547323063407
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
+    sprites: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 0b40e7fc06ae490ea51f5cd27c9aafa4
     internalID: 0
     vertices: []
     indices: 

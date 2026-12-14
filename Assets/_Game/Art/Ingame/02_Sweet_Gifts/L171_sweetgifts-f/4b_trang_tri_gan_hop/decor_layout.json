@@ -1,0 +1,14 @@
+{
+  "_note": "Trang trí gắn vào hộp quà Noel lúc thắng (v4, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm hopquanoel.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Chồng hộp quà, người tuyết sau hộp; bánh gừng, kẹo gậy, ly sữa, đĩa bánh quy, dây đèn, đèn lồng, găng len trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
+  "items": [
+    {"sprite": "decor_presents", "x": -0.54, "y": 0.09, "width": 0.259, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_snowman", "x": 0.57, "y": 0.028, "width": 0.275, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_gingerbread", "x": -0.56, "y": -0.2, "width": 0.2, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_lantern", "x": 0.573, "y": -0.224, "width": 0.202, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_candy_cane", "x": -0.62, "y": -0.37, "width": 0.15, "rotation": 15.0, "front": true, "order": 2},
+    {"sprite": "decor_milk_glass", "x": -0.47, "y": -0.353, "width": 0.132, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_fairy_lights", "x": 0.13, "y": -0.46, "width": 0.46, "rotation": 0, "front": true, "order": 4},
+    {"sprite": "decor_cookie_plate", "x": -0.29, "y": -0.435, "width": 0.402, "rotation": 0, "front": true, "order": 5},
+    {"sprite": "decor_mittens", "x": 0.486, "y": -0.45, "width": 0.36, "rotation": 0, "front": true, "order": 6}
+  ]
+}

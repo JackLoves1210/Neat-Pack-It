@@ -1,0 +1,11 @@
+{
+  "_note": "Trang trí gắn vào vali tím hai ngăn lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm valinhohaingan.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Mũ lưỡi trai + thảm yoga sau góc trên-trái; móc hoa cúc ở quai trên; vợt ló sau mép phải, khăn + dây buộc tóc đè góc dưới-phải.",
+  "items": [
+    {"sprite": "decor_yoga_mat", "x": -0.168, "y": 0.398, "width": 0.13, "rotation": -20, "front": false, "order": 0},
+    {"sprite": "decor_baseball_cap", "x": -0.348, "y": 0.398, "width": 0.3, "rotation": 8, "front": false, "order": 1},
+    {"sprite": "decor_tennis_racket", "x": 0.472, "y": -0.201, "width": 0.16, "rotation": -20, "front": false, "order": 2},
+    {"sprite": "decor_daisy_charm", "x": 0.267, "y": 0.317, "width": 0.08, "rotation": 0, "front": true, "order": 0, "swing": 5, "hookX": 0.454, "hookY": 0.907},
+    {"sprite": "decor_towel", "x": 0.37, "y": -0.369, "width": 0.25, "rotation": -6, "front": true, "order": 1},
+    {"sprite": "decor_scrunchie", "x": 0.48, "y": -0.394, "width": 0.17, "rotation": 0, "front": true, "order": 2}
+  ]
+}

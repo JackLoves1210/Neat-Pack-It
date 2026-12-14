@@ -1,0 +1,10 @@
+{
+  "_note": "Trang trí gắn vào vali vịt lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm valiconvit.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Hai cụm chéo: gối cổ + vé sau chỗ khuyết trên-trái (vịt của khung đè lên); ô ló sau mép phải, mũ bucket + thẻ vịt đè góc dưới-phải.",
+  "items": [
+    {"sprite": "decor_boarding_pass", "x": -0.15, "y": 0.37, "width": 0.22, "rotation": -14, "front": false, "order": 0},
+    {"sprite": "decor_neck_pillow", "x": -0.36, "y": 0.25, "width": 0.3, "rotation": 10, "front": false, "order": 1},
+    {"sprite": "decor_umbrella", "x": 0.51, "y": -0.19, "width": 0.17, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_bucket_hat", "x": 0.38, "y": -0.5, "width": 0.32, "rotation": 4, "front": true, "order": 0},
+    {"sprite": "decor_duck_tag", "x": 0.535, "y": -0.115, "width": 0.11, "rotation": 0, "front": true, "order": 1, "swing": 5, "hookX": 0.612, "hookY": 0.876}
+  ]
+}

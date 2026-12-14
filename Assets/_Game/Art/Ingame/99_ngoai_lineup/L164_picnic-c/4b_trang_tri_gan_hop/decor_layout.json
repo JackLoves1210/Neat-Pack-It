@@ -1,0 +1,12 @@
+{
+  "_note": "Trang trí gắn vào thùng giữ lạnh lúc thắng (v4, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm thunggiulanh.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau thùng; order lớn vẽ trên. Cuộn khăn, mũ rơm, bóng bãi biển, xô đá sau thùng; kính râm, kem ốc quế, chanh vàng chanh xanh trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
+  "items": [
+    {"sprite": "decor_towel_roll", "x": -0.55, "y": 0.22, "width": 0.4, "rotation": 25.0, "front": false, "order": 0},
+    {"sprite": "decor_sun_hat", "x": 0.5, "y": 0.3, "width": 0.64, "rotation": -25.0, "front": false, "order": 1},
+    {"sprite": "decor_beach_ball", "x": 0.582, "y": -0.314, "width": 0.385, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_ice_bucket", "x": -0.585, "y": -0.17, "width": 0.382, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_sunglasses", "x": -0.47, "y": -0.499, "width": 0.354, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_ice_cream", "x": 0.497, "y": -0.378, "width": 0.187, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_lemon_lime", "x": 0.35, "y": -0.514, "width": 0.29, "rotation": 0, "front": true, "order": 2}
+  ]
+}

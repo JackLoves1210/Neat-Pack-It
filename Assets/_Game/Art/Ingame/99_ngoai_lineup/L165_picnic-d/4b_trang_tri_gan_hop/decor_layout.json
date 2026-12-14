@@ -1,0 +1,12 @@
+{
+  "_note": "Trang trí gắn vào hộp tráng miệng lúc thắng (v3, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm hoptrangmieng.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Tháp bánh, lọ hoa hồng, bình kem sau hộp; khăn ren, tách trà, hũ đường, giỏ dâu trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
+  "items": [
+    {"sprite": "decor_cake_stand", "x": -0.528, "y": 0.312, "width": 0.46, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_rose_vase", "x": 0.5, "y": 0.326, "width": 0.41, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_cream_jug", "x": 0.61, "y": -0.009, "width": 0.296, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_lace_napkins", "x": -0.63, "y": -0.42, "width": 0.345, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_teacup", "x": -0.613, "y": -0.16, "width": 0.315, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_sugar_bowl", "x": 0.705, "y": -0.22, "width": 0.235, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_strawberry_basket", "x": 0.6, "y": -0.42, "width": 0.336, "rotation": 0, "front": true, "order": 3}
+  ]
+}

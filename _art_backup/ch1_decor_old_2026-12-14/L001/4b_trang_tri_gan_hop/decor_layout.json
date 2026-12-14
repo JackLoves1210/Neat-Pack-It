@@ -1,0 +1,10 @@
+{
+  "_note": "Trang trí gắn vào vali lúc thắng (v3, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm valivintage.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Hai cụm chéo: hộ chiếu + kính râm sau góc trên-trái; mũ cói + túi hoa đè góc dưới-phải; nơ kèm thẻ ở quai.",
+  "items": [
+    {"sprite": "decor_passport", "x": -0.32, "y": 0.37, "width": 0.16, "rotation": 8, "front": false, "order": 0},
+    {"sprite": "decor_sunglasses", "x": -0.2, "y": 0.35, "width": 0.27, "rotation": -4, "front": false, "order": 1},
+    {"sprite": "decor_sun_hat", "x": 0.5, "y": -0.25, "width": 0.3, "rotation": -8, "front": true, "order": 0},
+    {"sprite": "decor_flower_pouch", "x": 0.33, "y": -0.33, "width": 0.25, "rotation": 4, "front": true, "order": 1},
+    {"sprite": "decor_handle_bow_tag", "x": -0.015, "y": -0.391, "width": 0.26, "rotation": 0, "front": true, "order": 2, "swing": 5, "hookX": 0.55, "hookY": 0.8}
+  ]
+}

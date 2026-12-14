@@ -1,10 +1,14 @@
 {
-  "_note": "Trang trí gắn vào vali hồng mùa đông lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm valimuadong.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Mũ len + chụp tai sau góc trên-phải; thẻ bông tuyết ở quai; bình giữ nhiệt + quả cầu tuyết đè góc dưới-trái.",
+  "_note": "Trang trí gắn vào vali hồng mùa đông lúc thắng (làm lại v3, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm valimuadong.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Chăn kẻ ô, chụp tai, bình giữ nhiệt, giày trượt băng sau vali; cành thông, cốc ca cao, xe trượt, ủng lông, kính trượt tuyết trước. Không có món treo.",
   "items": [
-    {"sprite": "decor_earmuffs", "x": 0.467, "y": 0.452, "width": 0.3, "rotation": -20, "front": false, "order": 0},
-    {"sprite": "decor_beanie", "x": 0.286, "y": 0.605, "width": 0.3, "rotation": -8, "front": false, "order": 1},
-    {"sprite": "decor_snowflake_tag", "x": 0.114, "y": 0.435, "width": 0.1, "rotation": 0, "front": true, "order": 0, "swing": 5, "hookX": 0.415, "hookY": 0.92},
-    {"sprite": "decor_thermos", "x": -0.495, "y": -0.45, "width": 0.22, "rotation": 6, "front": true, "order": 1},
-    {"sprite": "decor_snow_globe", "x": -0.32, "y": -0.529, "width": 0.2, "rotation": 0, "front": true, "order": 2}
+    {"sprite": "decor_blanket", "x": 0.551, "y": 0.12, "width": 0.41, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_earmuffs", "x": -0.5, "y": 0.246, "width": 0.375, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_thermos", "x": -0.581, "y": -0.176, "width": 0.229, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_ice_skates", "x": 0.62, "y": -0.17, "width": 0.387, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_pine_sprig", "x": -0.678, "y": -0.325, "width": 0.24, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_cocoa_mug", "x": -0.55, "y": -0.44, "width": 0.246, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_sled", "x": -0.58, "y": -0.66, "width": 0.547, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_snow_boots", "x": 0.63, "y": -0.5, "width": 0.35, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_goggles", "x": 0.48, "y": -0.74, "width": 0.34, "rotation": -8, "front": true, "order": 4}
   ]
 }

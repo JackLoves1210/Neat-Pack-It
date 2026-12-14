@@ -101,7 +101,79 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b30ce138042ca51499360363fa3441bf, type: 3}
   - {fileID: 21300000, guid: e5e62a8c4dfcf944ba5434d3823103f8, type: 3}
   - {fileID: 21300000, guid: eebca0dbfdaf75949bdd4dff3f77a371, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 9d56df1d87134cdab8ec1eee5c0a4526, type: 3}
+    pos: {x: -0.55, y: 0.32}
+    width: 0.4
+    rotation: 0
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 5e06b79812a94a4bb512bb21b87717c6, type: 3}
+    pos: {x: -0.6, y: -0.04}
+    width: 0.343
+    rotation: 14
+    front: 0
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: a435a95f3b3a4bb1bb261c9e2ab6fec7, type: 3}
+    pos: {x: 0.4, y: 0.54}
+    width: 0.6
+    rotation: -22
+    front: 0
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: b7057ea4a7b147339eb6d28ba0a3e51f, type: 3}
+    pos: {x: 0.58, y: -0.01}
+    width: 0.3
+    rotation: 0
+    front: 0
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 1f2e79aa13274577b6d92297ff64658a, type: 3}
+    pos: {x: 0.62, y: -0.395}
+    width: 0.42
+    rotation: 0
+    front: 0
+    order: 4
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: a97c2bb6c1424e17be168a12265a29bb, type: 3}
+    pos: {x: -0.606, y: -0.29}
+    width: 0.276
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: bca7eea8dc034afbbbaa518363445461, type: 3}
+    pos: {x: -0.51, y: -0.505}
+    width: 0.26
+    rotation: 0
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 894157bfb3054397b8a890aa57f02f40, type: 3}
+    pos: {x: -0.336, y: -0.65}
+    width: 0.295
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e6373402af164bd49f6a081569ae1a84, type: 3}
+    pos: {x: 0.477, y: -0.6}
+    width: 0.394
+    rotation: 0
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 4c4a709a3866e214a87d012023dadfcb, type: 3}
   tagBadge: {fileID: 21300000, guid: 4217b82f43a3a4245a025460ca000071, type: 3}

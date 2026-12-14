@@ -1,0 +1,12 @@
+{
+  "_note": "Trang trí gắn vào hộp trái tim lúc thắng (v5, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm hoptraitim.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Hoa hồng cành dài, đôi ly sau hộp; gấu bông, hũ kẹo, cuộn ruy băng, hộp dâu, chồng thư trước. Không món nào hình trái tim. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
+  "items": [
+    {"sprite": "decor_roses", "x": -0.5, "y": 0.24, "width": 0.36, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_glasses", "x": 0.52, "y": 0.0, "width": 0.3, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_teddy_bear", "x": -0.515, "y": -0.18, "width": 0.256, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_candy_jar", "x": -0.35, "y": -0.326, "width": 0.207, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_strawberry_box", "x": 0.435, "y": -0.348, "width": 0.395, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_ribbon_spool", "x": -0.27, "y": -0.49, "width": 0.31, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_letters", "x": 0.302, "y": -0.514, "width": 0.343, "rotation": 5.0, "front": true, "order": 4}
+  ]
+}
