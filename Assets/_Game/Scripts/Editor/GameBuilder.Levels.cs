@@ -508,6 +508,7 @@ public static partial class GameBuilder
         art.overlays = new LevelArtSO.Overlay[0];
         art.winPhoto = dir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/8_anh_thang_that/{model.stageId}.png") : null;
         art.winDecor = AllSprites(dir, "4_trang_tri_khi_thang");
+        art.winDecorFixed = LoadFixedDecor(dir);
 
         var blocks = new List<LevelArtSO.BlockArt>();
         foreach (var def in model.defs)
@@ -618,6 +619,42 @@ public static partial class GameBuilder
         if (files.Length < 2) return null;
         System.Array.Sort(files, string.CompareOrdinal);
         return AssetDatabase.LoadAssetAtPath<Sprite>(files[1].Replace('\\', '/'));
+    }
+
+    const string FixedDecorDir = "4b_trang_tri_gan_hop";
+
+    [System.Serializable] class FixedDecorJson
+    {
+        public string sprite; public float x, y, width, rotation; public bool front; public int order;
+        public float swing, hookX = 0.5f, hookY = 0.95f;
+    }
+    [System.Serializable] class FixedDecorFile { public FixedDecorJson[] items; }
+
+    /// <summary>
+    /// Trang trí gắn cố định vào hộp lúc thắng: {dir}/4b_trang_tri_gan_hop/decor_layout.json
+    /// ({"items":[{"sprite":"decor_map","x":0.44,"y":0.38,"width":0.23,"rotation":-15,"front":false,"order":0}, ...]}),
+    /// món treo thêm "swing" (độ đung đưa) và "hookX"/"hookY" (điểm móc trong ảnh, tỉ lệ từ góc dưới-trái; mặc định 0.5/0.95),
+    /// toạ độ / bề rộng theo bề ngang thân hộp, gốc = tâm hộp. Không có file thì trả rỗng (dùng winDecor tự rải).
+    /// </summary>
+    static LevelArtSO.FixedDecor[] LoadFixedDecor(string dir)
+    {
+        string path = dir != null ? $"{dir}/{FixedDecorDir}/decor_layout.json" : null;
+        if (path == null || !File.Exists(path)) return new LevelArtSO.FixedDecor[0];
+        var file = JsonUtility.FromJson<FixedDecorFile>(File.ReadAllText(path));
+        var list = new List<LevelArtSO.FixedDecor>();
+        if (file?.items != null)
+            foreach (var it in file.items)
+            {
+                var s = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{FixedDecorDir}/{it.sprite}.png");
+                if (s == null) { Debug.LogWarning($"[{GameInfo.Name}] {path}: thiếu sprite '{it.sprite}'"); continue; }
+                list.Add(new LevelArtSO.FixedDecor
+                {
+                    sprite = s, pos = new Vector2(it.x, it.y), width = it.width,
+                    rotation = it.rotation, front = it.front, order = it.order,
+                    swing = it.swing, hook = new Vector2(it.hookX, it.hookY),
+                });
+            }
+        return list.ToArray();
     }
 
     static Sprite[] AllSprites(string dir, string sub)

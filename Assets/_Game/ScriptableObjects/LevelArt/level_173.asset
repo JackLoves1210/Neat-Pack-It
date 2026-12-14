@@ -43,6 +43,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 62196edee34d86c4c98a62165dc14d0c, type: 3}
   - defId: hopcomnamhoanchinh_2x2
     sprite: {fileID: 21300000, guid: 1d309163f509ea14eb4cb79c3636bf6c, type: 3}
+  - defId: hopcomnamhatme_2x2
+    sprite: {fileID: 21300000, guid: b0cb8c2f321c40cc8388d1fe9d390e5e, type: 3}
   - defId: cuongiaybac_1x2
     sprite: {fileID: 21300000, guid: d8c536bbf034b944a95cdb06add89fe1, type: 3}
   - defId: banhburrito_2x1
@@ -99,6 +101,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b30ce138042ca51499360363fa3441bf, type: 3}
   - {fileID: 21300000, guid: e5e62a8c4dfcf944ba5434d3823103f8, type: 3}
   - {fileID: 21300000, guid: eebca0dbfdaf75949bdd4dff3f77a371, type: 3}
+  winDecorFixed: []
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 4c4a709a3866e214a87d012023dadfcb, type: 3}
   tagBadge: {fileID: 21300000, guid: 4217b82f43a3a4245a025460ca000071, type: 3}

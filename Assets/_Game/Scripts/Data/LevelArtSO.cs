@@ -65,6 +65,30 @@ public class LevelArtSO : ScriptableObject
     [Tooltip("Đồ trang trí bay vào quanh bàn lúc thắng (art 4_trang_tri_khi_thang). Vị trí do WinSequence tự xếp.")]
     public Sprite[] winDecor = new Sprite[0];
 
+    /// <summary>Một món trang trí gắn cố định vào hộp lúc thắng. Toạ độ / bề rộng tính theo bề ngang hộp (W), gốc = tâm hộp, y lên.</summary>
+    [System.Serializable]
+    public class FixedDecor
+    {
+        public Sprite sprite;
+        [Tooltip("Tâm món so với tâm hộp, theo bề ngang hộp")]
+        public Vector2 pos;
+        [Tooltip("Bề rộng món, theo bề ngang hộp")]
+        public float width = 0.25f;
+        [Tooltip("Góc xoay (độ, dương = ngược chiều kim đồng hồ)")]
+        public float rotation;
+        [Tooltip("true = đè lên hộp (lớp trước); false = nằm sau hộp, ló ra từ mép sau")]
+        public bool front;
+        [Tooltip("Thứ tự trong lớp: lớn hơn vẽ trên")]
+        public int order;
+        [Tooltip("Món treo (thẻ, móc khoá): đung đưa ± bấy nhiêu độ quanh điểm móc. 0 = đứng yên")]
+        public float swing;
+        [Tooltip("Điểm móc trong ảnh (tỉ lệ từ góc dưới-trái): vòng / dây treo vào quai, khoá")]
+        public Vector2 hook = new Vector2(0.5f, 0.95f);
+    }
+
+    [Tooltip("Có thì màn thắng dùng bộ này (gắn cố định vào hộp, art 4b_trang_tri_gan_hop + decor_layout.json) thay cho winDecor tự rải.")]
+    public FixedDecor[] winDecorFixed = new FixedDecor[0];
+
     [Tooltip("Hệ số phóng đồ trang trí lúc thắng. Khung có ảnh to (tỉ lệ world/pixel nhỏ) thì tăng lên để món không bị bé.")]
     public float winDecorScale = 1f;
 

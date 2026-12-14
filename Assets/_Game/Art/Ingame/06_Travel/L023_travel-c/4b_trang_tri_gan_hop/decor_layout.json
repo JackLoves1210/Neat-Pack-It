@@ -1,0 +1,11 @@
+{
+  "_note": "Trang trí gắn vào vali bạc hà đi biển lúc thắng (v1, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm validulich2.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Khăn cuộn + dép tông sau góc trên-trái; móc vỏ sò ở quai trái; kem chống nắng + bóng biển + sao biển đè góc dưới-phải.",
+  "items": [
+    {"sprite": "decor_beach_towel", "x": -0.389, "y": 0.439, "width": 0.3, "rotation": -40, "front": false, "order": 0},
+    {"sprite": "decor_flip_flops", "x": -0.226, "y": 0.521, "width": 0.27, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_shell_charm", "x": -0.46, "y": -0.362, "width": 0.1, "rotation": 0, "front": true, "order": 0, "hookX": 0.547, "hookY": 0.903, "swing": 5},
+    {"sprite": "decor_sunscreen", "x": 0.54, "y": -0.458, "width": 0.13, "rotation": -6, "front": true, "order": 1},
+    {"sprite": "decor_beach_ball", "x": 0.43, "y": -0.511, "width": 0.2, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_starfish", "x": 0.557, "y": -0.581, "width": 0.15, "rotation": 12, "front": true, "order": 3}
+  ]
+}

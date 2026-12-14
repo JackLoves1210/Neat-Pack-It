@@ -49,6 +49,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: fa7d67f4555b4fe498774c9ef6e10db1, type: 3}
   - defId: tuivaidungdotrangdiem_2x1
     sprite: {fileID: 21300000, guid: eb5593ae6b192b24bbebe6c29831d57f, type: 3}
+  - defId: tuivaidungdotrangdiemthieuphan_2x1
+    sprite: {fileID: 21300000, guid: 053d9427846f4c76b8d48b7d3ac15042, type: 3}
+  - defId: tuivaidunghopphanma_2x1
+    sprite: {fileID: 21300000, guid: 03ef9d093f0946e09911e6dc222d1256, type: 3}
   - defId: chaixitkhumuigiaykhongnap_2x1
     sprite: {fileID: 21300000, guid: d7e765dc7032ee647b7afabd7cf653e4, type: 3}
   - defId: napchaixit_1x1
@@ -68,6 +72,55 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 667d1d12eaba1774c9a333f93f126919, type: 3}
   - {fileID: 21300000, guid: 23906b1da7a306645bc70b253e08c40d, type: 3}
   - {fileID: 21300000, guid: c142794c26b059044947318920cdb836, type: 3}
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 20f6650b841f4c62bff85ae4b2ad3755, type: 3}
+    pos: {x: -0.168, y: 0.398}
+    width: 0.13
+    rotation: -20
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 2e9f15475b7c4214a52151392f9e9077, type: 3}
+    pos: {x: -0.348, y: 0.398}
+    width: 0.3
+    rotation: 8
+    front: 0
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 9dbb5ec9dc064b80a3d2c7f1362a345e, type: 3}
+    pos: {x: 0.472, y: -0.201}
+    width: 0.16
+    rotation: -20
+    front: 0
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 881fb0e557c84cc1bdac40c91f31aebd, type: 3}
+    pos: {x: 0.267, y: 0.317}
+    width: 0.08
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 5
+    hook: {x: 0.454, y: 0.907}
+  - sprite: {fileID: 21300000, guid: 6e26dc8d609e4785899b1ab256ca04e7, type: 3}
+    pos: {x: 0.37, y: -0.369}
+    width: 0.25
+    rotation: -6
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 429eff727a12407d91301d44cff52e43, type: 3}
+    pos: {x: 0.48, y: -0.394}
+    width: 0.17
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: bf245ff103cce6f4588015513e137aaa, type: 3}
   tagBadge: {fileID: 0}

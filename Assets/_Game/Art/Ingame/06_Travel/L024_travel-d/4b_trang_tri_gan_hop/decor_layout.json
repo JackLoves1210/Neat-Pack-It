@@ -1,0 +1,11 @@
+{
+  "_note": "Trang trí gắn vào vali đào dạo phố chụp ảnh lúc thắng (v1, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm validulich.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên; swing/hookX/hookY = món treo đung đưa quanh điểm móc. Ảnh polaroid + bản đồ sau góc trên-trái; thẻ hoa treo ở quai; trà sữa + cuộn phim đè góc dưới-phải.",
+  "items": [
+    {"sprite": "decor_city_map", "x": -0.121, "y": 0.322, "width": 0.18, "rotation": -5, "front": false, "order": 0},
+    {"sprite": "decor_polaroid_towers", "x": -0.374, "y": 0.332, "width": 0.15, "rotation": 10, "front": false, "order": 1},
+    {"sprite": "decor_polaroid_building", "x": -0.247, "y": 0.343, "width": 0.15, "rotation": -3, "front": false, "order": 2},
+    {"sprite": "decor_flower_tag", "x": 0.29, "y": 0.277, "width": 0.05, "rotation": 0, "front": true, "order": 0, "hookX": 0.485, "hookY": 0.912, "swing": 5},
+    {"sprite": "decor_bubble_tea", "x": 0.5, "y": -0.257, "width": 0.13, "rotation": -5, "front": true, "order": 1},
+    {"sprite": "decor_film_roll", "x": 0.437, "y": -0.338, "width": 0.12, "rotation": 0, "front": true, "order": 2}
+  ]
+}

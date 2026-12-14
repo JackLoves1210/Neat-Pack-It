@@ -100,7 +100,15 @@ public class WinSequence : MonoBehaviour
 
         Bounds frame = board.ContentBounds(false);
         float ring = Mathf.Max(board.CellSize * decorRingCells, frame.size.x * decorRingBox);
-        float focusTime = FocusCamera(cam, frame, PhotoSize(frame, photoAspect, ring), board);
+        float wScale = camWidthScale, hScale = camHeightScale;
+        if (art != null && art.winDecorFixed != null && art.winDecorFixed.Length > 0)
+        {
+            // Trang trí gắn vào hộp: biết trước chỗ từng món -> ôm sát hộp + trang trí, zoom vào gần.
+            frame = FixedDecorBounds(board, art, frame);
+            ring = 0f;
+            wScale = fixedCamWidthScale; hScale = fixedCamHeightScale;
+        }
+        float focusTime = FocusCamera(cam, frame, PhotoSize(frame, photoAspect, ring), board, wScale, hScale);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
         Rect photoWorld = PhotoRect(frame, photoAspect, cam, ring);
         float duration = SpawnDecor(board, art, frame, cam, photoWorld);
@@ -146,7 +154,8 @@ public class WinSequence : MonoBehaviour
         {
             if (go == null) continue;
             go.transform.DOKill();
-            var sr = go.GetComponent<SpriteRenderer>();
+            DOTween.Kill(go.transform);   // chuỗi đung đưa của món treo (SetTarget transform)
+            var sr = go.GetComponentInChildren<SpriteRenderer>();   // món treo: ảnh nằm ở object con
             if (sr != null) sr.DOKill();
             Destroy(go);
         }
@@ -175,7 +184,7 @@ public class WinSequence : MonoBehaviour
     /// Lia + zoom camera về hộp: hộp nằm giữa theo chiều ngang, hơi cao hơn tâm màn để chừa chỗ cho nút chụp.
     /// Chỉ zoom vào và kẹp trong vùng nền phủ (khung thiết kế) nên không lộ mép nền. Trả về thời gian lia.
     /// </summary>
-    float FocusCamera(Camera cam, Bounds frame, Vector2 photo, PuzzleBoardView board)
+    float FocusCamera(Camera cam, Bounds frame, Vector2 photo, PuzzleBoardView board, float widthScale, float heightScale)
     {
         if (cam == null || !cam.orthographic || camFocusTime <= 0f) return 0f;
         RestoreCamera();
@@ -183,7 +192,7 @@ public class WinSequence : MonoBehaviour
         Vector3 curPos = cam.transform.position;
         // Khung nhìn phải chứa trọn khung ảnh (hộp + vành đồ trang trí): đủ ngang, và đủ cao phía trên nút chụp.
         // Hộp to thì camera lùi ra (nền được giãn theo cho kín), hộp nhỏ thì zoom vào như cũ.
-        float size = Mathf.Max(frame.size.x * camWidthScale / (2f * aspect), frame.size.y * camHeightScale * 0.5f);
+        float size = Mathf.Max(frame.size.x * widthScale / (2f * aspect), frame.size.y * heightScale * 0.5f);
         float fitW = photo.x * 0.5f / 0.95f / aspect;
         float fitH = photo.y * 0.5f / (2f * Mathf.Min(1f - camBoxViewportY, camBoxViewportY - 0.14f) * 0.96f);
         size = Mathf.Max(Mathf.Min(size, curSize), fitW, fitH);
@@ -236,6 +245,7 @@ public class WinSequence : MonoBehaviour
     /// <summary>Xếp + cho từng món bay vào. Trả về thời gian tới lúc món cuối hiện xong.</summary>
     float SpawnDecor(PuzzleBoardView board, LevelArtSO art, Bounds frame, Camera cam, Rect photo)
     {
+        if (art != null && art.winDecorFixed != null && art.winDecorFixed.Length > 0) return SpawnFixedDecor(board, art, frame);
         if (art == null || art.winDecor == null || art.winDecor.Length == 0 || cam == null) return 0f;
 
         // Cùng tỉ lệ pixel -> world với hộp (art vẽ chung một cỡ), kẹp theo kích thước ô.
@@ -329,6 +339,121 @@ public class WinSequence : MonoBehaviour
             DOVirtual.DelayedCall(delay, () => SoundManager.Play(pop)).SetTarget(go.transform);
             spawned.Add(go);
             t = delay + decorPop;
+        }
+        return t;
+    }
+
+    [Header("Trang trí gắn cố định (winDecorFixed)")]
+    [Tooltip("Order lớp sau: dưới hộp (-60), trên nền (-100). Cộng thêm FixedDecor.order")]
+    public int fixedBackOrder = -80;
+    [Tooltip("Order lớp trước: trên mép trước hộp (40), dưới FX (50). Cộng thêm FixedDecor.order")]
+    public int fixedFrontOrder = 45;
+    [Tooltip("Quãng rơi lúc xuất hiện, theo bề ngang hộp")]
+    public float fixedDrop = 0.08f;
+    [Tooltip("Thời gian rơi + mờ dần của một món (s)")]
+    public float fixedFall = 0.5f;
+    [Tooltip("Món sau bắt đầu sau món trước bấy nhiêu giây")]
+    public float fixedStagger = 0.14f;
+    [Tooltip("Bề ngang khung nhìn so với (hộp + trang trí gắn cố định): nhỏ = zoom sát hơn")]
+    public float fixedCamWidthScale = 1.08f;
+    [Tooltip("Bề cao khung nhìn so với (hộp + trang trí gắn cố định), chừa chỗ cho nút chụp")]
+    public float fixedCamHeightScale = 2.0f;
+
+    /// <summary>Thân hộp (sprite khung chứa, order -60); không có thì frame.</summary>
+    static Bounds BoxBody(PuzzleBoardView board, Bounds frame)
+    {
+        foreach (var sr in board.GetComponentsInChildren<SpriteRenderer>(false))
+            if (sr.sprite != null && sr.sortingOrder == -60) return sr.bounds;
+        return frame;
+    }
+
+    /// <summary>Hộp + mọi món trang trí gắn cố định (theo chỗ sẽ đặt, có tính góc xoay).</summary>
+    Bounds FixedDecorBounds(PuzzleBoardView board, LevelArtSO art, Bounds frame)
+    {
+        Bounds body = BoxBody(board, frame), all = frame;
+        float W = body.size.x;
+        foreach (var d in art.winDecorFixed)
+        {
+            if (d == null || d.sprite == null) continue;
+            float k = d.width * W / Mathf.Max(0.01f, d.sprite.bounds.size.x);
+            Vector2 half = (Vector2)d.sprite.bounds.size * k * 0.5f;
+            float a = d.rotation * Mathf.Deg2Rad, ca = Mathf.Abs(Mathf.Cos(a)), sa = Mathf.Abs(Mathf.Sin(a));
+            var ext = new Vector3(half.x * ca + half.y * sa, half.x * sa + half.y * ca, 0f);
+            all.Encapsulate(new Bounds((Vector3)((Vector2)body.center + d.pos * W), ext * 2f));
+        }
+        return all;
+    }
+
+    /// <summary>
+    /// Bộ trang trí gắn vào hộp (bố cục trong decor_layout.json): lần lượt từng món mờ dần hiện ra và rơi nhẹ xuống
+    /// đúng chỗ (lớp sau trước, rồi lớp trước). Không món nào bay từ xa vào. Trả về thời gian tới lúc món cuối hiện xong.
+    /// </summary>
+    float SpawnFixedDecor(PuzzleBoardView board, LevelArtSO art, Bounds frame)
+    {
+        // Gốc toạ độ = thân hộp (sprite khung chứa), không tính lưới / mép trước.
+        Bounds body = BoxBody(board, frame);
+        float W = body.size.x;
+        Vector2 c = body.center;
+
+        var list = new List<LevelArtSO.FixedDecor>();
+        foreach (var d in art.winDecorFixed) if (d != null && d.sprite != null) list.Add(d);
+        // Lớp sau trước, rồi lớp trước; trong lớp theo order (sau ra trước).
+        list.Sort((a, b) => a.front != b.front ? a.front.CompareTo(b.front) : a.order.CompareTo(b.order));
+
+        float t = 0f;
+        int i = 0;
+        foreach (var d in list)
+        {
+            var go = new GameObject("WinDecor_" + d.sprite.name);
+            go.transform.SetParent(board.transform, false);
+            Vector3 pos = c + d.pos * W;
+            pos.z = 0f;
+            float k = d.width * W / Mathf.Max(0.01f, d.sprite.bounds.size.x);
+            Vector3 target = new Vector3(k, k, 1f);
+            var rot = Quaternion.Euler(0f, 0f, d.rotation);
+            // Món treo: go đặt ở điểm móc (xoay quanh đó để đung đưa), ảnh là con dời sao cho điểm móc trùng go.
+            // x/y trong json vẫn là tâm ảnh: món nằm đúng chỗ cũ, điểm móc chỉ đổi tâm xoay.
+            Transform visual = go.transform;
+            if (d.swing > 0f)
+            {
+                var b = d.sprite.bounds;
+                Vector3 hookLocal = b.min + Vector3.Scale(b.size, (Vector3)d.hook) - b.center;
+                pos += rot * (hookLocal * k);
+                visual = new GameObject("art").transform;
+                visual.SetParent(go.transform, false);
+                visual.localPosition = -(hookLocal + b.center) * k;
+                visual.localScale = target;
+                target = Vector3.one;
+            }
+            go.transform.position = pos;
+            go.transform.rotation = rot;
+            var sr = visual.gameObject.AddComponent<SpriteRenderer>();
+            sr.sprite = d.sprite;
+            sr.sortingOrder = (d.front ? fixedFrontOrder : fixedBackOrder) + d.order;
+            // Mờ dần hiện ra + rơi nhẹ từ trên xuống đúng chỗ (lớp sau rơi xuống sau mép hộp, lớp trước đè lên).
+            float delay = i * fixedStagger;
+            go.transform.localScale = target;
+            go.transform.position = pos + Vector3.up * fixedDrop * W;
+            if (d.swing > 0f)
+            {
+                // Rơi xuống thì lắc mạnh rồi dịu dần về nhịp đung đưa nhẹ quanh góc gốc (chạy tới lúc dọn màn thắng).
+                float baseZ = d.rotation, amp = d.swing;
+                var swingSeq = DOTween.Sequence().SetTarget(go.transform).SetDelay(delay + fixedFall * 0.7f);
+                swingSeq.Append(go.transform.DOLocalRotate(new Vector3(0f, 0f, baseZ + amp * 1.8f), 0.22f).SetEase(Ease.OutSine));
+                swingSeq.Append(go.transform.DOLocalRotate(new Vector3(0f, 0f, baseZ - amp * 1.2f), 0.4f).SetEase(Ease.InOutSine));
+                swingSeq.Append(go.transform.DOLocalRotate(new Vector3(0f, 0f, baseZ + amp), 0.6f).SetEase(Ease.InOutSine));
+                swingSeq.OnComplete(() => go.transform
+                    .DOLocalRotate(new Vector3(0f, 0f, baseZ - amp), 1.4f).SetEase(Ease.InOutSine)
+                    .SetLoops(-1, LoopType.Yoyo).SetTarget(go.transform));
+            }
+            sr.color = new Color(1f, 1f, 1f, 0f);
+            go.transform.DOMove(pos, fixedFall).SetEase(Ease.OutQuad).SetDelay(delay);
+            sr.DOFade(1f, fixedFall * 0.8f).SetEase(Ease.OutSine).SetDelay(delay);
+            SFXType pop = SFXType.DecorPop1 + (i % 3);
+            DOVirtual.DelayedCall(delay, () => SoundManager.Play(pop)).SetTarget(go.transform);
+            spawned.Add(go);
+            t = delay + fixedFall;
+            i++;
         }
         return t;
     }
