@@ -21,12 +21,16 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 ## L2 · suitcase-b — "Dreamy Getaway" (Suitcase)
 - **Bảng:** 12 ô — Grid_1 2x3; Grid_2 2x3
 - **Khay 5x4:** `hopgiaythethaothieumotchiec_2x2`[4], `chongaovay_2x2`[4], `giaythethaobenphai_1x2`[2], `tuivaidungdotrangdiemmo_2x1`[2], `dotrangdiemthieuphan_2x1`[2], `hopphanma_1x1`[1], `chaixitkhumuigiaykhongnap_2x1`[2], `napchaixit_1x1`[1]  → tổng 18 ô
-- **Công thức (4/4 dùng được):**
+- **Công thức (8/8 dùng được; #2→#3, #5→#6 và #7→#8 là ba thứ tự cho cùng một kết quả):**
   1. `giaythethaobenphai_1x2`[2] → `hopgiaythethaothieumotchiec_2x2`[4] ⇒ `hopgiaythethaodu_2x2`[4]
   2. `hopphanma_1x1`[1] → `dotrangdiemthieuphan_2x1`[2] ⇒ `dotrangdiem_2x1`[2]
   3. `dotrangdiem_2x1`[2] → `tuivaidungdotrangdiemmo_2x1`[2] ⇒ `tuivaidungdotrangdiem_2x1`[2]
   4. `napchaixit_1x1`[1] → `chaixitkhumuigiaykhongnap_2x1`[2] ⇒ `chaixitkhumuigiay_2x1`[2]
-- **Lời giải (4 lần ghép; #2 rồi #3 là chuỗi hai bước):**
+  5. `dotrangdiemthieuphan_2x1`[2] → `tuivaidungdotrangdiemmo_2x1`[2] ⇒ `tuivaidungdotrangdiemthieuphan_2x1`[2]
+  6. `hopphanma_1x1`[1] → `tuivaidungdotrangdiemthieuphan_2x1`[2] ⇒ `tuivaidungdotrangdiem_2x1`[2]
+  7. `hopphanma_1x1`[1] → `tuivaidungdotrangdiemmo_2x1`[2] ⇒ `tuivaidunghopphanma_2x1`[2]
+  8. `dotrangdiemthieuphan_2x1`[2] → `tuivaidunghopphanma_2x1`[2] ⇒ `tuivaidungdotrangdiem_2x1`[2]
+- **Lời giải (4 lần ghép; #2 rồi #3 là chuỗi hai bước, hoặc thay bằng #5 rồi #6, hoặc #7 rồi #8):**
   1. #1: kéo `giaythethaobenphai_1x2` lên `hopgiaythethaothieumotchiec_2x2`
   2. #2: kéo `hopphanma_1x1` lên `dotrangdiemthieuphan_2x1`
   3. #3: kéo `dotrangdiem_2x1` lên `tuivaidungdotrangdiemmo_2x1`
@@ -3272,6 +3276,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Công thức (5/5 dùng được, đều bắt buộc):**
   1. `cuondenled_1x1`[1] → `caythongnho_2x3`[6] ⇒ `caythongcoden_2x3`[6]
   2. `ngoisaodinh_1x1`[1] → `caythongcoden_2x3`[6] ⇒ `caythonghoanchinh_2x3`[6] (nối tiếp #1)
+  - Thứ tự ngược cho cùng kết quả: `ngoisaodinh_1x1`[1] → `caythongnho_2x3`[6] ⇒ `caythongcosao_2x3`[6], rồi `cuondenled_1x1`[1] → `caythongcosao_2x3`[6] ⇒ `caythonghoanchinh_2x3`[6] (lời giải: `Tools/solutions/sol_171b.txt`)
   3. `keogay_1x2`[2] → `tatnoel_2x2`[4] ⇒ `tatnoelcokeo_2x2`[4]
   4. `chuongvang_1x1`[1] → `vongnguyetque_2x2`[4] ⇒ `vongnguyetquecochuong_2x2`[4]
   5. `keodeo_1x1`[1] → `coccacao_1x2`[2] ⇒ `coccacaokeodeo_1x2`[2]
@@ -3295,6 +3300,7 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Công thức (9):**
   1. `laronbien_1x1` → `hopcomnam_2x2` ⇒ `hopcomnamrongbien_2x2`
   2. `lohatme_1x1` → `hopcomnamrongbien_2x2` ⇒ `hopcomnamhoanchinh_2x2`
+  - Thứ tự ngược cho cùng kết quả: `lohatme_1x1` → `hopcomnam_2x2` ⇒ `hopcomnamhatme_2x2`, rồi `laronbien_1x1` → `hopcomnamhatme_2x2` ⇒ `hopcomnamhoanchinh_2x2` (lời giải: `Tools/solutions/sol_173b.txt`)
   3. `cuongiaybac_1x2` → `banhburrito_2x1` ⇒ `burritogoi_2x1` + `cuongiaybac_1x2`
   4. `cuongiaybac_1x2` → `banhmibotoi_2x1` ⇒ `banhmibotoigoi_2x1` + `cuongiaybac_1x2`
   5. `cuongiaybac_1x2` → `khoailang_1x1` ⇒ `khoailanggoi_1x1` + `cuongiaybac_1x2`

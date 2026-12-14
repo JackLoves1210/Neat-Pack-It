@@ -59,3 +59,7 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-13 19:35 | 07384740 | 1 | L11=win | 1/0 | Tools/out/playtest_20261213_1935_*.png | L11 Sweet Valentine: level mới, hộp tim |
 | 2026-12-13 19:39 | 07384740 | 1 | L11=win L12=win | 0/0 | Tools/out/playtest_20261213_1939_*.png | L11 Valentine + L12 Noel: level mới |
 | 2026-12-13 19:45 | 07384740 | 1 | L12=win | 0/0 | Tools/out/playtest_20261213_1945_*.png | L12 Noel: sửa nhựa ruồi, món to hơn |
+| 2026-12-14 15:12 | 781a3ec8 | 1 | L3=FAIL | 0/0 | Tools/out/playtest_20261214_1512_*.png | L3 ghep linh hoat: duong moi qua tui thieu phan |
+| 2026-12-14 15:27 | 781a3ec8 | 1 | L3=win | 0/0 | Tools/out/playtest_20261214_1527_*.png | L3 ghep linh hoat: 3 duong (them tui chi co hop phan ma) |
+| 2026-12-14 15:29 | 781a3ec8 | 0 | L3=FAIL | 0/0 | Tools/out/playtest_20261214_1529_*.png | L3: duong cu van thang sau khi them 2 duong |
+| 2026-12-14 15:31 | 781a3ec8 | 0 | L3=FAIL | 0/0 | Tools/out/playtest_20261214_1531_*.png | L3: chup mon trung gian tui chi co hop phan (chay nua duong, FAIL la dung) |

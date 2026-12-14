@@ -59,6 +59,12 @@
       "cells": []
     },
     {
+      "id": "hopcomnamhatme_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
       "id": "cuongiaybac_1x2",
       "width": 1,
       "height": 2,
@@ -321,6 +327,26 @@
       "inputs": [
         "lohatme_1x1",
         "hopcomnamrongbien_2x2"
+      ],
+      "outputs": [
+        "hopcomnamhoanchinh_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "lohatme_1x1",
+        "hopcomnam_2x2"
+      ],
+      "outputs": [
+        "hopcomnamhatme_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "laronbien_1x1",
+        "hopcomnamhatme_2x2"
       ],
       "outputs": [
         "hopcomnamhoanchinh_2x2"

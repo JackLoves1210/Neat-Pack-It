@@ -10,6 +10,7 @@
     { "id": "caythongcoden_2x3", "width": 2, "height": 3, "cells": [] },
     { "id": "ngoisaodinh_1x1", "width": 1, "height": 1, "cells": [] },
     { "id": "caythonghoanchinh_2x3", "width": 2, "height": 3, "cells": [] },
+    { "id": "caythongcosao_2x3", "width": 2, "height": 3, "cells": [] },
     { "id": "tatnoel_2x2", "width": 2, "height": 2, "cells": [] },
     { "id": "keogay_1x2", "width": 1, "height": 2, "cells": [] },
     { "id": "tatnoelcokeo_2x2", "width": 2, "height": 2, "cells": [] },
@@ -42,6 +43,8 @@
   "rules": [
     { "inputs": ["cuondenled_1x1", "caythongnho_2x3"], "outputs": ["caythongcoden_2x3"], "isBidirectional": false },
     { "inputs": ["ngoisaodinh_1x1", "caythongcoden_2x3"], "outputs": ["caythonghoanchinh_2x3"], "isBidirectional": false },
+    { "inputs": ["ngoisaodinh_1x1", "caythongnho_2x3"], "outputs": ["caythongcosao_2x3"], "isBidirectional": false },
+    { "inputs": ["cuondenled_1x1", "caythongcosao_2x3"], "outputs": ["caythonghoanchinh_2x3"], "isBidirectional": false },
     { "inputs": ["keogay_1x2", "tatnoel_2x2"], "outputs": ["tatnoelcokeo_2x2"], "isBidirectional": false },
     { "inputs": ["chuongvang_1x1", "vongnguyetque_2x2"], "outputs": ["vongnguyetquecochuong_2x2"], "isBidirectional": false },
     { "inputs": ["keodeo_1x1", "coccacao_1x2"], "outputs": ["coccacaokeodeo_1x2"], "isBidirectional": false }
