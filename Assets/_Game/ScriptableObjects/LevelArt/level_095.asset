@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_095
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: b66541e44904cfe4c97877c117acb8d8, type: 2}
   stageId: garden-c
   background: {fileID: 21300000, guid: 715366c96f2976f47b99bd19cfd4ab64, type: 3}
   backgroundBottom: {fileID: 0}

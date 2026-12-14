@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_160
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: nhieutamgo_3x3
+    sprite: {fileID: 21300000, guid: b29876e9c8f6b3e47b8cd13a74144b98, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bua_1x2
+    sprite: {fileID: 21300000, guid: ce6ef2e7007f0d547a5ee3bf933a7c13, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thungsondo_1x1
+    sprite: {fileID: 21300000, guid: 8045d81e05848e24e83015055306cb22, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: concholonngu_1x2
+    sprite: {fileID: 21300000, guid: 00d307ce353ae4b4fad6967c3b8340f2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: conchodoi_1x2
+    sprite: {fileID: 21300000, guid: 22760bfa856c0aa41b48c24117c9641e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: concorginamhinhchuL_2x2
+    sprite: {fileID: 21300000, guid: 9bb400efb5769be4da8d400461840c1c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: conshibangoi_1x1
+    sprite: {fileID: 21300000, guid: 1551604752738254bbf644cac643f4bb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khanquangtamgiac_1x1
+    sprite: {fileID: 21300000, guid: f5a0c64465c9ee346a14a31f927cde2f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cucxuong_1x1
+    sprite: {fileID: 21300000, guid: 25d6ea25a278df34eb5089d584633a19, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chuongsonvang_3x2
+    sprite: {fileID: 21300000, guid: 08ea87bfa34f17b4fa97ef8180f1aa54, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chuongchogo_3x2
+    sprite: {fileID: 21300000, guid: ab5c8aafa5334fd4fa4745df4855343e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chuongchongu_3x3
+    sprite: {fileID: 21300000, guid: cd2311f78e3336247820c5d0f147a313, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: conshibangoibuockhan_1x1
+    sprite: {fileID: 21300000, guid: d2b20710c64194b42896b26536fe3ff4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: conchogapxuong_1x2
+    sprite: {fileID: 21300000, guid: 56d3e05356283f646bd5cf713faed158, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

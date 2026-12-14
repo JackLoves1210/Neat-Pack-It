@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_107
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 5666142953722f3489c33c601a3ed2c0, type: 2}
   stageId: thefridge-c
   background: {fileID: 21300000, guid: 1200e35c909cf24499b56122c52f95bd, type: 3}
   backgroundBottom: {fileID: 0}

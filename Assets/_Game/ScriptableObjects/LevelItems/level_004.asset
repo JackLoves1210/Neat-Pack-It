@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_004
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 120
+  items:
+  - defId: tainghechuptai_2x2
+    sprite: {fileID: 21300000, guid: bf623aab00855c6429437a550f0a04a9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungtainghenapkinhmo_2x2
+    sprite: {fileID: 21300000, guid: 4b4ca7e34bfb70a459756dd66e830170, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungtainghenapkinh_2x2
+    sprite: {fileID: 21300000, guid: 488105a4753c1ca4a91c70c2f23c3ca2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: kinhram_2x1
+    sprite: {fileID: 21300000, guid: d17c3a6ee4065064ea422788dae92e48, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungkinhmo_2x1
+    sprite: {fileID: 21300000, guid: 800e428018c64a042afe37ef8772196d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungkinh_2x1
+    sprite: {fileID: 21300000, guid: b9935162ef6af8e4c9eb07868a442e8e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: gimbal_2x1
+    sprite: {fileID: 21300000, guid: ad0618a75c8afdd47a8f98df59d002ce, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: vidamo_2x1
+    sprite: {fileID: 21300000, guid: bea737242930c9a48b741f12eab33024, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieutienle_2x1
+    sprite: {fileID: 21300000, guid: 34f0de26af7666f4d84f9aa663801228, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: binhnuoc_1x2
+    sprite: {fileID: 21300000, guid: 68cc706617e10ac4d9e6f6d9ee698c9e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: vida_1x1
+    sprite: {fileID: 21300000, guid: 0e3178f0158f152449b9aeb32badefc0, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chonggiaytohochieu_1x1
+    sprite: {fileID: 21300000, guid: a745dae5ad8a82d44b183b40270fb404, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_081
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 8cffa6148cd0e1244ba5531d445b0f87, type: 2}
   stageId: breakfastfam-a
   background: {fileID: 21300000, guid: 3bcc42e62052d264c836fe6d4b3de74b, type: 3}
   backgroundBottom: {fileID: 0}

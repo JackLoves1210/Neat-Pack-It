@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_003
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: a0e4f1afe3aa4384c9fcb15364ff1012, type: 2}
   stageId: suitcase-c
   background: {fileID: 21300000, guid: b95a111a877f58541811d39848c2d4fd, type: 3}
   backgroundBottom: {fileID: 0}

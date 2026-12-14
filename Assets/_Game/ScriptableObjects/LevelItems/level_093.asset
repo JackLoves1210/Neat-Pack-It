@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_093
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: chaucay_2x2
+    sprite: {fileID: 21300000, guid: e420172de81fbd4449541742ea6c162b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: caygiongnhokemdat_2x2
+    sprite: {fileID: 21300000, guid: 8eab56905effbc949823b97196825edf, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuihatgionglon_2x2
+    sprite: {fileID: 21300000, guid: 40fbde6c4fe19034ab20e42c8a9d1561, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: baophanbonmo_3x3
+    sprite: {fileID: 21300000, guid: 3cedcd5feed59964a97d584aea5909df, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: sachhuongdantrongcay_2x2
+    sprite: {fileID: 21300000, guid: 0232a3be695418148b4be80d7c4701d5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuigiay_2x2
+    sprite: {fileID: 21300000, guid: b6ffe1c5b20062d4abcb3eb9a2126fc5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaithuocchocay_1x2
+    sprite: {fileID: 21300000, guid: c2eb5075ff6cccd45b1e3b590a0ccc54, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieubangotencaylungtung_2x2
+    sprite: {fileID: 21300000, guid: 85d037c30bff61f46a9fecdc365c7a9b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuondayvai_2x1
+    sprite: {fileID: 21300000, guid: 623151cd6503fa241a8a971ef69f1c4c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaucaygiongnho_2x2
+    sprite: {fileID: 21300000, guid: 863115cedc3ec9f439fc8b7276f1f624, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuiphanbon_2x2
+    sprite: {fileID: 21300000, guid: b1d1452e837598e42b2ba14db294bfa7, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieubanggotencaybuoc_1x2
+    sprite: {fileID: 21300000, guid: 00f6588c4a4c4da42b4ea7dd63b794e3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_100
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: binhmokalaphinhchuL_2x1
+    sprite: {fileID: 21300000, guid: 79025f5d370820b4ab6a37c3e5e9d8da, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lothuytinhtrong_1x2
+    sprite: {fileID: 21300000, guid: 4a415fc6ef281644c8fe89e8df444c8d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: rodungquacaphetrong_2x2
+    sprite: {fileID: 21300000, guid: 70de5166ce715cf4bb0c60ab23cff928, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: mayxatcaphe_3x3
+    sprite: {fileID: 21300000, guid: 26448c15468418345b6e40e93b4fab40, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaokepbepkhongdau_2x2
+    sprite: {fileID: 21300000, guid: 4c94b13e1fa885f418e8dbf1d078d566, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaybanhsukemkhongnhanrachday_2x2
+    sprite: {fileID: 21300000, guid: db40500576cc0c440afd1c5f8befa66d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuibatnhanbanhsukem_1x2
+    sprite: {fileID: 21300000, guid: 16a109088c866fd45927308aac1ca146, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batrayduongtrang_2x1
+    sprite: {fileID: 21300000, guid: 9ba2f096b5294024aa88e8e5919d244a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhchurroskemsotchocola_2x1
+    sprite: {fileID: 21300000, guid: 82e2f552553d5474e9ea7a64871d52d3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: rodunghatcaphetuoi_2x2
+    sprite: {fileID: 21300000, guid: edeb2ddf5ffab0e418c9475f3170adef, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaocapherang_2x2
+    sprite: {fileID: 21300000, guid: 69a2b083d85c03648a95c0b98917126d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lothuytinhhatcaphe_1x2
+    sprite: {fileID: 21300000, guid: ca390c2080d0e504bac74efde9c72125, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhsukembomnhan_2x2
+    sprite: {fileID: 21300000, guid: 6cfc10043d4676c449b4ec966c8c8598, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhchurrosracduongkemsotchocola_2x1
+    sprite: {fileID: 21300000, guid: 5d91522dece75de4693ac15e72dbb830, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

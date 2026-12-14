@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_001
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 90
+  items:
+  - defId: chongao_2x2
+    sprite: {fileID: 21300000, guid: 5d6c2a8160bba7b4884b46d528bc76d1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chongquan_2x2
+    sprite: {fileID: 21300000, guid: fd2e422bc9b205145acd8ff4c7e91b1a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chongaoquan_2x2
+    sprite: {fileID: 21300000, guid: 4e647f9fa83f12045bfd60700b788fb1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chongquanao_2x2
+    sprite: {fileID: 21300000, guid: 036e8b540b3c5574f9cdd1fb5e9f941e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tatdaile1_1x2
+    sprite: {fileID: 21300000, guid: d46fb6ad3c4a79448a7429e3f9e6060a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tatdaile2_1x2
+    sprite: {fileID: 21300000, guid: 43368c0de4cea7f429dbf7f262e272f4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: doitatdaico_2x2
+    sprite: {fileID: 21300000, guid: 857d0e9eae273b1409fb78191cde8c61, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: mayanhchupngay_1x1
+    sprite: {fileID: 21300000, guid: 56af5673e438e3540b04177f68b5a18b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

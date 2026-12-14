@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_005
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 188806a072bde1d4dbbf49df279a12a1, type: 2}
   stageId: sweetgifts-a
   background: {fileID: 21300000, guid: 1a5e00f4528403f4db9675b1c8737fda, type: 3}
   backgroundBottom: {fileID: 0}
@@ -69,7 +70,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 1ad63a3928174268a2ec9056fd142084, type: 3}
-    pos: {x: 0.55, y: 0.4}
+    pos: {x: 0.541, y: 0.099}
     width: 0.24
     rotation: -20
     front: 0
@@ -77,15 +78,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 58d1a45038174cd49970324815ac2db9, type: 3}
-    pos: {x: 0.58, y: -0.05}
+    pos: {x: 0.434, y: 0.57}
     width: 0.3
-    rotation: 0
+    rotation: 47.9
     front: 1
     order: 0
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 7336ca9bc1844a31aa929c49452162a5, type: 3}
-    pos: {x: -0.6, y: -0.38}
+    pos: {x: -0.531, y: -0.403}
     width: 0.34
     rotation: 0
     front: 1
@@ -101,7 +102,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: e88acbc98ea94f319ca0deb5bb9b9bec, type: 3}
-    pos: {x: 0.2, y: -0.58}
+    pos: {x: 0.296, y: -0.466}
     width: 0.25
     rotation: -10
     front: 1

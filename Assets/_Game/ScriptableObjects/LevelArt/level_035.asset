@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_035
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 94987ef28f5f3414aabdd8c1915cc254, type: 2}
   stageId: farmproduct-c
   background: {fileID: 21300000, guid: 7d45947f506e28f4e8460dc795288304, type: 3}
   backgroundBottom: {fileID: 0}

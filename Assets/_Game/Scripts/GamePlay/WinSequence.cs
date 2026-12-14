@@ -360,7 +360,7 @@ public class WinSequence : MonoBehaviour
     public float fixedCamHeightScale = 2.0f;
 
     /// <summary>Thân hộp (sprite khung chứa, order -60); không có thì frame.</summary>
-    static Bounds BoxBody(PuzzleBoardView board, Bounds frame)
+    public static Bounds BoxBody(PuzzleBoardView board, Bounds frame)
     {
         foreach (var sr in board.GetComponentsInChildren<SpriteRenderer>(false))
             if (sr.sprite != null && sr.sortingOrder == -60) return sr.bounds;
@@ -430,6 +430,8 @@ public class WinSequence : MonoBehaviour
             var sr = visual.gameObject.AddComponent<SpriteRenderer>();
             sr.sprite = d.sprite;
             sr.sortingOrder = (d.front ? fixedFrontOrder : fixedBackOrder) + d.order;
+            var tag = go.AddComponent<WinDecorTag>();
+            tag.art = art; tag.index = Array.IndexOf(art.winDecorFixed, d);
             // Mờ dần hiện ra + rơi nhẹ từ trên xuống đúng chỗ (lớp sau rơi xuống sau mép hộp, lớp trước đè lên).
             float delay = i * fixedStagger;
             go.transform.localScale = target;

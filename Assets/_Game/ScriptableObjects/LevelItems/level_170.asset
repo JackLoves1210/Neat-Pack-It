@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_170
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 150
+  items:
+  - defId: khaysocolathieu_2x2
+    sprite: {fileID: 21300000, guid: e2f354e0743cd424086b73b5f413fead, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: viensocola_1x1
+    sprite: {fileID: 21300000, guid: 8c62f70e9e08c3845850dde2e8eebac1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopsocola_2x2
+    sprite: {fileID: 21300000, guid: ba4dd8ed9455ff046957aa48bc4dd39b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nenthomchuathap_1x2
+    sprite: {fileID: 21300000, guid: d8b90f2406e6d0b41b9dc14ee9953a4e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdiem_1x1
+    sprite: {fileID: 21300000, guid: 88866b454fe71e74d916ebb98e6b9578, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nenthomdathap_1x2
+    sprite: {fileID: 21300000, guid: 4a072834474102b439ce02704b58ec99, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: phongbithu_2x1
+    sprite: {fileID: 21300000, guid: 3415c734b837a7c43919310659001f7f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: condausap_1x1
+    sprite: {fileID: 21300000, guid: 937ac74276fa7524295419001fb36da8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: phongbidaniem_2x1
+    sprite: {fileID: 21300000, guid: 3dc6aef45702b8a47ab08331cbe8f434, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bohoahong_2x2
+    sprite: {fileID: 21300000, guid: 9c6f0c236e0cd7e43a8db9461e19f41d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhmacaron_2x1
+    sprite: {fileID: 21300000, guid: 9c1128e6560af444c9d490c855a9b5da, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thanhsocola_2x1
+    sprite: {fileID: 21300000, guid: 917bdcdb8d5204b43970628a48706e95, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: keongoisao_1x1
+    sprite: {fileID: 21300000, guid: 8d773723713366a4884e7423f8e57dc5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nuhoahong_1x1
+    sprite: {fileID: 21300000, guid: ad4afbc0c9984d14d8f4713e6ca97fba, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_051
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: cocthutinh_1x1
+    sprite: {fileID: 21300000, guid: ec1b081053af63948a0316e9072b7891, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: caydanhmatcha_1x1
+    sprite: {fileID: 21300000, guid: 18de457e410163f4e95ee008158a4108, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: rayloc_2x1
+    sprite: {fileID: 21300000, guid: 1f7ce87eb9863e34dab87e9c0c0eb342, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: amgomdunnuoc_2x2
+    sprite: {fileID: 21300000, guid: cc7bfe074471ec941a20ac4b03005769, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bepdunnuoc_2x2
+    sprite: {fileID: 21300000, guid: c07838d0382193d48bbdcb7d37f2cb9e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goitramatcha_2x2
+    sprite: {fileID: 21300000, guid: 6d788c00aa5b0c1478f791e456b2fce3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopsuahat_1x2
+    sprite: {fileID: 21300000, guid: f80add1bbdf070a46be163a604d2b80c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: binhnuoclanh_1x2
+    sprite: {fileID: 21300000, guid: 15536f87f9c3fa34c86f95af6d5ea930, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batgomdanhtra_1x1
+    sprite: {fileID: 21300000, guid: 7564da8d4e4e0324dac4ecb9443b628d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: keo02_1x2
+    sprite: {fileID: 21300000, guid: 43b8f169c72c84b4589d76eab8741fc5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuitracat_2x2
+    sprite: {fileID: 21300000, guid: f788b4c541506d040b9cdd23f1506767, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batkemrayloc_2x1
+    sprite: {fileID: 21300000, guid: c2035d06334656e4a94370b0427e15a7, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: amnuocsoi_2x2
+    sprite: {fileID: 21300000, guid: a73530133d3dd2e469c4e61d0191c2fd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbottra_1x1
+    sprite: {fileID: 21300000, guid: 216d894bd73ff2b4cb1234432a682166, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batdonuocsoi_1x1
+    sprite: {fileID: 21300000, guid: 2ef99fb484ce7814285feb3216cada81, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: battradanh_1x1
+    sprite: {fileID: 21300000, guid: 733cab6859eeb9849ada910616ee07d4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cocsuahat_1x1
+    sprite: {fileID: 21300000, guid: 4011a187fb630554c9f78398f472a14c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cocnuoclanh_1x1
+    sprite: {fileID: 21300000, guid: 3572358990deb5e45b81224a05e35810, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cocmatchalatte_1x1
+    sprite: {fileID: 21300000, guid: 29706726c6861a449afa17fdcba4cfbd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cocmatchada_1x1
+    sprite: {fileID: 21300000, guid: f5038e53952ee6143afae903f5684484, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

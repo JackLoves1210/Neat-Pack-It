@@ -143,6 +143,8 @@ public class PuzzleBoardView : MonoBehaviour
     float tilt;
 
     float Pitch => cellSize + cellGap;
+    /// <summary>Cỡ một ô kể cả khe (world).</summary>
+    public float CellPitch => Pitch;
 
     #region Dựng
 
@@ -357,6 +359,8 @@ public class PuzzleBoardView : MonoBehaviour
         if (art == null) Debug.LogWarning($"[Puzzle] Thiếu sprite cho block {b.Def.Id}");
         float bs = Art != null && Art.blockScale > 0f ? Art.blockScale : 1f;
         v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap) * bs, OrderFor(b));
+        var it = Art != null && Art.itemConfig != null ? Art.itemConfig.Get(b.Def.Id) : null;
+        if (it != null && !it.IsDefault) v.SetArtTweak(it.scale, it.offset * Pitch);
         if (!string.IsNullOrEmpty(b.Def.Tag) && Art != null && Art.tagBadge != null)
             v.SetBadge(Art.tagBadge, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap));
         v.transform.position = BlockCenter(b.GridId, b.Pos, b.Def);

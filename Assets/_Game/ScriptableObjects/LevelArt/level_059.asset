@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_059
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 9f630d3dd2989ff4ba9b82ee2b9def2d, type: 2}
   stageId: workshopspace-c
   background: {fileID: 21300000, guid: a2d9d43bd53cb664e82fb422fe24cfa1, type: 3}
   backgroundBottom: {fileID: 0}

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_061
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: mayepbanhwaffle_2x3
+    sprite: {fileID: 21300000, guid: a66a5ebd29e965f4f8df27cf6373a2fb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbottrungsua_2x2
+    sprite: {fileID: 21300000, guid: cac85ec0545113b438b033b89824f447, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: caydanhtrung_1x2
+    sprite: {fileID: 21300000, guid: 6c5671f1174007f4da5bf7aa9ca2ae88, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batdautay_1x1
+    sprite: {fileID: 21300000, guid: 206bbe0728ba6b9429642eb78d5fdbd8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batchuoicatlat_1x1
+    sprite: {fileID: 21300000, guid: c7e7e279371f7bb4aaa0d1476d5e478f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batsotsocola_1x1
+    sprite: {fileID: 21300000, guid: 1454392bf9def824e9cd5024a8fedc02, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batsotmatcha_1x1
+    sprite: {fileID: 21300000, guid: b2ad38e7a6870d94f88c9d38d034ec80, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: binhxitkem_1x2
+    sprite: {fileID: 21300000, guid: f3b2101059d56fd48918038bc4065cb3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lytratrong_1x1
+    sprite: {fileID: 21300000, guid: 2981374d87645d94e81dfaeaea6d355c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: amtra_2x2
+    sprite: {fileID: 21300000, guid: 982c55f447a286b468aba250ee60d2bd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbotbanhwaffle_2x2
+    sprite: {fileID: 21300000, guid: 7835f37845b062f4b981d1a3ceaf5f8e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diabanhwaffle_2x2
+    sprite: {fileID: 21300000, guid: 12a623e52d18f3749886b717c4e9f3fa, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lytra_1x1
+    sprite: {fileID: 21300000, guid: 14c2f2e026fe33e449ba895c83ff51ee, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhwafflexitkem_2x2
+    sprite: {fileID: 21300000, guid: 9e92a52dc8bb0b8448aa15c57e28fce2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

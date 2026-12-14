@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_117
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: miengphilecattuyetcat_2x1
+    sprite: {fileID: 21300000, guid: f597b6ebcb98cea4c833cf08d0b8e593, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieukhoaitaynguyenvo_2x1
+    sprite: {fileID: 21300000, guid: eb4699c3740123245b2bb5da51611696, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 4153496d27d982f45b6ee03633713e34, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daonaovo_1x2
+    sprite: {fileID: 21300000, guid: 4bda9824a5d7e2b468cc6855f69521f3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbotuotchien_2x2
+    sprite: {fileID: 21300000, guid: 25feca87afd36e64e86554afc5e4bcfe, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: noidauchien_2x2
+    sprite: {fileID: 21300000, guid: 2c35b0061ee4b8a4f849bbd3613efdbb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chanhvangcat_1x1
+    sprite: {fileID: 21300000, guid: 891a6b44fe44f8d4ba57e11ac9c2ea4e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieukhoaitaygotvo_2x1
+    sprite: {fileID: 21300000, guid: 5517cb274c1f7c343b9925986df6d5ee, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieukhoaitaycatdoc_2x1
+    sprite: {fileID: 21300000, guid: 02558deafcab78d4088d6441cc0e37eb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: catambot_2x1
+    sprite: {fileID: 21300000, guid: f9269462dcee8ae42ae5907a4a43766d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiayboccachienbot_2x1
+    sprite: {fileID: 21300000, guid: 8a739f1f090d5084db331accaa6bdf6d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiaybockhoaitaycat_2x1
+    sprite: {fileID: 21300000, guid: 56f9a37ea14d5f84cb3590d3f8bb3d6b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiayboccachanhvang_2x1
+    sprite: {fileID: 21300000, guid: cae375496fc2d954f8087a7767d4b1cf, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

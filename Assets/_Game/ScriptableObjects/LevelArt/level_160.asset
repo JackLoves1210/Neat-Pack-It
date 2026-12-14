@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_160
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 041a9d76b4568da438e0ddf7ba7eccb0, type: 2}
   stageId: petspace-c
   background: {fileID: 21300000, guid: 6d1b7414c7347bc4ebb39511a397d1b0, type: 3}
   backgroundBottom: {fileID: 0}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_076
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: bb6aaf7ab9e8bc8468149f94e019a1f9, type: 2}
   stageId: westernfood-d
   background: {fileID: 21300000, guid: 560289b1e101f8d42838ae579a78c71e, type: 3}
   backgroundBottom: {fileID: 0}

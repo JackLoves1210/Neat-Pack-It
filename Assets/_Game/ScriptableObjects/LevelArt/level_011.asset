@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_011
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: a91e319f013b6334094d30c342d96f85, type: 2}
   stageId: grill-c
   background: {fileID: 21300000, guid: 42c1cfe1c2050e34c8fe3116f76a76f4, type: 3}
   backgroundBottom: {fileID: 0}

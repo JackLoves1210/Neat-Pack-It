@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_064
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: ruouvangtrong_1x3
+    sprite: {fileID: 21300000, guid: 1f50d4423e7cd264ca1baf30168fa716, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: napchairuou_1x1
+    sprite: {fileID: 21300000, guid: bf040acea76954041b51d8a8c7aa0458, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsungbo_1x2
+    sprite: {fileID: 21300000, guid: ba9456eb8af7f4e488c2c8af6850430b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengbanhmi01_1x1
+    sprite: {fileID: 21300000, guid: a9f75fe193140ed4995b55af6b9adf94, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lomutdaumo_1x1
+    sprite: {fileID: 21300000, guid: 81988e9a767c15f4e90d35114ba11ac3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daophet_1x2
+    sprite: {fileID: 21300000, guid: ff70bf31e850fb84c950ff261fb0490a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: suadau_1x1
+    sprite: {fileID: 21300000, guid: ed98481664d9ca04e9939f6f404ac95a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: ruouvangdong_1x3
+    sprite: {fileID: 21300000, guid: 6d6f426a2ef48614ab2d2c47e3dc37e1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daophetmut_1x2
+    sprite: {fileID: 21300000, guid: 47294cb157e099f4792fceea06b92bd6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengbanhmiphetmut01_1x1
+    sprite: {fileID: 21300000, guid: 54c48b0e34ee1a145a86b138f1485146, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

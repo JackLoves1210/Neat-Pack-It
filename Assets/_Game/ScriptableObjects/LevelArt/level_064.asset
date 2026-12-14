@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_064
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 1ac4f482e0b325b48a4929dff9d256f0, type: 2}
   stageId: sweetdesert-a
   background: {fileID: 21300000, guid: d837faf8943949644b72844a69060848, type: 3}
   backgroundBottom: {fileID: 0}

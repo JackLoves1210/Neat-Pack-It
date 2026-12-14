@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_023
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 120
+  items:
+  - defId: aonhan_2x2
+    sprite: {fileID: 21300000, guid: dd81d4f8933533e4882226f7b01f02b1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banlahetnuoc_1x2
+    sprite: {fileID: 21300000, guid: ee1fad1ea43d7b84b92dd69e9520690a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cocnuoc_1x1
+    sprite: {fileID: 21300000, guid: 4edba86531fcc5f4296980675ae47697, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banla_1x2
+    sprite: {fileID: 21300000, guid: d73efbe3a622e9f4fa98bd6b344e596b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: aogap_2x2
+    sprite: {fileID: 21300000, guid: 9f16d3c8ddf0c1a45a8456de859828a0, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: doisneakerthieuday_2x2
+    sprite: {fileID: 21300000, guid: dcd581dd6c92ddb48961eb15a14084d6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daygiay_1x1
+    sprite: {fileID: 21300000, guid: 9450ba4898b17e64382d2bbe8de93a34, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiaysneaker_2x2
+    sprite: {fileID: 21300000, guid: aeb44eaf80dfecf4389a3ec34b7f6a34, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopquachuathatno_2x2
+    sprite: {fileID: 21300000, guid: 20400c901af982845876270e7abebf4f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 16bf854c17b6d9f44ad046e374a7a552, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopquathatno_2x2
+    sprite: {fileID: 21300000, guid: e571fa4817727dd449126eb64d6309cb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chongaoquangap_2x2
+    sprite: {fileID: 21300000, guid: bb1fe064e35354841bb8935802b757d4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_099
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: obanhmikepdai_4x1
+    sprite: {fileID: 21300000, guid: 090ec56fb29d6124c8fc7e94ed04d869, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: ef2bd8de1ffdfb84b9e19cd06bdcf7af, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cucphomaicamembert_1x1
+    sprite: {fileID: 21300000, guid: 57e4661fc68287347b40281318b0d460, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsungbohlonhinhchuL_2x2
+    sprite: {fileID: 21300000, guid: 9f8c2049da5fbf94b905777328a9bbbf, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaybotbanhcupcake_2x2
+    sprite: {fileID: 21300000, guid: 51396df3084a8b049aa75158f95da105, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lonuongvuong_2x2
+    sprite: {fileID: 21300000, guid: 506a7f8fd1319b444b088319f7a78022, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuibatsotdautay_2x1
+    sprite: {fileID: 21300000, guid: faf3ebfac66c6a4429b569d619fcceca, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuibatsotvani_2x1
+    sprite: {fileID: 21300000, guid: 20bf957f323173d46af80e2790a8f335, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lodungoliungam_1x1
+    sprite: {fileID: 21300000, guid: 06ddfa2aaafe65649a558003f1b5bd59, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: obanhmikepcat_1x2
+    sprite: {fileID: 21300000, guid: 00d16975e5602c247a19e160ee17cc29, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdebanhcupcakenuong_1x2
+    sprite: {fileID: 21300000, guid: d6c19ca0cfe6d2a4891ba2a3c923f840, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdebanhcupcakekemvani_1x2
+    sprite: {fileID: 21300000, guid: a810c569dad0bd246834adc8ac14a1df, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdebanhcupcakekemdau_1x2
+    sprite: {fileID: 21300000, guid: 733b4bbd8c143a042b5e749dc1fa253c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopcupcakehoanthien_1x2
+    sprite: {fileID: 21300000, guid: 8149df99bf106d440891d3a9e0786f30, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

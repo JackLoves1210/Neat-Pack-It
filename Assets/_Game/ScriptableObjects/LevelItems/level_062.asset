@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_062
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: banhsinhnhat_3x3
+    sprite: {fileID: 21300000, guid: 904e32ca1d4ca7f49a76c447b121709b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuypkem_1x2
+    sprite: {fileID: 21300000, guid: 0b8d4186bc65f0c4388eaec85d3ea898, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuquadautay_1x1
+    sprite: {fileID: 21300000, guid: 1759903761d794b40a30826171cbe7f1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuquavietquat_1x1
+    sprite: {fileID: 21300000, guid: d8f18d6039e61a24093b61df9c4b1cde, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: giaygoihoa_2x2
+    sprite: {fileID: 21300000, guid: 5beb9664caa02f548a55aeb609cb45a3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: gaubong_2x2
+    sprite: {fileID: 21300000, guid: 435f16866825f414b86011034fcacf10, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopqua_2x2
+    sprite: {fileID: 21300000, guid: 5350412928098c140b7d31815206dee8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 2d259e9f7b7dbe649a2947d6b87fe5ab, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nencay_1x2
+    sprite: {fileID: 21300000, guid: 7f0e41846d70cb74c9910a975a7090cb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nenthom_1x1
+    sprite: {fileID: 21300000, guid: 54f658130b4fbb040bb350646ccaaf91, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: losaogap_1x2
+    sprite: {fileID: 21300000, guid: 4592678c11bfeb9429184f3d777c1c48, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bohoa_2x2
+    sprite: {fileID: 21300000, guid: 54db74f481db2fc40903ed05d9d455c7, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcokem_3x3
+    sprite: {fileID: 21300000, guid: 6d050a0565a840447ba85cc184e1f3f3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcokemcoquadautay_3x3
+    sprite: {fileID: 21300000, guid: c43038bde64d7b14591b09e6fecd6d88, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcokemcoquavietquat_3x3
+    sprite: {fileID: 21300000, guid: 6e009d7e6792b8f409f91d98ebcb3b45, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcokemcodautayvietquat_3x3
+    sprite: {fileID: 21300000, guid: 9456c84657b988f48bfc8430de83152b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcoquavietquat_3x3
+    sprite: {fileID: 21300000, guid: 045cf9058fc8f1445bb1de95f811e42d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcoquadautay_3x3
+    sprite: {fileID: 21300000, guid: f0d863986781c8d478b34b0a89f8ce0f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhsinhnhatcoquavietquatdautay_3x3
+    sprite: {fileID: 21300000, guid: 00284acbfb31ec046b973c7260f4636d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopquagaubong_2x2
+    sprite: {fileID: 21300000, guid: ab231419600576f47ab2fc6f6fd24e07, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopquagaubongcoruybang_2x2
+    sprite: {fileID: 21300000, guid: 0a057f001884d204a9d75661a3d17de8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bohoadagoi_2x2
+    sprite: {fileID: 21300000, guid: 3ff07e0b7f5849e4997bea6857df3187, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

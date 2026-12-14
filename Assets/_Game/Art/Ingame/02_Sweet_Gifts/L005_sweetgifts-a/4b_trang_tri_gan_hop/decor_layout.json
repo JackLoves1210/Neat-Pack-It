@@ -2,10 +2,10 @@
   "_note": "Trang trí gắn vào hộp quà sinh nhật lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm hopquasinhnhat.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Bóng bay + mũ tiệc sau hộp; pháo giấy, cuộn ruy băng, kẹo, bánh kem quanh góc trước; thẻ quà treo ở nơ. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
     {"sprite": "decor_balloons", "x": -0.38, "y": 0.5, "width": 0.62, "rotation": 5, "front": false, "order": 0},
-    {"sprite": "decor_party_hat", "x": 0.55, "y": 0.4, "width": 0.24, "rotation": -20.0, "front": false, "order": 1},
-    {"sprite": "decor_party_popper", "x": 0.58, "y": -0.05, "width": 0.3, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_cake_slice", "x": -0.6, "y": -0.38, "width": 0.34, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_party_hat", "x": 0.541, "y": 0.099, "width": 0.24, "rotation": -20, "front": false, "order": 1},
+    {"sprite": "decor_party_popper", "x": 0.434, "y": 0.57, "width": 0.3, "rotation": 47.9, "front": true, "order": 0},
+    {"sprite": "decor_cake_slice", "x": -0.531, "y": -0.403, "width": 0.34, "rotation": 0, "front": true, "order": 1},
     {"sprite": "decor_ribbon_spool", "x": 0.56, "y": -0.42, "width": 0.26, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_candy", "x": 0.2, "y": -0.58, "width": 0.25, "rotation": -10.0, "front": true, "order": 3}
+    {"sprite": "decor_candy", "x": 0.296, "y": -0.466, "width": 0.25, "rotation": -10, "front": true, "order": 3}
   ]
 }

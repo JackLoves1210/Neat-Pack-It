@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_156
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: sandwich_2x2
+    sprite: {fileID: 21300000, guid: 21f4ee1746a3bbf44ae403b388943ba1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungtrong_2x2
+    sprite: {fileID: 21300000, guid: 712b2f6d818c1644085abea041ff08a0, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: napdungsandwich_2x2
+    sprite: {fileID: 21300000, guid: 4e662e6fba781904a8c4857a3d8fa2c8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batsalad_2x2
+    sprite: {fileID: 21300000, guid: 38a532d22d5d2e044ab567276fdf6f7f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiaydungsaladthieu_2x2
+    sprite: {fileID: 21300000, guid: bf13531652acf674c9c35473295b31a3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: napdunghopsalad_2x2
+    sprite: {fileID: 21300000, guid: 48d275289343f3c4db7b7f980fc015c6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: mayxay_2x3
+    sprite: {fileID: 21300000, guid: d4fce1ad22bd9ba4f9474b94b09433d1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batduahaucatmieng_2x2
+    sprite: {fileID: 21300000, guid: 8392789351bf9734ba119366afa04b13, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaithuytinhtrongmo_1x2
+    sprite: {fileID: 21300000, guid: 5cbbf36fa2dcfda408e6aa8d3a70cdf8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: napchaithuytinh_1x1
+    sprite: {fileID: 21300000, guid: 1924906ab2eb2ed438fb3ff07b786a21, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goisotsalad_1x1
+    sprite: {fileID: 21300000, guid: a9632b9572b914f40bd3db1780d135fb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuigiaytrong_1x2
+    sprite: {fileID: 21300000, guid: 35955d219b63c8f4cbb4f31767df669a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bodaonia_1x2
+    sprite: {fileID: 21300000, guid: 65a29bc3e682d1447b7e064f2da62dbf, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungsandwich_2x2
+    sprite: {fileID: 21300000, guid: eef5776c59f9d6b4ab5b8b9a2157bf67, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungsandwichdong_2x2
+    sprite: {fileID: 21300000, guid: 193cacb8590ea6840b5d1684e9e655eb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiaydungsaladmo_2x2
+    sprite: {fileID: 21300000, guid: f3d6ca87293dd5a46bb3ff436d8265b5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopgiaydungsaladdong_2x2
+    sprite: {fileID: 21300000, guid: 18855877c919ebd499823542a70e65c3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: mayxaynuocduahau_2x3
+    sprite: {fileID: 21300000, guid: df44a39a65c4e3c4b939cc379718d74d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chainuocduahaumo_1x2
+    sprite: {fileID: 21300000, guid: 8104016b0cfffbc4ebc55a5c2f74bee6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chainuocduahaudong_1x2
+    sprite: {fileID: 21300000, guid: 72bd50a9320d17a40aa9c9ce7eb79263, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuigiaydungdaonia_1x2
+    sprite: {fileID: 21300000, guid: e0598809f463d874bbad4f6b889dbdf8, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

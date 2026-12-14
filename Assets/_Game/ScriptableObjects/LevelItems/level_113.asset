@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_113
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: nhieumiykho_1x3
+    sprite: {fileID: 21300000, guid: 87bf24e0f9f1e7046b7e8a5438a808eb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: noinuoc_2x2
+    sprite: {fileID: 21300000, guid: eafa8066cd6af92469f15d9189537e23, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaokhong_2x2
+    sprite: {fileID: 21300000, guid: 787003f4d3192ea439e84fbff770f9c0, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batsotcachua_1x1
+    sprite: {fileID: 21300000, guid: aa1e413f53b222243a05d55be0161bb1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batphomaisatnho_1x1
+    sprite: {fileID: 21300000, guid: 6ae71f01ec77bde4c8f38b23b7bae6da, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thitbam_1x1
+    sprite: {fileID: 21300000, guid: c31bf69f0e74e2b428079b314d61074d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: beptu_2x2
+    sprite: {fileID: 21300000, guid: 926f7bc02cc582543a1b14d52af94a72, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: quatao_1x1
+    sprite: {fileID: 21300000, guid: bde0f4ccde77cf940b34a19a2a89cc9e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbongcaixanh_2x2
+    sprite: {fileID: 21300000, guid: 134fd41660493d34b9b0e0926b026afe, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: noinuocsoi_2x2
+    sprite: {fileID: 21300000, guid: b893704873ebaa541be164699fd44c8d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diamiykhong_2x2
+    sprite: {fileID: 21300000, guid: 3ec1d65f2a24cde4c9e4f6c8a9e55894, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaonong_2x2
+    sprite: {fileID: 21300000, guid: 013366596c096804a9acfad46ba974be, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaosotcachua_2x2
+    sprite: {fileID: 21300000, guid: 2aa3c37b0eb2ee94591c20ce5483dc30, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaosotcachuathitbam_2x2
+    sprite: {fileID: 21300000, guid: ee8a4bbd973ac3f41bfa55161c8bc60d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diamiysotcachua_2x2
+    sprite: {fileID: 21300000, guid: fe198a726c07a194aa1ca2042876b10f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diamiyhoanthien_2x2
+    sprite: {fileID: 21300000, guid: d532192d924849d4a8fc7ba4353d55c2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

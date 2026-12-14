@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_056
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 3a16670f0262edd409d2903f4ea14a03, type: 2}
   stageId: lunchbox-e
   background: {fileID: 21300000, guid: dcab6e7b74c39a44f88532840db76344, type: 3}
   backgroundBottom: {fileID: 0}

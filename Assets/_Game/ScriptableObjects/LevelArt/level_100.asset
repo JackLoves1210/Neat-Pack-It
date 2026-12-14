@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_100
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: f1d94d8934178ab41b34085c68788646, type: 2}
   stageId: picnic-h
   background: {fileID: 21300000, guid: 959aefcd28cccaa4a89b190edbda3ac2, type: 3}
   backgroundBottom: {fileID: 0}

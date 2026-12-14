@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_088
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 410ae10fc2da9044caeaf7fb8aee7df2, type: 2}
   stageId: painting-d
   background: {fileID: 21300000, guid: cf083de3f744b4442b73de138e419686, type: 3}
   backgroundBottom: {fileID: 0}

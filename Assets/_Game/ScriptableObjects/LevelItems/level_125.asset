@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_125
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: tocanhgasong_2x2
+    sprite: {fileID: 21300000, guid: 3650acf5458e7cf4baeab6d1005bfe9c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: noidausoibepcamping_3x3
+    sprite: {fileID: 21300000, guid: b95e5edbafd51514b84ac2cf77891e14, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaisotcay_1x2
+    sprite: {fileID: 21300000, guid: 73eab3eeb14faa64380f1dea619f340f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tocanhgachien_2x2
+    sprite: {fileID: 21300000, guid: 93af8cdf01099c042900a0323a6bba9a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diabuffalowings_2x2
+    sprite: {fileID: 21300000, guid: e9234ec7eb9ba034d8697ddc28075cbb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

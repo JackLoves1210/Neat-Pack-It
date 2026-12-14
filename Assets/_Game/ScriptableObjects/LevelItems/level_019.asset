@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_019
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: ocungssddidong_1x2
+    sprite: {fileID: 21300000, guid: e80dfff9c49aae54e854cc89ffcd0202, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cucsacduphong_2x2
+    sprite: {fileID: 21300000, guid: 41639f3bb4142b34088cc744df8ee8ad, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaydungthenhomo_3x1
+    sprite: {fileID: 21300000, guid: ae45da27057fdaa4ebd2cf0a935fc761, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thenho_1x1
+    sprite: {fileID: 21300000, guid: ea2100e638073a645a71ae7855291638, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: camhanhtrinhgopro_1x1
+    sprite: {fileID: 21300000, guid: 06f11baedf31c844dbb72529fb2933e5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: casetainghemo01_1x1
+    sprite: {fileID: 21300000, guid: 9ae36bf37e6062942b0b2aaada5d9415, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: haitainghe_1x1
+    sprite: {fileID: 21300000, guid: 9bdfe23859124f64aa6154292c1e8e18, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuondaysac_1x1
+    sprite: {fileID: 21300000, guid: 9304121d5769cca49baf981e27ce5b83, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: casetainghedong01_1x1
+    sprite: {fileID: 21300000, guid: b67fb1744a858a041aee774d8bd09e7a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaydungthenhodong_3x1
+    sprite: {fileID: 21300000, guid: ee75edbe20392f5469126e2b46cfde15, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

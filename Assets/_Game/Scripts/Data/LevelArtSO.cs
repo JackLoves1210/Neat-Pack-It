@@ -24,6 +24,9 @@ public class LevelArtSO : ScriptableObject
         public Sprite sprite;
     }
 
+    [Tooltip("Cấu hình đồ của level (phóng / dịch ảnh từng món). Build tự tạo + gắn, không ghi đè số đã chỉnh.")]
+    public LevelItemConfigSO itemConfig;
+
     public string stageId;
 
     [Header("Nền + khung chứa")]

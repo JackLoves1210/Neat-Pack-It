@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_072
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 963397e038e7b4047af1d734ebb21976, type: 2}
   stageId: sushi-d
   background: {fileID: 21300000, guid: 68f8b674a647c674283c23f96b2d9b87, type: 3}
   backgroundBottom: {fileID: 0}

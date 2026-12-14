@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_055
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: larongbiencom_3x3
+    sprite: {fileID: 21300000, guid: c7666ce44e3f03a46a7d3ea9b9e76866, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuduachuotcarotsoi_1x2
+    sprite: {fileID: 21300000, guid: 45d4d89ff62de934ab21f193994e8cb2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieubothaisoi_1x2
+    sprite: {fileID: 21300000, guid: 9704e63c7fd8e22448094fbbdf4c9d2e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieucalatnho_1x2
+    sprite: {fileID: 21300000, guid: cf128f0929f025f429fad4f14d01d0e3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieubongcailuoc_1x1
+    sprite: {fileID: 21300000, guid: 866c9140e4212234998da1fcffe8af7a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daodai02_1x3
+    sprite: {fileID: 21300000, guid: 91899eb893b808b43b52faa90884d619, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: larongbiencomduachuotcarot_3x3
+    sprite: {fileID: 21300000, guid: 622dab40c1e467a44b740800fc0a7dbe, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comcuonchay_1x3
+    sprite: {fileID: 21300000, guid: e3b508b11ef6dd947b3c8ab2817020ef, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comcuonca_1x3
+    sprite: {fileID: 21300000, guid: f88cd22e8955c0f43b8cb161b3090899, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: larongbiencuonca_3x3
+    sprite: {fileID: 21300000, guid: 700cbe2fec0b9a6479442fdf6cd753ac, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: larongbiencuonbo_3x3
+    sprite: {fileID: 21300000, guid: 5756409044602e54c8807712adfbcaca, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieumiengcomcuonchay_1x3
+    sprite: {fileID: 21300000, guid: a7ab5c4c149cc6b4388cc086f2de0070, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieumiengcomcuonca_1x3
+    sprite: {fileID: 21300000, guid: 8f64e1112f01c804ab2a74219adc0ca4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

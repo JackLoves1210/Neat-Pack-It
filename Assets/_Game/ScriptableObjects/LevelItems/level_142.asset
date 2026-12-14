@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_142
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: batcom_2x2
+    sprite: {fileID: 21300000, guid: 5e0105aa7c0fcda43aa99ec06f034b8c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengcahoi_2x2
+    sprite: {fileID: 21300000, guid: a095e0524831b43468bb9554bae868de, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengsushicangucocom_2x1
+    sprite: {fileID: 21300000, guid: b9607e73800014442862c93d2733538b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuoncommaki_2x1
+    sprite: {fileID: 21300000, guid: ca9c776fa34bd44479164222271cb9dd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuoncommuramaki_2x1
+    sprite: {fileID: 21300000, guid: 4625d6090e810b645b251872914c5be3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batgungngam_1x1
+    sprite: {fileID: 21300000, guid: 4fceadcbd44be2f41942de02982dd09e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batnuoctuong_1x1
+    sprite: {fileID: 21300000, guid: 43cae7d4173995a42a2e9ab9b56bc316, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengsushicatrichcocom_2x1
+    sprite: {fileID: 21300000, guid: 099e3653305066244b1e89347ecfe6a9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daobepnhat_1x3
+    sprite: {fileID: 21300000, guid: 038297f971d6d1548b262e5429d30fd4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengsushicahoi_2x1
+    sprite: {fileID: 21300000, guid: 9f5c7473285ca554fbfd7b0f5beff516, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: miengsushicahoicocom_2x1
+    sprite: {fileID: 21300000, guid: 230869d971fcb564b9132ccb8dd4f95d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieumiengcommaki_1x1
+    sprite: {fileID: 21300000, guid: 4974da0265ead4544bd1f9614548ebf4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieumiengcommuramaki_1x1
+    sprite: {fileID: 21300000, guid: 0e089e7c258a57049ab9e834ed59babc, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

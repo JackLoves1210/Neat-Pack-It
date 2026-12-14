@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_015
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 9f7833ba91be8774490776b24c1a5dd9, type: 2}
   stageId: sweetbox-c
   background: {fileID: 21300000, guid: 11c41c8299d20d14e94b8be0bd12bc8a, type: 3}
   backgroundBottom: {fileID: 21300000, guid: 3c992784c6cfe394a8fe8cb588c59c4c, type: 3}

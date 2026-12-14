@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_152
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 4c65aca5870b6f94e985340d6251cf1d, type: 2}
   stageId: noodle-d
   background: {fileID: 21300000, guid: 480626d05ce4f3342acdbf88fa2eef9b, type: 3}
   backgroundBottom: {fileID: 0}

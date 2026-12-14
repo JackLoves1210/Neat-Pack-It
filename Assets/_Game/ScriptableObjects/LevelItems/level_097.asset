@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_097
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: coigobotmochihong_2x2
+    sprite: {fileID: 21300000, guid: bc2d4d50e9d2e9a438dd610609f35ca7, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaygo_2x1
+    sprite: {fileID: 21300000, guid: 911edaea823432d4b941b04be9ba5aeb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daocatmochi_1x2
+    sprite: {fileID: 21300000, guid: dfd09d0f20afbb845a799cf385367a5f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhmochibavi_2x2
+    sprite: {fileID: 21300000, guid: 5ec9fc4c4ba831d429b2d83b67e3bc4c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: gangtay_2x2
+    sprite: {fileID: 21300000, guid: 3a995643419d424409df6ee5e019fea1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuquego_1x2
+    sprite: {fileID: 21300000, guid: c95a3c4f561752145b7510efd69bc67d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: diabanhdangobamau_2x2
+    sprite: {fileID: 21300000, guid: 7e07865814f9dd5469a1fb91918c7b59, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaycomnamrongbien_2x1
+    sprite: {fileID: 21300000, guid: aa537646dbfc0bf48819a595c5dbe828, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaybotmichihong_2x2
+    sprite: {fileID: 21300000, guid: 216a5a95c17338945a9a462c1aa015f5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: botmichicat_2x2
+    sprite: {fileID: 21300000, guid: 18f62076829d61d438a9680915175826, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banmochihong_1x1
+    sprite: {fileID: 21300000, guid: 9b41d55e96037084ba81ed2d3c96f392, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhmochibonvi_2x2
+    sprite: {fileID: 21300000, guid: 3758937ec816e3a44a9411e6cb820736, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopbanhdango_2x1
+    sprite: {fileID: 21300000, guid: f8229a03984029249b2ef6f19ee15f53, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieularongbien_1x1
+    sprite: {fileID: 21300000, guid: 7fdd76e186d83fd4d9a15456c7de0ed2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaycomnam_2x1
+    sprite: {fileID: 21300000, guid: 101aed3958aba4240ac774996d565ce4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

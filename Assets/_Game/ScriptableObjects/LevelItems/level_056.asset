@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_056
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: khayhaicaiduigasong_2x2
+    sprite: {fileID: 21300000, guid: bc7784291bf739a498117eed0497b335, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieukhoaitaygotvo_1x1
+    sprite: {fileID: 21300000, guid: 8936aa786e7fca24ab6974c1b4030e0b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 3de00d0552bd3fc46af5e3350da32f29, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batbotuotchien_2x2
+    sprite: {fileID: 21300000, guid: 1e6f822a52dee434da6f4eff235a132d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaodaukembep_2x2
+    sprite: {fileID: 21300000, guid: 878c85e03d9611c4ba53324ba3173fb4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khayduigatambot_2x2
+    sprite: {fileID: 21300000, guid: b36442d617ea3bf4080835f80352e04b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieukhoaitaycatlat_2x1
+    sprite: {fileID: 21300000, guid: 5e882a8105bb6514db3c5c91e59ce1a9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goikhoaitaychien_1x2
+    sprite: {fileID: 21300000, guid: 0a31a79fb3042bb41a4802f94a605f95, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goihaiduigachien_2x2
+    sprite: {fileID: 21300000, guid: 49b918ecf843fea4a857d4b6b49ff321, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

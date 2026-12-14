@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_128
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 96dc73be504f42f448a221bc54912107, type: 2}
   stageId: campcook-d
   background: {fileID: 21300000, guid: 0a845f1427526d943b834593dda28c6f, type: 3}
   backgroundBottom: {fileID: 0}

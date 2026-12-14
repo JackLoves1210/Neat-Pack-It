@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_054
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: comnamdau_2x2
+    sprite: {fileID: 21300000, guid: 5152ca11a99ba0942803bac0015242e4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comnamtai_1x1
+    sprite: {fileID: 21300000, guid: d30ec9b764511c5449ec25ba6ae3e80f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: rongbientrangtri_2x1
+    sprite: {fileID: 21300000, guid: 2d7b37742dd63b44dbdc9e404ae5470c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieutomtambot_2x2
+    sprite: {fileID: 21300000, guid: 76086609fd23f5c4a8a6dc4e318c044b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: noidauchien_2x2
+    sprite: {fileID: 21300000, guid: f25fb76eed6d8e44bb3fae2b473e1c52, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieudaubap_1x1
+    sprite: {fileID: 21300000, guid: 143a2fd802c91804eb6ae7b89e91a8ac, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nuaquatrungluoclongdao_1x1
+    sprite: {fileID: 21300000, guid: 2f6477c7b0a9a864c9f687fdfb7a608a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comnamrongbienmeo_2x2
+    sprite: {fileID: 21300000, guid: d00b3403ce9c1964b93ad59fe586c617, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comnamhinhmeo_2x2
+    sprite: {fileID: 21300000, guid: 16df5c71f0264084fb733d50aa470767, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieutomchientempura_1x2
+    sprite: {fileID: 21300000, guid: 4c1cb2b34cafb4540bec1a3cdc58572f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: comnamgantai_2x2
+    sprite: {fileID: 21300000, guid: 56df7a6c9bd06244cbae4de7115fc905, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_052
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 840587515ebdb6f458bb744082a5eb12, type: 2}
   stageId: teabreak-d
   background: {fileID: 21300000, guid: 5c25f0fe69bb62b4b8b6313205fdfc08, type: 3}
   backgroundBottom: {fileID: 0}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_134
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 0e81719dd1c298b4f9a3ab1da371ed0a, type: 2}
   stageId: fastfood-f
   background: {fileID: 21300000, guid: 41e96595f7e8e38469e66f6c73dff76a, type: 3}
   backgroundBottom: {fileID: 0}

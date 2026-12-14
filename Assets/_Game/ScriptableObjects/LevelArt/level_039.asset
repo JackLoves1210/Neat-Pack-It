@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_039
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 20e01b1163218f84eb5506c5e822cb74, type: 2}
   stageId: roomcabinet-c
   background: {fileID: 21300000, guid: 664be021fb8262043b4f3c74d9aaa49f, type: 3}
   backgroundBottom: {fileID: 0}

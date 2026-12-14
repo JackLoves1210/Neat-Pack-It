@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_063
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: banhpancake_2x2
+    sprite: {fileID: 21300000, guid: 885f8e4a6486f004183cc007162af277, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: losotmatong_1x2
+    sprite: {fileID: 21300000, guid: 9e1e244f39c60e246b5e0f77153be698, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuquadautay_2x2
+    sprite: {fileID: 21300000, guid: 9508c37e705b01e4e912a7e505dd5de3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieuquavietquat_2x2
+    sprite: {fileID: 21300000, guid: d86d9f8833a34394da495cfe8945d2f9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: battrong_2x2
+    sprite: {fileID: 21300000, guid: aa3fd7759058dc748bf31363c48c529d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nhieumiengthitxongkhoi_2x1
+    sprite: {fileID: 21300000, guid: 600cdd42c953fb9438c9d1683676d312, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nia_1x2
+    sprite: {fileID: 21300000, guid: dcd81b6dacce6c943b5d614b505dd658, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: banhpancakesotmatong_2x2
+    sprite: {fileID: 21300000, guid: d255957aaa1abb345b8d9df8f4b36adb, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batdautay_2x2
+    sprite: {fileID: 21300000, guid: c123be2f7444b9248a23498c0fb40f03, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batvietquat_2x2
+    sprite: {fileID: 21300000, guid: 214941ad82c994e479fa534c2a968f2b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: batdautayvietquat_2x2
+    sprite: {fileID: 21300000, guid: 2d31d323089674b43b7314956e214fdf, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

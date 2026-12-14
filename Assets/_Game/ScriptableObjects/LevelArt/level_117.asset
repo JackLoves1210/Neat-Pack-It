@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_117
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: e3f8c26c7c0db21419f5aa121e7cf1f1, type: 2}
   stageId: brunch-a
   background: {fileID: 21300000, guid: 18f8547b1f37f0a40b0bd1c104be1768, type: 3}
   backgroundBottom: {fileID: 0}

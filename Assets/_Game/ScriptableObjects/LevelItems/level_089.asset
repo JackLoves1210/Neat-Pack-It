@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_089
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: quyensachmo_3x2
+    sprite: {fileID: 21300000, guid: d3f94ed978a057a409ca8599a5ce74dd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tagdanhdau_1x2
+    sprite: {fileID: 21300000, guid: 86e9ce2727572b243a9eefe818ae9058, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: quyenlichdeban_2x2
+    sprite: {fileID: 21300000, guid: 04ecf1a02474c0e479d2e2b4b95d9835, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdiem_1x1
+    sprite: {fileID: 21300000, guid: 41cfca9b17b10504196b09c72475f4af, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nenthom04_1x1
+    sprite: {fileID: 21300000, guid: 87661fbcd34471942b895d4bfd59ea4c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopkinhkhongnapmo_2x1
+    sprite: {fileID: 21300000, guid: aa62525c4cad31a489e113c4bd5b43ae, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: kinhdocsachchuagap_2x2
+    sprite: {fileID: 21300000, guid: edc6950ef6ebc4541a7c2d33f67e70d5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: butdanhdaudo_1x2
+    sprite: {fileID: 21300000, guid: c3deb03714651b44da3669ee00514c68, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopdungdungcuhoctap_2x1
+    sprite: {fileID: 21300000, guid: 03864a524a7c37d4488cc569a9fd1f54, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuongdeban_1x1
+    sprite: {fileID: 21300000, guid: a7ee92e53e24b6043888de976cbea81c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: quyensachdong_2x2
+    sprite: {fileID: 21300000, guid: b118c2df029435e498d8430039880b67, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: nenthom04thap_1x1
+    sprite: {fileID: 21300000, guid: e2c29ee244da9f94484ca2fac3fec114, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopkinhdocsachmo_2x1
+    sprite: {fileID: 21300000, guid: b3ebda8429363d34e9e059162b3a327c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: quuyenlichdanhdaudo_2x2
+    sprite: {fileID: 21300000, guid: 5dd57009e2797c241972dfec281873a3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_104
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 22cbeeb64c7ec1346b83bdd6ac86f1a3, type: 2}
   stageId: gift-a
   background: {fileID: 21300000, guid: 6d90ea105de6b204e8a517a974c1ec6b, type: 3}
   backgroundBottom: {fileID: 0}

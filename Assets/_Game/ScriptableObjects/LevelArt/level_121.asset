@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_121
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: f44ac0a000a66c04ab25bc6d3b86c498, type: 2}
   stageId: afternoonbreak-a
   background: {fileID: 21300000, guid: 6afbc718381006a41818d48f2b9223f9, type: 3}
   backgroundBottom: {fileID: 0}

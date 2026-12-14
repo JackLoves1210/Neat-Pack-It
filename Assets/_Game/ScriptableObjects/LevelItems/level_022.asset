@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_022
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 135
+  items:
+  - defId: goingumaybayxephoi_2x2
+    sprite: {fileID: 21300000, guid: eca05c244cbf9fe4296db06348c06a5d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bomhoi_1x1
+    sprite: {fileID: 21300000, guid: 7e271603e1ff67e4a9c01042d8e01aab, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goingumaybay_2x2
+    sprite: {fileID: 21300000, guid: 4aa0a5cd05beffa43beadc8364042f5c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuivaidunggiaytrong_2x2
+    sprite: {fileID: 21300000, guid: c20e9361c0465714b876dcd4b6b503ea, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: doigiaythethao_2x2
+    sprite: {fileID: 21300000, guid: 3428e872bd0435c4c9b8620a9e51ccd6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuivaidunggiay_2x2
+    sprite: {fileID: 21300000, guid: 468779d81d0e49340a9aafd654601828, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khanquangcogap_2x1
+    sprite: {fileID: 21300000, guid: 3710a30fcf8b5854d97cffee775c5d1d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: doigangtay_2x1
+    sprite: {fileID: 21300000, guid: 9c5c91be21af4d54387fc64f354717ae, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: sachdulich_1x2
+    sprite: {fileID: 21300000, guid: 4f807afef32f4084dac4f8bca69969a2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: kepdanhdausach_1x1
+    sprite: {fileID: 21300000, guid: 07279006fa253eb42895239a4f59dbd0, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: sachdulichcokep_1x2
+    sprite: {fileID: 21300000, guid: bcab5ddf640ed1949af79e65b56a45b7, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuondoitatxanh_1x1
+    sprite: {fileID: 21300000, guid: c6fce44283a044340befcad6ee90fa7c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuondoitatdo_1x1
+    sprite: {fileID: 21300000, guid: bf23e2a3e2c8d4f4c812117c3abb923a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

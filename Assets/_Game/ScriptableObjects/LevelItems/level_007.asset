@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_007
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 165
+  items:
+  - defId: bangphanthieu01_2x2
+    sprite: {fileID: 21300000, guid: cfca5d691f62fd64a984837f4d830630, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goimatna_2x2
+    sprite: {fileID: 21300000, guid: 1f852f3cf061b4c4eb0c142e4717f9ea, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaydungmigiathieu_2x2
+    sprite: {fileID: 21300000, guid: 265dc8fa3370da74dbb14595a89200f6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: luocgoto_1x2
+    sprite: {fileID: 21300000, guid: ff46602fde399054eab3145b9afed547, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chailankhumui01_1x2
+    sprite: {fileID: 21300000, guid: bd1a336ef7322f143b820d5c81565828, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: damassage_1x2
+    sprite: {fileID: 21300000, guid: 173913ba2da0c0144bb4d713678634ad, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: son02_1x2
+    sprite: {fileID: 21300000, guid: e62100fa71bf6a046b3da7904e65a8be, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangdo_2x1
+    sprite: {fileID: 21300000, guid: 2904923da08082b48abc64194ad2f130, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: kepmi_2x1
+    sprite: {fileID: 21300000, guid: 3f30458e62fa2f14fa143be622de53b2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: phanhong01_1x1
+    sprite: {fileID: 21300000, guid: d2e748b2a5aaff744b75d07ac4a92684, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: phando01_1x1
+    sprite: {fileID: 21300000, guid: 24fefcc61dc1f264f981339a850478a4, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: doimigia_1x1
+    sprite: {fileID: 21300000, guid: 4378fb00bac18ea41a13f52db658be7b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lonsonmongtaymo_1x1
+    sprite: {fileID: 21300000, guid: 2f546ee069f7b76429384d7aaf2156aa, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: napcoson_1x1
+    sprite: {fileID: 21300000, guid: 74ff5d641f8777b44ae13a92da4d9929, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangphanhong01_2x2
+    sprite: {fileID: 21300000, guid: 55f9c9830ece32c449f74b9a4ed7cfa1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangphando01_2x2
+    sprite: {fileID: 21300000, guid: a705e2d6184bcdc499f226803207372a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangphandohong01_2x2
+    sprite: {fileID: 21300000, guid: ba5dee973bf7f7249b37b7b99ac9631e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaydungmigia_2x2
+    sprite: {fileID: 21300000, guid: 50a098bd0e85d9f42b4c9ffcf145940b, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: lonsonmongtay_1x1
+    sprite: {fileID: 21300000, guid: 20a25d3a0ba5bcc4f8cd6bae16824c9e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}

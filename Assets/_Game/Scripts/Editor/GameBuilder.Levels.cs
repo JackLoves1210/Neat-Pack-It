@@ -524,6 +524,7 @@ public static partial class GameBuilder
             blocks.Add(new LevelArtSO.BlockArt { defId = def.id, sprite = s });
         }
         art.blocks = blocks.ToArray();
+        art.itemConfig = SyncItemConfig(number, art.blocks);
 
         LayoutLevel(art, model);
         EditorUtility.SetDirty(art);
@@ -762,9 +763,11 @@ public static partial class GameBuilder
     static BlockView CreateBlockPrefab()
     {
         var go = new GameObject("BlockView");
-        var sr = go.AddComponent<SpriteRenderer>();
         var view = go.AddComponent<BlockView>();
-        view.sprite = sr;
+        // Ảnh ở object con: dịch riêng ảnh (LevelItemConfigSO.offset) mà không đổi vị trí món.
+        var art = new GameObject("art");
+        art.transform.SetParent(go.transform, false);
+        view.sprite = art.AddComponent<SpriteRenderer>();
         return SavePrefab(go, PoolPrefabDir + "/BlockView.prefab").GetComponent<BlockView>();
     }
 }

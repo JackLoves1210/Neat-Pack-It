@@ -79,7 +79,11 @@ public class GameController : Singleton<GameController>
         WrongCombineCount = 0;
 
         var cfg = LevelManager.Ins.config;
-        Clock.Reset(cfg != null ? cfg.timeToWin : 180f, cfg != null ? cfg.starMilestones : null);
+        // Thời gian riêng của level (LevelItemConfigSO.timeToWin > 0), không có thì số chung.
+        var levelArt = LevelManager.Ins.GetLevelArt(levelIndex);
+        var levelCfg = levelArt != null ? levelArt.itemConfig : null;
+        float time = levelCfg != null && levelCfg.timeToWin > 0f ? levelCfg.timeToWin : cfg != null ? cfg.timeToWin : 180f;
+        Clock.Reset(time, cfg != null ? cfg.starMilestones : null);
 
         StopAllCoroutines();
         if (winSequence != null) winSequence.Cleanup();

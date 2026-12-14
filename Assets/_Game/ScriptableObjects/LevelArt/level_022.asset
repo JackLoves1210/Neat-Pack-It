@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
   m_Name: level_022
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 9a0251ff30148db4c846c4740c0a3d7e, type: 2}
   stageId: travel-f
   background: {fileID: 21300000, guid: 12c3755aee2b0dc4cb7ca1a758154e31, type: 3}
   backgroundBottom: {fileID: 0}

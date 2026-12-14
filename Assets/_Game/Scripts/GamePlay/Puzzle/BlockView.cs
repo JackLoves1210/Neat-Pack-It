@@ -21,11 +21,38 @@ public class BlockView : MonoBehaviour
         sprite.sortingOrder = order;
         // Khớp bề ngang ô; nếu ảnh cao quá (>20% so với ô) thì co theo chiều cao — ảnh vẽ to (VD chai nước hoa) không tràn ô.
         Vector2 size = art != null ? (Vector2)art.bounds.size : Vector2.one;
-        BaseScale = size.x > 0f && size.y > 0f ? Mathf.Min(footprint.x / size.x, footprint.y * 1.2f / size.y) : 1f;
+        FitScale = size.x > 0f && size.y > 0f ? Mathf.Min(footprint.x / size.x, footprint.y * 1.2f / size.y) : 1f;
+        ArtScale = 1f; ArtOffset = Vector2.zero;
+        BaseScale = FitScale;
         transform.localScale = Vector3.one * BaseScale;
+        if (sprite.transform != transform) { sprite.transform.localPosition = Vector3.zero; sprite.transform.localScale = Vector3.one; }
         gameObject.name = $"Block#{uid}_{def.Id}";
         SetBadge(null);
     }
+
+    /// <summary>Cỡ khớp ô (trước khi phóng riêng).</summary>
+    public float FitScale { get; private set; } = 1f;
+    /// <summary>Phóng riêng ảnh món (LevelArtSO.BlockArt.scale).</summary>
+    public float ArtScale { get; private set; } = 1f;
+    /// <summary>Dịch ảnh món so với tâm ô, đơn vị world.</summary>
+    public Vector2 ArtOffset { get; private set; }
+
+    /// <summary>Phóng / dịch riêng ảnh món (ô logic, vị trí món không đổi). Dịch cần ảnh nằm ở object con (prefab mới).</summary>
+    public void SetArtTweak(float scale, Vector2 offsetWorld)
+    {
+        ArtScale = scale > 0f ? scale : 1f;
+        ArtOffset = offsetWorld;
+        BaseScale = FitScale * ArtScale;
+        transform.localScale = Vector3.one * BaseScale;
+        if (sprite.transform != transform)
+        {
+            sprite.transform.localScale = Vector3.one;
+            sprite.transform.localPosition = (Vector3)(offsetWorld / BaseScale);
+        }
+        if (badge != null && badge.gameObject.activeSelf) SetBadge(badge.sprite, badgeFootprint);
+    }
+
+    Vector2 badgeFootprint;
 
     public void SetOrder(int order)
     {
@@ -53,6 +80,7 @@ public class BlockView : MonoBehaviour
             badge = go.AddComponent<SpriteRenderer>();
         }
         badge.gameObject.SetActive(true);
+        badgeFootprint = footprint;
         badge.sprite = art;
         badge.sortingOrder = sprite.sortingOrder + 1;
         float inv = BaseScale > 0f ? 1f / BaseScale : 1f;

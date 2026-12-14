@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_094
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  items:
+  - defId: ghegodai_2x1
+    sprite: {fileID: 21300000, guid: 5620cfc5335989a448c0537c2cc6ee8c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangonhococonmeongu_2x2
+    sprite: {fileID: 21300000, guid: 12eba414f955efa4c8945b66eb200e28, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: ghegonho_1x1
+    sprite: {fileID: 21300000, guid: 7d61fc261fca74f48a728ce6eaa1596a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khaytradaydu_2x1
+    sprite: {fileID: 21300000, guid: abec877f47207054d915e1ee2539aec2, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cayvonmeo_1x2
+    sprite: {fileID: 21300000, guid: 7dc6f779981e8a7429c4a85d41f34559, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chauhoalonhinhchuLramrap_2x2
+    sprite: {fileID: 21300000, guid: 4cd2c065fc29b0b439a06cccfdf60686, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: keotiacay_2x1
+    sprite: {fileID: 21300000, guid: dab20d30966f9e14995ef719074e210e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaucaycanhnhoheo_1x2
+    sprite: {fileID: 21300000, guid: 7d898c3e40738fa4b8e4e9678bb905bd, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: binhtuoicay_1x1
+    sprite: {fileID: 21300000, guid: cf801714e856ffb4cb4a7589eb8ffda3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangonho_2x2
+    sprite: {fileID: 21300000, guid: a780d28a5abbe914bb4056d680303607, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: conmeonho_1x1
+    sprite: {fileID: 21300000, guid: 6d2aba84c22099e4186d3c53d7f9c055, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bangonhotra_2x2
+    sprite: {fileID: 21300000, guid: 20e7f552390cae143866dc170b9577e6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chauhoalonhinhchuL_2x2
+    sprite: {fileID: 21300000, guid: fff13b1517337604b9185dc8e93c8c0c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: chaucaycanhnho_1x2
+    sprite: {fileID: 21300000, guid: d4d8a3ef4e3eef249b33b5264d66b6df, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
