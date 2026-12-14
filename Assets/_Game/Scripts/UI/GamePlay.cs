@@ -93,7 +93,22 @@ public class GamePlay : UICanvas
         canvasGroup.DOFade(0f, duration).SetEase(Ease.OutSine);
     }
 
-    void OnLevelStarted(int levelIndex) => Refresh();
+    void OnLevelStarted(int levelIndex)
+    {
+        SetHudVisible(true);
+        Refresh();
+    }
+
+    /// <summary>
+    /// Ẩn / hiện các phần HUD trên cùng (pause, thanh giờ + sao, đồng hồ, tên level, Skip, Hint) — hướng dẫn Level 1 ẩn HUD.
+    /// Giữ lại các object con tên bắt đầu bằng "Tutorial" (hộp chữ hướng dẫn nằm cùng khung).
+    /// </summary>
+    public void SetHudVisible(bool show)
+    {
+        if (titleText == null) return;
+        foreach (Transform c in titleText.transform.parent)
+            if (!c.name.StartsWith("Tutorial")) c.gameObject.SetActive(show);
+    }
 
     void Refresh()
     {

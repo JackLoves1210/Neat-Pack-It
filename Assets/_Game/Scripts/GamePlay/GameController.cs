@@ -73,6 +73,7 @@ public class GameController : Singleton<GameController>
         DOTween.Kill(this);
         IsBusy = false;
         AutoPlaying = false;
+        ClockPaused = false;
         model = null;
         Info = info;
         WrongCombineCount = 0;
@@ -159,8 +160,11 @@ public class GameController : Singleton<GameController>
         if (Clock.Tick(Time.deltaTime)) LevelManager.Ins.Lose("out_of_time");
     }
 
+    /// <summary>Dừng đồng hồ (hướng dẫn Level 1: HUD ẩn, không tính giờ). Tự bỏ khi vào level mới.</summary>
+    public bool ClockPaused { get; set; }
+
     /// <summary>Đồng hồ chạy khi đang chơi có bàn, không popup, không animation (GDD 2.4: đang ghép thì hoãn thua).</summary>
-    bool IsClockRunning => HasBoard && !IsBusy && !Board.IsBusy
+    bool IsClockRunning => HasBoard && !IsBusy && !ClockPaused && !Board.IsBusy
                            && LevelManager.Ins != null && LevelManager.Ins.IsPlaying
                            && !GameCoreBindings.IsInputLocked;
 

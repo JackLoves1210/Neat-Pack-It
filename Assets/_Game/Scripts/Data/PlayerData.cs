@@ -13,6 +13,9 @@ public class PlayerData
     public bool isSoundOn = true;
     public bool isVibrateOn = true;
 
+    /// <summary>Đã xong hướng dẫn chơi ở Level 1 (thắng Level 1 lần đầu). Save cũ không có field -> false.</summary>
+    public bool tutorialDone;
+
     /// <summary>Phiên bản cấu trúc save. Save cũ không có field này -> 0 (sao lưu theo index, xem LevelManager.EnsureSave).</summary>
     public int saveVersion;
     public const int CurrentSaveVersion = 2;

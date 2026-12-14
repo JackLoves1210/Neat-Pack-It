@@ -19,6 +19,15 @@ public static class GameCoreBindings
         CoreServices.UIAudio = new SoundManagerUIAudio();
     }
 
+#if UNITY_ANDROID
+    /// <summary>
+    /// Không bao giờ được gọi. Chỉ để Unity thấy code có dùng Handheld.Vibrate và tự thêm quyền
+    /// android.permission.VIBRATE vào APK. NiceVibrations (VibrationManager) gọi rung qua Java nên Unity không tự nhận ra;
+    /// thiếu quyền thì mỗi lần rung ném SecurityException và cắt ngang thao tác kéo/thả (món không snap).
+    /// </summary>
+    public static void KeepVibratePermission() => Handheld.Vibrate();
+#endif
+
     #region Adapters
 
     sealed class DataManagerUserSettings : IUserSettings

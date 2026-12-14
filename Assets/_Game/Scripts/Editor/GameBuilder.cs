@@ -357,6 +357,10 @@ public static partial class GameBuilder
         var controller = core.AddComponent<GameController>();
         controller.levelRoot = levelRoot;
         controller.winSequence = core.AddComponent<WinSequence>();
+        // Hướng dẫn Level 1: bàn tay chỉ (16_UI_trong_level/tut_hand.png) + nền hộp chữ (popup_notice_panel).
+        var tut = core.AddComponent<LevelTutorial>();
+        tut.handSprite = AssetDatabase.LoadAssetAtPath<Sprite>(ArtDir + "/UI/16_UI_trong_level/tut_hand.png");
+        tut.boxSprite = AssetDatabase.LoadAssetAtPath<Sprite>(ArtDir + "/UI/03_Popup_chung/9_popup_moi/popup_notice_panel.png");
 
         BuildWorld(ctx, world, controller);   // GameBuilder.Game.cs
 

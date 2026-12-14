@@ -1137,11 +1137,25 @@ public class PuzzleBoardView : MonoBehaviour
 
     public bool HasHint => hintGhost != null && hintGhost.gameObject.activeSelf;
 
+    /// <summary>Người chơi đang chạm / kéo món (hướng dẫn chờ thả tay rồi mới hiện gợi ý tiếp).</summary>
+    public bool IsHolding => pressed || dragging || held != null;
+
+    SpriteRenderer hintHand;
+    /// <summary>Cỡ bàn tay hướng dẫn theo đơn vị world.</summary>
+    const float HintHandSize = 2.2f;
+    /// <summary>Góc nghiêng bàn tay hướng dẫn (độ, dương = ngược chiều kim đồng hồ: ngón chỉ chéo lên-trái).</summary>
+    const float HintHandAngle = 30f;
+    /// <summary>Đầu ngón trỏ trong ảnh tut_hand (tỉ lệ từ góc dưới-trái): ảnh 400x520, ngón chỉ thẳng lên, đầu ngón ~(158, 30) px từ góc trên-trái.</summary>
+    static readonly Vector2 HintHandTip = new Vector2(0.395f, 0.94f);
+
     /// <summary>
     /// Gợi ý một nước: bóng mờ của món chạy lặp từ chỗ cũ tới đích, món (và món đích khi ghép) nhịp nhẹ,
     /// đặt món thì tô các ô đích. Tắt khi người chơi chạm bàn, khi tự chơi hoặc khi dọn level.
     /// </summary>
-    public void ShowHint(PuzzleSolver.Move m)
+    public void ShowHint(PuzzleSolver.Move m) => ShowHint(m, null);
+
+    /// <summary>Như ShowHint, kèm bàn tay (hand != null) chạy theo bóng mờ — dùng cho hướng dẫn Level 1.</summary>
+    public void ShowHint(PuzzleSolver.Move m, Sprite hand)
     {
         HideHint();
         if (!views.TryGetValue(m.Uid, out var src)) return;
@@ -1194,6 +1208,32 @@ public class PuzzleBoardView : MonoBehaviour
         hintGhost.gameObject.SetActive(true);
         Pulse(src);
 
+        // Bàn tay: con của bóng mờ (chạy cùng), đầu ngón trỏ ở tâm món, luôn rõ (không mờ theo bóng).
+        if (hand != null)
+        {
+            if (hintHand == null)
+            {
+                hintHand = new GameObject("HintHand").AddComponent<SpriteRenderer>();
+                hintHand.sortingOrder = 63;
+            }
+            hintHand.transform.SetParent(hintGhost.transform, false);
+            hintHand.sprite = hand;
+            hintHand.color = Color.white;
+            Vector3 gs = hintGhost.transform.localScale;
+            float k = HintHandSize / Mathf.Max(hand.bounds.size.x, hand.bounds.size.y);
+            hintHand.transform.localScale = new Vector3(k / gs.x, k / gs.y, 1f);
+            // Dời để đầu ngón trỏ (HintHandTip, tính theo tỉ lệ ảnh từ góc dưới-trái) trùng tâm bóng mờ.
+            var hb = hand.bounds;
+            // Nghiêng tay HintHandAngle độ quanh đầu ngón (ngón chỉ chéo lên-trái, cổ tay xuống-phải).
+            Vector3 tip = hb.min + Vector3.Scale(hb.size, (Vector3)HintHandTip);
+            var rot = Quaternion.Euler(0f, 0f, HintHandAngle);
+            Vector3 off = rot * (tip * k);
+            hintHand.transform.localRotation = rot;
+            hintHand.transform.localPosition = new Vector3(-off.x / gs.x, -off.y / gs.y, -0.05f);
+            hintHand.gameObject.SetActive(true);
+        }
+        else if (hintHand != null) hintHand.gameObject.SetActive(false);
+
         Color baseCol = new Color(1f, 1f, 1f, 0f);
         hintGhost.transform.DOKill(); hintGhost.DOKill();
         DOTween.Sequence().SetTarget(hintGhost)
@@ -1214,6 +1254,7 @@ public class PuzzleBoardView : MonoBehaviour
             hintGhost.gameObject.SetActive(false);
         }
         foreach (var c in hintCells) { c.DOKill(); c.gameObject.SetActive(false); }
+        if (hintHand != null) hintHand.gameObject.SetActive(false);
         foreach (var v in hintPulsed)
         {
             if (v == null || !views.ContainsValue(v)) continue;
