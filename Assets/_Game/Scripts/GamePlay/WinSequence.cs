@@ -82,6 +82,9 @@ public class WinSequence : MonoBehaviour
     /// <summary>Bot / công cụ kiểm: bỏ qua bước chờ bấm nút chụp.</summary>
     public static bool AutoShoot;
 
+    [Tooltip("Hiện nút máy ảnh và chờ người chơi bấm mới chụp. Tắt = tự chụp luôn (tạm ẩn nút)")]
+    public bool waitForShutter = false;
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics() => AutoShoot = false;
 
@@ -128,7 +131,7 @@ public class WinSequence : MonoBehaviour
 
         // Chờ người chơi bấm nút máy ảnh (không tự chụp khi đồ trang trí vừa bay xong).
         var ui = Overlay();
-        if (!AutoShoot && ui != null)
+        if (waitForShutter && !AutoShoot && ui != null)
         {
             shot = false;
             ui.ShowShutter(Shoot);
