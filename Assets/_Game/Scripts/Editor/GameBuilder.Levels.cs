@@ -51,6 +51,8 @@ public static partial class GameBuilder
         public Dictionary<string, Vector3> underlays = new Dictionary<string, Vector3>();
         /// <summary>Đồ trang trí nằm cố định trên bảng (ô inactive): tên file trong 3_trang_tri -> tâm pixel.</summary>
         public Dictionary<string, Vector3> decor = new Dictionary<string, Vector3>();
+        /// <summary>Như decor (ảnh trong 3_trang_tri) nhưng hiện mờ 50% lúc chơi, rõ 100% khi thắng.</summary>
+        public Dictionary<string, Vector3> ghostDecor = new Dictionary<string, Vector3>();
         /// <summary>Tên file khung khi 2_khung_chua có nhiều ảnh (null = ảnh đầu tiên không phải _top).</summary>
         public string containerName;
         /// <summary>Tên file phần trước (vẽ đè đồ, căn đáy-giữa + frontPx). null = file "*_top*" đầu tiên; "" = không có.</summary>
@@ -368,6 +370,9 @@ public static partial class GameBuilder
             cellSize = 1.1f,
             grids = { ["Grid_1"] = new Vector2(4f, 418f), ["Grid_2"] = new Vector2(4f, -150f) },
             overlays = { ["tuidungdocattoc_top"] = new Vector2(4f, 330f) },
+            // Máy uốn tóc nằm ngang (1x3, ~600x130 px) ở dải trống dưới cùng ngăn dưới (y ảnh 1048..1180 từ đỉnh):
+            // chỉ là trang trí, mờ 50% lúc chơi, rõ khi thắng. Ảnh: 3_trang_tri/mayuontoc_1x3.png.
+            ghostDecor = { ["mayuontoc_1x3"] = new Vector3(4f, -416f, 0f) },
         },
         // tuidungdodientu 817x1328: nắp xanh (675x472, tâm (-13, 362)) + ngăn dưới (tâm (-10, -191)) -> 2 lưới 3x2 ô 200 px.
         ["kitpack-c"] = new LayoutOverride
@@ -568,10 +573,11 @@ public static partial class GameBuilder
                 placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = ov.containerCenter + px * k });
             }
             var overlays = new List<LevelArtSO.Overlay>();
-            var layers = new List<(string sub, string name, Vector3 px, int order)>();
-            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75));   // dưới đồ trang trí lúc thắng (-70)
-            foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45));
-            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40));
+            var layers = new List<(string sub, string name, Vector3 px, int order, float ghost)>();
+            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75, 0f));   // dưới đồ trang trí lúc thắng (-70)
+            foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0f));
+            foreach (var kv in ov.ghostDecor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0.5f));
+            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, 0f));
             string levelDir = art.container != null
                 ? Path.GetDirectoryName(Path.GetDirectoryName(AssetDatabase.GetAssetPath(art.container))).Replace('\\', '/')
                 : null;
@@ -580,7 +586,7 @@ public static partial class GameBuilder
                 string file = kv.name.Split('#')[0];
                 var sp = levelDir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{levelDir}/{kv.sub}/{file}.png") : null;
                 if (sp == null) { Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: thiếu lớp {kv.name}.png"); continue; }
-                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f });
+                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f, ghostAlpha = kv.ghost });
             }
             art.overlays = overlays.ToArray();
         }

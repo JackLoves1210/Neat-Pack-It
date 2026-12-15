@@ -101,6 +101,7 @@ public class WinSequence : MonoBehaviour
     {
         var cam = Camera.main;
         HideHud();
+        WinRevealDecor.RevealAll(hudFade + 0.2f);   // đồ trang trí mờ lúc chơi hiện rõ dần
         yield return new WaitForSeconds(hudFade + 0.05f);
 
         Bounds frame = board.ContentBounds(false);

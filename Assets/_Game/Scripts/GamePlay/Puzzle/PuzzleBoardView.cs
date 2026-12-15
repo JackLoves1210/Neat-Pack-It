@@ -267,6 +267,7 @@ public class PuzzleBoardView : MonoBehaviour
                     if (o.sprite == null) continue;
                     var ov = NewStatic(o.sprite.name, o.sprite, o.sortingOrder, o.center);
                     ov.transform.localScale = Vector3.one * k * (o.scale > 0f ? o.scale : 1f);
+                    if (o.ghostAlpha > 0f) ov.gameObject.AddComponent<WinRevealDecor>().ghostAlpha = o.ghostAlpha;
                 }
             }
         }
