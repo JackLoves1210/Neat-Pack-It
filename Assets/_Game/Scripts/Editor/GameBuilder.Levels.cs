@@ -715,6 +715,36 @@ public static partial class GameBuilder
     }
 
     /// <summary>
+    /// Dựng lại riêng scene level đang mở (Level_###) hoặc các scene Level_### đang chọn trong Project: xoá rồi Build Game
+    /// (Build chỉ tạo scene còn thiếu). Dùng sau khi sửa layout (lưới, khung, overlay) của level đó. Chỉnh tay trong scene đó sẽ mất.
+    /// </summary>
+    [MenuItem(GameInfo.MenuRoot + "/Rebuild This Level Scene", priority = 6)]
+    static void RebuildThisLevelScene()
+    {
+        if (EditorApplication.isPlaying) { Debug.LogWarning($"[{GameInfo.Name}] Thoát Play Mode trước."); return; }
+        var paths = new List<string>();
+        foreach (var o in Selection.objects)
+        {
+            string ap = AssetDatabase.GetAssetPath(o);
+            if (ap.StartsWith(LevelSceneDir + "/Level_") && ap.EndsWith(".unity")) paths.Add(ap);
+        }
+        string active = EditorSceneManager.GetActiveScene().path;
+        if (paths.Count == 0 && active.StartsWith(LevelSceneDir + "/Level_")) paths.Add(active);
+        if (paths.Count == 0)
+        {
+            EditorUtility.DisplayDialog(GameInfo.Name, "Mở scene Level_### cần dựng lại, hoặc chọn nó trong Project, rồi chạy lại.", "OK");
+            return;
+        }
+        if (!EditorUtility.DisplayDialog(GameInfo.Name, "Dựng lại " + string.Join(", ", paths.ConvertAll(Path.GetFileNameWithoutExtension))
+                + " theo layout hiện tại?\nChỉnh tay trong scene đó sẽ mất.", "Dựng lại", "Huỷ")) return;
+        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        foreach (var path in paths) AssetDatabase.DeleteAsset(path);
+        BuildAll();
+        if (paths.Count == 1) EditorSceneManager.OpenScene(paths[0]);
+    }
+
+    /// <summary>
     /// Mỗi level có JSON -> 1 scene Level_###.unity: nền, khung chứa, khay, gốc lưới + PuzzleBoardView (bake sẵn, chỉnh tay được).
     /// overwrite = false: giữ nguyên scene đã có (không mất chỉnh tay), chỉ tạo scene còn thiếu.
     /// </summary>
