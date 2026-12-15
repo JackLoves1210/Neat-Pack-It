@@ -11,6 +11,8 @@ using UnityEngine;
 /// Cách dùng: Play một level -> thắng (hoặc Setting -> WIN) -> lúc decor đã hiện, mở cửa sổ này.
 /// Kéo / xoay / phóng món ngay trong Scene view (W / E / R) hoặc sửa số trong bảng; Front + Order đổi lớp vẽ.
 /// "Lưu" ghi vào decor_layout.json của level (4b_trang_tri_gan_hop) và LevelArt (winDecorFixed): không cần Build lại.
+/// Bớt món: bấm "Xoá" ở dòng món (hoặc xoá / tắt GameObject trong Hierarchy) rồi Lưu: món bị gỡ khỏi json + LevelArt
+/// (hỏi lại trước khi ghi; bản json cũ được chép vào _art_backup/decor_editor, file ảnh giữ nguyên).
 /// </summary>
 public class EndingDecorEditor : EditorWindow
 {
@@ -102,6 +104,15 @@ public class EndingDecorEditor : EditorWindow
                     Freeze(t);
                     Apply(t, d, c, W, ws);
                 }
+                GUI.backgroundColor = new Color(1f, 0.7f, 0.7f);
+                if (GUILayout.Button("Xoá", EditorStyles.miniButton, GUILayout.Width(40)))
+                {
+                    t.transform.DOKill(true);
+                    Object.Destroy(t.gameObject);
+                    status = "Đã xoá trên màn. Bấm Lưu để gỡ món khỏi json + LevelArt.";
+                    GUIUtility.ExitGUI();
+                }
+                GUI.backgroundColor = Color.white;
             }
         }
         EditorGUILayout.EndScrollView();
@@ -249,6 +260,21 @@ public class EndingDecorEditor : EditorWindow
             }
         }
 
+        // Món không còn trên màn (bấm Xoá / xoá hay tắt GameObject) = bỏ khỏi decor.
+        var present = new HashSet<int>();
+        foreach (var t in tags) if (t.art == art) present.Add(t.index);
+        var removed = new List<int>();
+        for (int k = 0; k < map.Count; k++) if (!present.Contains(k)) removed.Add(k);
+        if (removed.Count > 0)
+        {
+            var names = new StringBuilder();
+            foreach (int k in removed) names.Append("\n• ").Append(file.items[map[k]].sprite);
+            if (!EditorUtility.DisplayDialog("Bớt decor ending",
+                    $"{removed.Count} món không còn trên màn sẽ bị gỡ khỏi decor_layout.json và {art.name}:{names}\n\nBản json cũ được chép vào {BackupDir}.",
+                    "Gỡ và lưu", "Huỷ"))
+                return "Đã huỷ, chưa lưu gì.";
+        }
+
         foreach (var t in tags)
         {
             if (t.art != art || t.index >= map.Count) continue;
@@ -259,6 +285,21 @@ public class EndingDecorEditor : EditorWindow
             var f = art.winDecorFixed[t.index];
             f.pos = d.pos; f.width = d.width; f.rotation = d.rotation; f.front = d.front; f.order = d.order;
         }
+        if (removed.Count > 0)
+        {
+            var drop = new HashSet<int>();
+            foreach (int k in removed) drop.Add(map[k]);
+            var keepItems = new List<ItemJson>();
+            for (int i = 0; i < file.items.Length; i++) if (!drop.Contains(i)) keepItems.Add(file.items[i]);
+            file.items = keepItems.ToArray();
+            Undo.RecordObject(art, "Remove ending decor");
+            var keepFixed = new List<LevelArtSO.FixedDecor>();
+            var newIndex = new Dictionary<int, int>();
+            for (int k = 0; k < art.winDecorFixed.Length; k++)
+                if (present.Contains(k)) { newIndex[k] = keepFixed.Count; keepFixed.Add(art.winDecorFixed[k]); }
+            art.winDecorFixed = keepFixed.ToArray();
+            foreach (var t in tags) if (t.art == art && newIndex.TryGetValue(t.index, out int ni)) t.index = ni;
+        }
 
         Directory.CreateDirectory(BackupDir);
         string level = Path.GetFileName(Path.GetDirectoryName(dir));
@@ -267,7 +308,7 @@ public class EndingDecorEditor : EditorWindow
         EditorUtility.SetDirty(art);
         AssetDatabase.SaveAssetIfDirty(art);
         AssetDatabase.ImportAsset(path);
-        return $"Đã lưu {tags.Count} món vào {path} và {art.name}. Bản cũ: {BackupDir}/";
+        return $"Đã lưu {tags.Count} món vào {path} và {art.name}" + (removed.Count > 0 ? $" (gỡ {removed.Count} món)" : "") + $". Bản cũ: {BackupDir}/";
     }
 
     static float R(float v) => Mathf.Round(v * 1000f) / 1000f;
