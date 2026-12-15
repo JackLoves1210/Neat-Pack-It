@@ -111,9 +111,18 @@ public class WinSequence : MonoBehaviour
             ring = 0f;
             wScale = fixedCamWidthScale; hScale = fixedCamHeightScale;
         }
-        float focusTime = FocusCamera(cam, frame, box, PhotoSize(frame, photoAspect, ring), board, wScale, hScale);
+        // Khung ảnh chụp: mặc định ôm frame; trang trí gắn cố định + photoBoxWidth > 0 thì ôm sát thân hộp.
+        Bounds shotArea = frame;
+        float shotRing = ring;
+        if (ring == 0f && photoBoxWidth > 0f && art != null && art.winDecorFixed != null && art.winDecorFixed.Length > 0)
+        {
+            Bounds body = BoxBody(board, box);
+            shotArea = new Bounds(body.center, new Vector3(body.size.x * photoBoxWidth, body.size.y, 0f));
+            shotRing = -1f;   // không thêm lề: bề ngang đã tính sẵn
+        }
+        float focusTime = FocusCamera(cam, shotArea, box, PhotoSize(shotArea, photoAspect, shotRing), board, wScale, hScale);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
-        Rect photoWorld = PhotoRect(frame, photoAspect, cam, ring);
+        Rect photoWorld = PhotoRect(shotArea, photoAspect, cam, shotRing);
         float duration = SpawnDecor(board, art, frame, cam, photoWorld);
         if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
 
@@ -369,6 +378,9 @@ public class WinSequence : MonoBehaviour
     public float fixedCamWidthScale = 1.08f;
     [Tooltip("Bề cao khung nhìn so với (hộp + trang trí gắn cố định), chừa chỗ cho nút chụp")]
     public float fixedCamHeightScale = 2.0f;
+    [Tooltip("Level có trang trí gắn cố định: bề ngang ảnh chụp = bấy nhiêu lần bề ngang thân hộp, tâm ảnh = tâm hộp "
+           + "(nhỏ = zoom sát hộp, trang trí xa bị cắt ở mép). 0 = ôm cả hộp + mọi trang trí như cũ")]
+    public float photoBoxWidth = 1.4f;
 
     /// <summary>Thân hộp (sprite khung chứa, order -60); không có thì frame.</summary>
     public static Bounds BoxBody(PuzzleBoardView board, Bounds frame)
@@ -547,7 +559,7 @@ public class WinSequence : MonoBehaviour
     /// <summary>Cỡ khung ảnh: hộp + vành <paramref name="ring"/> mỗi phía, nới theo tỉ lệ khung ảnh trong popup.</summary>
     Vector2 PhotoSize(Bounds frame, float aspect, float ring)
     {
-        float pad = Mathf.Max(photoMargin, ring);
+        float pad = ring < 0f ? 0f : Mathf.Max(photoMargin, ring);   // ring < 0: không thêm lề
         float w = frame.size.x + pad * 2f, h = frame.size.y + pad * 2f;
         if (aspect > 0f)
         {
