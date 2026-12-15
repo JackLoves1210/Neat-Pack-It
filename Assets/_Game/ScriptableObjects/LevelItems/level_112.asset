@@ -84,3 +84,53 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: boinamkimcham_1x2
+    sprite: {fileID: 21300000, guid: a342d54f27fe48419456d493440d5ca7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dianamkimcham_2x1
+    sprite: {fileID: 21300000, guid: fe554629b63841fea2005bb9d3141a2d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gocnamkimcham_1x1
+    sprite: {fileID: 21300000, guid: 868674c36d5d44378389fa51d344d094, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: toibam_1x1
+    sprite: {fileID: 21300000, guid: cc7a3f97f94d46b2a3a069f8326b4cc3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batxidau_1x1
+    sprite: {fileID: 21300000, guid: 75349c60a6094573a4216303cf3c15bc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batnuocchamtoi_1x1
+    sprite: {fileID: 21300000, guid: 80a41b20a7f542f498f5b70964ee4d83, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diatrungcut_1x1
+    sprite: {fileID: 21300000, guid: 8e8649842a59480484e027c97f474e0d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quexien_1x2
+    sprite: {fileID: 21300000, guid: 25ad4212cebc4d1c91149338036c0d1f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diaxientom_1x2
+    sprite: {fileID: 21300000, guid: 8262740971e74ce69e0d2dbf62992883, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diaxiennamhuong_2x1
+    sprite: {fileID: 21300000, guid: 8e13188682794e39b874afb095ae0bb0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

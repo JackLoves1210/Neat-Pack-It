@@ -862,39 +862,46 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-6f, 79f) },
         },
+        // thamphongkhachlon 1375x1201 (quây gỗ cho mèo, Neat Pack 2026-12-15): lòng trơn x 88..1287, y 88..1047
+        // -> 5x4 ô 240 px, tâm lưới (0, +33). _top 1375x161 là dải đáy, căn đáy-giữa.
         ["petspace-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 220f,
-            cellSize = 1.6f,
-            grids = { ["Grid_1"] = new Vector2(0f, 7f) },
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 240f,
+            cellSize = 1.65f,
+            grids = { ["Grid_1"] = new Vector2(0f, 33f) },
         },
+        // chaukinhthuytinhcoraicat 1652x1468 (bể kính hamster, Neat Pack 2026-12-15): lòng cát x 106..1544, y 241..1200
+        // -> 6x4 ô 240 px, tâm lưới (-1, +13.5). _top 1652x278 (vách kính trước) căn đáy-giữa.
         ["petspace-b"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 205f,
-            cellSize = 1.25f,
-            frontPx = new Vector2(0f, 52f),
-            grids = { ["Grid_1"] = new Vector2(-2f, 55f) },
+            containerCenter = new Vector2(0f, 2.8f),
+            cellPx = 240f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 13.5f) },
         },
-        // Không có khung: lưới đặt thẳng lên bãi cỏ của nền.
+        // sanchoichocho 1448x1307 (sân rào gỗ cho chó, Neat Pack 2026-12-15): lòng cỏ x 112..1335, y 139..1143;
+        // lưới 5x4 ô 240 px đặt x 124..1324, y 161.5..1121.5 -> tâm lưới (0, +12). _top 1448x202 là dải đáy, căn đáy-giữa.
         ["petspace-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 100f,
-            cellSize = 1.6f,
-            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
+            containerName = "sanchoichocho",
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 240f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(0f, 12f) },
         },
         // Không có khung. Bể cá (khoá, đặt sẵn) chiếm Grid_1.
+        // luongvuongo 1646x1068 (luống vườn gỗ, Neat Pack 2026-12-15): lòng cỏ x 102..1542, y 153..872
+        // -> 6x3 ô 240 px, tâm lưới (-0.5, +21). _top 1646x206 (tấm ván trước) căn đáy-giữa. Chậu đá KHÓA ở nửa trái.
         ["petspace-d"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 100f,
-            cellSize = 1.5f,
+            containerName = "luongvuongo",
+            containerCenter = new Vector2(0f, 3.0f),
+            cellPx = 240f,
+            cellSize = 1.4f,
             grids =
             {
-                ["Grid_1"] = new Vector2(-130f, 0f),
-                ["Grid_2"] = new Vector2(180f, 0f),
+                ["Grid_1"] = new Vector2(-0.5f, 21f),
             },
         },
         // giopicnic 1054x736 (ChatGPT, lấy từ hộp thumbnail 13): lưới 5x3 ô 144 px, tâm (-5, 13). _top 1054x165.

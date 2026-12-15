@@ -1,0 +1,50 @@
+{
+ "_note": "Trang trí gắn quanh luống vườn lúc thắng (L161, ChatGPT vẽ, 2026-12-15). Gốc = tâm luongvuongo.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau khung; order lớn vẽ trên. Bụi tú cầu, khóm cỏ nến sau khung; bụi hoa, máng tre, tảng đá rêu trước.",
+ "items": [
+  {
+   "sprite": "decor_hydrangea",
+   "x": -0.42,
+   "y": 0.33,
+   "width": 0.2,
+   "rotation": 0,
+   "front": false,
+   "order": 0
+  },
+  {
+   "sprite": "decor_cattails",
+   "x": 0.45,
+   "y": 0.34,
+   "width": 0.14,
+   "rotation": 0,
+   "front": false,
+   "order": 1
+  },
+  {
+   "sprite": "decor_flowerbush",
+   "x": -0.47,
+   "y": -0.24,
+   "width": 0.17,
+   "rotation": 0,
+   "front": true,
+   "order": 0
+  },
+  {
+   "sprite": "decor_bamboospout",
+   "x": 0.47,
+   "y": -0.22,
+   "width": 0.15,
+   "rotation": 0,
+   "front": true,
+   "order": 1
+  },
+  {
+   "sprite": "decor_mossyrock",
+   "x": -0.3,
+   "y": -0.36,
+   "width": 0.14,
+   "rotation": 0,
+   "front": true,
+   "order": 2
+  }
+ ]
+}

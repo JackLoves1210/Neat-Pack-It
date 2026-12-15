@@ -79,3 +79,73 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: boicaicuc_1x2
+    sprite: {fileID: 21300000, guid: c025e8138ba94ebda4e7f974c4d8ccdd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diacaicuccat_2x1
+    sprite: {fileID: 21300000, guid: 4ba33900755147a5873f32f16cee67ad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gocraucaicuc_1x1
+    sprite: {fileID: 21300000, guid: 4d77da06490241b48d50cb5e00e06d4d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaimonnguyen_2x1
+    sprite: {fileID: 21300000, guid: a802af61ab9e4a2791f2af5c7e410522, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diakhoaimoncat_2x1
+    sprite: {fileID: 21300000, guid: e70c256036a14bf884c1009620763bd5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanhlacat_1x1
+    sprite: {fileID: 21300000, guid: 6e59bb9e84fa4751999a6105993222c3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batxidau_1x1
+    sprite: {fileID: 21300000, guid: 475ac7781eef44f4a2c5ef44a244c2c2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batnuocchamhanh_1x1
+    sprite: {fileID: 21300000, guid: 3e80db2d10394cc1baa4c560e35bd1f6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diamitrung_2x2
+    sprite: {fileID: 21300000, guid: 7b7a13bae1a949b7b4db1ed124592dca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diachaca_2x1
+    sprite: {fileID: 21300000, guid: 21a336e9af9c4530b4a7fe335db5b1ee, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaixidau_1x2
+    sprite: {fileID: 21300000, guid: 4386bdb9ae6b48ff8e9101d8224423ad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chentrong_1x1
+    sprite: {fileID: 21300000, guid: a5cb2f39587b42cda7aa8f748f088aca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaururau_2x2
+    sprite: {fileID: 21300000, guid: d3ef29184639491b84cd509035995be4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: boicaicucsach_1x2
+    sprite: {fileID: 21300000, guid: 010db216e5cd43d8ab44cfa329651501, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

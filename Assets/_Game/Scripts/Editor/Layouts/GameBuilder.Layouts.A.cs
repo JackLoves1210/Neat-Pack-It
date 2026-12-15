@@ -363,34 +363,78 @@ public static partial class GameBuilder
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(-4f, -337f), ["Grid_2"] = new Vector2(-4f, 260f), ["Grid_3"] = new Vector2(-4f, 101f), ["Grid_4"] = new Vector2(-4f, -82f) },
         },
-        // lautuxuyen 909x897: lòng 737x702 -> 4x4 ô 175 px.
+        // Chapter 5 (reskin Neat Pack 2026-12-15): mỗi level một khay gỗ (_top = viền trước, khớp đáy) + nồi lẩu trên bếp ga
+        // đặt ngay trên mép trên của khay, không lấn (overlay: CameraFit chỉ tính khung + overlay vào vùng nội dung,
+        // underlay thì bị bỏ qua nên nồi trồi lên sau HUD).
+        // lautuxuyen 1142x1130: lòng x 120..1024, y 135..1010 -> 4x4 ô 218 px. noilau 700x661 (x0.75).
         ["asiahotpot-a"] = new LayoutOverride
         {
             containerName = "lautuxuyen",
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 175f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(-1.5f, 4f) },
-            frontPx = new Vector2(-2.5f, 31f),
+            containerCenter = new Vector2(0f, 1.67f),
+            cellPx = 218f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(1f, -7.5f) },
+            overlays = { ["noilau"] = new Vector3(0f, 813f, 0.75f) },
         },
-        // lauhaingan 956x682: lòng 836x535 -> 6x4 ô 134 px; ô tắt (5,3) góc trên-phải đặt đĩa hành.
+        // lauhaingan 1452x962: lòng x 126..1326, y 134..843 -> 6x4 ô 177 px; ô tắt (5,3) góc trên-phải đặt đĩa hành. noilau 699x700 (x0.7).
         ["asiahotpot-b"] = new LayoutOverride
         {
             containerName = "lauhaingan",
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 134f,
-            cellSize = 1.2f,
-            grids = { ["Grid_1"] = new Vector2(0.5f, 2f) },
-            frontPx = new Vector2(0f, 21f),
-            decor = { ["diahanhtaycat_1x1"] = new Vector3(336f, 203f, 0.6f) },
+            containerCenter = new Vector2(0f, 1.56f),
+            cellPx = 177f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(0f, -7.5f) },
+            overlays = { ["noilau"] = new Vector3(0f, 726f, 0.7f) },
+            decor = { ["diahanhtaycat_1x1"] = new Vector3(442.5f, 258f, 0.75f) },
         },
-        // BG19_2 1759x1289: xe đẩy inox, mặt kính trên ~1467x710 -> 4x4 ô 180 px.
+        // khaylau 1142x1130 (như L109): 4x4 ô 218 px. Bỏ xe đẩy cũ BG19_2. noilau bốn ngăn 700x689 (x0.75).
         ["asiahotpot-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.0f),
-            cellPx = 180f,
-            cellSize = 0.95f,
-            grids = { ["Grid_1"] = new Vector2(-66f, 242f) },
+            containerName = "khaylau",
+            containerCenter = new Vector2(0f, 1.65f),
+            cellPx = 218f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(1f, -7.5f) },
+            overlays = { ["noilau"] = new Vector3(0f, 823f, 0.75f) },
+        },
+        // lauhaingan 1452x962 (như L110): 6x4 ô 177 px. Thiếu containerName thì lấy nhầm 1.png (khói).
+        // Nồi lẩu sữa đặt GIỮA khay: 4 ô (2..3, 1..2) tắt trong level, decor 3_trang_tri/noilausua_2x2 671x700 (x0.55 ~ 2 ô) ở tâm lưới.
+        ["asiahotpot-d"] = new LayoutOverride
+        {
+            containerName = "lauhaingan",
+            containerCenter = new Vector2(0f, 1.56f),
+            cellPx = 177f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(0f, -7.5f) },
+            decor = { ["noilausua_2x2"] = new Vector3(0f, -7.5f, 0.55f) },
+        },
+        // khaytomyum 1334x1036: lòng x 111..1224, y 121..930 -> 5x4 ô 202 px. nolauthai 686x700 (x0.7).
+        ["asiahotpot-e"] = new LayoutOverride
+        {
+            containerName = "khaytomyum",
+            containerCenter = new Vector2(0f, 1.62f),
+            cellPx = 202f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(0.5f, -7.5f) },
+            overlays = { ["nolauthai"] = new Vector3(0f, 763f, 0.7f) },
+        },
+        // khayshabu 1142x1130 (như L109): mỗi khay 3x3 ô 291 px. Hai khay cách nhau 1162 px: khay trái = khung chính,
+        // khay phải = underlay "khayshabu#2" + viền trước overlay "khayshabu_top#2" (1142x122 -> tâm y -504). Mỗi khay một nồi
+        // nolaucanhan 675x700 (x0.8) đặt vừa chạm mép trên khay (không lấn: nồi phải và khay phải cùng thứ tự -75). Tâm khung lệch trái 581 px để cặp khay nằm giữa màn hình.
+        ["asiahotpot-f"] = new LayoutOverride
+        {
+            containerName = "khayshabu",
+            containerCenter = new Vector2(-2.58f, 1.43f),
+            cellPx = 291f,
+            cellSize = 1.25f,
+            grids = { ["Grid_1"] = new Vector2(1f, -7.5f), ["Grid_2"] = new Vector2(1163f, -7.5f) },
+            underlays =
+            {
+                ["khayshabu#2"] = new Vector3(1162f, 0f, 0f),
+                ["nolaucanhan"] = new Vector3(0f, 845f, 0.8f),
+                ["nolaucanhan#2"] = new Vector3(1162f, 845f, 0.8f),
+            },
+            overlays = { ["khayshabu_top#2"] = new Vector3(1162f, -504f, 0f) },
         },
         // thamtraiban 1080x762: khăn trải cả ảnh -> 5x2 ô 200 px.
         ["lunch-b"] = new LayoutOverride

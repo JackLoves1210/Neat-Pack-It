@@ -1,8 +1,15 @@
-level_161.json (petspace-d): THẮNG sau 7 bước, duyệt 421 trạng thái
+level_161.json (petspace-d): THẮNG sau 14 bước (9 lần ghép), bot nhanh
     ghép: kéo nhieusenmotla_2x2 lên chaudalonnuoica_3x3
-    ghép: kéo nhieucaytieucanh_2x1 lên chaudanhieusen_3x3
-    ghép: kéo xodasoi_2x2 lên chaudanhieusencay_3x3
+    ghép: kéo xodasoi_2x2 lên chaudanhieusen_3x3
+    ghép: kéo nhieucaytieucanh_2x1 lên chaudanhieusensoi_3x3
     ghép: kéo tuicakoi_2x2 lên chaudalonhoanthien_3x3
-    ghép: kéo khungtochimbanggo_2x2 lên cotgo_1x2
-    ghép: kéo chimse_1x1 lên tochim_2x3
-    đặt tochimse_2x3 vào Grid_2(0,0)
+    ghép: kéo khungtochimbanggo_1x2 lên cotgo_1x2
+    ghép: kéo chimse_1x1 lên tochim_1x3
+    ghép: kéo binhtuoinuoc_1x1 lên bechimtamtrong_1x2
+    ghép: kéo chimxanh_1x1 lên bechimtamconuoc_1x2
+    ghép: kéo tuihatgiong_1x1 lên chaudattrong_1x1
+    đặt tochimse_1x3 vào Grid_1(3,0)
+    đặt bechimtam_1x2 vào Grid_1(4,1)
+    đặt dendalong_1x2 vào Grid_1(5,1)
+    đặt conech_1x1 vào Grid_1(4,0)
+    đặt chauhoano_1x1 vào Grid_1(5,0)

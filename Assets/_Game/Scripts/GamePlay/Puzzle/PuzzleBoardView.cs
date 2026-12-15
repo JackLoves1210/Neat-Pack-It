@@ -845,7 +845,10 @@ public class PuzzleBoardView : MonoBehaviour
 
     SpriteRenderer trashBin;
 
-    /// <summary>Hiện thùng rác ở giữa vùng các lưới bảng (rác không đặt lên bảng được nên vùng này luôn trống để thả).</summary>
+    [Tooltip("Khoảng cách (world unit) từ mép phải / mép dưới màn hình tới viền thùng rác")]
+    public float trashBinMargin = 0.35f;
+
+    /// <summary>Hiện thùng rác ở góc phải dưới cùng màn hình (tính theo camera lúc hiện, nên đúng cả khi CameraFit zoom).</summary>
     void ShowTrashBin()
     {
         if (trashBinSprite == null) return;
@@ -853,19 +856,22 @@ public class PuzzleBoardView : MonoBehaviour
         trashBin.sprite = trashBinSprite;
         trashBin.sortingOrder = 58;
         trashBin.color = Color.white;
-        var b = new Bounds(); bool has = false;
-        foreach (var g in Rules.Grids.Values)
-        {
-            if (g.IsInventory || Origin(g.Id) == null) continue;
-            var size = new Vector3(g.Width * Pitch - cellGap, g.Height * Pitch - cellGap, 0f);
-            var gb = new Bounds(Origin(g.Id).position + size * 0.5f, size);
-            if (!has) { b = gb; has = true; } else b.Encapsulate(gb);
-        }
-        trashBin.transform.position = has ? b.center : Vector3.zero;
+        trashBin.transform.position = TrashBinCorner();
         trashBin.transform.DOKill();
         trashBin.gameObject.SetActive(true);
         trashBin.transform.localScale = Vector3.zero;
         trashBin.transform.DOScale(ScaleFor(trashBinSprite, trashBinSize), 0.2f).SetEase(Ease.OutBack);
+    }
+
+    /// <summary>Tâm thùng rác: góc phải dưới vùng camera nhìn thấy, lùi vào nửa cỡ thùng + lề.</summary>
+    Vector3 TrashBinCorner()
+    {
+        var cam = Camera.main;
+        if (cam == null || !cam.orthographic) return Vector3.zero;
+        float h = cam.orthographicSize, w = h * cam.aspect;
+        Vector3 c = cam.transform.position;
+        float half = trashBinSize * 0.5f + trashBinMargin;
+        return new Vector3(c.x + w - half, c.y - h + half, 0f);
     }
 
     void HideTrashBin()

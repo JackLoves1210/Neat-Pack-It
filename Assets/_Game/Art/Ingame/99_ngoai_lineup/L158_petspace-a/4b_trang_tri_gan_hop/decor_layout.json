@@ -1,0 +1,59 @@
+{
+ "_note": "Trang trí gắn quanh hộp chơi cho mèo lúc thắng (L158, ChatGPT vẽ, 2026-12-15). Gốc = tâm thamphongkhachlon.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Cây xanh, chậu hoa sau hộp; hũ bánh thưởng, cá đồ chơi, nệm chân mèo, giỏ đồ chơi trước.",
+ "items": [
+  {
+   "sprite": "decor_plant",
+   "x": -0.5,
+   "y": 0.33,
+   "width": 0.24,
+   "rotation": 0,
+   "front": false,
+   "order": 0
+  },
+  {
+   "sprite": "decor_flowerpot",
+   "x": 0.51,
+   "y": 0.31,
+   "width": 0.21,
+   "rotation": 0,
+   "front": false,
+   "order": 1
+  },
+  {
+   "sprite": "decor_treatjar",
+   "x": 0.56,
+   "y": -0.06,
+   "width": 0.14,
+   "rotation": 0,
+   "front": true,
+   "order": 0
+  },
+  {
+   "sprite": "decor_pinkfish",
+   "x": -0.55,
+   "y": -0.1,
+   "width": 0.17,
+   "rotation": 18,
+   "front": true,
+   "order": 1
+  },
+  {
+   "sprite": "decor_pawcushion",
+   "x": -0.44,
+   "y": -0.38,
+   "width": 0.27,
+   "rotation": 6,
+   "front": true,
+   "order": 2
+  },
+  {
+   "sprite": "decor_toybasket",
+   "x": 0.44,
+   "y": -0.37,
+   "width": 0.3,
+   "rotation": 0,
+   "front": true,
+   "order": 3
+  }
+ ]
+}

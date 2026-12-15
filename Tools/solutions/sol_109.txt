@@ -1,7 +1,21 @@
-level_109.json (asiahotpot-a): THẮNG sau 6 bước (0 lần ghép), viết tay: dao đặt xa bắp ngô (thả cạnh bắp thì Unity hiểu là ghép dao lên bắp)
-    đặt daongan_1x2 vào Grid_1(3,0)
-    đặt miengnambo_2x2 vào Grid_1(0,2)
-    đặt cusen_2x1 vào Grid_1(2,3)
-    đặt bapngonguyenla_1x2 vào Grid_1(0,0)
-    đặt haiquatrung_1x1 vào Grid_1(1,0)
-    đặt batmotquatrung_1x1 vào Grid_1(1,1)
+level_109.json (asiahotpot-a): THẮNG sau 20 bước (8 lần ghép), bot nhanh
+    ghép: kéo daongan_1x2 lên miengnambo_2x2
+    ghép: kéo daongan_1x2 lên cusen_2x1
+    ghép: kéo daongan_1x2 lên bapngonguyenla_1x2
+    ghép: kéo daongan_1x2 lên caithaonguyen_2x2
+    ghép: kéo daongan_1x2 lên conmucnguyen_1x2
+    ghép: kéo haiquatrung_1x1 lên batmotquatrung_1x1
+    ghép: kéo ottuoi_1x1 lên coida_1x1
+    ghép: kéo chenotgia_1x1 lên batdaume_1x1
+    rác: bỏ votrungrac_1x1
+    rác: bỏ lango_2x1
+    rác: bỏ loicaithao_1x1
+    đặt dianamganbothailat_2x1 vào Grid_1(0,3)
+    đặt diacusencatlat_1x1 vào Grid_1(2,3)
+    đặt diangocatlat_1x2 vào Grid_1(3,2)
+    đặt batbaquatrungsong_1x1 vào Grid_1(0,2)
+    đặt diacaithaocat_2x2 vào Grid_1(1,1)
+    đặt diamuccatkhoanh_2x1 vào Grid_1(0,0)
+    đặt batnuocchamcay_1x1 vào Grid_1(0,1)
+    đặt dianamkimcham_1x1 vào Grid_1(3,1)
+    đặt dianamganbothailat_2x1 vào Grid_1(2,0)

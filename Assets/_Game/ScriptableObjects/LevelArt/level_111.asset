@@ -16,17 +16,22 @@ MonoBehaviour:
   stageId: asiahotpot-c
   background: {fileID: 21300000, guid: ea291f9be4e02df4f95f2bfbf2c395d2, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: d6def6aae7b7b9f4fa919c857460f3df, type: 3}
-  containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2}
-  containerWidth: 9.6744995
+  container: {fileID: 21300000, guid: 95dcded840f346c080a08a1b945221ac, type: 3}
+  containerFront: {fileID: 21300000, guid: 7a6ec4ad569f4a4187cb77c59a53b0b7, type: 3}
+  containerCenter: {x: 0, y: 1.65}
+  containerWidth: 5.971926
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 0.95
+  overlays:
+  - sprite: {fileID: 21300000, guid: 118d3c1fac024f0a9f316ac6c72338bf, type: 3}
+    center: {x: 0, y: 5.9537616}
+    sortingOrder: 40
+    scale: 0.75
+    ghostAlpha: 0
+  cellSize: 1.1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.363, y: 3.3309999}
+    center: {x: 0.0052293576, y: 1.6107798}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -56,6 +61,24 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 79a6420f1d608de4a8b5fe4f72b6f2c9, type: 3}
   - defId: diabapbouopsotcay_1x2
     sprite: {fileID: 21300000, guid: 6bf9531f540271c478b7f137376ed2bb, type: 3}
+  - defId: tuitomdonglanh_2x2
+    sprite: {fileID: 21300000, guid: 25eef4d2dcfc48dc82c86a2c186cb281, type: 3}
+  - defId: diatomboc_2x1
+    sprite: {fileID: 21300000, guid: 08ce37d6445c4f82b7af143f764b2454, type: 3}
+  - defId: votuitom_1x1
+    sprite: {fileID: 21300000, guid: f1b491e19cc94880b1324bd925d1e061, type: 3}
+  - defId: chanhcat_1x1
+    sprite: {fileID: 21300000, guid: 88807d4ceb8a4de4819fc027faf820d7, type: 3}
+  - defId: batmuoitieu_1x1
+    sprite: {fileID: 21300000, guid: ee28110757424497af5a5a37d584a1c1, type: 3}
+  - defId: batmuoitieuchanh_1x1
+    sprite: {fileID: 21300000, guid: 31b2014c22c1411085a86a94b26fe58e, type: 3}
+  - defId: diangobaby_1x1
+    sprite: {fileID: 21300000, guid: 7a1d338121084e4bae838a61c5e4f911, type: 3}
+  - defId: otxanh_1x1
+    sprite: {fileID: 21300000, guid: ca22c62b8ab546eeaa00f77bc04ac671, type: 3}
+  - defId: batmuoiotxanh_1x1
+    sprite: {fileID: 21300000, guid: d057d47efa43489b895e851f43b9f3dc, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 1beb961ccb733514b9188a2fd53c17ca, type: 3}
