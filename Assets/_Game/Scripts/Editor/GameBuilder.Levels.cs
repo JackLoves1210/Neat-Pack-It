@@ -374,7 +374,9 @@ public static partial class GameBuilder
             // chỉ là trang trí, mờ 50% lúc chơi, rõ khi thắng. Ảnh: 3_trang_tri/mayuontoc_1x3.png.
             ghostDecor = { ["mayuontoc_1x3"] = new Vector3(4f, -416f, 0f) },
         },
-        // tuidungdodientu 817x1328: nắp xanh (675x472, tâm (-13, 362)) + ngăn dưới (tâm (-10, -191)) -> 2 lưới 3x2 ô 200 px.
+        // tuidungdodientu 817x1328 (gen lại 2026-12-15): lòng nắp x 87..730 y 85..521, lòng ngăn dưới x 87..730 y 647..1085
+        // (từ đỉnh) -> 2 lưới 3x2 ô 200 px, tâm (0, 361) và (0, -202), lề ~20 px. _top (túi lưới) đỉnh-trái (61, 254);
+        // _bottom (mép trước ngăn dưới) đỉnh-trái (18, 1055), sát đáy.
         ["kitpack-c"] = new LayoutOverride
         {
             containerName = "tuidungdodientu",
@@ -382,9 +384,9 @@ public static partial class GameBuilder
             containerCenter = new Vector2(0f, 2.3f),
             cellPx = 200f,
             cellSize = 1.1f,
-            grids = { ["Grid_1"] = new Vector2(-13f, 362f), ["Grid_2"] = new Vector2(-11f, -200f) },
-            frontPx = new Vector2(-13.5f, 51f),
-            overlays = { ["tuidungdodientu_top"] = new Vector2(-13.5f, 280f) },
+            grids = { ["Grid_1"] = new Vector2(0f, 361f), ["Grid_2"] = new Vector2(0f, -202f) },
+            frontPx = new Vector2(-0.5f, 0f),
+            overlays = { ["tuidungdodientu_top"] = new Vector2(-0.5f, 272.5f) },
         },
         // tuidungdocuutzhuong 1176x1335: nắp (806x442, tâm (-7, 268)) + ngăn dưới (890x464, tâm (-6, -288)) -> 2 lưới 4x2 ô 200 px.
         // _top = mép trước (lệch +36); _top_1 = túi lưới trên nắp.
