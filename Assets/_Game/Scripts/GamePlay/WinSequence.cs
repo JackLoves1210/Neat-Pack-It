@@ -63,8 +63,10 @@ public class WinSequence : MonoBehaviour
     public float camWidthScale = 1.5f;
     [Tooltip("Bề cao khung nhìn so với bề cao hộp (chừa chỗ cho đồ trang trí và nút chụp)")]
     public float camHeightScale = 3.0f;
-    [Tooltip("Tâm hộp nằm ở độ cao này của màn hình (0 = đáy, 1 = đỉnh)")]
+    [Tooltip("Tâm hộp nằm ở độ cao này của màn hình (0 = đáy, 1 = đỉnh). Bỏ qua khi camCenterOnBox bật")]
     public float camBoxViewportY = 0.58f;
+    [Tooltip("Camera luôn lấy tâm hộp (không tính đồ trang trí) làm tâm màn hình; nền tự giãn cho kín, không kẹp camera")]
+    public bool camCenterOnBox = true;
 
     /// <summary>Ảnh vừa chụp (giữ tới level sau để PopupWin hiển thị).</summary>
     public Texture2D Photo { get; private set; }
@@ -99,6 +101,7 @@ public class WinSequence : MonoBehaviour
         yield return new WaitForSeconds(hudFade + 0.05f);
 
         Bounds frame = board.ContentBounds(false);
+        Bounds box = frame;
         float ring = Mathf.Max(board.CellSize * decorRingCells, frame.size.x * decorRingBox);
         float wScale = camWidthScale, hScale = camHeightScale;
         if (art != null && art.winDecorFixed != null && art.winDecorFixed.Length > 0)
@@ -108,7 +111,7 @@ public class WinSequence : MonoBehaviour
             ring = 0f;
             wScale = fixedCamWidthScale; hScale = fixedCamHeightScale;
         }
-        float focusTime = FocusCamera(cam, frame, PhotoSize(frame, photoAspect, ring), board, wScale, hScale);
+        float focusTime = FocusCamera(cam, frame, box, PhotoSize(frame, photoAspect, ring), board, wScale, hScale);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
         Rect photoWorld = PhotoRect(frame, photoAspect, cam, ring);
         float duration = SpawnDecor(board, art, frame, cam, photoWorld);
@@ -181,10 +184,10 @@ public class WinSequence : MonoBehaviour
     }
 
     /// <summary>
-    /// Lia + zoom camera về hộp: hộp nằm giữa theo chiều ngang, hơi cao hơn tâm màn để chừa chỗ cho nút chụp.
-    /// Chỉ zoom vào và kẹp trong vùng nền phủ (khung thiết kế) nên không lộ mép nền. Trả về thời gian lia.
+    /// Lia + zoom camera về hộp. camCenterOnBox (mặc định): tâm hộp nằm đúng giữa màn, camera không bị kẹp, nền giãn theo
+    /// khung nhìn (CoverView). Tắt thì như cũ: tâm khung ảnh ở camBoxViewportY, kẹp trong vùng nền khi zoom vào. Trả về thời gian lia.
     /// </summary>
-    float FocusCamera(Camera cam, Bounds frame, Vector2 photo, PuzzleBoardView board, float widthScale, float heightScale)
+    float FocusCamera(Camera cam, Bounds frame, Bounds box, Vector2 photo, PuzzleBoardView board, float widthScale, float heightScale)
     {
         if (cam == null || !cam.orthographic || camFocusTime <= 0f) return 0f;
         RestoreCamera();
@@ -193,15 +196,21 @@ public class WinSequence : MonoBehaviour
         // Khung nhìn phải chứa trọn khung ảnh (hộp + vành đồ trang trí): đủ ngang, và đủ cao phía trên nút chụp.
         // Hộp to thì camera lùi ra (nền được giãn theo cho kín), hộp nhỏ thì zoom vào như cũ.
         float size = Mathf.Max(frame.size.x * widthScale / (2f * aspect), frame.size.y * heightScale * 0.5f);
-        float fitW = photo.x * 0.5f / 0.95f / aspect;
-        float fitH = photo.y * 0.5f / (2f * Mathf.Min(1f - camBoxViewportY, camBoxViewportY - 0.14f) * 0.96f);
+        // Điểm neo đặt ở tâm màn (camCenterOnBox: tâm hộp) hoặc ở camBoxViewportY (tâm khung ảnh).
+        float vy = camCenterOnBox ? 0.5f : camBoxViewportY;
+        Vector2 anchor = camCenterOnBox ? (Vector2)box.center : (Vector2)frame.center;
+        // Khung ảnh (quanh tâm frame) phải nằm trọn trong khung nhìn, phía dưới chừa 14% cho nút chụp.
+        float up = frame.center.y + photo.y * 0.5f - anchor.y, down = anchor.y - (frame.center.y - photo.y * 0.5f);
+        float side = photo.x * 0.5f + Mathf.Abs(frame.center.x - anchor.x);
+        float fitW = side / 0.95f / aspect;
+        float fitH = Mathf.Max(up / (2f * (1f - vy) * 0.96f), down / (2f * (vy - 0.14f) * 0.96f));
         size = Mathf.Max(Mathf.Min(size, curSize), fitW, fitH);
         size = Mathf.Clamp(size, curSize * 0.6f, curSize * 1.8f);
         // Hộp là nhân vật chính: không lùi xa tới mức hộp hẹp hơn camBoxMinView bề ngang màn (nhưng vẫn đủ cao cho hộp).
         if (camBoxMinView > 0f)
             size = Mathf.Max(Mathf.Min(size, frame.size.x / (2f * aspect * camBoxMinView)), frame.size.y * 0.5f / 0.8f);
-        float x = frame.center.x;
-        float y = frame.center.y - (camBoxViewportY - 0.5f) * 2f * size;
+        float x = anchor.x;
+        float y = anchor.y - (vy - 0.5f) * 2f * size;
         // Vùng nền chắc chắn phủ: khung thiết kế (CameraFit, tâm gốc toạ độ) gộp với khung nhìn hiện tại.
         float curHalfW = curSize * aspect;
         var cover = Rect.MinMaxRect(curPos.x - curHalfW, curPos.y - curSize, curPos.x + curHalfW, curPos.y + curSize);
@@ -210,7 +219,8 @@ public class WinSequence : MonoBehaviour
             cover = Rect.MinMaxRect(Mathf.Min(cover.xMin, -fit.minHalfWidth), Mathf.Min(cover.yMin, -fit.minHalfHeight),
                 Mathf.Max(cover.xMax, fit.minHalfWidth), Mathf.Max(cover.yMax, fit.minHalfHeight));
         float halfW = size * aspect;
-        if (size <= curSize)   // lùi ra thì nền tự giãn (CoverView), không cần kẹp trong vùng nền
+        bool stretchBg = camCenterOnBox || size > curSize;   // nền giãn theo khung nhìn (CoverView) thì không cần kẹp
+        if (!stretchBg)
         {
             x = Mathf.Clamp(x, Mathf.Min(cover.xMin + halfW, cover.center.x), Mathf.Max(cover.xMax - halfW, cover.center.x));
             y = Mathf.Clamp(y, Mathf.Min(cover.yMin + size, cover.center.y), Mathf.Max(cover.yMax - size, cover.center.y));
@@ -222,7 +232,8 @@ public class WinSequence : MonoBehaviour
         camHomePos = curPos;
         camHomeSize = curSize;
         var tween = cam.DOOrthoSize(size, camFocusTime).SetEase(Ease.InOutSine).SetTarget(cam);
-        if (size > curSize && board != null) tween.OnUpdate(() => board.CoverView(cam));   // lùi ra: nền giãn theo, không lộ mép
+        if (stretchBg && board != null)   // nền giãn theo, không lộ mép
+            tween.OnUpdate(() => board.CoverView(cam)).OnComplete(() => board.CoverView(cam));
         cam.transform.DOMove(target, camFocusTime).SetEase(Ease.InOutSine);
         return camFocusTime;
     }

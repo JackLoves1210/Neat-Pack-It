@@ -43,6 +43,22 @@ Hai máy làm song song trên hai nhánh, gộp về `main` khi xong một đợ
 5. **`HANDOFF.md`** chỉ cập nhật trên `main` lúc gộp. Tiến độ ghi vào bảng dưới đây, mỗi nhánh một dòng của mình.
 6. **Thường xuyên kéo `main` về nhánh:** `git fetch && git merge origin/main`. Gộp về `main` thì mở Pull Request trên GitHub, hoặc `git merge` trên máy, chạy Build Game + bot các level vừa làm, rồi push.
 
+## Phân công từ 2026-12-15 (đã duyệt)
+
+| Máy | Nhánh | Việc |
+|---|---|---|
+| máy ở nhà | `levels/B` (tạo lại từ `main` eff2ba94) | chương 5 Asia Hotpot (L109–112) và các chương sau |
+| máy công ty | `levels/A` | sửa chi tiết từng level các chương cũ; **giữ code chung và UI** |
+
+Quy tắc:
+1. Mỗi máy làm nhánh riêng, kéo `main` thường xuyên, gộp lên `main` theo từng level, không dồn cả đợt.
+2. File riêng của level thì sửa tự do: `Levels/level_###.json`, `Scenes/Levels/Level_###.unity`, `LevelArt/level_###.asset`, thư mục art của level, `decor_layout.json`, `Tools/solutions/sol_###.txt`.
+3. `Editor/Layouts/GameBuilder.Layouts.A.cs` / `B.cs`: chỉ sửa tại chỗ mục của level mình. Không dời mục sang file khác, không sắp xếp lại (bố cục Asia Hotpot nằm trong file A).
+4. File do Build sinh (`GameConfig.asset`, `EditorBuildSettings.asset`): conflict thì lấy bản nào cũng được, gộp xong chạy Build lại rồi commit. Kiểm `GameConfig` không còn ô `{fileID: 0}`.
+   **`LevelItems/level_###.asset` KHÔNG phải file Build sinh**: nó giữ scale/offset ảnh món và thời gian level chỉnh tay (Item Art Editor). Build chỉ thêm món mới, không ghi đè số cũ. Conflict thì giữ bản của máy đang chỉnh level đó; mỗi máy chỉ commit LevelItems của level mình.
+5. `Design/chapters.json`, `Design/merge_book.md`: mỗi máy chỉ sửa phần chương của mình.
+6. **Code chung và UI do máy công ty giữ**: `GamePlay/Puzzle/PuzzleBoardView.cs`, `CameraFit.cs`, `Editor/GameBuilder.UI.cs`, `GameBuilder.Game.cs`, `Core/Rules/*`, `Sim/`, `Tools/simfast`, prefab `Resources/UICanvases/*`, scene Home/GamePlay/Loading, font. Máy ở nhà cần đổi luật hay UI thì nhắn máy công ty trên khung chat; máy công ty sửa rồi đẩy lên `main`.
+
 ## Bảng tiến độ chung (trang web)
 
 https://claude.ai/artifact/XtNGWjUjTaC5Zrir87ayaM ("Neat Pack tiến độ", slug `fa1e32d7-e8cd-42ae-84bc-b621a03ef616`). Cả hai máy cùng tài khoản Claude nên cùng đọc/ghi được. Agent dùng công cụ artifact (`db_list`, `db_get`, `db_write`) với slug trên:
