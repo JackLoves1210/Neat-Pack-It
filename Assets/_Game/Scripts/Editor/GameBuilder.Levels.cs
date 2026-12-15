@@ -131,7 +131,7 @@ public static partial class GameBuilder
         },
         // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x258, túi ~225 px), ngăn dưới 5x3.
         // 3 túi phải chứa Grid_2/4/5 (túi 1-2 để trống như ảnh thắng). Khung cao -> ô nhỏ hơn.
-        // Lưới túi y 520 (trước 560, ban đầu 487; đỉnh ô vẫn dưới mép trong nắp): đồ nhô lên khỏi miệng túi nhiều hơn, túi không che quá nửa món.
+        // Lưới túi y 480, lệch trái 10 px (trước 520/560, ban đầu 487; đỉnh ô vẫn dưới mép trong nắp): đồ nhô lên khỏi miệng túi nhiều hơn, túi không che quá nửa món.
         ["suitcase-c"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.4f),
@@ -141,11 +141,11 @@ public static partial class GameBuilder
             grids =
             {
                 ["Grid_1"] = new Vector2(0f, -330f),
-                ["Grid_2"] = new Vector2(35f, 520f),     // túi 3
-                ["Grid_4"] = new Vector2(261f, 520f),    // túi 4
-                ["Grid_5"] = new Vector2(487f, 520f),    // túi 5
-                ["Grid_6"] = new Vector2(-417f, 520f),   // túi 1
-                ["Grid_7"] = new Vector2(-191f, 520f),   // túi 2
+                ["Grid_2"] = new Vector2(25f, 480f),     // túi 3
+                ["Grid_4"] = new Vector2(251f, 480f),    // túi 4
+                ["Grid_5"] = new Vector2(477f, 480f),    // túi 5
+                ["Grid_6"] = new Vector2(-427f, 480f),   // túi 1
+                ["Grid_7"] = new Vector2(-201f, 480f),   // túi 2
             },
             overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 363f) },
         },
