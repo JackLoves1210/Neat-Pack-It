@@ -5,7 +5,8 @@ using UnityEngine;
 /// <summary>
 /// Chỉnh riêng ảnh từng món trong level đang chơi (phóng / dịch), lưu vào LevelItemConfigSO của level.
 /// Cách dùng: Play một level -> mở cửa sổ này -> bấm tên món (hoặc click món trong Scene view) ->
-/// gõ số, hoặc kéo bằng W / phóng bằng R ngay trong Scene view. Mọi món cùng loại đổi theo.
+/// gõ số, hoặc kéo bằng W / phóng bằng R ngay trong Scene view (chọn con "art" hoặc gốc Block#..; chỉ phóng đều, lấy theo X).
+/// Mọi món cùng loại đổi theo. Cửa sổ phải đang mở thì thao tác trong Scene view mới được ghi.
 /// Số ghi thẳng vào asset nên thoát Play vẫn còn; nút Lưu ghi file xuống đĩa.
 /// </summary>
 public class ItemArtEditor : EditorWindow
@@ -47,6 +48,17 @@ public class ItemArtEditor : EditorWindow
         var it = cfg != null ? cfg.Get(v.Def.Id) : null;
         if (it == null) return;
         var t = v.sprite.transform;
+        // Chọn gốc món (Block#..) rồi phóng bằng R / sửa Scale: lấy scale X của gốc so với BaseScale, rồi trả gốc về như cũ.
+        if (Selection.activeGameObject == v.gameObject && !DG.Tweening.DOTween.IsTweening(v.transform)
+            && Mathf.Abs(v.transform.localScale.x - v.BaseScale) > 1e-4f && v.BaseScale > 0f)
+        {
+            float rs = v.transform.localScale.x / v.BaseScale;
+            Undo.RecordObject(cfg, "Edit item art");
+            it.scale = Round(v.ArtScale * rs);
+            EditorUtility.SetDirty(cfg);
+            ApplyAll(it, board.CellPitch);
+            return;
+        }
         // Theo local (gốc món có thể đang nhún / phóng khi hover): localPosition * BaseScale = độ dịch world.
         Vector2 off = (Vector2)t.localPosition * v.BaseScale;
         float s = t.localScale.x;
