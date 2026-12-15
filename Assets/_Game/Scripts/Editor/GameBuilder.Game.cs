@@ -120,18 +120,24 @@ public static partial class GameBuilder
         }
 
         var re = new Regex("^## L(\\d+) · (\\S+) — \"(.+)\" \\((.+)\\)\\s*$");
+        // LevelInfo đặt theo số file (## L174 -> levelInfos[173]), không theo thứ tự đọc:
+        // runtime tra levelInfos[file], nên một mục đặt lệch chỗ trong merge_book sẽ làm sai tên mọi level sau nó.
         var list = new List<LevelInfo>();
         foreach (var line in File.ReadAllLines(MergeBookPath))
         {
             var m = re.Match(line);
             if (!m.Success) continue;
+            int index = int.Parse(m.Groups[1].Value) - 1;
+            if (index < 0) continue;
+            while (list.Count <= index) list.Add(null);
+            if (list[index] != null) Debug.LogWarning($"[{GameInfo.Name}] merge_book có hai mục L{index + 1} — giữ mục sau.");
             string id = m.Groups[2].Value;
             string title = m.Groups[3].Value;
             string theme = m.Groups[4].Value;
 
             byId.TryGetValue(id, out var keep);
             string tag = "#" + Regex.Replace(title, "[^A-Za-z0-9]", "");
-            list.Add(new LevelInfo
+            list[index] = new LevelInfo
             {
                 stageId = id,
                 title = title,
@@ -139,9 +145,11 @@ public static partial class GameBuilder
                 description = NonEmpty(keep?.description, $"Fit everything neatly into the {theme.ToLowerInvariant()}!"),
                 winCaption = NonEmpty(keep?.winCaption, "Packed with love and little dreams!"),
                 winHashtags = NonEmpty(keep?.winHashtags, tag + " #NeatPack"),
-            });
+            };
         }
 
+        int missing = list.FindAll(x => x == null).Count;
+        if (missing > 0) Debug.LogWarning($"[{GameInfo.Name}] merge_book thiếu {missing} mục L# (LevelInfo để trống).");
         Debug.Log($"[{GameInfo.Name}] LevelInfo: {list.Count} stage từ {MergeBookPath}.");
         return list.ToArray();
     }

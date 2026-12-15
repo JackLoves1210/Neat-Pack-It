@@ -2092,49 +2092,150 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 9 món lên bảng: `diaphomailon_3x1`[3], `hopbanhgato_2x2`[4], `hopdungcatomthit_3x2`[6], `hopdungmamxoi_2x1`[2], `hopdungvietquat_2x1`[2], `hopnhua01_2x1`[2], `hopnhua01_2x1`[2], `nhieudautay_2x1`[2], `nhieumiengkiwi_2x1`[2] — 25/25 ô (khít)
 
 ## L109 · asiahotpot-a — "Sichuan Hotpot" (Asia Hotpot)
+- **Thiết kế lại 2026-12-15 (Level 25):** bảng kín đúng bằng các món đã sơ chế; dao chỉ đủ lượt cho đúng số lần cắt, nên đặt đồ sống hay con dao lên bảng là thiếu chỗ. Bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** cối đá (máy cố định, 1 lượt) giã ớt thành chén ớt giã, rồi mới đổ vào bát dầu mè (chuỗi 2 bước). Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
 - **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 5x3:** `miengnambo_2x2`[4], `cusen_2x1`[2], `bapngonguyenla_1x2`[2], `daongan_1x2`[2] (dùng 3 lần), `haiquatrung_1x1`[1], `batmotquatrung_1x1`[1]  → tổng 12 ô
-- **Công thức (4/4 dùng được):**
-  1. `daongan_1x2`[2] → `miengnambo_2x2`[4] ⇒ `dianamganbothailat_2x1`[2] + `dianamganbothailat_2x1`[2] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  2. `daongan_1x2`[2] → `cusen_2x1`[2] ⇒ `diacusencatlat_1x1`[1] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  3. `daongan_1x2`[2] → `bapngonguyenla_1x2`[2] ⇒ `diangocatlat_1x2`[2] + `daongan_1x2`[2] giữ lại + `lango_2x1`[2] (rác)  _[daoBepNhat cat sushi Visual]_
-  4. `haiquatrung_1x1`[1] → `batmotquatrung_1x1`[1] ⇒ `batbaquatrungsong_1x1`[1] + `votrungrac_1x1`[1] (rác)  _[dapTrung Visual]_
-- **Lời giải (0 lần ghép, 16 trạng thái khả dĩ):**
-  → còn 6 món lên bảng: `bapngonguyenla_1x2`[2], `batmotquatrung_1x1`[1], `cusen_2x1`[2], `daongan_1x2`[2], `haiquatrung_1x1`[1], `miengnambo_2x2`[4] — 12/16 ô (dư 4)
+- **Khay 6x4:** `miengnambo_2x2`[4], `cusen_2x1`[2], `bapngonguyenla_1x2`[2], `daongan_1x2`[2] (dùng 5 lần), `haiquatrung_1x1`[1], `batmotquatrung_1x1`[1], `caithaonguyen_2x2`[4], `conmucnguyen_1x2`[2], `ottuoi_1x1`[1], `batdaume_1x1`[1], `dianamkimcham_1x1`[1], `coida_1x1`[1] (khoá, đứng yên trong khay, dùng 1 lần rồi mất)  → tổng 22 ô
+- **Công thức (8):**
+  1. `daongan_1x2`[2] → `miengnambo_2x2`[4] ⇒ `dianamganbothailat_2x1`[2] + `dianamganbothailat_2x1`[2] + `daongan_1x2`[2] giữ lại
+  2. `daongan_1x2`[2] → `cusen_2x1`[2] ⇒ `diacusencatlat_1x1`[1] + `daongan_1x2`[2] giữ lại
+  3. `daongan_1x2`[2] → `bapngonguyenla_1x2`[2] ⇒ `diangocatlat_1x2`[2] + `daongan_1x2`[2] giữ lại + `lango_2x1`[2] (rác)
+  4. `haiquatrung_1x1`[1] → `batmotquatrung_1x1`[1] ⇒ `batbaquatrungsong_1x1`[1] + `votrungrac_1x1`[1] (rác)
+  5. `daongan_1x2`[2] → `caithaonguyen_2x2`[4] ⇒ `diacaithaocat_2x2`[4] + `daongan_1x2`[2] giữ lại + `loicaithao_1x1`[1] (rác)
+  6. `daongan_1x2`[2] → `conmucnguyen_1x2`[2] ⇒ `diamuccatkhoanh_2x1`[2] + `daongan_1x2`[2] giữ lại
+  7. `ottuoi_1x1`[1] → `coida_1x1`[1] ⇒ `chenotgia_1x1`[1] + `coida_1x1`[1] giữ lại
+  8. `chenotgia_1x1`[1] → `batdaume_1x1`[1] ⇒ `batnuocchamcay_1x1`[1]
+- **Lời giải (8 lần ghép, 20 bước, `Tools/solutions/sol_109.txt`):**
+  1. kéo `daongan_1x2` lên `miengnambo_2x2`
+  2. kéo `daongan_1x2` lên `cusen_2x1`
+  3. kéo `daongan_1x2` lên `bapngonguyenla_1x2`
+  4. kéo `daongan_1x2` lên `caithaonguyen_2x2`
+  5. kéo `daongan_1x2` lên `conmucnguyen_1x2`
+  6. kéo `haiquatrung_1x1` lên `batmotquatrung_1x1`
+  7. kéo `ottuoi_1x1` lên `coida_1x1`
+  8. kéo `chenotgia_1x1` lên `batdaume_1x1`
+  → bỏ rác: `votrungrac_1x1`, `lango_2x1`, `loicaithao_1x1`
+  → 9 món lên bảng: `batbaquatrungsong_1x1`[1], `batnuocchamcay_1x1`[1], `diacaithaocat_2x2`[4], `diacusencatlat_1x1`[1], `diamuccatkhoanh_2x1`[2], `dianamganbothailat_2x1`[2], `dianamganbothailat_2x1`[2], `dianamkimcham_1x1`[1], `diangocatlat_1x2`[2] — 16/16 ô (khít)
 
 ## L110 · asiahotpot-b — "Twin Hotpot" (Asia Hotpot)
-- **Bảng:** 23 ô — Grid_1 6x4 (23 ô)
-- **Khay 5x4:** `tangthitbolon_2x2`[4], `diahacao_2x1`[2], `goicavien_1x2`[2], `daocanngan_1x2`[2] (dùng 4 lần), `tuidauphunon_1x2`[2], `tuinamhuong_2x2`[4]  → tổng 16 ô
-- **Công thức (4/4 dùng được):**
-  1. `daocanngan_1x2`[2] → `goicavien_1x2`[2] ⇒ `diacavien_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `vogoicavien_1x1`[1] (rác)  _[daoBepNhat cat sushi Visual]_
-  2. `daocanngan_1x2`[2] → `tangthitbolon_2x2`[4] ⇒ `diabachibo_1x2`[2] + `diabachibo_1x2`[2] + `daocanngan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  3. `daocanngan_1x2`[2] → `tuinamhuong_2x2`[4] ⇒ `dianamhuong_2x1`[2] + `votuinamhuong_1x1`[1] (rác) + `daocanngan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  4. `daocanngan_1x2`[2] → `tuidauphunon_1x2`[2] ⇒ `diadauphunon_1x2`[2] + `votuidauphu_1x1`[1] (rác) + `daocanngan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-- **Lời giải (0 lần ghép, 16 trạng thái khả dĩ):**
-  → còn 6 món lên bảng: `daocanngan_1x2`[2], `diahacao_2x1`[2], `goicavien_1x2`[2], `tangthitbolon_2x2`[4], `tuidauphunon_1x2`[2], `tuinamhuong_2x2`[4] — 16/23 ô (dư 7)
+- **Thiết kế lại 2026-12-15 (Level 26):** bảng kín đúng bằng các món đã sơ chế; dao chỉ đủ lượt cho đúng số lần cắt, nên đặt đồ sống hay con dao lên bảng là thiếu chỗ. Bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** chai xì dầu (1 lượt) rót vào chén trống ra bát xì dầu rồi mới thêm hành; bó cải cúc phải qua chậu rửa (máy cố định, 1 lượt) rồi mới cắt. Khay 6x6. Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
+- **Bảng:** 23 ô — Grid_1 6x4 (ô tắt 5,3)
+- **Khay 6x6:** `tangthitbolon_2x2`[4], `diahacao_2x1`[2], `goicavien_1x2`[2], `daocanngan_1x2`[2] (dùng 6 lần), `tuidauphunon_1x2`[2], `tuinamhuong_2x2`[4], `boicaicuc_1x2`[2], `khoaimonnguyen_2x1`[2], `hanhlacat_1x1`[1], `diamitrung_2x2`[4], `diachaca_2x1`[2], `chentrong_1x1`[1], `chaixidau_1x2`[2] (dùng 1 lần), `chaururau_2x2`[4] (khoá, đứng yên trong khay, dùng 1 lần rồi mất)  → tổng 34 ô
+- **Công thức (9):**
+  1. `daocanngan_1x2`[2] → `goicavien_1x2`[2] ⇒ `diacavien_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `vogoicavien_1x1`[1] (rác)
+  2. `daocanngan_1x2`[2] → `tangthitbolon_2x2`[4] ⇒ `diabachibo_1x2`[2] + `diabachibo_1x2`[2] + `daocanngan_1x2`[2] giữ lại
+  3. `daocanngan_1x2`[2] → `tuinamhuong_2x2`[4] ⇒ `dianamhuong_2x1`[2] + `votuinamhuong_1x1`[1] (rác) + `daocanngan_1x2`[2] giữ lại
+  4. `daocanngan_1x2`[2] → `tuidauphunon_1x2`[2] ⇒ `diadauphunon_1x2`[2] + `votuidauphu_1x1`[1] (rác) + `daocanngan_1x2`[2] giữ lại
+  5. `daocanngan_1x2`[2] → `boicaicucsach_1x2`[2] ⇒ `diacaicuccat_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `gocraucaicuc_1x1`[1] (rác)
+  6. `daocanngan_1x2`[2] → `khoaimonnguyen_2x1`[2] ⇒ `diakhoaimoncat_2x1`[2] + `daocanngan_1x2`[2] giữ lại
+  7. `hanhlacat_1x1`[1] → `batxidau_1x1`[1] ⇒ `batnuocchamhanh_1x1`[1]
+  8. `chaixidau_1x2`[2] → `chentrong_1x1`[1] ⇒ `batxidau_1x1`[1] + `chaixidau_1x2`[2] giữ lại
+  9. `boicaicuc_1x2`[2] → `chaururau_2x2`[4] ⇒ `boicaicucsach_1x2`[2] + `chaururau_2x2`[4] giữ lại
+- **Lời giải (9 lần ghép, 24 bước, `Tools/solutions/sol_110.txt`):**
+  1. kéo `daocanngan_1x2` lên `tangthitbolon_2x2`
+  2. kéo `daocanngan_1x2` lên `goicavien_1x2`
+  3. kéo `daocanngan_1x2` lên `tuidauphunon_1x2`
+  4. kéo `daocanngan_1x2` lên `tuinamhuong_2x2`
+  5. kéo `daocanngan_1x2` lên `khoaimonnguyen_2x1`
+  6. kéo `boicaicuc_1x2` lên `chaururau_2x2`
+  7. kéo `daocanngan_1x2` lên `boicaicucsach_1x2`
+  8. kéo `chaixidau_1x2` lên `chentrong_1x1`
+  9. kéo `hanhlacat_1x1` lên `batxidau_1x1`
+  → bỏ rác: `gocraucaicuc_1x1`, `vogoicavien_1x1`, `votuidauphu_1x1`, `votuinamhuong_1x1`
+  → 11 món lên bảng: `batnuocchamhanh_1x1`[1], `diabachibo_1x2`[2], `diabachibo_1x2`[2], `diacaicuccat_2x1`[2], `diacavien_2x1`[2], `diachaca_2x1`[2], `diadauphunon_1x2`[2], `diahacao_2x1`[2], `diakhoaimoncat_2x1`[2], `diamitrung_2x2`[4], `dianamhuong_2x1`[2] — 23/23 ô (khít)
 
 ## L111 · asiahotpot-c — "Hotpot Night" (Asia Hotpot)
+- **Thiết kế lại 2026-12-15 (Level 29):** bảng kín đúng bằng các món đã sơ chế; dao chỉ đủ lượt cho đúng số lần cắt, nên đặt đồ sống hay con dao lên bảng là thiếu chỗ. Bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** chén muối tiêu thành chuỗi 3 nguyên liệu: chanh, rồi ớt xanh. Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
 - **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 5x4:** `tuibaduigadonglanh_2x2`[4], `daocanngan_1x2`[2] (dùng 2 lần), `diarauxanh_2x1`[2], `sotottieucay_1x1`[1], `diabovien_2x1`[2], `diathanhcua_2x1`[2], `diabapbothailat_1x2`[2], `rohauchuatachvo_2x2`[4]  → tổng 19 ô
-- **Công thức (3/3 dùng được):**
-  1. `daocanngan_1x2`[2] → `tuibaduigadonglanh_2x2`[4] ⇒ `diabaduiga_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `votuiga_1x1`[1] (rác)  _[daoBepNhat cat sushi Visual]_
-  2. `daocanngan_1x2`[2] → `rohauchuatachvo_2x2`[4] ⇒ `diahautachvotren1_1x2`[2] + `daocanngan_1x2`[2] giữ lại + `nhieuvohau_1x1`[1] (rác)  _[daoBepNhat cat sushi Visual]_
-  3. `sotottieucay_1x1`[1] → `diabapbothailat_1x2`[2] ⇒ `diabapbouopsotcay_1x2`[2]  _[doSotOtCay_diaThitBo Visual]_
-- **Lời giải (2 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `daocanngan_1x2` lên `tuibaduigadonglanh_2x2` — votuiga_1x1 → thùng rác
-  2. #3: kéo `sotottieucay_1x1` lên `diabapbothailat_1x2`
-  → còn 7 món lên bảng: `daocanngan_1x2`[2], `diabaduiga_2x1`[2], `diabapbouopsotcay_1x2`[2], `diabovien_2x1`[2], `diarauxanh_2x1`[2], `diathanhcua_2x1`[2], `rohauchuatachvo_2x2`[4] — 16/16 ô (khít)
+- **Khay 6x5:** `tuibaduigadonglanh_2x2`[4], `daocanngan_1x2`[2] (dùng 3 lần), `diarauxanh_2x1`[2], `sotottieucay_1x1`[1], `diabovien_2x1`[2], `diathanhcua_2x1`[2], `diabapbothailat_1x2`[2], `rohauchuatachvo_2x2`[4], `tuitomdonglanh_2x2`[4], `chanhcat_1x1`[1], `batmuoitieu_1x1`[1], `diangobaby_1x1`[1], `otxanh_1x1`[1]  → tổng 27 ô
+- **Công thức (6):**
+  1. `daocanngan_1x2`[2] → `tuibaduigadonglanh_2x2`[4] ⇒ `diabaduiga_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `votuiga_1x1`[1] (rác)
+  2. `daocanngan_1x2`[2] → `rohauchuatachvo_2x2`[4] ⇒ `diahautachvotren1_1x2`[2] + `daocanngan_1x2`[2] giữ lại + `nhieuvohau_1x1`[1] (rác)
+  3. `sotottieucay_1x1`[1] → `diabapbothailat_1x2`[2] ⇒ `diabapbouopsotcay_1x2`[2]
+  4. `daocanngan_1x2`[2] → `tuitomdonglanh_2x2`[4] ⇒ `diatomboc_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `votuitom_1x1`[1] (rác)
+  5. `chanhcat_1x1`[1] → `batmuoitieu_1x1`[1] ⇒ `batmuoitieuchanh_1x1`[1]
+  6. `otxanh_1x1`[1] → `batmuoitieuchanh_1x1`[1] ⇒ `batmuoiotxanh_1x1`[1]
+- **Lời giải (6 lần ghép, 18 bước, `Tools/solutions/sol_111.txt`):**
+  1. kéo `daocanngan_1x2` lên `tuibaduigadonglanh_2x2`
+  2. kéo `daocanngan_1x2` lên `rohauchuatachvo_2x2`
+  3. kéo `daocanngan_1x2` lên `tuitomdonglanh_2x2`
+  4. kéo `sotottieucay_1x1` lên `diabapbothailat_1x2`
+  5. kéo `chanhcat_1x1` lên `batmuoitieu_1x1`
+  6. kéo `otxanh_1x1` lên `batmuoitieuchanh_1x1`
+  → bỏ rác: `votuitom_1x1`, `votuiga_1x1`, `nhieuvohau_1x1`
+  → 9 món lên bảng: `batmuoiotxanh_1x1`[1], `diabaduiga_2x1`[2], `diabapbouopsotcay_1x2`[2], `diabovien_2x1`[2], `diahautachvotren1_1x2`[2], `diangobaby_1x1`[1], `diarauxanh_2x1`[2], `diathanhcua_2x1`[2], `diatomboc_2x1`[2] — 16/16 ô (khít)
 
 ## L112 · asiahotpot-d — "Hotpot Family" (Asia Hotpot)
-- **Bảng:** 24 ô — Grid_1 6x4
-- **Khay 6x5:** `cabasanguyencon_3x1`[3], `dauphunonnguyen_2x1`[2], `daocanngan_1x2`[2] (dùng 3 lần), `goithalau_2x2`[4], `diathitlonbachi_2x2`[4], `diatomsong_1x2`[2], `diasodiepnguyenvo_1x2`[2], `dianamhuong_2x1`[2], `diarausong_2x1`[2]  → tổng 23 ô
-- **Công thức (3/3 dùng được):**
-  1. `daocanngan_1x2`[2] → `cabasanguyencon_3x1`[3] ⇒ `diacabasathailat_2x2`[4] + `daocanngan_1x2`[2] giữ lại + `dauxuongca_1x1`[1] (rác)  _[daoBepNhat cat sushi Visual]_
-  2. `daocanngan_1x2`[2] → `dauphunonnguyen_2x1`[2] ⇒ `dauphunoncat_2x1`[2] + `daocanngan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  3. `daocanngan_1x2`[2] → `goithalau_2x2`[4] ⇒ `diavienthalau_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `vogoivientha_1x1`[1] (rác)  _[daoBepNhat cat sushi Visual]_
-- **Lời giải (1 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `daocanngan_1x2` lên `cabasanguyencon_3x1` — dauxuongca_1x1 → thùng rác
-  → còn 9 món lên bảng: `daocanngan_1x2`[2], `dauphunonnguyen_2x1`[2], `diacabasathailat_2x2`[4], `dianamhuong_2x1`[2], `diarausong_2x1`[2], `diasodiepnguyenvo_1x2`[2], `diathitlonbachi_2x2`[4], `diatomsong_1x2`[2], `goithalau_2x2`[4] — 24/24 ô (khít)
+- **Thiết kế lại 2026-12-15 (Level 28):** bảng kín đúng bằng các món đã sơ chế; dao chỉ đủ lượt cho đúng số lần cắt, nên đặt đồ sống hay con dao lên bảng là thiếu chỗ. Bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** que xiên (2 lượt) xiên đĩa tôm sống và đĩa nấm hương. Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
+- **Nồi lẩu giữa khay 2026-12-15:** 4 ô giữa tắt, layout vẽ decor `noilausua_2x2` lên đó; bỏ `diathitlonbachi_2x2` (món bày sẵn 4 ô) cho bảng vẫn khít. Bot: 7 lần ghép = tổng công thức, không đường tắt.
+- **Bảng:** 20 ô — Grid_1 6x4, tắt 4 ô giữa (2..3, 1..2) để đặt nồi lẩu sữa
+- **Khay 6x5:** `cabasanguyencon_3x1`[3], `dauphunonnguyen_2x1`[2], `daocanngan_1x2`[2] (dùng 4 lần), `goithalau_2x2`[4], `diatomsong_1x2`[2], `diasodiepnguyenvo_1x2`[2], `dianamhuong_2x1`[2], `diarausong_2x1`[2], `boinamkimcham_1x2`[2], `toibam_1x1`[1], `batxidau_1x1`[1], `diatrungcut_1x1`[1], `quexien_1x2`[2] (dùng 2 lần)  → tổng 26 ô
+- **Công thức (7):**
+  1. `daocanngan_1x2`[2] → `cabasanguyencon_3x1`[3] ⇒ `diacabasathailat_2x2`[4] + `daocanngan_1x2`[2] giữ lại + `dauxuongca_1x1`[1] (rác)
+  2. `daocanngan_1x2`[2] → `dauphunonnguyen_2x1`[2] ⇒ `dauphunoncat_2x1`[2] + `daocanngan_1x2`[2] giữ lại
+  3. `daocanngan_1x2`[2] → `goithalau_2x2`[4] ⇒ `diavienthalau_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `vogoivientha_1x1`[1] (rác)
+  4. `daocanngan_1x2`[2] → `boinamkimcham_1x2`[2] ⇒ `dianamkimcham_2x1`[2] + `daocanngan_1x2`[2] giữ lại + `gocnamkimcham_1x1`[1] (rác)
+  5. `toibam_1x1`[1] → `batxidau_1x1`[1] ⇒ `batnuocchamtoi_1x1`[1]
+  6. `quexien_1x2`[2] → `diatomsong_1x2`[2] ⇒ `diaxientom_1x2`[2] + `quexien_1x2`[2] giữ lại
+  7. `quexien_1x2`[2] → `dianamhuong_2x1`[2] ⇒ `diaxiennamhuong_2x1`[2] + `quexien_1x2`[2] giữ lại
+- **Lời giải (7 lần ghép, 20 bước, `Tools/solutions/sol_112.txt`):**
+  1. kéo `daocanngan_1x2` lên `cabasanguyencon_3x1`
+  2. kéo `daocanngan_1x2` lên `dauphunonnguyen_2x1`
+  3. kéo `daocanngan_1x2` lên `goithalau_2x2`
+  4. kéo `daocanngan_1x2` lên `boinamkimcham_1x2`
+  5. kéo `toibam_1x1` lên `batxidau_1x1`
+  6. kéo `quexien_1x2` lên `diatomsong_1x2`
+  7. kéo `quexien_1x2` lên `dianamhuong_2x1`
+  → bỏ rác: `gocnamkimcham_1x1`, `dauxuongca_1x1`, `vogoivientha_1x1`
+  → 10 món lên bảng: `batnuocchamtoi_1x1`[1], `dauphunoncat_2x1`[2], `diacabasathailat_2x2`[4], `dianamkimcham_2x1`[2], `diarausong_2x1`[2], `diasodiepnguyenvo_1x2`[2], `diatrungcut_1x1`[1], `diavienthalau_2x1`[2], `diaxiennamhuong_2x1`[2], `diaxientom_1x2`[2] — 20/20 ô (khít)
+
+## L174 · asiahotpot-e — "Tom Yum Hotpot" (Asia Hotpot)
+- **Level mới 2026-12-15 (Level 27, Chapter 5):** `Assets/_Game/Levels/level_174.json`. Bảng kín, dụng cụ chỉ đủ lượt; bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** nước chấm Thái thành chuỗi 2 bước, đúng thứ tự: chanh vào nước mắm trước, rồi ớt hiểm. Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
+- **Bảng:** 20 ô — Grid_1 5x4
+- **Khay 6x5:** `daocanngan_1x2`[2] (dùng 2 lần), `keobep_1x2`[2] (dùng 2 lần), `cadieuhongnguyencon_3x1`[3], `caysa_1x2`[2], `tuiluoinghieu_2x2`[4], `vinamrom_2x1`[2], `muichanh_1x1`[1], `chennuocmam_1x1`[1], `diamucong_1x2`[2], `diaraumuong_2x2`[4], `diabun_2x2`[4], `othiem_1x1`[1]  → tổng 28 ô
+- **Công thức (6):**
+  1. `daocanngan_1x2`[2] → `cadieuhongnguyencon_3x1`[3] ⇒ `diacaphile_2x2`[4] + `daocanngan_1x2`[2] giữ lại + `xuongca_1x1`[1] (rác)
+  2. `daocanngan_1x2`[2] → `caysa_1x2`[2] ⇒ `diasacatkhuc_1x1`[1] + `daocanngan_1x2`[2] giữ lại
+  3. `keobep_1x2`[2] → `tuiluoinghieu_2x2`[4] ⇒ `dianghieu_2x1`[2] + `keobep_1x2`[2] giữ lại + `tuiluoirong_1x1`[1] (rác)
+  4. `keobep_1x2`[2] → `vinamrom_2x1`[2] ⇒ `dianamrom_2x1`[2] + `keobep_1x2`[2] giữ lại + `mangboc_1x1`[1] (rác)
+  5. `muichanh_1x1`[1] → `chennuocmam_1x1`[1] ⇒ `chennuocmamchanh_1x1`[1]
+  6. `othiem_1x1`[1] → `chennuocmamchanh_1x1`[1] ⇒ `chennuocchamthai_1x1`[1]
+- **Lời giải (6 lần ghép, 17 bước, `Tools/solutions/sol_174.txt`):**
+  1. kéo `daocanngan_1x2` lên `cadieuhongnguyencon_3x1`
+  2. kéo `daocanngan_1x2` lên `caysa_1x2`
+  3. kéo `keobep_1x2` lên `tuiluoinghieu_2x2`
+  4. kéo `keobep_1x2` lên `vinamrom_2x1`
+  5. kéo `muichanh_1x1` lên `chennuocmam_1x1`
+  6. kéo `othiem_1x1` lên `chennuocmamchanh_1x1`
+  → bỏ rác: `mangboc_1x1`, `xuongca_1x1`, `tuiluoirong_1x1`
+  → 8 món lên bảng: `chennuocchamthai_1x1`[1], `diabun_2x2`[4], `diacaphile_2x2`[4], `diamucong_1x2`[2], `dianamrom_2x1`[2], `dianghieu_2x1`[2], `diaraumuong_2x2`[4], `diasacatkhuc_1x1`[1] — 20/20 ô (khít)
+
+## L175 · asiahotpot-f — "Shabu for Two" (Asia Hotpot)
+- **Level mới 2026-12-15 (Level 30, Chapter 5):** `Assets/_Game/Levels/level_175.json`. Bảng kín, dụng cụ chỉ đủ lượt; bot (ít lần ghép trước) xác nhận không có đường tắt.
+- **Thêm công thức 2026-12-15 (bớt dao, thêm kiểu mới):** nồi cơm điện (máy cố định, 1 lượt): bát trống thành chén cơm. Khay 6x6. Bot xác nhận số lần ghép ít nhất = tổng số công thức, không có đường tắt.
+- **Bảng:** 18 ô — Grid_1 3x3 + Grid_2 3x3 (hai khay riêng, mỗi khay phải khít 9 ô)
+- **Khay 6x6:** `maybaothit_2x2`[4] (khoá, đứng yên trong khay, dùng 2 lần rồi mất), `daocanngan_1x2`[2] (dùng 2 lần), `tangbodong_2x2`[4], `tangheodong_2x2`[4], `trungga_1x1`[1], `trungga_1x1`[1], `chennuoctuong_1x1`[1], `chennuoctuong_1x1`[1], `namduiga_1x2`[2], `hanhbaro_1x2`[2], `diadauhu_1x2`[2], `diacaixanh_2x1`[2], `battrong_1x1`[1], `noicomdien_2x2`[4] (khoá, đứng yên trong khay, dùng 1 lần rồi mất)  → tổng 31 ô
+- **Công thức (6):**
+  1. `tangbodong_2x2`[4] → `maybaothit_2x2`[4] ⇒ `diabocuon_2x1`[2] + `diabocuon_2x1`[2] + `maybaothit_2x2`[4] giữ lại
+  2. `tangheodong_2x2`[4] → `maybaothit_2x2`[4] ⇒ `diaheocuon_2x1`[2] + `diaheocuon_2x1`[2] + `maybaothit_2x2`[4] giữ lại
+  3. `trungga_1x1`[1] → `chennuoctuong_1x1`[1] ⇒ `chenchamtrung_1x1`[1]
+  4. `daocanngan_1x2`[2] → `namduiga_1x2`[2] ⇒ `dianamduigacat_1x2`[2] + `daocanngan_1x2`[2] giữ lại
+  5. `daocanngan_1x2`[2] → `hanhbaro_1x2`[2] ⇒ `diahanhbarocat_1x1`[1] + `daocanngan_1x2`[2] giữ lại + `rehanhbaro_1x1`[1] (rác)
+  6. `battrong_1x1`[1] → `noicomdien_2x2`[4] ⇒ `chencom_1x1`[1] + `noicomdien_2x2`[4] giữ lại
+- **Lời giải (7 lần ghép, 19 bước, `Tools/solutions/sol_175.txt`):**
+  1. kéo `daocanngan_1x2` lên `namduiga_1x2`
+  2. kéo `daocanngan_1x2` lên `hanhbaro_1x2`
+  3. kéo `tangbodong_2x2` lên `maybaothit_2x2`
+  4. kéo `tangheodong_2x2` lên `maybaothit_2x2`
+  5. kéo `trungga_1x1` lên `chennuoctuong_1x1`
+  6. kéo `trungga_1x1` lên `chennuoctuong_1x1`
+  7. kéo `battrong_1x1` lên `noicomdien_2x2`
+  → bỏ rác: `rehanhbaro_1x1`
+  → 11 món lên bảng: `chenchamtrung_1x1`[1], `chenchamtrung_1x1`[1], `chencom_1x1`[1], `diabocuon_2x1`[2], `diabocuon_2x1`[2], `diacaixanh_2x1`[2], `diadauhu_1x2`[2], `diahanhbarocat_1x1`[1], `diaheocuon_2x1`[2], `diaheocuon_2x1`[2], `dianamduigacat_1x2`[2] — 18/18 ô (khít)
 
 ## L113 · lunch-b — "Italian Spaghetti" (Lunch)
 - **Bảng:** 10 ô — Grid_1 5x2

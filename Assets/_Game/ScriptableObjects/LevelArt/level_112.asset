@@ -16,17 +16,21 @@ MonoBehaviour:
   stageId: asiahotpot-d
   background: {fileID: 21300000, guid: 129e858189aa1e343823ea559a0ef695, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 8f13cf43f46674249850a69b74fc5d09, type: 3}
-  containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.49008}
-  containerWidth: 8.624
+  container: {fileID: 21300000, guid: 4c82a7747efa4f2f89969ad2b598c410, type: 3}
+  containerFront: {fileID: 21300000, guid: d7639a2a287742909c26bd0cf98bb163, type: 3}
+  containerCenter: {x: 0, y: 1.56}
+  containerWidth: 8.531526
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 1.25
+  overlays:
+  - sprite: {fileID: 21300000, guid: cd9a9aac71513c843b4649fdc4407522, type: 3}
+    center: {x: 0, y: 1.5159322}
+    sortingOrder: -45
+    scale: 0.55
+  cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 3.18}
+    center: {x: 0, y: 1.5159322}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -38,8 +42,6 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 0a52cd860402a8d47856a2f1fda229cb, type: 3}
   - defId: goithalau_2x2
     sprite: {fileID: 21300000, guid: 814e909ff04e96e4bb039955ef368ce9, type: 3}
-  - defId: diathitlonbachi_2x2
-    sprite: {fileID: 21300000, guid: 928391b373222c244aed3c369eef7291, type: 3}
   - defId: diatomsong_1x2
     sprite: {fileID: 21300000, guid: db338a9f3912fb647a9275dcbc8433ff, type: 3}
   - defId: diasodiepnguyenvo_1x2
@@ -58,6 +60,26 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: c52213ab17b033b4fbe7ccd6575290f8, type: 3}
   - defId: vogoivientha_1x1
     sprite: {fileID: 21300000, guid: 5412cfee3d211054ab34b4dd333018c3, type: 3}
+  - defId: boinamkimcham_1x2
+    sprite: {fileID: 21300000, guid: a342d54f27fe48419456d493440d5ca7, type: 3}
+  - defId: dianamkimcham_2x1
+    sprite: {fileID: 21300000, guid: fe554629b63841fea2005bb9d3141a2d, type: 3}
+  - defId: gocnamkimcham_1x1
+    sprite: {fileID: 21300000, guid: 868674c36d5d44378389fa51d344d094, type: 3}
+  - defId: toibam_1x1
+    sprite: {fileID: 21300000, guid: cc7a3f97f94d46b2a3a069f8326b4cc3, type: 3}
+  - defId: batxidau_1x1
+    sprite: {fileID: 21300000, guid: 75349c60a6094573a4216303cf3c15bc, type: 3}
+  - defId: batnuocchamtoi_1x1
+    sprite: {fileID: 21300000, guid: 80a41b20a7f542f498f5b70964ee4d83, type: 3}
+  - defId: diatrungcut_1x1
+    sprite: {fileID: 21300000, guid: 8e8649842a59480484e027c97f474e0d, type: 3}
+  - defId: quexien_1x2
+    sprite: {fileID: 21300000, guid: 25ad4212cebc4d1c91149338036c0d1f, type: 3}
+  - defId: diaxientom_1x2
+    sprite: {fileID: 21300000, guid: 8262740971e74ce69e0d2dbf62992883, type: 3}
+  - defId: diaxiennamhuong_2x1
+    sprite: {fileID: 21300000, guid: 8e13188682794e39b874afb095ae0bb0, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: e53116e94b76e0c4983b78214af35b3e, type: 3}

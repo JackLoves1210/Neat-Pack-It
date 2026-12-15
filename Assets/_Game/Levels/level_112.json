@@ -5,7 +5,12 @@
       "id": "Grid_1",
       "width": 6,
       "height": 4,
-      "inactive": []
+      "inactive": [
+        "2,1",
+        "3,1",
+        "2,2",
+        "3,2"
+      ]
     },
     {
       "id": "inventory",
@@ -38,13 +43,6 @@
     },
     {
       "id": "goithalau_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "diathitlonbachi_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
@@ -114,27 +112,98 @@
       "cells": [],
       "usableTimes": 0,
       "trash": true
+    },
+    {
+      "id": "boinamkimcham_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dianamkimcham_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gocnamkimcham_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0,
+      "trash": true
+    },
+    {
+      "id": "toibam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batxidau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnuocchamtoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatrungcut_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quexien_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diaxientom_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diaxiennamhuong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
       "def": "cabasanguyencon_3x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 2
+      "x": 2,
+      "y": 4
     },
     {
       "def": "dauphunonnguyen_2x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 4
+      "x": 2,
+      "y": 3
     },
     {
       "def": "daocanngan_1x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 2,
-      "usableTimes": 3
+      "x": 5,
+      "y": 3,
+      "usableTimes": 4
     },
     {
       "def": "goithalau_2x2",
@@ -143,34 +212,59 @@
       "y": 3
     },
     {
-      "def": "diathitlonbachi_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 3
-    },
-    {
       "def": "diatomsong_1x2",
       "grid": "inventory",
-      "x": 5,
+      "x": 4,
       "y": 2
     },
     {
       "def": "diasodiepnguyenvo_1x2",
       "grid": "inventory",
-      "x": 3,
+      "x": 0,
       "y": 1
     },
     {
       "def": "dianamhuong_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 1,
+      "y": 2
     },
     {
       "def": "diarausong_2x1",
       "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "boinamkimcham_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "toibam_1x1",
+      "grid": "inventory",
       "x": 4,
       "y": 1
+    },
+    {
+      "def": "batxidau_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "diatrungcut_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "quexien_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1,
+      "usableTimes": 2
     }
   ],
   "rules": [
@@ -208,17 +302,72 @@
         "vogoivientha_1x1"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daocanngan_1x2",
+        "boinamkimcham_1x2"
+      ],
+      "outputs": [
+        "dianamkimcham_2x1",
+        "daocanngan_1x2",
+        "gocnamkimcham_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "toibam_1x1",
+        "batxidau_1x1"
+      ],
+      "outputs": [
+        "batnuocchamtoi_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "quexien_1x2",
+        "diatomsong_1x2"
+      ],
+      "outputs": [
+        "diaxientom_1x2",
+        "quexien_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "quexien_1x2",
+        "dianamhuong_2x1"
+      ],
+      "outputs": [
+        "diaxiennamhuong_2x1",
+        "quexien_1x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "place:cabasanguyencon_3x1@Grid_1:0,3",
-    "place:dauphunonnguyen_2x1@Grid_1:3,3",
-    "place:daocanngan_1x2@Grid_1:5,2",
-    "place:goithalau_2x2@Grid_1:0,1",
-    "place:diathitlonbachi_2x2@Grid_1:2,1",
-    "place:diatomsong_1x2@Grid_1:4,1",
-    "place:diasodiepnguyenvo_1x2@Grid_1:5,0",
-    "place:dianamhuong_2x1@Grid_1:0,0",
-    "place:diarausong_2x1@Grid_1:2,0"
+    "combine:daocanngan_1x2>cabasanguyencon_3x1",
+    "combine:daocanngan_1x2>dauphunonnguyen_2x1",
+    "combine:daocanngan_1x2>goithalau_2x2",
+    "combine:daocanngan_1x2>boinamkimcham_1x2",
+    "combine:toibam_1x1>batxidau_1x1",
+    "combine:quexien_1x2>diatomsong_1x2",
+    "combine:quexien_1x2>dianamhuong_2x1",
+    "discard:gocnamkimcham_1x1",
+    "discard:dauxuongca_1x1",
+    "discard:vogoivientha_1x1",
+    "place:diacabasathailat_2x2@Grid_1:0,2",
+    "place:dauphunoncat_2x1@Grid_1:2,3",
+    "place:diavienthalau_2x1@Grid_1:4,3",
+    "place:diaxientom_1x2@Grid_1:4,1",
+    "place:diasodiepnguyenvo_1x2@Grid_1:5,1",
+    "place:diaxiennamhuong_2x1@Grid_1:0,1",
+    "place:diarausong_2x1@Grid_1:0,0",
+    "place:dianamkimcham_2x1@Grid_1:2,0",
+    "place:batnuocchamtoi_1x1@Grid_1:4,0",
+    "place:diatrungcut_1x1@Grid_1:5,0"
   ]
 }

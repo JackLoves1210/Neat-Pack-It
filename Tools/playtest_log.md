@@ -69,3 +69,6 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-14 23:32 | 39478ab3 | 0 | L20=win | 0/0 | Tools/out/l20_*.png | L17 Sewing Kit: chạy tay playsol (playtest.sh FAIL do vào level khi Home chưa mở xong; đã sửa vòng chờ) |
 | 2026-12-14 23:59 | 39478ab3 | 0 | L19=win L20=win L21=win L22=win L23=win L24=win | 0/0 | Tools/out/playtest_20261214_2359_*.png | Ch4: khung hộp vẽ lại (Art), L3 thiết kế GD |
 | 2026-12-15 00:10 | 39478ab3 | 0 | L22=win L23=win L24=win | 0/0 | Tools/out/playtest_20261215_0010_*.png | Ch4 L22-24: decor 4b, món mới GD |
+| 2026-12-15 14:12 | 0c014af2 | 0 | L25=win L26=win L27=win L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1412_*.png | Ch5 Asia Hotpot: reskin, công thức mới, máy cố định, layout GD |
+| 2026-12-15 14:24 | 0c014af2 | 0 | L25=win L26=win L27=win L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1424_*.png | Ch5: nồi chuyển sang overlay 40 (GD), sửa tên level |
+| 2026-12-15 14:36 | 0c014af2 | 0 | L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1436_*.png | Ch5 nền BG20/BG175/BG19 sửa (Art) |

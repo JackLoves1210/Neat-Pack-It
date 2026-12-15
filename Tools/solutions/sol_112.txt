@@ -1,10 +1,21 @@
-level_112.json (asiahotpot-d): THẮNG sau 9 bước (0 lần ghép), bot nhanh
-    đặt cabasanguyencon_3x1 vào Grid_1(0,3)
-    đặt dauphunonnguyen_2x1 vào Grid_1(3,3)
-    đặt daocanngan_1x2 vào Grid_1(5,2)
-    đặt goithalau_2x2 vào Grid_1(0,1)
-    đặt diathitlonbachi_2x2 vào Grid_1(2,1)
-    đặt diatomsong_1x2 vào Grid_1(4,1)
-    đặt diasodiepnguyenvo_1x2 vào Grid_1(5,0)
-    đặt dianamhuong_2x1 vào Grid_1(0,0)
-    đặt diarausong_2x1 vào Grid_1(2,0)
+level_112.json (asiahotpot-d): THẮNG sau 20 bước (7 lần ghép), bot nhanh
+    ghép: kéo daocanngan_1x2 lên cabasanguyencon_3x1
+    ghép: kéo daocanngan_1x2 lên dauphunonnguyen_2x1
+    ghép: kéo daocanngan_1x2 lên goithalau_2x2
+    ghép: kéo daocanngan_1x2 lên boinamkimcham_1x2
+    ghép: kéo toibam_1x1 lên batxidau_1x1
+    ghép: kéo quexien_1x2 lên diatomsong_1x2
+    ghép: kéo quexien_1x2 lên dianamhuong_2x1
+    rác: bỏ gocnamkimcham_1x1
+    rác: bỏ dauxuongca_1x1
+    rác: bỏ vogoivientha_1x1
+    đặt diacabasathailat_2x2 vào Grid_1(0,2)
+    đặt dauphunoncat_2x1 vào Grid_1(2,3)
+    đặt diavienthalau_2x1 vào Grid_1(4,3)
+    đặt diaxientom_1x2 vào Grid_1(4,1)
+    đặt diasodiepnguyenvo_1x2 vào Grid_1(5,1)
+    đặt diaxiennamhuong_2x1 vào Grid_1(0,1)
+    đặt diarausong_2x1 vào Grid_1(0,0)
+    đặt dianamkimcham_2x1 vào Grid_1(2,0)
+    đặt batnuocchamtoi_1x1 vào Grid_1(4,0)
+    đặt diatrungcut_1x1 vào Grid_1(5,0)

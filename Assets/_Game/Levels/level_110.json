@@ -11,8 +11,8 @@
     },
     {
       "id": "inventory",
-      "width": 5,
-      "height": 4,
+      "width": 6,
+      "height": 6,
       "inactive": []
     }
   ],
@@ -110,6 +110,105 @@
       "cells": [],
       "usableTimes": 0,
       "trash": true
+    },
+    {
+      "id": "boicaicuc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diacaicuccat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gocraucaicuc_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0,
+      "trash": true
+    },
+    {
+      "id": "khoaimonnguyen_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diakhoaimoncat_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hanhlacat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batxidau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnuocchamhanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamitrung_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diachaca_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaixidau_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chentrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaururau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "boicaicucsach_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -117,13 +216,13 @@
       "def": "tangthitbolon_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 2
+      "y": 4
     },
     {
       "def": "diahacao_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 2,
+      "y": 3
     },
     {
       "def": "goicavien_1x2",
@@ -134,21 +233,72 @@
     {
       "def": "daocanngan_1x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 0,
-      "usableTimes": 4
+      "x": 5,
+      "y": 2,
+      "usableTimes": 6
     },
     {
       "def": "tuidauphunon_1x2",
       "grid": "inventory",
-      "x": 3,
-      "y": 0
+      "x": 2,
+      "y": 1
     },
     {
       "def": "tuinamhuong_2x2",
       "grid": "inventory",
       "x": 2,
-      "y": 2
+      "y": 4
+    },
+    {
+      "def": "boicaicuc_1x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "khoaimonnguyen_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "hanhlacat_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "diamitrung_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "diachaca_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "chentrong_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "chaixidau_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0,
+      "usableTimes": 1
+    },
+    {
+      "def": "chaururau_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "usableTimes": 1,
+      "locked": true
     }
   ],
   "rules": [
@@ -199,14 +349,87 @@
         "daocanngan_1x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daocanngan_1x2",
+        "boicaicucsach_1x2"
+      ],
+      "outputs": [
+        "diacaicuccat_2x1",
+        "daocanngan_1x2",
+        "gocraucaicuc_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daocanngan_1x2",
+        "khoaimonnguyen_2x1"
+      ],
+      "outputs": [
+        "diakhoaimoncat_2x1",
+        "daocanngan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hanhlacat_1x1",
+        "batxidau_1x1"
+      ],
+      "outputs": [
+        "batnuocchamhanh_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaixidau_1x2",
+        "chentrong_1x1"
+      ],
+      "outputs": [
+        "batxidau_1x1",
+        "chaixidau_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "boicaicuc_1x2",
+        "chaururau_2x2"
+      ],
+      "outputs": [
+        "boicaicucsach_1x2",
+        "chaururau_2x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "place:tangthitbolon_2x2@Grid_1:0,2",
-    "place:diahacao_2x1@Grid_1:2,3",
-    "place:goicavien_1x2@Grid_1:4,2",
-    "place:daocanngan_1x2@Grid_1:2,1",
-    "place:tuidauphunon_1x2@Grid_1:3,1",
-    "place:tuinamhuong_2x2@Grid_1:0,0"
+    "combine:daocanngan_1x2>tangthitbolon_2x2",
+    "combine:daocanngan_1x2>goicavien_1x2",
+    "combine:daocanngan_1x2>tuidauphunon_1x2",
+    "combine:daocanngan_1x2>tuinamhuong_2x2",
+    "combine:daocanngan_1x2>khoaimonnguyen_2x1",
+    "combine:boicaicuc_1x2>chaururau_2x2",
+    "combine:daocanngan_1x2>boicaicucsach_1x2",
+    "combine:chaixidau_1x2>chentrong_1x1",
+    "combine:hanhlacat_1x1>batxidau_1x1",
+    "discard:gocraucaicuc_1x1",
+    "discard:vogoicavien_1x1",
+    "discard:votuidauphu_1x1",
+    "discard:votuinamhuong_1x1",
+    "place:diabachibo_1x2@Grid_1:0,2",
+    "place:diahacao_2x1@Grid_1:1,3",
+    "place:diacavien_2x1@Grid_1:3,3",
+    "place:diadauphunon_1x2@Grid_1:1,1",
+    "place:dianamhuong_2x1@Grid_1:2,2",
+    "place:diakhoaimoncat_2x1@Grid_1:4,2",
+    "place:diamitrung_2x2@Grid_1:2,0",
+    "place:diachaca_2x1@Grid_1:4,1",
+    "place:batnuocchamhanh_1x1@Grid_1:1,0",
+    "place:diacaicuccat_2x1@Grid_1:4,0",
+    "place:diabachibo_1x2@Grid_1:0,0"
   ]
 }

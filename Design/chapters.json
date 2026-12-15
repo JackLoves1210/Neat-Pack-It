@@ -64,10 +64,12 @@
    "levels": [
     { "stageId": "asiahotpot-a", "file": "level_109", "name": "Sichuan Hotpot", "difficulty": 3.6 },
     { "stageId": "asiahotpot-b", "file": "level_110", "name": "Twin Hotpot", "difficulty": 3.6 },
+    { "stageId": "asiahotpot-e", "file": "level_174", "name": "Tom Yum Hotpot", "difficulty": 6 },
     { "stageId": "asiahotpot-d", "file": "level_112", "name": "Hotpot Family", "difficulty": 7 },
-    { "stageId": "asiahotpot-c", "file": "level_111", "name": "Hotpot Night", "difficulty": 8.4 }
+    { "stageId": "asiahotpot-c", "file": "level_111", "name": "Hotpot Night", "difficulty": 8.4 },
+    { "stageId": "asiahotpot-f", "file": "level_175", "name": "Shabu for Two", "difficulty": 9 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 6,
