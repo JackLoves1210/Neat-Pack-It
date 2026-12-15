@@ -1,0 +1,14 @@
+{
+  "_note": "Decor ChatGPT (hair salon day), layout v2 theo demo L018_demo_v1",
+  "items": [
+    {"sprite": "decor_plant", "x": -0.68, "y": 0.37, "width": 0.4, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_flower_vase", "x": 0.67, "y": 0.34, "width": 0.4, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_hand_mirror", "x": -0.7, "y": -0.03, "width": 0.4, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_towel_stack", "x": 0.66, "y": -0.07, "width": 0.48, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_clip_jar", "x": -0.72, "y": -0.43, "width": 0.35, "rotation": 0, "front": false, "order": 4},
+    {"sprite": "decor_tie_basket", "x": 0.66, "y": -0.4, "width": 0.36, "rotation": 0, "front": false, "order": 5},
+    {"sprite": "decor_scrunchies", "x": -0.5, "y": -0.7, "width": 0.5, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_comb", "x": 0.42, "y": -0.7, "width": 0.44, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_perfume", "x": 0.74, "y": -0.64, "width": 0.24, "rotation": 0, "front": true, "order": 2}
+  ]
+}

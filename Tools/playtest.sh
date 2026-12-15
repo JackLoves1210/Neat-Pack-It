@@ -33,7 +33,7 @@ echo "console errors: ${ERR:-?}"
 
 u 60 call manage_editor '{"action":"play"}' >/dev/null
 for i in 1 2 3 4 5 6; do [ "$(u 30 code Tools/unity/run_in_background.cs)" = "playing=True" ] && break; done
-for i in 1 2 3 4 5 6 7 8 9 10; do case "$(u 30 code Tools/unity/state.cs)" in *HomeScreen*) break;; esac; done
+for i in $(seq 1 20); do case "$(u 30 code Tools/unity/state.cs)" in *HomeScreen*) break;; esac; sleep 2; done; sleep 3   # Home phải mở xong mới PlayLevel được
 
 RES=""; NUMS=""
 for p in "${LEVELS[@]}"; do

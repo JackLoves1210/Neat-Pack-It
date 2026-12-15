@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_125
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: tocanhgasong_2x2
     sprite: {fileID: 21300000, guid: 3650acf5458e7cf4baeab6d1005bfe9c, type: 3}

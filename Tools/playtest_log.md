@@ -63,3 +63,9 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-14 15:27 | 781a3ec8 | 1 | L3=win | 0/0 | Tools/out/playtest_20261214_1527_*.png | L3 ghep linh hoat: 3 duong (them tui chi co hop phan ma) |
 | 2026-12-14 15:29 | 781a3ec8 | 0 | L3=FAIL | 0/0 | Tools/out/playtest_20261214_1529_*.png | L3: duong cu van thang sau khi them 2 duong |
 | 2026-12-14 15:31 | 781a3ec8 | 0 | L3=FAIL | 0/0 | Tools/out/playtest_20261214_1531_*.png | L3: chup mon trung gian tui chi co hop phan (chay nua duong, FAIL la dung) |
+| 2026-12-14 23:11 | 39478ab3 | 0 | L19=FAIL | 0/0 | Tools/out/playtest_20261214_2311_*.png | L21 Skincare Pouch: thiết kế lại 5 ghép, art mới, decor ending |
+| 2026-12-14 23:14 | 39478ab3 | 0 | L19=win | 0/0 | Tools/out/l19_*.png | L21 Skincare Pouch: chạy tay playsol (lần playtest.sh trước FAIL vì vào level khi Home chưa sẵn sàng) |
+| 2026-12-14 23:29 | 39478ab3 | 0 | L20=FAIL | 0/0 | Tools/out/playtest_20261214_2329_*.png | L17 Sewing Kit: GD 5 ghép, 8 món mới, decor ending |
+| 2026-12-14 23:32 | 39478ab3 | 0 | L20=win | 0/0 | Tools/out/l20_*.png | L17 Sewing Kit: chạy tay playsol (playtest.sh FAIL do vào level khi Home chưa mở xong; đã sửa vòng chờ) |
+| 2026-12-14 23:59 | 39478ab3 | 0 | L19=win L20=win L21=win L22=win L23=win L24=win | 0/0 | Tools/out/playtest_20261214_2359_*.png | Ch4: khung hộp vẽ lại (Art), L3 thiết kế GD |
+| 2026-12-15 00:10 | 39478ab3 | 0 | L22=win L23=win L24=win | 0/0 | Tools/out/playtest_20261215_0010_*.png | Ch4 L22-24: decor 4b, món mới GD |

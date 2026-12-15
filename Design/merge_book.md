@@ -38,12 +38,14 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   → còn 4 món lên bảng: `chaixitkhumuigiay_2x1`[2], `chongaovay_2x2`[4], `hopgiaythethaodu_2x2`[4], `tuivaidungdotrangdiem_2x1`[2] — 12/12 ô (khít)
 
 ## L3 · suitcase-c — "Makeup Box" (Suitcase)
-- **Bảng:** 21 ô — Grid_1 5x3; Grid_2 1x2; Grid_4 1x2; Grid_5 1x2
-- **Khay 6x4:** `luoc_1x2`[2], `binhxitkhoang_1x2`[2], `binhxitkhumui_1x2`[2], `chainuochoa_1x2`[2], `tuypkemnen_1x2`[2], `tuypkemtrangda_1x2`[2], `hopphanmo_1x2`[2], `bongdanhphan_1x1`[1], `bangphannhieumaudong_2x3`[6]  → tổng 21 ô
-- **Công thức (1/1 dùng được):**
+- **Bảng:** 20 ô — Grid_1 5x3; Grid_6, Grid_7, Grid_2, Grid_4, Grid_5 mỗi túi 1x2 (túi lưới 1→5 trên nắp)
+- **Khay 6x5:** `bangphannhieumaudong_2x3`[6], `luoc_1x2`[2], `binhxitkhoang_1x2`[2], `binhxitkhumui_1x2`[2], `chainuochoa_1x2`[2], `tuypkemtrangda_1x2`[2], `hopphanmo_1x2`[2], `bongdanhphan_1x1`[1], `tuypkemnen_1x2`[2], `thoisonkhongnap_1x2`[2], `napson_1x1`[1], `cotrangdiem_1x2`[2], `phanmahong_1x1`[1], `hopphannenkem_1x1`[1]  → tổng 28 ô
+- **Công thức (2/2 dùng được, đều bắt buộc):**
   1. `bongdanhphan_1x1`[1] → `hopphanmo_1x2`[2] ⇒ `hopphandong_1x1`[1]
-- **Lời giải (0 lần ghép, 2 trạng thái khả dĩ):**
-  → còn 9 món lên bảng: `bangphannhieumaudong_2x3`[6], `binhxitkhoang_1x2`[2], `binhxitkhumui_1x2`[2], `bongdanhphan_1x1`[1], `chainuochoa_1x2`[2], `hopphanmo_1x2`[2], `luoc_1x2`[2], `tuypkemnen_1x2`[2], `tuypkemtrangda_1x2`[2] — 21/21 ô (khít)
+  2. `napson_1x1`[1] → `thoisonkhongnap_1x2`[2] ⇒ `thoison_1x2`[2]
+- **Lời giải (2 lần ghép, 14 bước):** xem `Tools/solutions/sol_003.txt`
+  → còn 12 món lên bảng — 20/20 ô (khít): Grid_1 lược, xịt khoáng, phấn má (0,0), phấn nén kem (1,0), bảng phấn 2x3, xịt khử mùi, hộp phấn đóng; túi 1 son, túi 2 cọ, túi 3 nước hoa, túi 4 tuýp kem trắng da, túi 5 tuýp kem nền
+- **Ghi chú (2026-12-14):** làm lại theo bản phác của Art (`_art_staging/l003/L003_level_demo_v1.png`); trước đó Grid_1 tắt 2 ô dưới-trái và túi 1, 2 chưa có ô.
 
 ## L4 · suitcase-d — "Airport Ready" (Suitcase)
 - **Bảng:** 16 ô — Grid_1 4x4
@@ -253,24 +255,27 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 
 ## L17 · kitpack-a — "Sewing Kit" (Kit Pack)
 - **Bảng:** 16 ô — Grid_1 4x2; Grid_2 4x2
-- **Khay 5x3:** `cuonlenhong_1x2`[2], `tuidungcaydancosan_2x2`[4], `haicaydanlendon_1x2`[2], `hopdungghimnhieumaumo_1x1`[1], `naphopdungghim_1x1`[1], `thuocdaycuon_1x1`[1], `cuonlenvangchuabuoc_1x2`[2], `daybuoclen_1x1`[1]  → tổng 14 ô
-- **Công thức (3/3 dùng được):**
+- **Khay 6x4:** `cuonlenhong_1x2`[2], `tuidungcaydancosan_2x2`[4], `haicaydanlendon_1x2`[2], `hopdungghimnhieumaumo_1x1`[1], `naphopdungghim_1x1`[1], `thuocdaycuon_1x1`[1], `cuonlenvangchuabuoc_1x2`[2], `daybuoclen_1x1`[1], `cuonlenxanhbacha_2x1`[2], `tuivaicuonkimmoctrong_2x1`[2], `bokimmoc_1x1`[1], `ghimdaumau_1x1`[1], `goicamghimtrong_1x1`[1], `hopcucao_1x1`[1]  → tổng 22 ô
+- **Công thức (5/5 dùng được, đều bắt buộc):**
   1. `haicaydanlendon_1x2`[2] → `tuidungcaydancosan_2x2`[4] ⇒ `tuidungcaydancosandaydu_2x2`[4]
   2. `naphopdungghim_1x1`[1] → `hopdungghimnhieumaumo_1x1`[1] ⇒ `hopdungghimnhieumau_1x1`[1]
   3. `daybuoclen_1x1`[1] → `cuonlenvangchuabuoc_1x2`[2] ⇒ `cuonlenvang_1x2`[2]
-- **Lời giải (0 lần ghép, 8 trạng thái khả dĩ):**
-  → còn 8 món lên bảng: `cuonlenhong_1x2`[2], `cuonlenvangchuabuoc_1x2`[2], `daybuoclen_1x1`[1], `haicaydanlendon_1x2`[2], `hopdungghimnhieumaumo_1x1`[1], `naphopdungghim_1x1`[1], `thuocdaycuon_1x1`[1], `tuidungcaydancosan_2x2`[4] — 14/16 ô (dư 2)
+  4. `bokimmoc_1x1`[1] → `tuivaicuonkimmoctrong_2x1`[2] ⇒ `tuivaicuonkimmoc_2x1`[2]
+  5. `ghimdaumau_1x1`[1] → `goicamghimtrong_1x1`[1] ⇒ `goicamghim_1x1`[1]
+- **Lời giải (5 lần ghép, 14 bước):** xem `Tools/solutions/sol_017.txt`
+  → còn 10 món lên bảng: Grid_1 `cuonlenhong_1x2`, `tuidungcaydancosandaydu_2x2`, `thuocdaycuon_1x1`, `hopdungghimnhieumau_1x1`; Grid_2 `cuonlenvang_1x2`, `cuonlenxanhbacha_2x1` (trên), `tuivaicuonkimmoc_2x1` (dưới), `hopcucao_1x1` (trên phải), `goicamghim_1x1` (dưới phải) — 16/16 ô (khít)
+- **Ghi chú (2026-12-14):** khung dưới làm lại theo bản phác của Art (`_art_staging/l017/L017_level_demo_v1.png`); trước đó bảng chỉ lấp 10/16 ô.
 
 ## L18 · kitpack-b — "Beauty Essentials" (Kit Pack)
 - **Bảng:** 16 ô — Grid_1 4x2; Grid_2 4x2
-- **Khay 5x4:** `tongdocattockhongluoi_1x2`[2], `luoidaotongdo_1x1`[1], `chaixittoc_1x2`[2], `maysaytochinhchuL_2x2`[3], `logomtocmo_1x1`[1], `naplogom_1x1`[1], `cayluoclon_1x2`[2], `binhxitamtocmo_1x1`[1], `napbinhxitcovoi_1x2`[2], `hopdunglouontoc_1x2`[2]  → tổng 17 ô
-- **Công thức (3/3 dùng được):**
+- **Khay 5x5:** `tongdocattockhongluoi_1x2`[2], `luoidaotongdo_1x1`[1], `chaixittoc_1x2`[2], `maysaytochinhchuL_2x2`[3], `logomtocmo_1x1`[1], `naplogom_1x1`[1], `cayluoclon_1x2`[2], `binhxitamtocmo_1x1`[1], `napbinhxitcovoi_1x2`[2], `hopdunglouontoc_1x2`[2]  → tổng 17 ô
+- **Công thức (4/4 dùng được, đều bắt buộc):**
   1. `napbinhxitcovoi_1x2`[2] → `binhxitamtocmo_1x1`[1] ⇒ `binhxitamtoc_1x2`[2]
   2. `naplogom_1x1`[1] → `logomtocmo_1x1`[1] ⇒ `logom_1x1`[1]
   3. `luoidaotongdo_1x1`[1] → `tongdocattockhongluoi_1x2`[2] ⇒ `tongdocattoc_1x2`[2]
-- **Lời giải (1 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `napbinhxitcovoi_1x2` lên `binhxitamtocmo_1x1`
-  → còn 9 món lên bảng: `binhxitamtoc_1x2`[2], `cayluoclon_1x2`[2], `chaixittoc_1x2`[2], `hopdunglouontoc_1x2`[2], `logomtocmo_1x1`[1], `luoidaotongdo_1x1`[1], `maysaytochinhchuL_2x2`[3], `naplogom_1x1`[1], `tongdocattockhongluoi_1x2`[2] — 16/16 ô (khít)
+  4. `keptoc_1x1`[1] → `thecaikeptoctrong_1x2`[2] ⇒ `thecaikeptoc_1x2`[2]
+- **Lời giải (4 lần ghép):** xem `Tools/solutions/sol_018.txt` — 16/16 ô (khít)
+- **Ghi chú (2026-12-14):** thêm thẻ cài kẹp tóc (khay: `thecaikeptoctrong_1x2`, `keptoc_1x1`) vào cột phải Grid_2, trước đó trống 2 ô.
 
 ## L19 · kitpack-c — "Tech Kit" (Kit Pack)
 - **Bảng:** 12 ô — Grid_1 3x2; Grid_2 3x2
@@ -286,22 +291,28 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 ## L20 · kitpack-d — "Care Kit" (Kit Pack)
 - **Bảng:** 16 ô — Grid_1 4x2; Grid_2 4x2
 - **Khay 6x4:** `tuidungmaydohuyetapmo_2x2`[4], `maydohuyepap_2x2`[4], `hopgangtay_2x2`[4], `cuongbanggac_1x2`[2], `lothuocgiamdautrongkemnap_2x1`[2], `nhieuthuocgiamdau_1x1`[1], `hopdungnhietkemo01_2x1`[2], `nhietke01_2x1`[2]  → tổng 21 ô
-- **Công thức (3/3 dùng được):**
+- **Công thức (4/4 dùng được, đều bắt buộc):**
   1. `nhietke01_2x1`[2] → `hopdungnhietkemo01_2x1`[2] ⇒ `hopdungnhietke_2x1`[2]
   2. `maydohuyepap_2x2`[4] → `tuidungmaydohuyetapmo_2x2`[4] ⇒ `tuidungmaydohuyetap_2x2`[4]
   3. `nhieuthuocgiamdau_1x1`[1] → `lothuocgiamdautrongkemnap_2x1`[2] ⇒ `lothuocgiamdau_1x2`[2]
-- **Lời giải (2 lần ghép, 8 trạng thái khả dĩ):**
-  1. #2: kéo `maydohuyepap_2x2` lên `tuidungmaydohuyetapmo_2x2`
-  2. #3: kéo `nhieuthuocgiamdau_1x1` lên `lothuocgiamdautrongkemnap_2x1`
-  → còn 6 món lên bảng: `cuongbanggac_1x2`[2], `hopdungnhietkemo01_2x1`[2], `hopgangtay_2x2`[4], `lothuocgiamdau_1x2`[2], `nhietke01_2x1`[2], `tuidungmaydohuyetap_2x2`[4] — 16/16 ô (khít)
+  4. `xapkhautrang_1x1`[1] → `hopkhautrangtrong_2x1`[2] ⇒ `hopkhautrang_2x1`[2]
+- **Lời giải (4 lần ghép):** xem `Tools/solutions/sol_020.txt` — 16/16 ô (khít)
+- **Ghi chú (2026-12-14):** thêm hộp khẩu trang (khay: `hopkhautrangtrong_2x1`, `xapkhautrang_1x1`) vào Grid_2(2,0), trước đó trống 2 ô.
 
 ## L21 · travel-e — "Skincare Pouch" (Travel)
+
+Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 - **Bảng:** 20 ô — Grid_1 4x3; Grid_2 4x2
-- **Khay 5x3:** `bangdoskincare_2x1`[2], `keptoccangcua_1x2`[2], `hopkhanlautrangdiem_2x2`[4], `loduongdamatmo_1x1`[1], `naploduongdaongbopnhogiot_1x2`[2], `loxitkhoangchoda_1x3`[3], `daybuoctoc01_1x1`[1]  → tổng 15 ô
-- **Công thức (1/1 dùng được):**
+- **Khay 6x5:** `hopkhanlaumo_2x2`[4], `khanlau_1x1`[1], `tuimyphammo_2x2`[4], `tuypsuaruamat_1x2`[2], `bongtaytrang_1x1`[1], `naploduongdaongbopnhogiot_1x2`[2], `loduongdamatmo_1x1`[1], `keptoccangcua_1x2`[2], `daybuoctoc01_1x1`[1], `loxitkhoangchoda_1x3`[3], `bangdoskincare_2x1`[2], `matnagiay_1x1`[1], `toner_1x2`[2]  → tổng 26 ô
+- **Công thức (5 lần ghép, đều bắt buộc: 26 − 6 = 20 ô):**
   1. `naploduongdaongbopnhogiot_1x2`[2] ⇄ `loduongdamatmo_1x1`[1] ⇒ `loduongdamatdong_1x2`[2]
-- **Lời giải (0 lần ghép, 2 trạng thái khả dĩ):**
-  → còn 7 món lên bảng: `bangdoskincare_2x1`[2], `daybuoctoc01_1x1`[1], `hopkhanlautrangdiem_2x2`[4], `keptoccangcua_1x2`[2], `loduongdamatmo_1x1`[1], `loxitkhoangchoda_1x3`[3], `naploduongdaongbopnhogiot_1x2`[2] — 15/20 ô (dư 5)
+  2. `khanlau_1x1`[1] → `hopkhanlaumo_2x2`[4] ⇒ `hopkhanlautrangdiem_2x2`[4]
+  3. `tuypsuaruamat_1x2`[2] → `tuimyphammo_2x2`[4] ⇒ `tuimyphamcosuaruamat_2x2`[4]
+  4. `bongtaytrang_1x1`[1] → `tuimyphamcosuaruamat_2x2` ⇒ `tuiskincareday_2x2`[4]
+     (thứ tự ngược: `bongtaytrang_1x1` → `tuimyphammo_2x2` ⇒ `tuimyphamcobong_2x2`; `tuypsuaruamat_1x2` → `tuimyphamcobong_2x2` ⇒ `tuiskincareday_2x2`)
+  5. `daybuoctoc01_1x1`[1] → `keptoccangcua_1x2`[2] ⇒ `bokeptoc_1x2`[2]
+- **Lời giải (5 lần ghép, simfast, `Tools/solutions/sol_021.txt`):**
+  → còn 8 món lên bảng: `hopkhanlautrangdiem_2x2`[4], `tuiskincareday_2x2`[4], `loxitkhoangchoda_1x3`[3], `toner_1x2`[2], `bokeptoc_1x2`[2], `bangdoskincare_2x1`[2], `loduongdamatdong_1x2`[2], `matnagiay_1x1`[1] — 20/20 ô (khít)
 
 ## L22 · travel-f — "Long Flight" (Travel)
 - **Bảng:** 16 ô — Grid_1 4x4

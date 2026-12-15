@@ -1,0 +1,14 @@
+{
+  "_note": "Trang trí gắn vào túi skincare lúc thắng (ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm tuiskincare.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau túi; order lớn vẽ trên. Bình hoa, gương, nến, hũ kem, khăn cuộn, dép sau túi; cây lăn mặt, mút, đĩa kẹp tóc trước. Không có món treo.",
+  "items": [
+    {"sprite": "decor_flower_vase", "x": 0.6, "y": 0.43, "width": 0.46, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_hand_mirror", "x": -0.6, "y": 0.34, "width": 0.44, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_candle", "x": 0.61, "y": -0.01, "width": 0.36, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_cream_jar", "x": -0.64, "y": -0.05, "width": 0.44, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_towel_roll", "x": -0.66, "y": -0.39, "width": 0.48, "rotation": 0, "front": false, "order": 4},
+    {"sprite": "decor_slippers", "x": 0.66, "y": -0.39, "width": 0.48, "rotation": 0, "front": false, "order": 5},
+    {"sprite": "decor_face_roller", "x": -0.54, "y": -0.7, "width": 0.42, "rotation": 0, "front": true, "order": 6},
+    {"sprite": "decor_sponge", "x": 0.36, "y": -0.72, "width": 0.24, "rotation": 0, "front": true, "order": 7},
+    {"sprite": "decor_pin_dish", "x": 0.6, "y": -0.69, "width": 0.41, "rotation": 0, "front": true, "order": 8}
+  ]
+}

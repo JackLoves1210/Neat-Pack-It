@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_105
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: thungtraicaytrong01_2x2
     sprite: {fileID: 21300000, guid: dd0fad8b4dbdb374692fd52e473922da, type: 3}

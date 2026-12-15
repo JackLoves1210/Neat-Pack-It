@@ -129,8 +129,9 @@ public static partial class GameBuilder
             cellPx = 215f,
             grids = { ["Grid_1"] = new Vector2(-307.5f, -19.5f), ["Grid_2"] = new Vector2(247.5f, -19.5f) },
         },
-        // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x208, túi ~225 px), ngăn dưới 5x3.
+        // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x258, túi ~225 px), ngăn dưới 5x3.
         // 3 túi phải chứa Grid_2/4/5 (túi 1-2 để trống như ảnh thắng). Khung cao -> ô nhỏ hơn.
+        // Lưới túi y 560 (trước 487, đỉnh ô vẫn dưới mép trong nắp): đồ nhô lên khỏi miệng túi nhiều hơn, túi không che quá nửa món.
         ["suitcase-c"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.4f),
@@ -140,11 +141,13 @@ public static partial class GameBuilder
             grids =
             {
                 ["Grid_1"] = new Vector2(0f, -330f),
-                ["Grid_2"] = new Vector2(35f, 487f),     // túi 3
-                ["Grid_4"] = new Vector2(261f, 487f),    // túi 4
-                ["Grid_5"] = new Vector2(487f, 487f),    // túi 5
+                ["Grid_2"] = new Vector2(35f, 560f),     // túi 3
+                ["Grid_4"] = new Vector2(261f, 560f),    // túi 4
+                ["Grid_5"] = new Vector2(487f, 560f),    // túi 5
+                ["Grid_6"] = new Vector2(-417f, 560f),   // túi 1
+                ["Grid_7"] = new Vector2(-191f, 560f),   // túi 2
             },
-            overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 338f) },
+            overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 363f) },
         },
         // valiconvit 1151x1317 (vali vàng chữ L, nhìn thẳng có chiều sâu): lưới 4x4 bỏ góc trên-trái 2x2, ô 240 px,
         // cả lưới x 92..1052, y 146..1106 (từ đỉnh) -> tâm lưới (-3.5, 32.5). valiconvit_top 1151x211 căn đáy-giữa khớp sẵn.
@@ -402,7 +405,7 @@ public static partial class GameBuilder
             cellSize = 0.95f,
             grids = { ["Grid_1"] = new Vector2(-3f, -295f), ["Grid_2"] = new Vector2(-3f, 497f) },
             frontPx = new Vector2(0.5f, 58f),
-            overlays = { ["tuiskincare_top"] = new Vector2(-2.5f, 330f) },
+            overlays = { ["tuiskincare_top"] = new Vector2(-2.5f, 360f) },
         },
         // valimuadong 1081x1257 (vali hồng đất, nhìn thẳng có chiều sâu): lưới 4x4 ô 204 px, đáy x 154..970, y 245..1061 (từ đỉnh)
         // -> tâm lưới (21.5, -24.5). valimuadong_top 1081x196 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô lát vào lưới.

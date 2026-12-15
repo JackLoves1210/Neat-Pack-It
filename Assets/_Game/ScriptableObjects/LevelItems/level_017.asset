@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_017
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: cuonlenhong_1x2
     sprite: {fileID: 21300000, guid: eec571ad2c5f8724fa17b8f4102b0bde, type: 3}
@@ -55,5 +56,37 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: cuonlenvang_1x2
     sprite: {fileID: 21300000, guid: d5edf7e64306e5445a88aec91eeb84d1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: cuonlenxanhbacha_2x1
+    sprite: {fileID: 21300000, guid: 51dd3b29d3244e8ba10d6a7cd3b992e3, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopcucao_1x1
+    sprite: {fileID: 21300000, guid: 89f74d838aaf4dccb037f9c30ff1ad31, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuivaicuonkimmoctrong_2x1
+    sprite: {fileID: 21300000, guid: ec349b72466e4e5480f5dfe19ae39731, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bokimmoc_1x1
+    sprite: {fileID: 21300000, guid: e9a9ae3af2a9429a8d7badf0959e239a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goicamghimtrong_1x1
+    sprite: {fileID: 21300000, guid: 9fdf882ba7934aee8ea6d6c18448ce5d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: ghimdaumau_1x1
+    sprite: {fileID: 21300000, guid: 4f8c9cd074fa4151a40d5bd907657a2c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuivaicuonkimmoc_2x1
+    sprite: {fileID: 21300000, guid: 784cdab462374d3d952ac2db01d0d943, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: goicamghim_1x1
+    sprite: {fileID: 21300000, guid: 12a7115f10e942318d326b23ebeb9085, type: 3}
     scale: 1
     offset: {x: 0, y: 0}

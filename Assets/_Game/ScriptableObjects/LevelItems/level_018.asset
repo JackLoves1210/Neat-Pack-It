@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_018
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: tongdocattockhongluoi_1x2
     sprite: {fileID: 21300000, guid: 69582aef3a490774a9b2782b8ec3de68, type: 3}
@@ -63,5 +64,17 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: tongdocattoc_1x2
     sprite: {fileID: 21300000, guid: 07693efc6e0fb1b4e9b0e5db059d377c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thecaikeptoctrong_1x2
+    sprite: {fileID: 21300000, guid: 3d295110c896477aa219aa61a8a88ac5, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: keptoc_1x1
+    sprite: {fileID: 21300000, guid: d42194c39daf44c692afc433c3c387c6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: thecaikeptoc_1x2
+    sprite: {fileID: 21300000, guid: a35b19b132ab46baa742e79c39275cf8, type: 3}
     scale: 1
     offset: {x: 0, y: 0}

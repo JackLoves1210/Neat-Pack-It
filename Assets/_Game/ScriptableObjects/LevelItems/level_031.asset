@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_031
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: tuihatgiongtobanggiay_1x1
     sprite: {fileID: 21300000, guid: c63290a61d86b914ebf2b0abed711a94, type: 3}

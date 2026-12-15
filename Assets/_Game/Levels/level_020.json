@@ -97,6 +97,27 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "hopkhautrangtrong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xapkhautrang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopkhautrang_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -147,6 +168,18 @@
       "grid": "inventory",
       "x": 1,
       "y": 0
+    },
+    {
+      "def": "hopkhautrangtrong_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "xapkhautrang_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 0
     }
   ],
   "rules": [
@@ -179,16 +212,28 @@
         "lothuocgiamdau_1x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xapkhautrang_1x1",
+        "hopkhautrangtrong_2x1"
+      ],
+      "outputs": [
+        "hopkhautrang_2x1"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
     "combine:maydohuyepap_2x2>tuidungmaydohuyetapmo_2x2",
     "combine:nhieuthuocgiamdau_1x1>lothuocgiamdautrongkemnap_2x1",
     "combine:nhietke01_2x1>hopdungnhietkemo01_2x1",
+    "combine:xapkhautrang_1x1>hopkhautrangtrong_2x1",
     "place:tuidungmaydohuyetap_2x2@Grid_1:0,0",
     "place:hopgangtay_2x2@Grid_1:2,0",
     "place:cuongbanggac_1x2@Grid_2:0,0",
     "place:lothuocgiamdau_1x2@Grid_2:1,0",
-    "place:hopdungnhietke_2x1@Grid_2:2,1"
+    "place:hopdungnhietke_2x1@Grid_2:2,1",
+    "place:hopkhautrang_2x1@Grid_2:2,0"
   ]
 }

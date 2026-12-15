@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_061
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: mayepbanhwaffle_2x3
     sprite: {fileID: 21300000, guid: a66a5ebd29e965f4f8df27cf6373a2fb, type: 3}

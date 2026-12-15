@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_020
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
   items:
   - defId: tuidungmaydohuyetapmo_2x2
     sprite: {fileID: 21300000, guid: 5bafbf459cb2a9e418c02da196feb522, type: 3}
@@ -55,5 +56,17 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: lothuocgiamdau_1x2
     sprite: {fileID: 21300000, guid: 593e2fe065efd6b4aba868eab87e83a1, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopkhautrangtrong_2x1
+    sprite: {fileID: 21300000, guid: 3da76090627b45ffbcbb4c4c93b7510f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: xapkhautrang_1x1
+    sprite: {fileID: 21300000, guid: f4346cb90d3a453f946592ed1551c601, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopkhautrang_2x1
+    sprite: {fileID: 21300000, guid: 6734b3e19e0f41a19a5216a7c1e75347, type: 3}
     scale: 1
     offset: {x: 0, y: 0}

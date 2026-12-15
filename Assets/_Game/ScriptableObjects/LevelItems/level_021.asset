@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_021
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 150
   items:
   - defId: bangdoskincare_2x1
     sprite: {fileID: 21300000, guid: f8bdbd52c0dd0114182e993e8e4650dd, type: 3}
@@ -43,5 +44,49 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: loduongdamatdong_1x2
     sprite: {fileID: 21300000, guid: 409c44aaedb49d540b3ab329f9da83b9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: hopkhanlaumo_2x2
+    sprite: {fileID: 21300000, guid: 9dcd4508a3d640faa6ab63d938354e7e, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: khanlau_1x1
+    sprite: {fileID: 21300000, guid: c86d25be1b684f0f8383a4fe378a577d, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuimyphammo_2x2
+    sprite: {fileID: 21300000, guid: 55afcc9c192a4fe3a2d56dadcf18b73f, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuypsuaruamat_1x2
+    sprite: {fileID: 21300000, guid: 1f6c71d2f0b84787bc61c57a0b0c02d6, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bongtaytrang_1x1
+    sprite: {fileID: 21300000, guid: 9751e78c2a7f424a86518dd9aab3ae66, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuimyphamcosuaruamat_2x2
+    sprite: {fileID: 21300000, guid: 8785e1d8a97f47678ca085e49c55917c, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuimyphamcobong_2x2
+    sprite: {fileID: 21300000, guid: 5a100d7378ca415dad2322881ac38f79, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: tuiskincareday_2x2
+    sprite: {fileID: 21300000, guid: 1b5b053afe7b4bd9a069af87c40147e9, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: bokeptoc_1x2
+    sprite: {fileID: 21300000, guid: f258ec07b4f245259ff6d859e0b4d48a, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: matnagiay_1x1
+    sprite: {fileID: 21300000, guid: aba95293005a477ea765a40cea990757, type: 3}
+    scale: 1
+    offset: {x: 0, y: 0}
+  - defId: toner_1x2
+    sprite: {fileID: 21300000, guid: 67ce5ce7026142f1aaae48aa62eba3fe, type: 3}
     scale: 1
     offset: {x: 0, y: 0}
