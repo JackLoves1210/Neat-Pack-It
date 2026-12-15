@@ -26,6 +26,7 @@ MonoBehaviour:
     center: {x: -1.9007999, y: 0.41120005}
     sortingOrder: -45
     scale: 1
+    ghostAlpha: 0
   cellSize: 1.4
   cellGap: 0.04
   grids:

@@ -119,7 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &65822809
+--- !u!1 &306667692
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127,7 +127,158 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 65822810}
+  - component: {fileID: 306667696}
+  - component: {fileID: 306667695}
+  - component: {fileID: 306667694}
+  - component: {fileID: 306667693}
+  m_Layer: 0
+  m_Name: --------GameCore----------
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &306667693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 306667692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22fe27d4b5204b54abb623259298f9ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelTutorial
+  handSprite: {fileID: 21300000, guid: 5d945f7bbf6548219bbd4f16c2c6eec2, type: 3}
+  boxSprite: {fileID: 21300000, guid: f65ab72706d75e74b82a6322d3b35308, type: 3}
+  levelIndex: 0
+  combineText: Drag one item onto another to combine them!
+  placeText: Now drag it into the suitcase!
+  finishText: Great! Pack all the items into the suitcase!
+  delay: 0.4
+  finishHideAfter: 4
+  boxOffsetY: -35
+  boxSize: {x: 760, y: 140}
+--- !u!114 &306667694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 306667692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f316ec3c9015f14c8df2e863d4dc89a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WinSequence
+  hudFade: 0.2
+  decorStagger: 0.08
+  decorPop: 0.35
+  decorHold: 0.35
+  viewfinderHold: 0.45
+  flashIn: 0.08
+  flashOut: 0.35
+  decorMaxCells: 2.2
+  decorTuck: 0.22
+  decorRingCells: 1.5
+  decorGrow: 1.6
+  decorRingBox: 0.38
+  decorMaxBox: 0.33
+  decorMinBox: 0.18
+  decorSortingOrder: -70
+  decorFrontSortingOrder: 45
+  decorThinBoost: 2
+  decorFrontGap: 0.08
+  camBoxMinView: 0.52
+  photoMargin: 0.45
+  decorTilt: 12
+  camFocusTime: 0.5
+  camWidthScale: 1.5
+  camHeightScale: 3
+  camBoxViewportY: 0.58
+  camCenterOnBox: 1
+  liveHeight: 900
+  waitForShutter: 0
+  fixedBackOrder: -80
+  fixedFrontOrder: 45
+  fixedDrop: 0.08
+  fixedFall: 0.5
+  fixedStagger: 0.14
+  fixedCamWidthScale: 1.08
+  fixedCamHeightScale: 2
+  photoBoxWidth: 1.4
+--- !u!114 &306667695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 306667692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bf40aa417b16914fba34c28cf9119f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameController
+  levelRoot: {fileID: 1525757447}
+  winDelay: 0.3
+  winSequence: {fileID: 306667694}
+  autoMoveDelay: 0.15
+--- !u!4 &306667696
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 306667692}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1525757446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1525757447}
+  m_Layer: 0
+  m_Name: Level
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1525757447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525757446}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1888716242}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1888716241
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1888716242}
   m_Layer: 0
   m_Name: World
   m_TagString: Untagged
@@ -135,23 +286,23 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &65822810
+--- !u!4 &1888716242
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 65822809}
+  m_GameObject: {fileID: 1888716241}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1347592951}
+  - {fileID: 1525757447}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &409909990
+--- !u!1 &2013410953
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -159,9 +310,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 409909993}
-  - component: {fileID: 409909992}
-  - component: {fileID: 409909991}
+  - component: {fileID: 2013410956}
+  - component: {fileID: 2013410955}
+  - component: {fileID: 2013410954}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -169,13 +320,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &409909991
+--- !u!114 &2013410954
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 409909990}
+  m_GameObject: {fileID: 2013410953}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d792df8fa06e64848ad0cda5165dff76, type: 3}
@@ -188,13 +339,13 @@ MonoBehaviour:
   insetSide: 0.025
   maxZoom: 1.4
   maxZoomOut: 1.3
---- !u!20 &409909992
+--- !u!20 &2013410955
 Camera:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 409909990}
+  m_GameObject: {fileID: 2013410953}
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
@@ -239,13 +390,13 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!4 &409909993
+--- !u!4 &2013410956
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 409909990}
+  m_GameObject: {fileID: 2013410953}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -10}
@@ -254,158 +405,10 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &668542449
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 668542453}
-  - component: {fileID: 668542452}
-  - component: {fileID: 668542451}
-  - component: {fileID: 668542450}
-  m_Layer: 0
-  m_Name: --------GameCore----------
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &668542450
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 668542449}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 22fe27d4b5204b54abb623259298f9ae, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LevelTutorial
-  handSprite: {fileID: 21300000, guid: 5d945f7bbf6548219bbd4f16c2c6eec2, type: 3}
-  boxSprite: {fileID: 21300000, guid: f65ab72706d75e74b82a6322d3b35308, type: 3}
-  levelIndex: 0
-  combineText: Drag one item onto another to combine them!
-  placeText: Now drag it into the suitcase!
-  finishText: Great! Pack all the items into the suitcase!
-  delay: 0.4
-  finishHideAfter: 4
-  boxOffsetY: -35
-  boxSize: {x: 760, y: 140}
---- !u!114 &668542451
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 668542449}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f316ec3c9015f14c8df2e863d4dc89a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WinSequence
-  hudFade: 0.2
-  decorStagger: 0.08
-  decorPop: 0.35
-  decorHold: 0.35
-  viewfinderHold: 0.45
-  flashIn: 0.08
-  flashOut: 0.35
-  decorMaxCells: 2.2
-  decorTuck: 0.22
-  decorRingCells: 1.5
-  decorGrow: 1.6
-  decorRingBox: 0.38
-  decorMaxBox: 0.33
-  decorMinBox: 0.18
-  decorSortingOrder: -70
-  decorFrontSortingOrder: 45
-  decorThinBoost: 2
-  decorFrontGap: 0.08
-  camBoxMinView: 0.52
-  photoMargin: 0.45
-  decorTilt: 12
-  camFocusTime: 0.5
-  camWidthScale: 1.5
-  camHeightScale: 3
-  camBoxViewportY: 0.58
-  liveHeight: 900
-  fixedBackOrder: -80
-  fixedFrontOrder: 45
-  fixedDrop: 0.08
-  fixedFall: 0.5
-  fixedStagger: 0.14
-  fixedCamWidthScale: 1.08
-  fixedCamHeightScale: 2
---- !u!114 &668542452
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 668542449}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7bf40aa417b16914fba34c28cf9119f5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameController
-  levelRoot: {fileID: 1347592951}
-  winDelay: 0.3
-  winSequence: {fileID: 668542451}
-  autoMoveDelay: 0.15
---- !u!4 &668542453
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 668542449}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1347592950
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1347592951}
-  m_Layer: 0
-  m_Name: Level
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1347592951
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1347592950}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 65822810}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 409909993}
-  - {fileID: 65822810}
-  - {fileID: 668542453}
+  - {fileID: 2013410956}
+  - {fileID: 1888716242}
+  - {fileID: 306667696}

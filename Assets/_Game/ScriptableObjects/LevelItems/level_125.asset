@@ -17,20 +17,25 @@ MonoBehaviour:
   - defId: tocanhgasong_2x2
     sprite: {fileID: 21300000, guid: 3650acf5458e7cf4baeab6d1005bfe9c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: noidausoibepcamping_3x3
     sprite: {fileID: 21300000, guid: b95e5edbafd51514b84ac2cf77891e14, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaisotcay_1x2
     sprite: {fileID: 21300000, guid: 73eab3eeb14faa64380f1dea619f340f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tocanhgachien_2x2
     sprite: {fileID: 21300000, guid: 93af8cdf01099c042900a0323a6bba9a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diabuffalowings_2x2
     sprite: {fileID: 21300000, guid: e9234ec7eb9ba034d8697ddc28075cbb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

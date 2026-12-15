@@ -64,3 +64,13 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: khaydungthenho1_3x1
+    sprite: {fileID: 21300000, guid: 60c64cdffb31005439865795928d79fe, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydungthenho2_3x1
+    sprite: {fileID: 21300000, guid: cda989195f8fb074e97bdf9cb54aaaca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

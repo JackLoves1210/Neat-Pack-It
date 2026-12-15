@@ -17,44 +17,55 @@ MonoBehaviour:
   - defId: thungtraicaytrong01_2x2
     sprite: {fileID: 21300000, guid: dd0fad8b4dbdb374692fd52e473922da, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thungrauday01_2x2
     sprite: {fileID: 21300000, guid: 7e9cdfbb7fab02f488d3389029cec37a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: rotraicay_2x2
     sprite: {fileID: 21300000, guid: 75c6d2be1245ab74dbd7779647a23d08, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaytrungmo_3x2
     sprite: {fileID: 21300000, guid: c259f7d49e481f94f8e7ea0342d2dfef, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieutrungga_2x1
     sprite: {fileID: 21300000, guid: 9ada62fba3369be4b9a5aed6e0a5d65e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: loduachuotmuoi_1x2
     sprite: {fileID: 21300000, guid: f6d267056a642024389db547c1576b7e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: looliungam_1x2
     sprite: {fileID: 21300000, guid: 66add5a6b47e9904e8654b65dd1b1a98, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopsuachualon_2x2
     sprite: {fileID: 21300000, guid: 92d5b430911ca794c8ffd1b81b4efbfa, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopbo_1x1
     sprite: {fileID: 21300000, guid: 3060c90af956a3b4bbfa4fb0cc2ea3c5, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thungtraicayday01_2x2
     sprite: {fileID: 21300000, guid: b588e00350e70034aafe783128e8ee07, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaytrungdong_3x1
     sprite: {fileID: 21300000, guid: 7b8757a600da9564ea0eae6677def1fd, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

@@ -104,7 +104,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: eebca0dbfdaf75949bdd4dff3f77a371, type: 3}
   winDecorFixed:
   - sprite: {fileID: 21300000, guid: 9d56df1d87134cdab8ec1eee5c0a4526, type: 3}
-    pos: {x: -0.55, y: 0.32}
+    pos: {x: -0.43, y: 0.479}
     width: 0.4
     rotation: 0
     front: 0
@@ -112,7 +112,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 5e06b79812a94a4bb512bb21b87717c6, type: 3}
-    pos: {x: -0.6, y: -0.04}
+    pos: {x: -0.499, y: 0.16}
     width: 0.343
     rotation: 14
     front: 0
@@ -120,15 +120,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: a435a95f3b3a4bb1bb261c9e2ab6fec7, type: 3}
-    pos: {x: 0.4, y: 0.54}
-    width: 0.6
+    pos: {x: 0.327, y: 0.587}
+    width: 0.518
     rotation: -22
     front: 0
-    order: 2
+    order: -4
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: b7057ea4a7b147339eb6d28ba0a3e51f, type: 3}
-    pos: {x: 0.58, y: -0.01}
+    pos: {x: 0.555, y: 0.111}
     width: 0.3
     rotation: 0
     front: 0
@@ -136,15 +136,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 1f2e79aa13274577b6d92297ff64658a, type: 3}
-    pos: {x: 0.62, y: -0.395}
+    pos: {x: 0.541, y: -0.333}
     width: 0.42
     rotation: 0
-    front: 0
-    order: 4
+    front: 1
+    order: -47
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: a97c2bb6c1424e17be168a12265a29bb, type: 3}
-    pos: {x: -0.606, y: -0.29}
+    pos: {x: -0.518, y: -0.25}
     width: 0.276
     rotation: 0
     front: 1
@@ -152,7 +152,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: bca7eea8dc034afbbbaa518363445461, type: 3}
-    pos: {x: -0.51, y: -0.505}
+    pos: {x: -0.45, y: -0.522}
     width: 0.26
     rotation: 0
     front: 1
@@ -160,7 +160,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 894157bfb3054397b8a890aa57f02f40, type: 3}
-    pos: {x: -0.336, y: -0.65}
+    pos: {x: -0.174, y: -0.59}
     width: 0.295
     rotation: 0
     front: 1
@@ -168,7 +168,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: e6373402af164bd49f6a081569ae1a84, type: 3}
-    pos: {x: 0.477, y: -0.6}
+    pos: {x: 0.309, y: -0.558}
     width: 0.394
     rotation: 0
     front: 1

@@ -17,56 +17,70 @@ MonoBehaviour:
   - defId: hopgiaythethaothieumotchiec_2x2
     sprite: {fileID: 21300000, guid: fe1ea571aeadebb40be0051d39b73a87, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: giaythethaobenphai_1x2
     sprite: {fileID: 21300000, guid: ba161a4222b5f6c4391322c86e558026, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopgiaythethaodu_2x2
     sprite: {fileID: 21300000, guid: c8801c4d68da3da4e92c64bd067c2a9c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chongaovay_2x2
     sprite: {fileID: 21300000, guid: aa9b58b857544584eacc322ddc625bb8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaidungdotrangdiemmo_2x1
     sprite: {fileID: 21300000, guid: 96ea01621fea79245bb85827dfb23c73, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: dotrangdiemthieuphan_2x1
     sprite: {fileID: 21300000, guid: fd57dabaa6e62214581a3c454b0d6174, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopphanma_1x1
     sprite: {fileID: 21300000, guid: 3f6ba3f00f8da0c4a8c10f9fae677093, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: dotrangdiem_2x1
     sprite: {fileID: 21300000, guid: fa7d67f4555b4fe498774c9ef6e10db1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaidungdotrangdiem_2x1
     sprite: {fileID: 21300000, guid: eb5593ae6b192b24bbebe6c29831d57f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaidungdotrangdiemthieuphan_2x1
     sprite: {fileID: 21300000, guid: 053d9427846f4c76b8d48b7d3ac15042, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaidunghopphanma_2x1
     sprite: {fileID: 21300000, guid: 03ef9d093f0946e09911e6dc222d1256, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaixitkhumuigiaykhongnap_2x1
     sprite: {fileID: 21300000, guid: d7e765dc7032ee647b7afabd7cf653e4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: napchaixit_1x1
     sprite: {fileID: 21300000, guid: b348a50434a0c1845aaedb26709d45f9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaixitkhumuigiay_2x1
     sprite: {fileID: 21300000, guid: 32277b63ff42a2f499c099422694b30a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

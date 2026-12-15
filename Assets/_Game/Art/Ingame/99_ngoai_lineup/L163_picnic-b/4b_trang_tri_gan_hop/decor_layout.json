@@ -2,13 +2,13 @@
   "_note": "Trang trí gắn vào hộp cơm picnic lúc thắng (v3, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm hopcompicnic.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Nắp hộp, khăn caro, bình nước, túi tote sau hộp; chậu cúc, nho, khăn ăn thìa dĩa, hũ bánh quy, cam trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
     {"sprite": "decor_lid", "x": -0.21, "y": 0.25, "width": 0.8, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_gingham_cloth", "x": -0.414, "y": -0.315, "width": 0.72, "rotation": 0, "front": false, "order": 1},
-    {"sprite": "decor_water_bottle", "x": -0.615, "y": 0.193, "width": 0.273, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_tote_bag", "x": 0.46, "y": 0.2, "width": 0.52, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_daisy_pot", "x": 0.623, "y": 0.062, "width": 0.25, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_grapes", "x": -0.625, "y": -0.144, "width": 0.273, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_napkin_spork", "x": 0.39, "y": -0.427, "width": 0.51, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_cookie_jar", "x": 0.645, "y": -0.215, "width": 0.208, "rotation": 0, "front": true, "order": 3},
-    {"sprite": "decor_orange", "x": 0.5, "y": -0.263, "width": 0.197, "rotation": 0, "front": true, "order": 4}
+    {"sprite": "decor_gingham_cloth", "x": -0.328, "y": -0.315, "width": 0.72, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_water_bottle", "x": -0.605, "y": 0.09, "width": 0.273, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_tote_bag", "x": 0.348, "y": 0.269, "width": 0.52, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_daisy_pot", "x": 0.565, "y": 0.062, "width": 0.25, "rotation": 0, "front": false, "order": 7},
+    {"sprite": "decor_grapes", "x": -0.512, "y": -0.263, "width": 0.273, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_napkin_spork", "x": 0.231, "y": -0.419, "width": 0.51, "rotation": 0, "front": true, "order": -32},
+    {"sprite": "decor_cookie_jar", "x": 0.566, "y": -0.215, "width": 0.208, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_orange", "x": 0.376, "y": -0.263, "width": 0.197, "rotation": 0, "front": true, "order": 4}
   ]
 }

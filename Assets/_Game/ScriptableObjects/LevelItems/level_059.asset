@@ -17,96 +17,120 @@ MonoBehaviour:
   - defId: lothuyvuong_3x3
     sprite: {fileID: 21300000, guid: 18ac33fc2eacd1047a55cb3d920a5ab6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuidat_2x2
     sprite: {fileID: 21300000, guid: 19f06170c26a370459617ae27c94b301, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: keo02_1x2
     sprite: {fileID: 21300000, guid: b477df0a1bf171f4fb3ebb5485b331d1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungcoreu_2x1
     sprite: {fileID: 21300000, guid: 336e56c5094418242b41265ed17b1093, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungsoi_1x1
     sprite: {fileID: 21300000, guid: c3b3f92c814a8144b906355e5f5e84fc, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungthanhoattinh_1x1
     sprite: {fileID: 21300000, guid: bdfbb76991b7be14abbba8985d04a440, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieuloaicay_2x2
     sprite: {fileID: 21300000, guid: 19d0eda71763c6040a9f2eed2499b04e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhago_1x1
     sprite: {fileID: 21300000, guid: ea988eb405fc50642933c77f5794f166, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banghego_1x1
     sprite: {fileID: 21300000, guid: c3665f0b2d67dc44ca2fa98f62f23109, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhxitnuoc_1x2
     sprite: {fileID: 21300000, guid: 8b72114eb3e00ee4c9e066b7ce61944e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tudatmo_2x2
     sprite: {fileID: 21300000, guid: f2a9800fa1f47b0488d1d0b84a0acad0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhsoi_3x3
     sprite: {fileID: 21300000, guid: 3ce8f7bb467080342986027751415368, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhthan_3x3
     sprite: {fileID: 21300000, guid: f5d91d2c5de8d6b44831c68b7fbd808a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhsoithan_3x3
     sprite: {fileID: 21300000, guid: 5dbf4c48264342147bca25ca586e9f6b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhsoithandat_3x3
     sprite: {fileID: 21300000, guid: 44cc6efde1acf04458790d981839ad8d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatcoreu_3x3
     sprite: {fileID: 21300000, guid: 1a7df341fb8e465468b997385e0225ef, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatcocay_3x3
     sprite: {fileID: 21300000, guid: cc11547704fb58749bdcebc44dcd93bc, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatconha_3x3
     sprite: {fileID: 21300000, guid: cf07d2413c1bc0948a58db3d3257eb8c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatcobanghe_3x3
     sprite: {fileID: 21300000, guid: 5ee0cde0ce234de4e920a8066a92a628, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatcocaynha_3x3
     sprite: {fileID: 21300000, guid: 8427b76784d2f7d4e8e97c50ab112d93, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatcocayghe_3x3
     sprite: {fileID: 21300000, guid: aae95ca3751005e49b1da346bbb4c203, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuytinhdatconhaghe_3x3
     sprite: {fileID: 21300000, guid: 9c03bcb906d28bc4b8e2325765eaef1a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuydecorxong_3x3
     sprite: {fileID: 21300000, guid: a5900a8c5ff793c4da347d51e864cecd, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: loterrarium_3x3
     sprite: {fileID: 21300000, guid: 252dec3cbe6261140aae5489d1edd699, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

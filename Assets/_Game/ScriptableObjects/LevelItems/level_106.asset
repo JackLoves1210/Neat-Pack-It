@@ -17,68 +17,85 @@ MonoBehaviour:
   - defId: binhsualon01_2x2
     sprite: {fileID: 21300000, guid: bc942cf001ade57439582bba043983ba, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaisotmo_1x2
     sprite: {fileID: 21300000, guid: 5fc164240e7885943ba50315b503acb9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: napchaisot_1x1
     sprite: {fileID: 21300000, guid: d98f83a86c973a944834aa4cf8ce1611, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaidauoliu_1x2
     sprite: {fileID: 21300000, guid: be719983138f8624ca1db023d5fd5f76, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydunglonxanh_2x1
     sprite: {fileID: 21300000, guid: fba3e43da1023f748baeb85cf743f77c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydunglondo_2x1
     sprite: {fileID: 21300000, guid: 609418b58111dce409ec212571900d04, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lonnuocmaudo_1x1
     sprite: {fileID: 21300000, guid: 3078487a61da6824bb2cce9f8fca81a1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lonnuocmauxanh_1x1
     sprite: {fileID: 21300000, guid: f04742bb2eafdef44a1de21d680668d0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkinh01_2x2
     sprite: {fileID: 21300000, guid: 524238143ead2444384d2d7fcd5f0eda, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: naphopkinh01_2x2
     sprite: {fileID: 21300000, guid: 2e909a7c10253da44a161da92af03e8a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diakimchi_2x2
     sprite: {fileID: 21300000, guid: 71af0fbe3943b5148a07f2f7bca6bb66, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopnutella_2x2
     sprite: {fileID: 21300000, guid: 7d02f9a20b5427f4b8c41caf860c6153, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaisot_1x2
     sprite: {fileID: 21300000, guid: 6cadcaa136ceecb43ab4cb30ac67ea19, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydunglonnuocdo_2x1
     sprite: {fileID: 21300000, guid: 12467966ccbff974c8cf7799357a5f91, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydunglonnuocxanh_2x1
     sprite: {fileID: 21300000, guid: 75296eee290973d4c880917a468f819a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkinhkimchi_2x2
     sprite: {fileID: 21300000, guid: 0dcbed9b15db4124a82372bd9224e5ce, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkinhkimchidong_2x2
     sprite: {fileID: 21300000, guid: 2236b5846a9b11349a3fc0c43d2052ba, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

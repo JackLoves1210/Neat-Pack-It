@@ -17,64 +17,80 @@ MonoBehaviour:
   - defId: bangphanthieu_2x2
     sprite: {fileID: 21300000, guid: f568a140b81e96644b11ec839d8c9552, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: phanhong_1x1
     sprite: {fileID: 21300000, guid: 0eb4e65f2efcfb74ea4e51b094b1a775, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: phando_1x1
     sprite: {fileID: 21300000, guid: ded2ee457cb07bb4c90bf0e5cffe777d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: goimatna_2x2
     sprite: {fileID: 21300000, guid: edb8226320c2ee94fa9ef7b2a5c703db, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: luocgoto_1x2
     sprite: {fileID: 21300000, guid: 2a6eed13d3bf4c54fa55a683fe268078, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chailankhumui_1x2
     sprite: {fileID: 21300000, guid: 727fd2fe725f06546bdafae09c4cd3bf, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: damassage_1x2
     sprite: {fileID: 21300000, guid: 458604362c522ea4db89037c3735802e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bangdo_2x1
     sprite: {fileID: 21300000, guid: de8e0dcd91ebdc14f92309de6dbc8585, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: son01_1x2
     sprite: {fileID: 21300000, guid: 2c379af4ba192164b96c3dd000977d27, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: kepmi_2x1
     sprite: {fileID: 21300000, guid: b5817eeed4d248a448307f9f0a94612a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: doimigia_2x1
     sprite: {fileID: 21300000, guid: 32bd2c3bcd8800249a970190d83ca180, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungmigiathieu_2x2
     sprite: {fileID: 21300000, guid: 7277448410ee49847bf03a4c8265faa9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bangphanhong_2x2
     sprite: {fileID: 21300000, guid: b05c90c7a8e977640b4e5b95fd4d9ceb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bangphando_2x2
     sprite: {fileID: 21300000, guid: f196529934d9c7f4d8bc729c01958898, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bangphandohong_2x2
     sprite: {fileID: 21300000, guid: 086d6250e90346d478b5e227d1eaac32, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungmigia_2x2
     sprite: {fileID: 21300000, guid: 43044b4c225231a4f86f39befe4fa541, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

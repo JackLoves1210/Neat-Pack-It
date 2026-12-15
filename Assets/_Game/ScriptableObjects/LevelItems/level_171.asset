@@ -17,76 +17,95 @@ MonoBehaviour:
   - defId: caythongnho_2x3
     sprite: {fileID: 21300000, guid: 201f05ac8430dd54eaa3ff9d76a553e3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuondenled_1x1
     sprite: {fileID: 21300000, guid: 4bcd06211e8d44b40ae30d2b7f9d5dc1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caythongcoden_2x3
     sprite: {fileID: 21300000, guid: d419365ea5aede0429452d342abcb464, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: ngoisaodinh_1x1
     sprite: {fileID: 21300000, guid: aa0185c28c0a29145b2f699d523dc1e6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caythonghoanchinh_2x3
     sprite: {fileID: 21300000, guid: 4b7b2d0bfedb82847a66efb44b44a19f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caythongcosao_2x3
     sprite: {fileID: 21300000, guid: e8cd0cb8b0294760a41a7020c23fcf9c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tatnoel_2x2
     sprite: {fileID: 21300000, guid: 64746faa581457742afd2ece52a41916, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: keogay_1x2
     sprite: {fileID: 21300000, guid: 731dbce1ad9f595418ec93dc61350f57, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tatnoelcokeo_2x2
     sprite: {fileID: 21300000, guid: f86d0083405982c499c0d12739a844ad, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: vongnguyetque_2x2
     sprite: {fileID: 21300000, guid: e697ba75149a64e469ae5f85e3f02521, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: chuongvang_1x1
     sprite: {fileID: 21300000, guid: dd942ba2c69b88549a21ec75c190890e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: vongnguyetquecochuong_2x2
     sprite: {fileID: 21300000, guid: 6c308ef7ff2d3d843934c5017898e8d7, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: coccacao_1x2
     sprite: {fileID: 21300000, guid: d0d1ed02c47d5084d87ab9534ff6e2ee, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 0.9
     offset: {x: 0, y: 0}
   - defId: keodeo_1x1
     sprite: {fileID: 21300000, guid: 1983294e67777994a95ee33396aa635d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: coccacaokeodeo_1x2
     sprite: {fileID: 21300000, guid: aa2670901a74157409598a2a4606b3a9, type: 3}
-    scale: 1
-    offset: {x: 0, y: 0}
+    scale: 1.2
+    scaleY: 0.97
+    offset: {x: 0, y: 0.12}
   - defId: munoel_2x2
     sprite: {fileID: 21300000, guid: def5e676d05ba4d4caa6ac28477c3e17, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: daykimtuyen_2x1
     sprite: {fileID: 21300000, guid: 83cc88ab955d6e74d955fb95e8bf5b26, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: quathong_1x1
     sprite: {fileID: 21300000, guid: 294b6dddc01a1bb40af33a243c71ce42, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: quachau_1x1
     sprite: {fileID: 21300000, guid: e41ba021d44ad3143a66f7fd9d033f1b, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}

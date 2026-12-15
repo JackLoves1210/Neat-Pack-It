@@ -17,28 +17,35 @@ MonoBehaviour:
   - defId: cahoisong_2x1
     sprite: {fileID: 21300000, guid: 41c6038538a125641be6d9bd289cf420, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaoranvuong_2x2
     sprite: {fileID: 21300000, guid: 62fd613c9138a8947b0d4fd2c9da2d13, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: haiquatrung_1x1
     sprite: {fileID: 21300000, guid: ff3ed42029b1da34c8bfaedfa7baf787, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: carothaidet_2x1
     sprite: {fileID: 21300000, guid: 9a32220502c982949a26e284fdde016c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: duachuotthaidet_2x1
     sprite: {fileID: 21300000, guid: 51c570a50e9598240a44710bcd03d651, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cahoiapchao_2x1
     sprite: {fileID: 21300000, guid: 3b4080d3ceb198340bc84d3484d2401d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengtrungcuon_1x1
     sprite: {fileID: 21300000, guid: 748d9895f05c2064cadfb7ce3ed403a2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

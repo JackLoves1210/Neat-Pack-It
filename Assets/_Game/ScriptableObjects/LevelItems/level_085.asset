@@ -17,56 +17,70 @@ MonoBehaviour:
   - defId: cuonvaidungbut_3x2
     sprite: {fileID: 21300000, guid: 2ea1ce3e0ea82e346a53cc5dc7d7ef07, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieubutlong_1x2
     sprite: {fileID: 21300000, guid: 4cd1bdfb295f9a34a97b66ae1d25a248, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungbangmau_2x2
     sprite: {fileID: 21300000, guid: 606beedb8a3de4543b36f660400626ed, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sovemong_3x2
     sprite: {fileID: 21300000, guid: 5c1c8442bfe87d64d9243bda3c085c6c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaynhuaphamauban_2x1
     sprite: {fileID: 21300000, guid: 007cbb47bc950a9499259463ceeac95f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chainuocrua_1x2
     sprite: {fileID: 21300000, guid: 90f7583b89d49454f9ca0d3b4e32b106, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkhanlau_1x1
     sprite: {fileID: 21300000, guid: 34d220724bddc024cbee3f60c12ba2f4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: butmuccaocap_1x2
     sprite: {fileID: 21300000, guid: 5bbddd22225f4b14da4bbdb648181379, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungbutcaocapmo_2x2
     sprite: {fileID: 21300000, guid: 9888d47aceb2ff448afaad3b50668927, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuonvaidungbutcuon_1x2
     sprite: {fileID: 21300000, guid: a96669214e025ee41993ef230e875a95, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaynhuaphamaudonuoc_2x1
     sprite: {fileID: 21300000, guid: 54a7cb367f116764a8e9db0825510ed4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaynhuaphamausach_2x1
     sprite: {fileID: 21300000, guid: 8c8657c2acd296e408a421fa7da8cd21, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khanlauban_1x1
     sprite: {fileID: 21300000, guid: 93b1ef0cbf9c9144face4a42e2030edd, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungbutcaocap_1x2
     sprite: {fileID: 21300000, guid: 7aa8b7f1c5028834d978606bbbd5dc5b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

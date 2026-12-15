@@ -17,52 +17,65 @@ MonoBehaviour:
   - defId: cahongsong_3x1
     sprite: {fileID: 21300000, guid: d63d1e59efd5e5d47879c0aeb7565c9f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: logiavicanuong_1x1
     sprite: {fileID: 21300000, guid: 9483f7671e317704592e544220ea44be, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: latchanhvang_1x1
     sprite: {fileID: 21300000, guid: 34f472c7ed4892d42abea6b9bb46881a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: f9568b048c5f6e744bd7318ca9ff9fa8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tomhumcatnua_1x2
     sprite: {fileID: 21300000, guid: fd552d22aef694948a866ff1f0a00e34, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sotbotoikemcayquet_1x1
     sprite: {fileID: 21300000, guid: a3067737008585f4e8365ef98eb8e996, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sodiepnuong_1x1
     sprite: {fileID: 21300000, guid: df5b06d755729f444879f3ac36cb5b11, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khayraucunuong_2x2
     sprite: {fileID: 21300000, guid: 74f8452df1edab6488745b579eeb1308, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cahongkhua_3x1
     sprite: {fileID: 21300000, guid: 5bacae45e5c0cee41a4244786c689341, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cahongchanh_3x1
     sprite: {fileID: 21300000, guid: fc2224f7c1fafac4195d099c03518d5d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cahongtamgiavichanh_3x1
     sprite: {fileID: 21300000, guid: f77d6fc7c73f54e4f805fd0e8260b66e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cahongtamgiavi_3x1
     sprite: {fileID: 21300000, guid: 802269acf1882174c85c69aa5b98e6a0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tomhumcatnuanuong_1x2
     sprite: {fileID: 21300000, guid: 7766fce97d968f443a4cd68d055e2bf6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

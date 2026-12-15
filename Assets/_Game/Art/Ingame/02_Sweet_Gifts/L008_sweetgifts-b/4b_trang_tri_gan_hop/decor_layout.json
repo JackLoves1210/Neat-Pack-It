@@ -1,12 +1,12 @@
 {
   "_note": "Trang trí gắn vào hộp quà mùa xuân lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm hopquanao01.png (gồm cả nắp mở), x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Bình tưới tulip, túi giấy, nhà chim sau mép hộp; giỏ trứng, chậu cúc, cuộn ruy băng, ô trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
-    {"sprite": "decor_paper_bag", "x": 0.56, "y": 0.16, "width": 0.23, "rotation": -4, "front": false, "order": 0},
-    {"sprite": "decor_watering_can", "x": -0.58, "y": 0.1, "width": 0.31, "rotation": 0, "front": false, "order": 1},
-    {"sprite": "decor_bird_house", "x": 0.57, "y": -0.07, "width": 0.2, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_egg_basket", "x": -0.55, "y": -0.22, "width": 0.23, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_daisy_pot", "x": 0.57, "y": -0.29, "width": 0.21, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_ribbon_roll", "x": -0.52, "y": -0.53, "width": 0.27, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_umbrella", "x": 0.48, "y": -0.56, "width": 0.3, "rotation": -7.0, "front": true, "order": 3}
+    {"sprite": "decor_paper_bag", "x": 0.52, "y": 0.215, "width": 0.23, "rotation": -4, "front": false, "order": 0},
+    {"sprite": "decor_watering_can", "x": -0.514, "y": 0.215, "width": 0.31, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_bird_house", "x": 0.536, "y": -0.059, "width": 0.2, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_egg_basket", "x": -0.56, "y": -0.151, "width": 0.258, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_daisy_pot", "x": 0.553, "y": -0.284, "width": 0.247, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_ribbon_roll", "x": -0.482, "y": -0.51, "width": 0.27, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_umbrella", "x": 0.47, "y": -0.544, "width": 0.3, "rotation": -7, "front": true, "order": 3}
   ]
 }

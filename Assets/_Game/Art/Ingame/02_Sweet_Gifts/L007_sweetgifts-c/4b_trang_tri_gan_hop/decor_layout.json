@@ -1,13 +1,12 @@
 {
   "_note": "Trang trí gắn vào khay làm đẹp quấn nơ tím lúc thắng (v2, ChatGPT thiết kế, người dùng duyệt 2026-12-14). Gốc = tâm hopgiay01.png (gồm cả nơ), x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Lọ hoa hồng, gương đứng sau nơ; khăn cuộn, hũ bông, viên tắm, nến, nước hoa, dép bông trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
-    {"sprite": "decor_rose_vase", "x": -0.5, "y": 0.3, "width": 0.3, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_mirror_stand", "x": 0.6, "y": 0.2, "width": 0.39, "rotation": -6.0, "front": false, "order": 1},
-    {"sprite": "decor_towel_roll", "x": -0.55, "y": -0.07, "width": 0.37, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_cotton_jar", "x": 0.53, "y": -0.19, "width": 0.26, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_bath_bomb", "x": -0.58, "y": -0.41, "width": 0.22, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_candle", "x": 0.52, "y": -0.32, "width": 0.14, "rotation": 0, "front": true, "order": 3},
-    {"sprite": "decor_perfume", "x": 0.65, "y": -0.31, "width": 0.15, "rotation": 0, "front": true, "order": 4},
-    {"sprite": "decor_slippers", "x": 0.46, "y": -0.6, "width": 0.45, "rotation": 12.0, "front": true, "order": 5}
+    {"sprite": "decor_rose_vase", "x": -0.471, "y": 0.134, "width": 0.3, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_mirror_stand", "x": 0.492, "y": 0.091, "width": 0.39, "rotation": -6, "front": false, "order": 1},
+    {"sprite": "decor_towel_roll", "x": -0.466, "y": -0.07, "width": 0.246, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_cotton_jar", "x": 0.492, "y": -0.313, "width": 0.26, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_bath_bomb", "x": -0.466, "y": -0.44, "width": 0.22, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_candle", "x": 0.169, "y": -0.48, "width": 0.14, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_perfume", "x": 0.368, "y": -0.46, "width": 0.15, "rotation": 0, "front": true, "order": 4}
   ]
 }

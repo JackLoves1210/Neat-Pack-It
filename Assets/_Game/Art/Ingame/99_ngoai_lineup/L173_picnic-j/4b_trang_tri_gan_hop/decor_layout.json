@@ -1,14 +1,14 @@
 {
   "_note": "Trang trí gắn vào balo picnic lúc thắng (v4, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm balopicnic.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau balo; order lớn vẽ trên. Thảm cuộn, bản đồ, mũ tai bèo, chậu hoa dại, ghế xếp sau balo; đèn bão, cốc tráng men, quả thông hạt sồi, giày leo núi trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
-    {"sprite": "decor_sleeping_mat", "x": -0.55, "y": 0.32, "width": 0.4, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_map", "x": -0.6, "y": -0.04, "width": 0.343, "rotation": 14.0, "front": false, "order": 1},
-    {"sprite": "decor_bucket_hat", "x": 0.4, "y": 0.54, "width": 0.6, "rotation": -22.0, "front": false, "order": 2},
-    {"sprite": "decor_wildflower_pot", "x": 0.58, "y": -0.01, "width": 0.3, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_camp_stool", "x": 0.62, "y": -0.395, "width": 0.42, "rotation": 0, "front": false, "order": 4},
-    {"sprite": "decor_lantern", "x": -0.606, "y": -0.29, "width": 0.276, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_camp_mug", "x": -0.51, "y": -0.505, "width": 0.26, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_pinecone_acorns", "x": -0.336, "y": -0.65, "width": 0.295, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_hiking_boots", "x": 0.477, "y": -0.6, "width": 0.394, "rotation": 0, "front": true, "order": 3}
+    {"sprite": "decor_sleeping_mat", "x": -0.43, "y": 0.479, "width": 0.4, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_map", "x": -0.499, "y": 0.16, "width": 0.343, "rotation": 14, "front": false, "order": 1},
+    {"sprite": "decor_bucket_hat", "x": 0.327, "y": 0.587, "width": 0.518, "rotation": -22, "front": false, "order": -4},
+    {"sprite": "decor_wildflower_pot", "x": 0.555, "y": 0.111, "width": 0.3, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_camp_stool", "x": 0.541, "y": -0.333, "width": 0.42, "rotation": 0, "front": true, "order": -47},
+    {"sprite": "decor_lantern", "x": -0.518, "y": -0.25, "width": 0.276, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_camp_mug", "x": -0.45, "y": -0.522, "width": 0.26, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_pinecone_acorns", "x": -0.174, "y": -0.59, "width": 0.295, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_hiking_boots", "x": 0.309, "y": -0.558, "width": 0.394, "rotation": 0, "front": true, "order": 3}
   ]
 }

@@ -17,52 +17,65 @@ MonoBehaviour:
   - defId: caywasabi_1x2
     sprite: {fileID: 21300000, guid: ae33cefbc8bc8fa4ab04d23f227386c4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thotbaowasabi_1x2
     sprite: {fileID: 21300000, guid: 469f2e201f94a614a8fc7b1b02d3659d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: noicommo_2x2
     sprite: {fileID: 21300000, guid: bcc18b074cd3ea141aab4254577a7b86, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batgao_1x1
     sprite: {fileID: 21300000, guid: 3692a91af77c5ab458510512e6fd5a05, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batnuoc_1x1
     sprite: {fileID: 21300000, guid: 267a551dff2ea794d89a058c6d3e0a47, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batgiamtrang_1x1
     sprite: {fileID: 21300000, guid: 398a02e595aec7146b2f2f97edab523d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batvungden_1x1
     sprite: {fileID: 21300000, guid: 0d8bc1043f728f945bc1d7accf06c9ff, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hoptrungcahoi_1x1
     sprite: {fileID: 21300000, guid: c3e8f519324bcab44b48fe1453ed3bba, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diawasabi_1x1
     sprite: {fileID: 21300000, guid: 91bb78ebe9b323b43a1e4ee92f1e1791, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: noicomcogao_2x2
     sprite: {fileID: 21300000, guid: 75da99ee16168294da84877debddc747, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaygodungcom_2x2
     sprite: {fileID: 21300000, guid: 095d381c55129ce49b4e494c4386a79e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaygodungcomgiam_2x2
     sprite: {fileID: 21300000, guid: bd28ac538e48ec34ba0c04e0202c816d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaygodungcomvung_2x2
     sprite: {fileID: 21300000, guid: 01bcdf25818f2ea499cc9d63c8a7ea45, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

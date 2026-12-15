@@ -17,40 +17,50 @@ MonoBehaviour:
   - defId: phancomlamsushi_1x2
     sprite: {fileID: 21300000, guid: bd039b62829ff034b938eeccbd1515f1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengluonnuong_2x2
     sprite: {fileID: 21300000, guid: 751fe186f39ac4f43b21cb1d002338f5, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengtrungnhimbien_2x1
     sprite: {fileID: 21300000, guid: 84f96c760d2d9d14c80a80c762443fd8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: duoibachtuoclon_2x1
     sprite: {fileID: 21300000, guid: 3a1d0716f3cb14e4da872065c1f26ae8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daonhatngan_1x2
     sprite: {fileID: 21300000, guid: 8b1f14154d36d3445bf4b7ba9f533903, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengluoncat_1x2
     sprite: {fileID: 21300000, guid: 743ea73227858f24f95b9f8e96af2d15, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sushiluon_1x2
     sprite: {fileID: 21300000, guid: 0d035c691d5713a42a08561c38c5bd27, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sushitrungnhimbien_1x2
     sprite: {fileID: 21300000, guid: 0d43e27c292c95a4ca7a0ed5501b7498, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bachtuocrach_1x2
     sprite: {fileID: 21300000, guid: 090fa327bc4de434a997ba80c5d6db01, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sushibachtuoc_1x2
     sprite: {fileID: 21300000, guid: 521370bb737111e4ab1f111c8ddfe222, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

@@ -17,76 +17,95 @@ MonoBehaviour:
   - defId: cuonlenhong_1x2
     sprite: {fileID: 21300000, guid: eec571ad2c5f8724fa17b8f4102b0bde, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuidungcaydancosan_2x2
     sprite: {fileID: 21300000, guid: ca1a17aed149af246a674c43c17b324a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: haicaydanlendon_1x2
     sprite: {fileID: 21300000, guid: a0b1ab44c2320f242becaf1573452e3b, type: 3}
-    scale: 1
+    scale: 0.9
+    scaleY: 0.85
     offset: {x: 0, y: 0}
   - defId: hopdungghimnhieumaumo_1x1
     sprite: {fileID: 21300000, guid: c8b48604e1b8c3044918cfdcae4ed197, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: naphopdungghim_1x1
     sprite: {fileID: 21300000, guid: 1b9f925a406c059499e5ecadd2d49f1c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thuocdaycuon_1x1
     sprite: {fileID: 21300000, guid: 0e47bff253ce05644940b62a85bc767a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuonlenvangchuabuoc_1x2
     sprite: {fileID: 21300000, guid: d1e806b4c1912c8449caf7984b315f1b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daybuoclen_1x1
     sprite: {fileID: 21300000, guid: 0a71e3829dcbe3846bf870d4d02efa62, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuidungcaydancosandaydu_2x2
     sprite: {fileID: 21300000, guid: 7acf9b8676d20be46857fcc90c8d36dc, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungghimnhieumau_1x1
     sprite: {fileID: 21300000, guid: 381341a844091ce4d8f96db2e6531018, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuonlenvang_1x2
     sprite: {fileID: 21300000, guid: d5edf7e64306e5445a88aec91eeb84d1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuonlenxanhbacha_2x1
     sprite: {fileID: 21300000, guid: 51dd3b29d3244e8ba10d6a7cd3b992e3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopcucao_1x1
     sprite: {fileID: 21300000, guid: 89f74d838aaf4dccb037f9c30ff1ad31, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaicuonkimmoctrong_2x1
     sprite: {fileID: 21300000, guid: ec349b72466e4e5480f5dfe19ae39731, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bokimmoc_1x1
     sprite: {fileID: 21300000, guid: e9a9ae3af2a9429a8d7badf0959e239a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: goicamghimtrong_1x1
     sprite: {fileID: 21300000, guid: 9fdf882ba7934aee8ea6d6c18448ce5d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: ghimdaumau_1x1
     sprite: {fileID: 21300000, guid: 4f8c9cd074fa4151a40d5bd907657a2c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuivaicuonkimmoc_2x1
     sprite: {fileID: 21300000, guid: 784cdab462374d3d952ac2db01d0d943, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: goicamghim_1x1
     sprite: {fileID: 21300000, guid: 12a7115f10e942318d326b23ebeb9085, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

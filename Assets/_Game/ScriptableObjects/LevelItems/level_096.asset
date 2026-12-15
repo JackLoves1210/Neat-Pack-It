@@ -17,124 +17,155 @@ MonoBehaviour:
   - defId: thunggodat_3x1
     sprite: {fileID: 21300000, guid: 04919c418cb88b64e870af340672283d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuihatgionghoahuongduong_1x1
     sprite: {fileID: 21300000, guid: 24dcf22b853b3ba4aa6d9de92fc4c986, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuihatgiongcachua_1x1
     sprite: {fileID: 21300000, guid: c350b6250f5c40840a710047ca49ec1c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuihatgiongduachuot_1x1
     sprite: {fileID: 21300000, guid: 7667bae98938c4147858413ce37d4093, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: baodatmo_3x3
     sprite: {fileID: 21300000, guid: b843b9c461e154b4eb6b0ca0154d8e31, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudattrong_2x2
     sprite: {fileID: 21300000, guid: feda4bc2282bfa54fa6112e008c6135b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chautuoicaynho_2x2
     sprite: {fileID: 21300000, guid: 4755b3e19bb22f84ea9e4f174e7a9ca7, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuiphanbon_1x2
     sprite: {fileID: 21300000, guid: 2d088d2e6f7404543af0d4202d052fc9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caycamnon_1x1
     sprite: {fileID: 21300000, guid: c2185518da285c64fa00ddff829bd4ad, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: toong_1x1
     sprite: {fileID: 21300000, guid: 57e70eb0015201640a80454c02120fdd, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhipbatsau_2x1
     sprite: {fileID: 21300000, guid: 64c4f2dcb58302340be395e6a3b93ae2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudat_2x2
     sprite: {fileID: 21300000, guid: 885f32e191387144fbc7db4b69507aed, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatcachua_3x1
     sprite: {fileID: 21300000, guid: b383c9f893de0f24ab768d75b551e2f2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatduachuot_3x1
     sprite: {fileID: 21300000, guid: 2d9c2e056212e9744bfc34d0f91dab6d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudathathoa_2x2
     sprite: {fileID: 21300000, guid: 3a05936983b72c34ca5abb4cc73e91e8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudatcaycamnon_2x2
     sprite: {fileID: 21300000, guid: 119cf0d35a8226f4d838298b074bdc54, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatcachuaphanbon_3x1
     sprite: {fileID: 21300000, guid: a2d95b5efc03be848a327389da7c0eac, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatduachuotphanbon_3x1
     sprite: {fileID: 21300000, guid: a2de84557c39b944a815eab9f01d7c04, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudathathoaphanbon_2x2
     sprite: {fileID: 21300000, guid: 0970c4602a534f24983952016b2fd155, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudatcaycamnonphanbon_2x2
     sprite: {fileID: 21300000, guid: 61b0335cba7d3794298b107cc8993878, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggocayhoacachua_3x1
     sprite: {fileID: 21300000, guid: 6320ef43aea19c1479da3a4bf662ad92, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggocayhoaduachuot_3x1
     sprite: {fileID: 21300000, guid: ceef5476577dbc541a9a337a44d4d66e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudatcayhoahuongduong_2x3
     sprite: {fileID: 21300000, guid: 80b6871ce568f6f4580f855e128e3aa9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudatcaycambisau_2x2
     sprite: {fileID: 21300000, guid: 63936d038eb65084e9a8ba3af62425f2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaucaycamlon_2x3
     sprite: {fileID: 21300000, guid: c6935aab8dd34824bb7aa5bab7f09901, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggocaycachua_3x1
     sprite: {fileID: 21300000, guid: f509a5660d651ea41827772a8fb6753f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggocayduachuot_3x1
     sprite: {fileID: 21300000, guid: b3aaa8856d3918440b3b6c3299303a6b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatcachuanuoc_3x1
     sprite: {fileID: 21300000, guid: d880cbb668cda4740bbf9920c7606139, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thunggohatduachuotnuoc_3x1
     sprite: {fileID: 21300000, guid: 229ed5e4a10668642a854179e5f8c025, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudathathoanuoc_2x2
     sprite: {fileID: 21300000, guid: 6027928786736164c997e3c936084a74, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaudatcaycamnonnuoc_2x2
     sprite: {fileID: 21300000, guid: 009e5dc12de091e42bc83440c7866ed0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

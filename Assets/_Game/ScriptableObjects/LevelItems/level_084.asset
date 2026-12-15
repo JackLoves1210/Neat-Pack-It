@@ -17,40 +17,50 @@ MonoBehaviour:
   - defId: nhieuconghanhla_3x1
     sprite: {fileID: 21300000, guid: 0550827948a386b4c91c246e0a8cfe05, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nuaquatrunglongdao_2x1
     sprite: {fileID: 21300000, guid: 7d9b74559d8606f4aaa63ceefba44612, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daobep_1x2
     sprite: {fileID: 21300000, guid: cb767e7891fd084429ebe3cff515b189, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuonthitheonuong_3x3
     sprite: {fileID: 21300000, guid: db231d5c956a2414db14080b5f437902, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thanhnarutomaki_3x1
     sprite: {fileID: 21300000, guid: a2a33d342e246b74dab98e2ca64eae0d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieumiengnammocnhi_2x2
     sprite: {fileID: 21300000, guid: 7ad794a301de1f04681bedac173fd695, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hanhlathainho_1x1
     sprite: {fileID: 21300000, guid: 3594e1a75ead72e4b9fdbd2a7473fdfe, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengthitheonuong_2x2
     sprite: {fileID: 21300000, guid: dc2c4636a14f3734dacfda5011811c0d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: narutomaki_1x1
     sprite: {fileID: 21300000, guid: 8d1aa0a6320b5ce41a9f8e7d598f0e21, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nammocnhithaisoi_1x1
     sprite: {fileID: 21300000, guid: d3c9a28da9e34bf44836adc833f22b1a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

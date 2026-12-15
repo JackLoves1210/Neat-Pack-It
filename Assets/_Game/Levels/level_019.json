@@ -30,7 +30,14 @@
       "usableTimes": 0
     },
     {
-      "id": "khaydungthenhomo_3x1",
+      "id": "khaydungthenho1_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungthenho2_3x1",
       "width": 3,
       "height": 1,
       "cells": [],
@@ -100,7 +107,7 @@
       "y": 1
     },
     {
-      "def": "khaydungthenhomo_3x1",
+      "def": "khaydungthenho1_3x1",
       "grid": "inventory",
       "x": 2,
       "y": 2
@@ -134,6 +141,12 @@
       "grid": "inventory",
       "x": 3,
       "y": 0
+    },
+    {
+      "def": "thenho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
     }
   ],
   "rules": [
@@ -150,7 +163,17 @@
     {
       "inputs": [
         "thenho_1x1",
-        "khaydungthenhomo_3x1"
+        "khaydungthenho1_3x1"
+      ],
+      "outputs": [
+        "khaydungthenho2_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thenho_1x1",
+        "khaydungthenho2_3x1"
       ],
       "outputs": [
         "khaydungthenhodong_3x1"
@@ -159,7 +182,8 @@
     }
   ],
   "solution": [
-    "combine:thenho_1x1>khaydungthenhomo_3x1",
+    "combine:thenho_1x1>khaydungthenho1_3x1",
+    "combine:thenho_1x1>khaydungthenho2_3x1",
     "combine:haitainghe_1x1>casetainghemo01_1x1",
     "place:cucsacduphong_2x2@Grid_1:0,1",
     "place:ocungssddidong_1x2@Grid_1:2,1",
