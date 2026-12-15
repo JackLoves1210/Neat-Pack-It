@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_159
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: vongchaychochuot_2x2
     sprite: {fileID: 21300000, guid: 51e545e0285b8424db7f75c3c67432e0, type: 3}
@@ -70,7 +70,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sanvacauthang_3x3
-    sprite: {fileID: 21300000, guid: 5cf56cac0c07c4a4f81a7d09aabd85f7, type: 3}
+    sprite: {fileID: 21300000, guid: d7968f0c0c6a41c59f2b660b5f549eac, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -86,6 +86,46 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: chaudoanchuotday_2x2
     sprite: {fileID: 21300000, guid: 2c5f2f43db3fe6643ae2edf766fafeed, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chuothamsterngu_1x1
+    sprite: {fileID: 21300000, guid: 039898df12264c309dac2ccd4804ad34, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuimunlot_1x1
+    sprite: {fileID: 21300000, guid: 94bd0f56c5c947dc800ee7d747b53c52, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongugo_2x1
+    sprite: {fileID: 21300000, guid: c0e33b8c813c4c99b97d6b70e04be120, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongchui_1x2
+    sprite: {fileID: 21300000, guid: 09c2ddd3b0a1464eb7a63bb8787f97f1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hathuongduong_1x1
+    sprite: {fileID: 21300000, guid: e96b176ad5564ac89c61c3d78830ad90, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: damairang_1x1
+    sprite: {fileID: 21300000, guid: fccb56a015e147b8baeece0218adc82b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhacohamsterngu_3x3
+    sprite: {fileID: 21300000, guid: 8f51bbfb0ec7497c9b5250eb6acc167e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongucolot_2x1
+    sprite: {fileID: 21300000, guid: a37b6d039d68405f95697bfa0d208df6, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

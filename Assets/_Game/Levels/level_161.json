@@ -3,13 +3,7 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
-      "height": 3,
-      "inactive": []
-    },
-    {
-      "id": "Grid_2",
-      "width": 2,
+      "width": 6,
       "height": 3,
       "inactive": []
     },
@@ -57,8 +51,8 @@
       "usableTimes": 0
     },
     {
-      "id": "khungtochimbanggo_2x2",
-      "width": 2,
+      "id": "khungtochimbanggo_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
@@ -142,16 +136,86 @@
       "locked": true
     },
     {
-      "id": "tochim_2x3",
-      "width": 2,
+      "id": "tochim_1x3",
+      "width": 1,
       "height": 3,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tochimse_2x3",
-      "width": 2,
+      "id": "tochimse_1x3",
+      "width": 1,
       "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhtuoinuoc_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bechimtamtrong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bechimtamconuoc_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chimxanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bechimtam_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conech_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dendalong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuihatgiong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaudattrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauhoano_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     }
@@ -167,44 +231,86 @@
     {
       "def": "tuicakoi_2x2",
       "grid": "inventory",
-      "x": 3,
-      "y": 3
-    },
-    {
-      "def": "nhieusenmotla_2x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 1
-    },
-    {
-      "def": "nhieucaytieucanh_2x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 0
-    },
-    {
-      "def": "xodasoi_2x2",
-      "grid": "inventory",
       "x": 0,
       "y": 0
     },
     {
-      "def": "khungtochimbanggo_2x2",
+      "def": "nhieusenmotla_2x2",
       "grid": "inventory",
       "x": 2,
       "y": 0
     },
     {
-      "def": "cotgo_1x2",
+      "def": "xodasoi_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "nhieucaytieucanh_2x1",
       "grid": "inventory",
       "x": 0,
       "y": 2
     },
     {
-      "def": "chimse_1x1",
+      "def": "khungtochimbanggo_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "cotgo_1x2",
       "grid": "inventory",
       "x": 3,
       "y": 2
+    },
+    {
+      "def": "bechimtamtrong_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "dendalong_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "chimse_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "chimxanh_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "def": "binhtuoinuoc_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "conech_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "def": "tuihatgiong_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "chaudattrong_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
     }
   ],
   "rules": [
@@ -340,42 +446,79 @@
     },
     {
       "inputs": [
-        "khungtochimbanggo_2x2",
+        "khungtochimbanggo_1x2",
         "cotgo_1x2"
       ],
       "outputs": [
-        "tochim_2x3"
+        "tochim_1x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "cotgo_1x2",
-        "khungtochimbanggo_2x2"
+        "khungtochimbanggo_1x2"
       ],
       "outputs": [
-        "tochim_2x3"
+        "tochim_1x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "chimse_1x1",
-        "tochim_2x3"
+        "tochim_1x3"
       ],
       "outputs": [
-        "tochimse_2x3"
+        "tochimse_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "binhtuoinuoc_1x1",
+        "bechimtamtrong_1x2"
+      ],
+      "outputs": [
+        "bechimtamconuoc_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chimxanh_1x1",
+        "bechimtamconuoc_1x2"
+      ],
+      "outputs": [
+        "bechimtam_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuihatgiong_1x1",
+        "chaudattrong_1x1"
+      ],
+      "outputs": [
+        "chauhoano_1x1"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
     "combine:nhieusenmotla_2x2>chaudalonnuoica_3x3",
-    "combine:nhieucaytieucanh_2x1>chaudanhieusen_3x3",
-    "combine:xodasoi_2x2>chaudanhieusencay_3x3",
+    "combine:xodasoi_2x2>chaudanhieusen_3x3",
+    "combine:nhieucaytieucanh_2x1>chaudanhieusensoi_3x3",
     "combine:tuicakoi_2x2>chaudalonhoanthien_3x3",
-    "combine:khungtochimbanggo_2x2>cotgo_1x2",
-    "combine:chimse_1x1>tochim_2x3",
-    "place:tochimse_2x3@Grid_2:0,0"
+    "combine:khungtochimbanggo_1x2>cotgo_1x2",
+    "combine:chimse_1x1>tochim_1x3",
+    "combine:binhtuoinuoc_1x1>bechimtamtrong_1x2",
+    "combine:chimxanh_1x1>bechimtamconuoc_1x2",
+    "combine:tuihatgiong_1x1>chaudattrong_1x1",
+    "place:tochimse_1x3@Grid_1:3,0",
+    "place:bechimtam_1x2@Grid_1:4,1",
+    "place:dendalong_1x2@Grid_1:5,1",
+    "place:conech_1x1@Grid_1:4,0",
+    "place:chauhoano_1x1@Grid_1:5,0"
   ]
 }

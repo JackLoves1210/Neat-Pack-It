@@ -17,16 +17,16 @@ MonoBehaviour:
   background: {fileID: 21300000, guid: 3a43f3b4d2d628c4da11049d56196296, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 84e1f7f333789bc4a88771d456574d28, type: 3}
-  containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.6}
-  containerWidth: 9.280909
+  containerFront: {fileID: 21300000, guid: 345c498206c443fea4e0e5a62f524345, type: 3}
+  containerCenter: {x: 0, y: 2.9}
+  containerWidth: 9.682291
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1.6
+  cellSize: 1.65
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 2.6521816}
+    center: {x: 0, y: 3.132375}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -34,8 +34,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: dbf512b02e5c96e47bec8bc01e871716, type: 3}
   - defId: giuongdemchomeo_2x2
     sprite: {fileID: 21300000, guid: 673d2179632d4da449f02e638a9686b0, type: 3}
-  - defId: ghesofacomeo_3x2
-    sprite: {fileID: 21300000, guid: cd61174d9406e9f47bdfc4f45088cd36, type: 3}
+  - defId: ghesofatrong_3x2
+    sprite: {fileID: 21300000, guid: 093295b380bb4e7a946d0afd704130c0, type: 3}
+  - defId: conmeotamthe_2x1
+    sprite: {fileID: 21300000, guid: b92aaf5a8b7c4390accc8074e474d44a, type: 3}
   - defId: conmeodoi_1x2
     sprite: {fileID: 21300000, guid: 0ac15074fbdd402488bf299313eda48b, type: 3}
   - defId: khaydoanchomeotrong_1x1
@@ -46,14 +48,22 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: ea4465d9101aeb149839007c7d0874e8, type: 3}
   - defId: cuonlen_1x1
     sprite: {fileID: 21300000, guid: 1602b735edf825145a85c0d5fd24214a, type: 3}
+  - defId: trucaomong_1x2
+    sprite: {fileID: 21300000, guid: b25c1b44265b432084f533df7b6ff37d, type: 3}
+  - defId: bongdochoi_1x1
+    sprite: {fileID: 21300000, guid: 5aa1c8d4e64247bbb2201f5d4b73328d, type: 3}
+  - defId: cadochoi_1x1
+    sprite: {fileID: 21300000, guid: 4f4c53441ce34a69af6bf94acb1157e5, type: 3}
   - defId: giuongdemmeongu_2x2
     sprite: {fileID: 21300000, guid: 2760a0edcd46c9440b10d32f68c05217, type: 3}
   - defId: khaydoanday_1x1
-    sprite: {fileID: 21300000, guid: 499423d2420afbd408119d82259c9af9, type: 3}
+    sprite: {fileID: 21300000, guid: be2cc00088594b6dbaa41eb7116ee058, type: 3}
   - defId: conmeoan_1x2
     sprite: {fileID: 21300000, guid: 3fa9a0e8c7fdc7e4d94233e58fba3a45, type: 3}
   - defId: conmeocuonlen_2x2
     sprite: {fileID: 21300000, guid: a1320859536d87d4b95f0b4dbe7f2577, type: 3}
+  - defId: ghesofacomeo_3x2
+    sprite: {fileID: 21300000, guid: cd61174d9406e9f47bdfc4f45088cd36, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 5267f4d1b1db69747af4e7651fb0e2c8, type: 3}
@@ -68,7 +78,55 @@ MonoBehaviour:
   - {fileID: 21300000, guid: c025d82e84d1b4344a43828be4a1df43, type: 3}
   - {fileID: 21300000, guid: 3aacd52fc460fb34295039b554ef3b3e, type: 3}
   - {fileID: 21300000, guid: 7ed23e387f1f6944c9f1eded4f0a1092, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 8991688d96764dc9a5f5ebfb3baaa637, type: 3}
+    pos: {x: -0.5, y: 0.33}
+    width: 0.24
+    rotation: 0
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e99af515713e48eba0ba5a237126671f, type: 3}
+    pos: {x: 0.51, y: 0.31}
+    width: 0.21
+    rotation: 0
+    front: 0
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 421acf8c81b94a9c81c307455c28a153, type: 3}
+    pos: {x: 0.56, y: -0.06}
+    width: 0.14
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 61f6e53d44e846ff90900d22db0a9112, type: 3}
+    pos: {x: -0.55, y: -0.1}
+    width: 0.17
+    rotation: 18
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: a36f4dd098b847bdb2db0d0e30dbd9f2, type: 3}
+    pos: {x: -0.44, y: -0.38}
+    width: 0.27
+    rotation: 6
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: d3f5db64ad894983a2267f0932058269, type: 3}
+    pos: {x: 0.44, y: -0.37}
+    width: 0.3
+    rotation: 0
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

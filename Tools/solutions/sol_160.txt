@@ -1,10 +1,16 @@
-level_160.json (petspace-c): THẮNG sau 9 bước, duyệt 326792 trạng thái
+level_160.json (petspace-c): THẮNG sau 15 bước (7 lần ghép), bot nhanh
     ghép: kéo bua_1x2 lên nhieutamgo_3x3
     ghép: kéo thungsondo_1x1 lên chuongsonvang_3x2
     ghép: kéo concholonngu_1x2 lên chuongchogo_3x2
-    ghép: kéo khanquangtamgiac_1x1 lên conshibangoi_1x1
     ghép: kéo cucxuong_1x1 lên conchodoi_1x2
-    đặt chuongchongu_3x3 vào Grid_1(0,0)
-    đặt concorginamhinhchuL_2x2 vào Grid_1(3,1)
-    đặt conchogapxuong_1x2 vào Grid_1(3,0)
-    đặt conshibangoibuockhan_1x1 vào Grid_1(4,0)
+    ghép: kéo khanquangtamgiac_1x1 lên conshibangoi_1x1
+    ghép: kéo bongtennis_1x1 lên concorginamhinhchuL_2x2
+    ghép: kéo concuncon_1x1 lên nemcho_2x2
+    đặt chuongchongu_3x2 vào Grid_1(0,2)
+    đặt nemcocun_2x2 vào Grid_1(3,2)
+    đặt conchogapxuong_1x2 vào Grid_1(0,0)
+    đặt daydatcho_1x2 vào Grid_1(1,0)
+    đặt concorgiombong_2x2 vào Grid_1(2,0)
+    đặt conshibangoibuockhan_1x1 vào Grid_1(2,1)
+    đặt batnuoccho_1x1 vào Grid_1(4,1)
+    đặt diafrisbee_1x1 vào Grid_1(4,0)

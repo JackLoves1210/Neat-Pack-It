@@ -3173,53 +3173,56 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 5 món lên bảng: `bocbanhqui_2x2`[4], `chaicaphe_1x2`[2], `goibanhsungbo_2x1`[2], `nhieugoiduong_1x2`[2], `onghutnhua_2x1`[2] — 12/12 ô (khít)
 
 ## L158 · petspace-a — "Kitty Haven" (Pet Space)
+
+Level 31, Chapter 6 — thiết kế lại 2026-12-15, người dùng duyệt.
 - **Bảng:** 20 ô — Grid_1 5x4
-- **Khay 5x5:** `conmeongu_2x1`[2], `giuongdemchomeo_2x2`[4], `ghesofacomeo_3x2`[6], `conmeodoi_1x2`[2], `khaydoanchomeotrong_1x1`[1], `tuidoanchomeo_1x1`[1], `conmeobeocuontron_2x2`[4], `cuonlen_1x1`[1]  → tổng 21 ô
-- **Công thức (4/4 dùng được):**
+- **Khay 6x5:** `ghesofatrong_3x2`[6], `giuongdemchomeo_2x2`[4], `conmeodoi_1x2`[2], `conmeobeocuontron_2x2`[4], `conmeongu_2x1`[2], `conmeotamthe_2x1`[2], `trucaomong_1x2`[2], `tuidoanchomeo_1x1`[1], `khaydoanchomeotrong_1x1`[1], `cuonlen_1x1`[1], `bongdochoi_1x1`[1], `cadochoi_1x1`[1]  → tổng 27 ô
+- **Công thức (5/5 bắt buộc):**
   1. `conmeongu_2x1`[2] → `giuongdemchomeo_2x2`[4] ⇒ `giuongdemmeongu_2x2`[4]
   2. `tuidoanchomeo_1x1`[1] → `khaydoanchomeotrong_1x1`[1] ⇒ `khaydoanday_1x1`[1]
   3. `khaydoanday_1x1`[1] ⇄ `conmeodoi_1x2`[2] ⇒ `conmeoan_1x2`[2]
   4. `cuonlen_1x1`[1] → `conmeobeocuontron_2x2`[4] ⇒ `conmeocuonlen_2x2`[4]
-- **Lời giải (1 lần ghép, 12 trạng thái khả dĩ):**
-  1. #2: kéo `tuidoanchomeo_1x1` lên `khaydoanchomeotrong_1x1`
-  → còn 7 món lên bảng: `conmeobeocuontron_2x2`[4], `conmeodoi_1x2`[2], `conmeongu_2x1`[2], `cuonlen_1x1`[1], `ghesofacomeo_3x2`[6], `giuongdemchomeo_2x2`[4], `khaydoanday_1x1`[1] — 20/20 ô (khít)
+  5. `conmeotamthe_2x1`[2] → `ghesofatrong_3x2`[6] ⇒ `ghesofacomeo_3x2`[6]
+- **Lời giải (5 lần ghép, 12 bước):** ghép đủ 5 công thức (tiết kiệm 7 ô: 27 → 20), rồi đặt sofa có mèo, nệm có mèo ngủ, mèo ôm len, trụ cào móng, mèo đang ăn, bóng, cá — 20/20 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
 ## L159 · petspace-b — "Hamster Home" (Pet Space)
-- **Bảng:** 20 ô — Grid_1 5x4
-- **Khay 6x5:** `vongchaychochuot_2x2`[4], `chuothamster_1x1`[1], `khungnhachochuot_1x1`[1], `sannhago_3x3`[9], `cauthanggo_1x2`[2], `binhnuochochuottrong_1x1`[1], `chainuoc01_1x2`[2], `chaudoanhamstertrong_2x2`[4], `tuidoanchochuot_2x2`[4]  → tổng 28 ô
-- **Công thức (7/7 dùng được):**
-  1. `chuothamster_1x1`[1] → `vongchaychochuot_2x2`[4] ⇒ `vongchaychuothamster_2x2`[4]
-  2. `khungnhachochuot_1x1`[1] → `sannhago_3x3`[9] ⇒ `nhavasan_3x3`[9]
-  3. `cauthanggo_1x2`[2] → `sannhago_3x3`[9] ⇒ `sanvacauthang_3x3`[9]
-  4. `cauthanggo_1x2`[2] → `nhavasan_3x3`[9] ⇒ `nhachuothamster_3x3`[9]
-  5. `khungnhachochuot_1x1`[1] → `sanvacauthang_3x3`[9] ⇒ `nhachuothamster_3x3`[9]
-  6. `chainuoc01_1x2`[2] → `binhnuochochuottrong_1x1`[1] ⇒ `binhnuochochuotday_1x1`[1]
-  7. `tuidoanchochuot_2x2`[4] → `chaudoanhamstertrong_2x2`[4] ⇒ `chaudoanchuotday_2x2`[4]
-- **Lời giải (3 lần ghép, 40 trạng thái khả dĩ):**
-  1. #3: kéo `cauthanggo_1x2` lên `sannhago_3x3`
-  2. #6: kéo `chainuoc01_1x2` lên `binhnuochochuottrong_1x1`
-  3. #7: kéo `tuidoanchochuot_2x2` lên `chaudoanhamstertrong_2x2`
-  → còn 6 món lên bảng: `binhnuochochuotday_1x1`[1], `chaudoanchuotday_2x2`[4], `chuothamster_1x1`[1], `khungnhachochuot_1x1`[1], `sanvacauthang_3x3`[9], `vongchaychochuot_2x2`[4] — 20/20 ô (khít)
+
+Level 33, Chapter 6 — thiết kế lại 2026-12-15, người dùng duyệt.
+- **Bảng:** 24 ô — Grid_1 6x4
+- **Khay 6x6 (xếp kín):** `sannhago_3x3`[9], `tuidoanchochuot_2x2`[4], `vongchaychochuot_2x2`[4], `chaudoanhamstertrong_2x2`[4], `chainuoc01_1x2`[2], `cauthanggo_1x2`[2], `ongchui_1x2`[2], `ongugo_2x1`[2], `khungnhachochuot_1x1`[1], `chuothamsterngu_1x1`[1], `chuothamster_1x1`[1], `binhnuochochuottrong_1x1`[1], `tuimunlot_1x1`[1], `hathuongduong_1x1`[1], `damairang_1x1`[1]  → tổng 36 ô
+- **Công thức (9 công thức, 7 lần ghép bắt buộc):**
+  1. `khungnhachochuot_1x1`[1] → `sannhago_3x3`[9] ⇒ `nhavasan_3x3`[9]
+  2. `cauthanggo_1x2`[2] → `sannhago_3x3`[9] ⇒ `sanvacauthang_3x3`[9]
+  3. `cauthanggo_1x2`[2] → `nhavasan_3x3`[9] ⇒ `nhachuothamster_3x3`[9]
+  4. `khungnhachochuot_1x1`[1] → `sanvacauthang_3x3`[9] ⇒ `nhachuothamster_3x3`[9]
+  5. `chuothamsterngu_1x1`[1] → `nhachuothamster_3x3`[9] ⇒ `nhacohamsterngu_3x3`[9]
+  6. `chuothamster_1x1`[1] → `vongchaychochuot_2x2`[4] ⇒ `vongchaychuothamster_2x2`[4]
+  7. `chainuoc01_1x2`[2] → `binhnuochochuottrong_1x1`[1] ⇒ `binhnuochochuotday_1x1`[1]
+  8. `tuidoanchochuot_2x2`[4] → `chaudoanhamstertrong_2x2`[4] ⇒ `chaudoanchuotday_2x2`[4]
+  9. `tuimunlot_1x1`[1] → `ongugo_2x1`[2] ⇒ `ongucolot_2x1`[2]
+- **Lời giải (7 lần ghép, 15 bước):** nhà chuột lắp khung + thang (thứ tự nào cũng được) rồi cho hamster ngủ vào; ghép vòng chạy, bình nước, chậu đồ ăn, ổ ngủ (tiết kiệm 12 ô: 36 → 24); đặt nhà có hamster ngủ, vòng chạy, chậu đầy, ống chui, ổ có lót, bình đầy, hạt hướng dương, đá mài răng — 24/24 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
 ## L160 · petspace-c — "Puppy Playground" (Pet Space)
-- **Bảng:** 15 ô — Grid_1 5x3
-- **Khay 5x5:** `nhieutamgo_3x3`[9], `bua_1x2`[2], `thungsondo_1x1`[1], `concholonngu_1x2`[2], `conchodoi_1x2`[2], `concorginamhinhchuL_2x2`[3], `conshibangoi_1x1`[1], `khanquangtamgiac_1x1`[1], `cucxuong_1x1`[1]  → tổng 22 ô
-- **Công thức (5/5 dùng được):**
+
+Level 32, Chapter 6 — thiết kế lại 2026-12-15, người dùng duyệt.
+- **Bảng:** 20 ô — Grid_1 5x4
+- **Khay 6x6:** `nhieutamgo_3x3`[9], `nemcho_2x2`[4], `bua_1x2`[2], `concholonngu_1x2`[2], `conchodoi_1x2`[2], `daydatcho_1x2`[2], `concorginamhinhchuL_2x2`[3], `thungsondo_1x1`[1], `cucxuong_1x1`[1], `conshibangoi_1x1`[1], `khanquangtamgiac_1x1`[1], `bongtennis_1x1`[1], `concuncon_1x1`[1], `batnuoccho_1x1`[1], `diafrisbee_1x1`[1]  → tổng 32 ô
+- **Công thức (7/7 bắt buộc):**
   1. `bua_1x2`[2] → `nhieutamgo_3x3`[9] ⇒ `chuongsonvang_3x2`[6]
   2. `thungsondo_1x1`[1] → `chuongsonvang_3x2`[6] ⇒ `chuongchogo_3x2`[6]
-  3. `concholonngu_1x2`[2] → `chuongchogo_3x2`[6] ⇒ `chuongchongu_3x3`[9]
+  3. `concholonngu_1x2`[2] → `chuongchogo_3x2`[6] ⇒ `chuongchongu_3x2`[6]
   4. `khanquangtamgiac_1x1`[1] → `conshibangoi_1x1`[1] ⇒ `conshibangoibuockhan_1x1`[1]
   5. `cucxuong_1x1`[1] → `conchodoi_1x2`[2] ⇒ `conchogapxuong_1x2`[2]
-- **Lời giải (3 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `bua_1x2` lên `nhieutamgo_3x3`
-  2. #2: kéo `thungsondo_1x1` lên `chuongsonvang_3x2`
-  3. #4: kéo `khanquangtamgiac_1x1` lên `conshibangoi_1x1`
-  → còn 6 món lên bảng: `chuongchogo_3x2`[6], `conchodoi_1x2`[2], `concholonngu_1x2`[2], `concorginamhinhchuL_2x2`[3], `conshibangoibuockhan_1x1`[1], `cucxuong_1x1`[1] — 15/15 ô (khít)
+  6. `bongtennis_1x1`[1] → `concorginamhinhchuL_2x2`[3] ⇒ `concorgiombong_2x2`[3]
+  7. `concuncon_1x1`[1] → `nemcho_2x2`[4] ⇒ `nemcocun_2x2`[4]
+- **Lời giải (7 lần ghép, 15 bước):** ghép đủ 7 công thức (tiết kiệm 12 ô: 32 → 20), rồi đặt chuồng có chó ngủ, nệm có cún, chó gặm xương, dây dắt, corgi ôm bóng, shiba quàng khăn, bát nước, frisbee — 20/20 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
 ## L161 · petspace-d — "Little Pond" (Pet Space)
-- **Bảng:** 15 ô — Grid_1 3x3; Grid_2 2x3
-- **Khay 6x4:** `chaudalonnuoica_3x3`[9] (KHÓA, đặt sẵn trên bảng), `tuicakoi_2x2`[4], `nhieusenmotla_2x2`[4], `nhieucaytieucanh_2x1`[2], `xodasoi_2x2`[4], `khungtochimbanggo_2x2`[4], `cotgo_1x2`[2], `chimse_1x1`[1]  → tổng 30 ô
-- **Công thức (16/16 dùng được):**
+
+Level 34, Chapter 6 (cuối chapter) — thiết kế lại 2026-12-15, người dùng duyệt.
+- **Bảng:** 18 ô — Grid_1 6x3; `chaudalonnuoica_3x3` KHÓA đặt sẵn ở nửa trái
+- **Khay 6x5 (xếp kín 28 ô):** `tuicakoi_2x2`[4], `nhieusenmotla_2x2`[4], `xodasoi_2x2`[4], `nhieucaytieucanh_2x1`[2], `khungtochimbanggo_1x2`[2], `cotgo_1x2`[2], `bechimtamtrong_1x2`[2], `dendalong_1x2`[2], `chimse_1x1`[1], `chimxanh_1x1`[1], `binhtuoinuoc_1x1`[1], `conech_1x1`[1], `tuihatgiong_1x1`[1], `chaudattrong_1x1`[1]  → tổng 28 ô
+- **Công thức (19 công thức, 9 lần ghép bắt buộc):**
   1. `nhieusenmotla_2x2`[4] → `chaudalonnuoica_3x3`[9] ⇒ `chaudanhieusen_3x3`[9] (KHÓA)
   2. `nhieucaytieucanh_2x1`[2] → `chaudalonnuoica_3x3`[9] ⇒ `chaudanhieucay_3x3`[9] (KHÓA)
   3. `xodasoi_2x2`[4] → `chaudalonnuoica_3x3`[9] ⇒ `chaudanhieusoi_3x3`[9] (KHÓA)
@@ -3233,17 +3236,13 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   11. `nhieucaytieucanh_2x1`[2] → `chaudanhieusensoi_3x3`[9] ⇒ `chaudalonhoanthien_3x3`[9] (KHÓA)
   12. `nhieusenmotla_2x2`[4] → `chaudanhieucaysoi_3x3`[9] ⇒ `chaudalonhoanthien_3x3`[9] (KHÓA)
   13. `tuicakoi_2x2`[4] → `chaudalonhoanthien_3x3`[9] ⇒ `chaudalonthacakoi_3x3`[9] (KHÓA)
-  14. `khungtochimbanggo_2x2`[4] → `cotgo_1x2`[2] ⇒ `tochim_2x3`[6]
-  15. `cotgo_1x2`[2] → `khungtochimbanggo_2x2`[4] ⇒ `tochim_2x3`[6]
-  16. `chimse_1x1`[1] → `tochim_2x3`[6] ⇒ `tochimse_2x3`[6]
-- **Lời giải (6 lần ghép, 66 trạng thái khả dĩ):**
-  1. #1: kéo `nhieusenmotla_2x2` lên `chaudalonnuoica_3x3`
-  2. #4: kéo `nhieucaytieucanh_2x1` lên `chaudanhieusen_3x3`
-  3. #10: kéo `xodasoi_2x2` lên `chaudanhieusencay_3x3`
-  4. #13: kéo `tuicakoi_2x2` lên `chaudalonhoanthien_3x3`
-  5. #14: kéo `khungtochimbanggo_2x2` lên `cotgo_1x2`
-  6. #16: kéo `chimse_1x1` lên `tochim_2x3`
-  → còn 2 món lên bảng: `chaudalonthacakoi_3x3`[9], `tochimse_2x3`[6] — 15/15 ô (khít)
+  14. `khungtochimbanggo_1x2`[2] → `cotgo_1x2`[2] ⇒ `tochim_1x3`[3]
+  15. `cotgo_1x2`[2] → `khungtochimbanggo_1x2`[2] ⇒ `tochim_1x3`[3]
+  16. `chimse_1x1`[1] → `tochim_1x3`[3] ⇒ `tochimse_1x3`[3]
+  17. `binhtuoinuoc_1x1`[1] → `bechimtamtrong_1x2`[2] ⇒ `bechimtamconuoc_1x2`[2]
+  18. `chimxanh_1x1`[1] → `bechimtamconuoc_1x2`[2] ⇒ `bechimtam_1x2`[2]
+  19. `tuihatgiong_1x1`[1] → `chaudattrong_1x1`[1] ⇒ `chauhoano_1x1`[1]
+- **Lời giải (9 lần ghép, 14 bước):** đổ sen, cây, sỏi vào chậu (thứ tự nào cũng được) rồi thả koi; ghép cột + khung tổ (chiều nào cũng được) rồi chim sẻ; bình tưới vào bể tắm rồi chim xanh; hạt giống vào chậu đất (tiết kiệm 19 ô: 28 → 9); nửa phải: tổ chim 1x3, bể tắm trên con ếch, đèn đá trên chậu hoa — 18/18 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
 ## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3

@@ -72,3 +72,9 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-15 14:12 | 0c014af2 | 0 | L25=win L26=win L27=win L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1412_*.png | Ch5 Asia Hotpot: reskin, công thức mới, máy cố định, layout GD |
 | 2026-12-15 14:24 | 0c014af2 | 0 | L25=win L26=win L27=win L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1424_*.png | Ch5: nồi chuyển sang overlay 40 (GD), sửa tên level |
 | 2026-12-15 14:36 | 0c014af2 | 0 | L28=win L29=win L30=win | 0/0 | Tools/out/playtest_20261215_1436_*.png | Ch5 nền BG20/BG175/BG19 sửa (Art) |
+| 2026-12-15 16:27 | f308866d | 0 | L31=win | 0/0 | Tools/out/playtest_20261215_1627_*.png | L158 Kitty Haven: thiết kế lại 5 ghép, art Neat Pack, quây gỗ |
+| 2026-12-15 17:00 | f308866d | 0 | L32=win | 0/0 | Tools/out/playtest_20261215_1700_*.png | L160 Puppy Playground: thiết kế lại 7 ghép, art Neat Pack, sân rào |
+| 2026-12-15 17:09 | f308866d | 0 | L32=win | 0/0 | Tools/out/playtest_20261215_1709_*.png | L160: nền bỏ bóng và dây thừng |
+| 2026-12-15 17:25 | f308866d | 0 | L33=win | 0/0 | Tools/out/playtest_20261215_1725_*.png | L159 Hamster Home: thiết kế lại 7 ghép, art Neat Pack, bể kính 6x4 |
+| 2026-12-15 17:43 | f308866d | 0 | L34=win | 0/0 | Tools/out/playtest_20261215_1743_*.png | L161 Little Pond: thiết kế lại 8 ghép, art Neat Pack, luống vườn 6x3 |
+| 2026-12-15 18:07 | f308866d | 0 | L34=win | 0/0 | Tools/out/playtest_20261215_1807_*.png | L161 v2: làm đầy (tổ chim 1x3, đèn đá, chậu hoa; nền và mặt cỏ dày hơn) |

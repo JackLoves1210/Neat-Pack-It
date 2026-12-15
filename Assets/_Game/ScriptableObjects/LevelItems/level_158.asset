@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_158
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: conmeongu_2x1
     sprite: {fileID: 21300000, guid: dbf512b02e5c96e47bec8bc01e871716, type: 3}
@@ -60,7 +60,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydoanday_1x1
-    sprite: {fileID: 21300000, guid: 499423d2420afbd408119d82259c9af9, type: 3}
+    sprite: {fileID: 21300000, guid: be2cc00088594b6dbaa41eb7116ee058, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -71,6 +71,31 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: conmeocuonlen_2x2
     sprite: {fileID: 21300000, guid: a1320859536d87d4b95f0b4dbe7f2577, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ghesofatrong_3x2
+    sprite: {fileID: 21300000, guid: 093295b380bb4e7a946d0afd704130c0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: conmeotamthe_2x1
+    sprite: {fileID: 21300000, guid: b92aaf5a8b7c4390accc8074e474d44a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trucaomong_1x2
+    sprite: {fileID: 21300000, guid: b25c1b44265b432084f533df7b6ff37d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bongdochoi_1x1
+    sprite: {fileID: 21300000, guid: 5aa1c8d4e64247bbb2201f5d4b73328d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cadochoi_1x1
+    sprite: {fileID: 21300000, guid: 4f4c53441ce34a69af6bf94acb1157e5, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
