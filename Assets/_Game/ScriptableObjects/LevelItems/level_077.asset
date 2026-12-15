@@ -17,104 +17,130 @@ MonoBehaviour:
   - defId: tobotmi_2x2
     sprite: {fileID: 21300000, guid: b26d42bf5107da548b4848481284b8db, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batnuocmen_1x1
     sprite: {fileID: 21300000, guid: efee72b22892b274e85b657795dd57b2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaidauoliunho_1x2
     sprite: {fileID: 21300000, guid: 079a033fdce8b3a47bba29c51f0bb03e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batmuoi01_1x1
     sprite: {fileID: 21300000, guid: b6fe39a7c7b7cef4d90200ee031da05c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caylanbot_3x1
     sprite: {fileID: 21300000, guid: ff027d2f268cc4b4bbb9a9aedb45a011, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaykimloaisotcachua_1x2
     sprite: {fileID: 21300000, guid: 39cc72aa8f6b3a9479ada5dff56dff12, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungphomaibaosoi_1x2
     sprite: {fileID: 21300000, guid: 107b0c615fd7d0e4f8e8872de9d699e3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batxucxichcat_1x1
     sprite: {fileID: 21300000, guid: 5ec660760d903cf4aa1574edd2d71b52, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batlathomkho_1x1
     sprite: {fileID: 21300000, guid: 88007f9ad6c89d84686c668cf3b30f88, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lonuonggachkieuy_4x3
     sprite: {fileID: 21300000, guid: f7761d03d9cd16547ba7e360b0810d07, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daocatpizza_2x1
     sprite: {fileID: 21300000, guid: 4e99123d794fd6840aa0c9bbe43e5215, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotmen_2x2
     sprite: {fileID: 21300000, guid: 3cad80a98c67d8d42b2ac46a6de43ada, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotmuoi_2x2
     sprite: {fileID: 21300000, guid: 8daa2f43737112a459351d65af3e3dec, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotdauoliu_2x2
     sprite: {fileID: 21300000, guid: 60b06b23866fb7a428ae329710fd9470, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotmenmuoi_2x2
     sprite: {fileID: 21300000, guid: 42d13b0a619f20b4bb19cbe4b08832d6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotmenoliu_2x2
     sprite: {fileID: 21300000, guid: 73585eddaba519f4f8b2980e3c038481, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotmuoioliu_2x2
     sprite: {fileID: 21300000, guid: a0ad381f8e66cca4a90158a4915b884a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cucbotpizza_2x2
     sprite: {fileID: 21300000, guid: f04ff17e3e1a0e445a2fa77d00f3650d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: debanhpizza_3x3
     sprite: {fileID: 21300000, guid: 5953031df229be84f9551534b4735634, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: pizzasotcachua_3x3
     sprite: {fileID: 21300000, guid: 3a3dbccc34f2e5d41b53c24868d8c9c3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: pizzasotcachuaphomai_3x3
     sprite: {fileID: 21300000, guid: 1eb1fe746492e96419d75bb8f5c2a9f0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: pizzasotcachuaxucxich_3x3
     sprite: {fileID: 21300000, guid: 0934dce0eda87cd408fbf3e415727f54, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: pizzasotcachuaxucxichphomai_3x3
     sprite: {fileID: 21300000, guid: f52d0eea51671e244b6e0093e498e09b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhpizzachuanuong_3x3
     sprite: {fileID: 21300000, guid: aa25953af1696564484e5fab689898ae, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhpizzanuong_3x3
     sprite: {fileID: 21300000, guid: d7b3283323865dd408afdefa57a44bf7, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhpizzacat_3x3
     sprite: {fileID: 21300000, guid: 7c1e40adbad24d14e937705dfd70b25a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

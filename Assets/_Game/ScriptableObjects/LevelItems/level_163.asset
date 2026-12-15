@@ -16,73 +16,91 @@ MonoBehaviour:
   items:
   - defId: osandwich_3x2
     sprite: {fileID: 21300000, guid: 8016c382335f570469ddeac0dadc81bf, type: 3}
-    scale: 1
+    scale: 0.9
+    scaleY: 0.9
     offset: {x: 0, y: 0}
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: a16c9948d7f96e645a79e56ddf45abaa, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hailatsandwich_2x2
     sprite: {fileID: 21300000, guid: 1b469ac79c4655a489926d8593ac18b1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: laxalach_1x1
     sprite: {fileID: 21300000, guid: 940a955a6925b4d4aa752ea2dac42834, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: latthitnguoi_1x1
     sprite: {fileID: 21300000, guid: ee83b01f8f2d57d4db00d429bbfa2f5b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sandwichxalach_2x2
     sprite: {fileID: 21300000, guid: 787898bff125adc4cb4fc74ba062729a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sandwichthitnguoi_2x2
     sprite: {fileID: 21300000, guid: bcea4a9528049d04aa6690ae15fd959d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sandwich_2x2
     sprite: {fileID: 21300000, guid: 6a9ad280fafc49a4fb802d90460842b7, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopnuocep_1x1
     sprite: {fileID: 21300000, guid: 1c4c6120187e60248b2fec4f1a0b074b, type: 3}
-    scale: 1
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: onghut_1x1
     sprite: {fileID: 21300000, guid: a5fc7174e3bbf8744b721c41e6b7c06b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopnuocepcoong_1x1
     sprite: {fileID: 21300000, guid: c0718c3258e73614eab45cc172ea108a, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: chainuocchanh_1x2
     sprite: {fileID: 21300000, guid: 9870186c344d314478343baf5ed793f3, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 0.9
     offset: {x: 0, y: 0}
   - defId: tuikhoaitay_1x2
     sprite: {fileID: 21300000, guid: 90f6f4e73c5e8f14db9f1a10e201e980, type: 3}
-    scale: 1
+    scale: 1.05
+    scaleY: 0.97
     offset: {x: 0, y: 0}
   - defId: chuoi_2x1
     sprite: {fileID: 21300000, guid: 45bcf36aec5f4c14d9e221385e878d64, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: hopsalad_2x2
     sprite: {fileID: 21300000, guid: 7e89d622e6b904b45b0a0b334da7153e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhcupcake_1x1
     sprite: {fileID: 21300000, guid: db1f595bec9ed584eb865feb4c22d78b, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: trungluoc_1x1
     sprite: {fileID: 21300000, guid: b34b6bf67145290498d6a2989953f9bf, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: khangiay_1x1
     sprite: {fileID: 21300000, guid: dda3e6e5b58e8d645bd2a38aa85d44b0, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}

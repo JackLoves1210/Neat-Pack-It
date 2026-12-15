@@ -26,14 +26,17 @@ MonoBehaviour:
     center: {x: -4.121764, y: 7.110588}
     sortingOrder: -45
     scale: 0.6
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 602edd56c3c933c45a90fe191aed040d, type: 3}
     center: {x: 4.2576466, y: 6.9294114}
     sortingOrder: -45
     scale: 0.55
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 58fdb04a1ba36e94da9cb49ffeeb274c, type: 3}
     center: {x: -3.895294, y: -1.4047055}
     sortingOrder: -45
     scale: 0.5
+    ghostAlpha: 0
   cellSize: 1.5
   cellGap: 0.04
   grids:

@@ -17,50 +17,62 @@ MonoBehaviour:
   - defId: miengnambo_2x2
     sprite: {fileID: 21300000, guid: 715fe9142ccc009479296259585730e2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cusen_2x1
     sprite: {fileID: 21300000, guid: 642666cd6fbce2f46b337ab1ea50b0f8, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bapngonguyenla_1x2
     sprite: {fileID: 21300000, guid: 1b3b90233bfe838428055dea01e5705e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: a9ba2a5b94997504390fb30348560c6b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: haiquatrung_1x1
     sprite: {fileID: 21300000, guid: 77f0998b2ba3e464cb103ecb9389645e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batmotquatrung_1x1
     sprite: {fileID: 21300000, guid: 71e3a41307773ba40adf9e6d888ad4fb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: dianamganbothailat_2x1
     sprite: {fileID: 21300000, guid: 0c8ba47f5037f8d4297d90ee163c4bd9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diacusencatlat_1x1
     sprite: {fileID: 21300000, guid: f083c4b0f584c804483dbbf0af402f61, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diangocatlat_1x2
     sprite: {fileID: 21300000, guid: 103e29dac57c92c418595666dfa9eb8c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lango_2x1
     sprite: {fileID: 21300000, guid: 8b4aa9025afd936459ba446b9fbddbef, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batbaquatrungsong_1x1
     sprite: {fileID: 21300000, guid: 1f288215227527d4ba537d7f30ca6971, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: votrungrac_1x1
     sprite: {fileID: 21300000, guid: 285de0afc6ab95a45b4dd017c572c2ad, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caithaonguyen_2x2
     sprite: {fileID: 21300000, guid: 2bfa06adc67d4df2950d1e38b51f4d3d, type: 3}

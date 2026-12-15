@@ -1,17 +1,15 @@
 {
   "_note": "Trang trí gắn vào vali xanh bạc hà đi biển lúc thắng (làm lại v3, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm validulich2.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau vali; order lớn vẽ trên. Mũ rơm, ô biển, khăn cuộn, túi cói, bóng biển sau vali; dép tông, kem chống nắng, xô cát, kính râm, sao biển, vỏ sò, ốc trước. Không có món treo.",
   "items": [
-    {"sprite": "decor_sun_hat", "x": -0.263, "y": 0.525, "width": 0.634, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_umbrella", "x": 0.33, "y": 0.462, "width": 0.35, "rotation": 0, "front": false, "order": 1},
-    {"sprite": "decor_towel", "x": -0.58, "y": 0.08, "width": 0.5, "rotation": -102, "front": false, "order": 2},
-    {"sprite": "decor_beach_bag", "x": 0.553, "y": 0.102, "width": 0.415, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_beach_ball", "x": 0.602, "y": -0.28, "width": 0.317, "rotation": 0, "front": false, "order": 4},
-    {"sprite": "decor_flip_flops", "x": -0.58, "y": -0.397, "width": 0.35, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_sun_hat", "x": -0.263, "y": 0.525, "width": 0.485, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_umbrella", "x": 0.469, "y": 0.269, "width": 0.333, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_towel", "x": -0.427, "y": 0.069, "width": 0.413, "rotation": -102, "front": false, "order": 2},
+    {"sprite": "decor_beach_ball", "x": 0.469, "y": -0.096, "width": 0.289, "rotation": 0, "front": false, "order": 4},
+    {"sprite": "decor_flip_flops", "x": -0.501, "y": -0.391, "width": 0.301, "rotation": 0, "front": true, "order": 0},
     {"sprite": "decor_sunscreen", "x": 0.541, "y": -0.426, "width": 0.198, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_sand_bucket", "x": 0.618, "y": -0.551, "width": 0.221, "rotation": 0, "front": true, "order": 2},
-    {"sprite": "decor_sunglasses", "x": -0.268, "y": -0.58, "width": 0.35, "rotation": 0, "front": true, "order": 3},
-    {"sprite": "decor_starfish", "x": 0.057, "y": -0.589, "width": 0.187, "rotation": 0, "front": true, "order": 4},
-    {"sprite": "decor_scallop", "x": 0.244, "y": -0.626, "width": 0.187, "rotation": 0, "front": true, "order": 5},
-    {"sprite": "decor_conch", "x": 0.42, "y": -0.624, "width": 0.16, "rotation": 0, "front": true, "order": 6}
+    {"sprite": "decor_sand_bucket", "x": 0.413, "y": -0.513, "width": 0.221, "rotation": 0, "front": true, "order": 2},
+    {"sprite": "decor_sunglasses", "x": -0.256, "y": -0.555, "width": 0.35, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "decor_starfish", "x": 0.051, "y": -0.541, "width": 0.187, "rotation": 0, "front": true, "order": 4},
+    {"sprite": "decor_scallop", "x": 0.212, "y": -0.535, "width": 0.187, "rotation": 0, "front": true, "order": 5}
   ]
 }

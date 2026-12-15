@@ -17,60 +17,75 @@ MonoBehaviour:
   - defId: cucbotbanh_2x2
     sprite: {fileID: 21300000, guid: fec6529f44057ea4f8b123fe64457203, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: canbot01_3x1
     sprite: {fileID: 21300000, guid: 9e6ff123c2bbc9c4c973a6169700022a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khuonbanhtrungthu_2x2
     sprite: {fileID: 21300000, guid: 6e2ec980fe18582459021aba9c7c6e63, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhanbanhtrungthudaudo_1x1
     sprite: {fileID: 21300000, guid: bc29313c50aeac3489501071a84e302d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaynuongbanh_2x2
     sprite: {fileID: 21300000, guid: a000ab12b71766347875e94871c90826, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batlongdotrungdanhkemcayphet_1x1
     sprite: {fileID: 21300000, guid: 316ea2eee2084e142b50db7d839da38d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lonuongvuong02_3x3
     sprite: {fileID: 21300000, guid: 874ad3e5a2f891f4e855db3c12ff2de1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhtrungthuxanh_2x2
     sprite: {fileID: 21300000, guid: c925ce2a885011840b4eaf6bf9d62c63, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: botcan_3x3
     sprite: {fileID: 21300000, guid: fb5a2fc78091c69469cfc7ea9bcb7efb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cucbotbanhtrungthu_2x2
     sprite: {fileID: 21300000, guid: 314f237caa27eeb4d895f63f715d38d9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhtrungthukhuon_2x2
     sprite: {fileID: 21300000, guid: bc3a1aa012aa3264292428dadfc7c4c5, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaybanhtrungthu_2x2
     sprite: {fileID: 21300000, guid: f1851405c1d59e64682a8de0e82f07e3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhtrungthuphet_2x2
     sprite: {fileID: 21300000, guid: d1c71b159a6958646ac4c5fce6a3437d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaybanhtrungthuphet_2x2
     sprite: {fileID: 21300000, guid: dc0643ed42b0c19439fb568e8df6e23a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhtrungthunuong_2x2
     sprite: {fileID: 21300000, guid: bd8927b778b3bbb4cb366332def0c525, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

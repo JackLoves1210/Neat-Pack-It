@@ -81,7 +81,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: a3ba472f5279461f809f4147ef0c68ee, type: 3}
-    pos: {x: 0.246, y: 0.316}
+    pos: {x: 0.24, y: 0.341}
     width: 0.48
     rotation: -22
     front: 0
@@ -97,7 +97,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 9f06203449f44403bb1fec65e144c07f, type: 3}
-    pos: {x: 0.53, y: 0.1}
+    pos: {x: 0.515, y: 0.1}
     width: 0.19
     rotation: 0
     front: 0
@@ -105,7 +105,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 874ac57853cf490d898dc9ab9d264fb6, type: 3}
-    pos: {x: -0.558, y: -0.147}
+    pos: {x: -0.515, y: -0.147}
     width: 0.287
     rotation: 0
     front: 1
@@ -113,7 +113,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: c0687c53f26e4f0692ed93948b93d273, type: 3}
-    pos: {x: 0.542, y: -0.243}
+    pos: {x: 0.491, y: -0.206}
     width: 0.234
     rotation: 0
     front: 1

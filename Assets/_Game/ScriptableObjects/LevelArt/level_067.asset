@@ -26,22 +26,27 @@ MonoBehaviour:
     center: {x: -2.1360002, y: 6.382}
     sortingOrder: -45
     scale: 0.9
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 03ea6b9ee0a0d4d43be13591b698f78c, type: 3}
     center: {x: -0.80100006, y: 6.7380004}
     sortingOrder: -45
     scale: 0.9
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 9ff9650161ee8b3449ce9acea0270cac, type: 3}
     center: {x: 0.35600004, y: 6.5600004}
     sortingOrder: -45
     scale: 0.9
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 2aed1c3868fcea440ab0c21d0ac345fe, type: 3}
     center: {x: 1.5130001, y: 6.7380004}
     sortingOrder: -45
     scale: 0.9
+    ghostAlpha: 0
   - sprite: {fileID: 21300000, guid: 77f1913aac1194341aa6c648375c06d1, type: 3}
     center: {x: 2.581, y: 6.382}
     sortingOrder: -45
     scale: 0.9
+    ghostAlpha: 0
   cellSize: 0.85
   cellGap: 0.04
   grids:

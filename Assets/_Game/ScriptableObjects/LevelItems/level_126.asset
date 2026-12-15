@@ -17,28 +17,35 @@ MonoBehaviour:
   - defId: suonheo_2x1
     sprite: {fileID: 21300000, guid: 53e736cc80d36a747a3f68bc5b3941a2, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sotbbqkemcayphet_1x1
     sprite: {fileID: 21300000, guid: 8ca8b5f3aa2ecc74685eb8a2fa0cfce3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: vinuongbepthan_2x2
     sprite: {fileID: 21300000, guid: 29c8f52dd860054459a36a9631c65a2e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: mangtaysong_2x1
     sprite: {fileID: 21300000, guid: 13aa0598fc08103439f8e3fb6878f03f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: suonheolonphetsot_2x1
     sprite: {fileID: 21300000, guid: c11c3833e17224e429b033f92911023f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: suonheolonphetsotnuong_2x1
     sprite: {fileID: 21300000, guid: a202856088488134e858c77876fc4ab7, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: mangtaynuong_2x1
     sprite: {fileID: 21300000, guid: c83bb3ee8c4d3e140b6c21b0f6122dfb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

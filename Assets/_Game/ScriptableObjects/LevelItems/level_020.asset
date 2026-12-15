@@ -17,56 +17,70 @@ MonoBehaviour:
   - defId: tuidungmaydohuyetapmo_2x2
     sprite: {fileID: 21300000, guid: 5bafbf459cb2a9e418c02da196feb522, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: maydohuyepap_2x2
     sprite: {fileID: 21300000, guid: 2692f00f80c7a9346a8bd24b72fc7453, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopgangtay_2x2
     sprite: {fileID: 21300000, guid: 4aef734dcbe13e14288d14cbc436d64a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cuongbanggac_1x2
     sprite: {fileID: 21300000, guid: ba5b5a6dd823fce4f815fe643bf81434, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuocgiamdautrongkemnap_2x1
     sprite: {fileID: 21300000, guid: 5c043d0dd93736145a3cb2eb70ff538e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieuthuocgiamdau_1x1
     sprite: {fileID: 21300000, guid: 5224f75d5b4fec94ab90f95f83e5a1cb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungnhietkemo01_2x1
     sprite: {fileID: 21300000, guid: cf8099452a3968847a85fc8fcc1bf778, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhietke01_2x1
     sprite: {fileID: 21300000, guid: b3ca03f5bec216d46a5e3e4007fc4cc7, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungnhietke_2x1
     sprite: {fileID: 21300000, guid: 4b9c57c5d20ab204784bbc6dde63c77a, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuidungmaydohuyetap_2x2
     sprite: {fileID: 21300000, guid: 264cec867886cea47ad0e48969166b12, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lothuocgiamdau_1x2
     sprite: {fileID: 21300000, guid: 593e2fe065efd6b4aba868eab87e83a1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkhautrangtrong_2x1
     sprite: {fileID: 21300000, guid: 3da76090627b45ffbcbb4c4c93b7510f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: xapkhautrang_1x1
     sprite: {fileID: 21300000, guid: f4346cb90d3a453f946592ed1551c601, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopkhautrang_2x1
     sprite: {fileID: 21300000, guid: 6734b3e19e0f41a19a5216a7c1e75347, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

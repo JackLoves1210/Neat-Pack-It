@@ -3,14 +3,8 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
-      "height": 2,
-      "inactive": []
-    },
-    {
-      "id": "Grid_2",
-      "width": 3,
-      "height": 2,
+      "width": 4,
+      "height": 3,
       "inactive": []
     },
     {
@@ -36,7 +30,14 @@
       "usableTimes": 0
     },
     {
-      "id": "khaydungthenhomo_3x1",
+      "id": "khaydungthenho1_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungthenho2_3x1",
       "width": 3,
       "height": 1,
       "cells": [],
@@ -106,7 +107,7 @@
       "y": 1
     },
     {
-      "def": "khaydungthenhomo_3x1",
+      "def": "khaydungthenho1_3x1",
       "grid": "inventory",
       "x": 2,
       "y": 2
@@ -140,6 +141,12 @@
       "grid": "inventory",
       "x": 3,
       "y": 0
+    },
+    {
+      "def": "thenho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
     }
   ],
   "rules": [
@@ -156,7 +163,17 @@
     {
       "inputs": [
         "thenho_1x1",
-        "khaydungthenhomo_3x1"
+        "khaydungthenho1_3x1"
+      ],
+      "outputs": [
+        "khaydungthenho2_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thenho_1x1",
+        "khaydungthenho2_3x1"
       ],
       "outputs": [
         "khaydungthenhodong_3x1"
@@ -165,13 +182,14 @@
     }
   ],
   "solution": [
-    "combine:thenho_1x1>khaydungthenhomo_3x1",
+    "combine:thenho_1x1>khaydungthenho1_3x1",
+    "combine:thenho_1x1>khaydungthenho2_3x1",
     "combine:haitainghe_1x1>casetainghemo01_1x1",
-    "place:ocungssddidong_1x2@Grid_1:0,0",
-    "place:cucsacduphong_2x2@Grid_1:1,0",
-    "place:khaydungthenhodong_3x1@Grid_2:0,1",
-    "place:camhanhtrinhgopro_1x1@Grid_2:0,0",
-    "place:casetainghedong01_1x1@Grid_2:1,0",
-    "place:cuondaysac_1x1@Grid_2:2,0"
+    "place:cucsacduphong_2x2@Grid_1:0,1",
+    "place:ocungssddidong_1x2@Grid_1:2,1",
+    "place:camhanhtrinhgopro_1x1@Grid_1:3,2",
+    "place:casetainghedong01_1x1@Grid_1:3,1",
+    "place:khaydungthenhodong_3x1@Grid_1:0,0",
+    "place:cuondaysac_1x1@Grid_1:3,0"
   ]
 }

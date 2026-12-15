@@ -93,7 +93,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 96a39a2c9dd3bef44bc4162391ddbcd8, type: 3}
   winDecorFixed:
   - sprite: {fileID: 21300000, guid: f6591f33e399464ca8f53da329165e17, type: 3}
-    pos: {x: -0.5, y: 0.3}
+    pos: {x: -0.471, y: 0.134}
     width: 0.3
     rotation: 0
     front: 0
@@ -101,7 +101,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: f4621a0b30184138b390532e4b329175, type: 3}
-    pos: {x: 0.6, y: 0.2}
+    pos: {x: 0.492, y: 0.091}
     width: 0.39
     rotation: -6
     front: 0
@@ -109,15 +109,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: e374e8110c2547dd839a3cd5ab486e17, type: 3}
-    pos: {x: -0.55, y: -0.07}
-    width: 0.37
+    pos: {x: -0.466, y: -0.07}
+    width: 0.246
     rotation: 0
     front: 1
     order: 0
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: ec2d21528fda43399353f2f4c95dbcbc, type: 3}
-    pos: {x: 0.53, y: -0.19}
+    pos: {x: 0.492, y: -0.313}
     width: 0.26
     rotation: 0
     front: 1
@@ -125,7 +125,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 5da32d9b2ba84704b5c4c59ea29d7fc5, type: 3}
-    pos: {x: -0.58, y: -0.41}
+    pos: {x: -0.466, y: -0.44}
     width: 0.22
     rotation: 0
     front: 1
@@ -133,7 +133,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 730b9938427c43399ac7649f63d4707c, type: 3}
-    pos: {x: 0.52, y: -0.32}
+    pos: {x: 0.169, y: -0.48}
     width: 0.14
     rotation: 0
     front: 1
@@ -141,19 +141,11 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: ebc1f49768424883bc540c954c490f7b, type: 3}
-    pos: {x: 0.65, y: -0.31}
+    pos: {x: 0.368, y: -0.46}
     width: 0.15
     rotation: 0
     front: 1
     order: 4
-    swing: 0
-    hook: {x: 0.5, y: 0.95}
-  - sprite: {fileID: 21300000, guid: dd554eb8af5b496795035e61f659e459, type: 3}
-    pos: {x: 0.46, y: -0.6}
-    width: 0.45
-    rotation: 12
-    front: 1
-    order: 5
     swing: 0
     hook: {x: 0.5, y: 0.95}
   winDecorScale: 1

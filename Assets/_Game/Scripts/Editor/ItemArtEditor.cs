@@ -5,7 +5,8 @@ using UnityEngine;
 /// <summary>
 /// Chỉnh riêng ảnh từng món trong level đang chơi (phóng / dịch), lưu vào LevelItemConfigSO của level.
 /// Cách dùng: Play một level -> mở cửa sổ này -> bấm tên món (hoặc click món trong Scene view) ->
-/// gõ số, hoặc kéo bằng W / phóng bằng R ngay trong Scene view. Mọi món cùng loại đổi theo.
+/// gõ số, hoặc kéo bằng W / phóng bằng R ngay trong Scene view (chọn con "art" hoặc gốc Block#..; X và Y riêng được).
+/// Mọi món cùng loại đổi theo. Cửa sổ phải đang mở thì thao tác trong Scene view mới được ghi.
 /// Số ghi thẳng vào asset nên thoát Play vẫn còn; nút Lưu ghi file xuống đĩa.
 /// </summary>
 public class ItemArtEditor : EditorWindow
@@ -47,12 +48,26 @@ public class ItemArtEditor : EditorWindow
         var it = cfg != null ? cfg.Get(v.Def.Id) : null;
         if (it == null) return;
         var t = v.sprite.transform;
+        // Chọn gốc món (Block#..) rồi phóng bằng R / sửa Scale: lấy scale X của gốc so với BaseScale, rồi trả gốc về như cũ.
+        if (Selection.activeGameObject == v.gameObject && !DG.Tweening.DOTween.IsTweening(v.transform)
+            && Mathf.Abs(v.transform.localScale.x - v.BaseScale) > 1e-4f && v.BaseScale > 0f)
+        {
+            float rx = v.transform.localScale.x / v.BaseScale, ry = v.transform.localScale.y / v.BaseScale;
+            Undo.RecordObject(cfg, "Edit item art");
+            it.scale = Round(v.ArtScale * rx);
+            it.scaleY = Round(v.ArtScaleY * ry);
+            EditorUtility.SetDirty(cfg);
+            ApplyAll(it, board.CellPitch);
+            return;
+        }
         // Theo local (gốc món có thể đang nhún / phóng khi hover): localPosition * BaseScale = độ dịch world.
         Vector2 off = (Vector2)t.localPosition * v.BaseScale;
-        float s = t.localScale.x;
-        if (Mathf.Abs(s - 1f) < 1e-4f && (off - v.ArtOffset).sqrMagnitude < 1e-8f) return;
+        // Con "art" lúc nghỉ có scale (1, ArtScaleY / ArtScale): lệch khỏi đó = người chỉnh đã phóng.
+        float sx = t.localScale.x, sy = t.localScale.y, restY = v.ArtScaleY / v.ArtScale;
+        if (Mathf.Abs(sx - 1f) < 1e-4f && Mathf.Abs(sy - restY) < 1e-4f && (off - v.ArtOffset).sqrMagnitude < 1e-8f) return;
         Undo.RecordObject(cfg, "Edit item art");
-        it.scale = Round(v.ArtScale * s);
+        it.scale = Round(v.ArtScale * sx);
+        it.scaleY = Round(v.ArtScale * sy);
         it.offset = new Vector2(Round(off.x / board.CellPitch), Round(off.y / board.CellPitch));
         EditorUtility.SetDirty(cfg);
         ApplyAll(it, board.CellPitch);
@@ -62,7 +77,7 @@ public class ItemArtEditor : EditorWindow
 
     static void ApplyAll(LevelItemConfigSO.Item it, float pitch)
     {
-        foreach (var v in Views(it.defId)) v.SetArtTweak(it.scale, it.offset * pitch);
+        foreach (var v in Views(it.defId)) v.SetArtTweak(it.scale, it.offset * pitch, it.scaleY);
     }
 
     void OnGUI()
@@ -88,13 +103,14 @@ public class ItemArtEditor : EditorWindow
             EditorGUILayout.ObjectField(cfg, typeof(LevelItemConfigSO), false);
             if (GUILayout.Button("Lưu", GUILayout.Width(60))) AssetDatabase.SaveAssetIfDirty(cfg);
         }
-        EditorGUILayout.HelpBox("scale nhân thêm vào cỡ khớp ô (1 = như cũ). offset theo cỡ một ô, x phải, y lên. " +
+        EditorGUILayout.HelpBox("scale X / Y nhân thêm vào cỡ khớp ô (1 = như cũ). offset theo cỡ một ô, x phải, y lên. " +
                                 "Chọn món rồi W để kéo, R để phóng (kéo ô vuông giữa). Chỉ ảnh đổi, ô logic giữ nguyên.", MessageType.None);
 
         using (new EditorGUILayout.HorizontalScope(EditorStyles.toolbar))
         {
             GUILayout.Label("Món", GUILayout.Width(200));
-            GUILayout.Label("scale", GUILayout.Width(60));
+            GUILayout.Label("scale X", GUILayout.Width(60));
+            GUILayout.Label("scale Y", GUILayout.Width(60));
             GUILayout.Label("offset x", GUILayout.Width(60));
             GUILayout.Label("offset y", GUILayout.Width(60));
         }
@@ -120,13 +136,15 @@ public class ItemArtEditor : EditorWindow
                 GUI.backgroundColor = Color.white;
                 EditorGUI.BeginChangeCheck();
                 float s = EditorGUILayout.FloatField(it.scale, GUILayout.Width(60));
+                float sy = EditorGUILayout.FloatField(it.ScaleY, GUILayout.Width(60));
                 float x = EditorGUILayout.FloatField(it.offset.x, GUILayout.Width(60));
                 float y = EditorGUILayout.FloatField(it.offset.y, GUILayout.Width(60));
-                if (GUILayout.Button("Reset", EditorStyles.miniButton, GUILayout.Width(50))) { s = 1f; x = 0f; y = 0f; GUI.changed = true; }
+                if (GUILayout.Button("Reset", EditorStyles.miniButton, GUILayout.Width(50))) { s = 1f; sy = 1f; x = 0f; y = 0f; GUI.changed = true; }
                 if (EditorGUI.EndChangeCheck())
                 {
                     Undo.RecordObject(cfg, "Edit item art");
                     it.scale = s > 0f ? s : 1f;
+                    it.scaleY = sy > 0f ? sy : it.scale;
                     it.offset = new Vector2(x, y);
                     EditorUtility.SetDirty(cfg);
                     ApplyAll(it, board.CellPitch);

@@ -1,14 +1,14 @@
 {
   "_note": "Trang trí gắn vào túi đan len lúc thắng (ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm tuidungdolen.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau túi; order lớn vẽ trên. Hộp gỗ, chậu cây, giỏ len, sổ, chồng áo len, cốc dụng cụ sau túi; cốc cacao, mũ len, khăn len trước. Không có món treo.",
   "items": [
-    {"sprite": "decor_crate", "x": -0.6, "y": 0.12, "width": 0.38, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_plant", "x": -0.6, "y": 0.43, "width": 0.44, "rotation": 0, "front": false, "order": 1},
-    {"sprite": "decor_yarn_basket", "x": 0.6, "y": 0.31, "width": 0.45, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_notebook", "x": 0.64, "y": -0.05, "width": 0.42, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_sweater_stack", "x": -0.62, "y": -0.17, "width": 0.45, "rotation": 0, "front": false, "order": 4},
-    {"sprite": "decor_tool_cup", "x": 0.6, "y": -0.24, "width": 0.3, "rotation": 0, "front": false, "order": 5},
-    {"sprite": "decor_cocoa_mug", "x": -0.64, "y": -0.5, "width": 0.44, "rotation": 0, "front": true, "order": 6},
-    {"sprite": "decor_beanie", "x": 0.6, "y": -0.48, "width": 0.43, "rotation": 0, "front": true, "order": 7},
-    {"sprite": "decor_scarf", "x": 0.3, "y": -0.68, "width": 0.66, "rotation": 0, "front": true, "order": 8}
+    {"sprite": "decor_crate", "x": -0.449, "y": 0.12, "width": 0.38, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_plant", "x": -0.449, "y": 0.43, "width": 0.44, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_yarn_basket", "x": 0.442, "y": 0.399, "width": 0.45, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_notebook", "x": 0.435, "y": -0.05, "width": 0.42, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_sweater_stack", "x": -0.474, "y": -0.17, "width": 0.45, "rotation": 0, "front": false, "order": 4},
+    {"sprite": "decor_tool_cup", "x": 0.503, "y": -0.24, "width": 0.3, "rotation": 0, "front": false, "order": 5},
+    {"sprite": "decor_cocoa_mug", "x": -0.548, "y": -0.531, "width": 0.44, "rotation": 0, "front": true, "order": 6},
+    {"sprite": "decor_beanie", "x": 0.496, "y": -0.472, "width": 0.43, "rotation": 0, "front": true, "order": 7},
+    {"sprite": "decor_scarf", "x": 0.232, "y": -0.646, "width": 0.66, "rotation": 0, "front": true, "order": 8}
   ]
 }

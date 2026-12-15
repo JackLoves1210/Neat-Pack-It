@@ -17,48 +17,60 @@ MonoBehaviour:
   - defId: mayphacafe_2x2
     sprite: {fileID: 21300000, guid: 09999b1028f2c3d4c98719279ea0eed3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batbotcafe_1x1
     sprite: {fileID: 21300000, guid: bac4679d8c1d47e4ebdd9148a7f8b26e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batbotmatcha_1x1
     sprite: {fileID: 21300000, guid: e8cf1304db1166445a120d53a261dcd9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: amnuoc_2x2
     sprite: {fileID: 21300000, guid: 64945d39459d84b46a64cd73dd1b9c87, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopsuaoatmilk_1x2
     sprite: {fileID: 21300000, guid: b279c1ea12e13f34ca5e51172cd326fb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cocthuytinh01_1x1
     sprite: {fileID: 21300000, guid: 8a0f1e18a36e07a4ea9271bbccd27cee, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: maydanhcafecamtay_1x2
     sprite: {fileID: 21300000, guid: 430b61041f444d9418c84ac75e12af20, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: coccafe_1x1
     sprite: {fileID: 21300000, guid: 5000197c39ef47740b035e0b7174ae64, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cocthuytinhconuoc_1x1
     sprite: {fileID: 21300000, guid: f94be8174084bbc48a601728fc63b4d4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cocnuoccobotmatcha_1x1
     sprite: {fileID: 21300000, guid: b2618fbd767277b419e08bfb29c92702, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: cocmatcha_1x1
     sprite: {fileID: 21300000, guid: 43897da7c326fc943adc70b938d4565b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: coccafecosua_1x1
     sprite: {fileID: 21300000, guid: d9d90bb918bcb2741b62a4d897dc356d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

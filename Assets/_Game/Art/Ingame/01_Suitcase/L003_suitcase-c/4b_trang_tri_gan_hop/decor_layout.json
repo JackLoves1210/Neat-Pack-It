@@ -1,13 +1,13 @@
 {
   "_note": "Trang trí gắn vào hộp trang điểm lúc thắng (ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm hoptrangdiem21.png, x/y/width theo bề ngang trọn sprite đó (cả viền trong suốt), y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau hộp; order lớn vẽ trên. Gương, bình hoa, cốc cọ, hũ tăm bông sau hộp; khay sơn móng, bông phấn, đĩa nhẫn, khăn lụa trước. Không có món treo.",
   "items": [
-    {"sprite": "decor_vanity_mirror", "x": -0.575, "y": 0.21, "width": 0.385, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_flower_vase", "x": 0.585, "y": 0.111, "width": 0.339, "rotation": 0, "front": false, "order": 1},
-    {"sprite": "decor_brush_cup", "x": -0.595, "y": -0.186, "width": 0.33, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_swab_jar", "x": 0.59, "y": -0.21, "width": 0.266, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_nail_polish", "x": 0.59, "y": -0.423, "width": 0.348, "rotation": 0, "front": true, "order": 4},
-    {"sprite": "decor_powder_puff", "x": -0.545, "y": -0.526, "width": 0.321, "rotation": 0, "front": true, "order": 5},
-    {"sprite": "decor_ring_dish", "x": -0.349, "y": -0.655, "width": 0.348, "rotation": 0, "front": true, "order": 6},
-    {"sprite": "decor_silk_scarf", "x": 0.413, "y": -0.631, "width": 0.522, "rotation": 0, "front": true, "order": 7}
+    {"sprite": "decor_vanity_mirror", "x": -0.485, "y": 0.215, "width": 0.351, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_flower_vase", "x": 0.499, "y": 0.217, "width": 0.339, "rotation": 0, "front": false, "order": 1},
+    {"sprite": "decor_brush_cup", "x": -0.484, "y": -0.186, "width": 0.33, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_swab_jar", "x": 0.446, "y": -0.025, "width": 0.188, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_nail_polish", "x": 0.503, "y": -0.369, "width": 0.348, "rotation": -12, "front": false, "order": -6},
+    {"sprite": "decor_powder_puff", "x": -0.47, "y": -0.526, "width": 0.232, "rotation": 0, "front": true, "order": 5},
+    {"sprite": "decor_ring_dish", "x": -0.262, "y": -0.623, "width": 0.348, "rotation": 0, "front": true, "order": 6},
+    {"sprite": "decor_silk_scarf", "x": 0.507, "y": -0.533, "width": 0.522, "rotation": 0, "front": true, "order": 7}
   ]
 }

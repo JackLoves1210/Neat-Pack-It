@@ -17,32 +17,40 @@ MonoBehaviour:
   - defId: tuiucgacatvuong_2x2
     sprite: {fileID: 21300000, guid: afe35bdb45ec95b46ad092c8cdecffb4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: keothucpham_2x1
     sprite: {fileID: 21300000, guid: f6f3df98968e0e347ae8859842591946, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tobotuot_2x2
     sprite: {fileID: 21300000, guid: 7838d7e34676d8d41937af0ed49adfc6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaodausoi01_3x3
     sprite: {fileID: 21300000, guid: b7044f7d761b8ba49b88de4f52e6da05, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banhcheeseburger_2x2
     sprite: {fileID: 21300000, guid: 225a0c3108482ad448a352b673997f73, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieumienggacatmiengvuong_2x2
     sprite: {fileID: 21300000, guid: 61af6fa1458267d42b472fa67e09b6ee, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieumiengucgatambot_2x2
     sprite: {fileID: 21300000, guid: 1c6cb2524fc5fa74c819d40f69144a58, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungganugget_2x2
     sprite: {fileID: 21300000, guid: 5da4ab5535602ac4ea98d9cdfc626a8b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

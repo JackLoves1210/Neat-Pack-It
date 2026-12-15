@@ -17,96 +17,120 @@ MonoBehaviour:
   - defId: batcom_2x2
     sprite: {fileID: 21300000, guid: 5b47f77934e6db04097e1874d12df598, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydung_2x2
     sprite: {fileID: 21300000, guid: 1d943126f16900a40a31cf850fec54c5, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungnho_2x1
     sprite: {fileID: 21300000, guid: 6822150383b6fc14f91b341631d64332, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batvungden_1x1
     sprite: {fileID: 21300000, guid: 8ed23098ace555541a007b0c15baaf4d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaovuongvabep_2x2
     sprite: {fileID: 21300000, guid: dddc2364af375644c8eecffb1e84883c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: baquatrung_2x1
     sprite: {fileID: 21300000, guid: f2f4fb7cbf11b8041a59619a8444cdea, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batkhong_2x2
     sprite: {fileID: 21300000, guid: c6d8cb3d7ece68f4fb379985ca1f0b0f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: caydanhtrung_1x2
     sprite: {fileID: 21300000, guid: 3dbf2780a9f93934bb826d66054297a0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daobepnhat_1x3
     sprite: {fileID: 21300000, guid: 3a0e8942e0008ce45a27e677f194e961, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengthittonkatsu_3x2
     sprite: {fileID: 21300000, guid: 145e4e64eb5122648925b38c167b398b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: chaisotsosu_1x1
     sprite: {fileID: 21300000, guid: 24f2a7d5ae12b404ba1c7c2f76ffcd56, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bapcainho_2x1
     sprite: {fileID: 21300000, guid: 5677e916db53b1d4489e691ef0ed3837, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungcom_2x2
     sprite: {fileID: 21300000, guid: 973d151b2010c3341b47a18e21df2632, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungcomvung_2x2
     sprite: {fileID: 21300000, guid: 741905e2403ee2946a7b4127c7a8ac86, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengthitcat_2x2
     sprite: {fileID: 21300000, guid: f2d88519f8de5734eb9f63e4d16297ba, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungthit_2x2
     sprite: {fileID: 21300000, guid: 89721ceed6f38a54689358198bdda64c, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungthitsot_2x2
     sprite: {fileID: 21300000, guid: 0d171024abc1a4044b903389b49f849e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batdungtrung_2x2
     sprite: {fileID: 21300000, guid: 4c0952a10ca201f4780fc3f83d24b891, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: batdungtrungdanh_2x2
     sprite: {fileID: 21300000, guid: 38df799e10caa9d4fa35ae3be0f0b8da, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: trungcuon_2x1
     sprite: {fileID: 21300000, guid: ca6aba0bc4164904ab1eebb082304961, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: trungcuoncat_2x1
     sprite: {fileID: 21300000, guid: 71c6f9509c4f9304c8e50040decf6aad, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungtrung_2x1
     sprite: {fileID: 21300000, guid: 575002cf8372ab0498ffc22a09751e7b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bapcaithaisoi_2x1
     sprite: {fileID: 21300000, guid: 5028a9bdea0a5b84da981792f190cd88, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungbapcai_2x1
     sprite: {fileID: 21300000, guid: 30cf7da09cc67974d8220639796c3d13, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

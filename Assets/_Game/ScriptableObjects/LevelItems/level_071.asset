@@ -17,44 +17,55 @@ MonoBehaviour:
   - defId: nhieunhimbienconnap_2x1
     sprite: {fileID: 21300000, guid: 0c0971ca60f2e8840ac0a20ce6e04a76, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopgodungdalanh_2x2
     sprite: {fileID: 21300000, guid: 30485be21c6dab34fb9dd72a34d4697d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengluonsong_2x2
     sprite: {fileID: 21300000, guid: 19ba4db6129704e4bbb28909b31d1d9e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: beplothan_2x2
     sprite: {fileID: 21300000, guid: 51e400546cf3f3541a8e5e6f0a9dde91, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bachtuoclon_2x2
     sprite: {fileID: 21300000, guid: e67b78639983648478be0057fa961428, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daonhatngan_1x2
     sprite: {fileID: 21300000, guid: e0036ea27a4dbc84cbfd762f0a6560f6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hoptrungcaalmascaviarvang_1x1
     sprite: {fileID: 21300000, guid: 06453bdb4fcf48f419f9cfb9d70ecc05, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieunhimbiencontrung_2x1
     sprite: {fileID: 21300000, guid: f3a73e632abdfcd4cb2f1e8f8dd36d23, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungtrungnhimbien_2x2
     sprite: {fileID: 21300000, guid: ee4a4a001465b8b4c9e4d90e217a8736, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: miengluonnuong_2x2
     sprite: {fileID: 21300000, guid: ec38c44c77c4a304b910f2d8b11b6ccf, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: duoibachtuoclon_2x1
     sprite: {fileID: 21300000, guid: 56416dad28619154bac1540ff9d991b9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

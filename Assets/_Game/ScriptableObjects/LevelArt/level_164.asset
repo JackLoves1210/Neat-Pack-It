@@ -81,7 +81,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 20f133cce3446e8469a8e5df71312611, type: 3}
   winDecorFixed:
   - sprite: {fileID: 21300000, guid: 0f43264b033b499f8bc159eecc8052bb, type: 3}
-    pos: {x: -0.55, y: 0.22}
+    pos: {x: -0.391, y: 0.318}
     width: 0.4
     rotation: 25
     front: 0
@@ -89,15 +89,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: eeeb84e8fde14318a07fcfbc818b37b9, type: 3}
-    pos: {x: 0.5, y: 0.3}
-    width: 0.64
+    pos: {x: 0.399, y: 0.363}
+    width: 0.408
     rotation: -25
     front: 0
-    order: 1
+    order: 45
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: d6bfb3f6b2e2460ebe1d3e099bec176e, type: 3}
-    pos: {x: 0.582, y: -0.314}
+    pos: {x: 0.442, y: -0.04}
     width: 0.385
     rotation: 0
     front: 0
@@ -105,7 +105,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: a1755b85ddd8496dbc3cdb5d7a3c0706, type: 3}
-    pos: {x: -0.585, y: -0.17}
+    pos: {x: -0.451, y: -0.17}
     width: 0.382
     rotation: 0
     front: 0
@@ -113,7 +113,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: b6ee17cecddd495cb3b1be3a7b9357a0, type: 3}
-    pos: {x: -0.47, y: -0.499}
+    pos: {x: -0.286, y: -0.436}
     width: 0.354
     rotation: 0
     front: 1
@@ -121,7 +121,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 05e10abe99df4e8398c14251fc3fdc1d, type: 3}
-    pos: {x: 0.497, y: -0.378}
+    pos: {x: 0.426, y: -0.356}
     width: 0.187
     rotation: 0
     front: 1
@@ -129,7 +129,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 3eaff9d130a844b39c9a2483286b0eb2, type: 3}
-    pos: {x: 0.35, y: -0.514}
+    pos: {x: 0.293, y: -0.443}
     width: 0.29
     rotation: 0
     front: 1

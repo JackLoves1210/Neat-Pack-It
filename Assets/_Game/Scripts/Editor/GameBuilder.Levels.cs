@@ -51,6 +51,8 @@ public static partial class GameBuilder
         public Dictionary<string, Vector3> underlays = new Dictionary<string, Vector3>();
         /// <summary>Đồ trang trí nằm cố định trên bảng (ô inactive): tên file trong 3_trang_tri -> tâm pixel.</summary>
         public Dictionary<string, Vector3> decor = new Dictionary<string, Vector3>();
+        /// <summary>Như decor (ảnh trong 3_trang_tri) nhưng hiện mờ 50% lúc chơi, rõ 100% khi thắng.</summary>
+        public Dictionary<string, Vector3> ghostDecor = new Dictionary<string, Vector3>();
         /// <summary>Tên file khung khi 2_khung_chua có nhiều ảnh (null = ảnh đầu tiên không phải _top).</summary>
         public string containerName;
         /// <summary>Tên file phần trước (vẽ đè đồ, căn đáy-giữa + frontPx). null = file "*_top*" đầu tiên; "" = không có.</summary>
@@ -131,7 +133,7 @@ public static partial class GameBuilder
         },
         // hoptrangdiem21 1410x1785: nắp trên có 5 túi lưới (top_2, 1128x258, túi ~225 px), ngăn dưới 5x3.
         // 3 túi phải chứa Grid_2/4/5 (túi 1-2 để trống như ảnh thắng). Khung cao -> ô nhỏ hơn.
-        // Lưới túi y 560 (trước 487, đỉnh ô vẫn dưới mép trong nắp): đồ nhô lên khỏi miệng túi nhiều hơn, túi không che quá nửa món.
+        // Lưới túi y 480, lệch trái 10 px (trước 520/560, ban đầu 487; đỉnh ô vẫn dưới mép trong nắp): đồ nhô lên khỏi miệng túi nhiều hơn, túi không che quá nửa món.
         ["suitcase-c"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.4f),
@@ -141,11 +143,11 @@ public static partial class GameBuilder
             grids =
             {
                 ["Grid_1"] = new Vector2(0f, -330f),
-                ["Grid_2"] = new Vector2(35f, 560f),     // túi 3
-                ["Grid_4"] = new Vector2(261f, 560f),    // túi 4
-                ["Grid_5"] = new Vector2(487f, 560f),    // túi 5
-                ["Grid_6"] = new Vector2(-417f, 560f),   // túi 1
-                ["Grid_7"] = new Vector2(-191f, 560f),   // túi 2
+                ["Grid_2"] = new Vector2(25f, 480f),     // túi 3
+                ["Grid_4"] = new Vector2(251f, 480f),    // túi 4
+                ["Grid_5"] = new Vector2(477f, 480f),    // túi 5
+                ["Grid_6"] = new Vector2(-427f, 480f),   // túi 1
+                ["Grid_7"] = new Vector2(-201f, 480f),   // túi 2
             },
             overlays = { ["hoptrangdiem_top_2"] = new Vector2(35f, 363f) },
         },
@@ -368,18 +370,22 @@ public static partial class GameBuilder
             cellSize = 1.1f,
             grids = { ["Grid_1"] = new Vector2(4f, 418f), ["Grid_2"] = new Vector2(4f, -150f) },
             overlays = { ["tuidungdocattoc_top"] = new Vector2(4f, 330f) },
+            // Máy uốn tóc nằm ngang (1x3, ~600x130 px) ở dải trống dưới cùng ngăn dưới (y ảnh 1048..1180 từ đỉnh):
+            // chỉ là trang trí, mờ 50% lúc chơi, rõ khi thắng. Ảnh: 3_trang_tri/mayuontoc_1x3.png.
+            ghostDecor = { ["mayuontoc_1x3"] = new Vector3(4f, -416f, 0f) },
         },
-        // tuidungdodientu 817x1328: nắp xanh (675x472, tâm (-13, 362)) + ngăn dưới (tâm (-10, -191)) -> 2 lưới 3x2 ô 200 px.
+        // tuidungdodientu 1200x896 (phương án A, 2026-12-15): hộp cứng một ngăn, lòng x 91..1109 y 139..799 (từ đỉnh),
+        // tâm lệch (0, -21) -> 1 lưới 4x3 ô 206 px (chiều cao giới hạn; dư ~97 px mỗi bên). _top 1200x157 = viền khoá kéo
+        // dưới, vẽ đè mép dưới của đồ, căn đáy-giữa.
         ["kitpack-c"] = new LayoutOverride
         {
             containerName = "tuidungdodientu",
-            frontName = "tuidungdodientu_bottom",
-            containerCenter = new Vector2(0f, 2.3f),
-            cellPx = 200f,
-            cellSize = 1.1f,
-            grids = { ["Grid_1"] = new Vector2(-13f, 362f), ["Grid_2"] = new Vector2(-11f, -200f) },
-            frontPx = new Vector2(-13.5f, 51f),
-            overlays = { ["tuidungdodientu_top"] = new Vector2(-13.5f, 280f) },
+            frontName = "tuidungdodientu_top",
+            containerCenter = new Vector2(0f, 2.4f),
+            cellPx = 206f,
+            cellSize = 1.2f,
+            grids = { ["Grid_1"] = new Vector2(0f, -21f) },
+            frontPx = new Vector2(0f, 0f),
         },
         // tuidungdocuutzhuong 1176x1335: nắp (806x442, tâm (-7, 268)) + ngăn dưới (890x464, tâm (-6, -288)) -> 2 lưới 4x2 ô 200 px.
         // _top = mép trước (lệch +36); _top_1 = túi lưới trên nắp.
@@ -568,10 +574,11 @@ public static partial class GameBuilder
                 placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = ov.containerCenter + px * k });
             }
             var overlays = new List<LevelArtSO.Overlay>();
-            var layers = new List<(string sub, string name, Vector3 px, int order)>();
-            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75));   // dưới đồ trang trí lúc thắng (-70)
-            foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45));
-            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40));
+            var layers = new List<(string sub, string name, Vector3 px, int order, float ghost)>();
+            foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75, 0f));   // dưới đồ trang trí lúc thắng (-70)
+            foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0f));
+            foreach (var kv in ov.ghostDecor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0.5f));
+            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, 0f));
             string levelDir = art.container != null
                 ? Path.GetDirectoryName(Path.GetDirectoryName(AssetDatabase.GetAssetPath(art.container))).Replace('\\', '/')
                 : null;
@@ -580,7 +587,7 @@ public static partial class GameBuilder
                 string file = kv.name.Split('#')[0];
                 var sp = levelDir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{levelDir}/{kv.sub}/{file}.png") : null;
                 if (sp == null) { Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: thiếu lớp {kv.name}.png"); continue; }
-                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f });
+                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f, ghostAlpha = kv.ghost });
             }
             art.overlays = overlays.ToArray();
         }
@@ -712,6 +719,36 @@ public static partial class GameBuilder
         if (!EditorUtility.DisplayDialog(GameInfo.Name, "Dựng lại TOÀN BỘ scene Level_### từ LevelArt?\nChỉnh tay trong các scene đó sẽ mất.", "Dựng lại", "Huỷ")) return;
         foreach (var path in LevelScenePaths()) AssetDatabase.DeleteAsset(path);
         BuildAll();   // tạo lại mọi scene level còn thiếu (= tất cả)
+    }
+
+    /// <summary>
+    /// Dựng lại riêng scene level đang mở (Level_###) hoặc các scene Level_### đang chọn trong Project: xoá rồi Build Game
+    /// (Build chỉ tạo scene còn thiếu). Dùng sau khi sửa layout (lưới, khung, overlay) của level đó. Chỉnh tay trong scene đó sẽ mất.
+    /// </summary>
+    [MenuItem(GameInfo.MenuRoot + "/Rebuild This Level Scene", priority = 6)]
+    static void RebuildThisLevelScene()
+    {
+        if (EditorApplication.isPlaying) { Debug.LogWarning($"[{GameInfo.Name}] Thoát Play Mode trước."); return; }
+        var paths = new List<string>();
+        foreach (var o in Selection.objects)
+        {
+            string ap = AssetDatabase.GetAssetPath(o);
+            if (ap.StartsWith(LevelSceneDir + "/Level_") && ap.EndsWith(".unity")) paths.Add(ap);
+        }
+        string active = EditorSceneManager.GetActiveScene().path;
+        if (paths.Count == 0 && active.StartsWith(LevelSceneDir + "/Level_")) paths.Add(active);
+        if (paths.Count == 0)
+        {
+            EditorUtility.DisplayDialog(GameInfo.Name, "Mở scene Level_### cần dựng lại, hoặc chọn nó trong Project, rồi chạy lại.", "OK");
+            return;
+        }
+        if (!EditorUtility.DisplayDialog(GameInfo.Name, "Dựng lại " + string.Join(", ", paths.ConvertAll(Path.GetFileNameWithoutExtension))
+                + " theo layout hiện tại?\nChỉnh tay trong scene đó sẽ mất.", "Dựng lại", "Huỷ")) return;
+        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        foreach (var path in paths) AssetDatabase.DeleteAsset(path);
+        BuildAll();
+        if (paths.Count == 1) EditorSceneManager.OpenScene(paths[0]);
     }
 
     /// <summary>

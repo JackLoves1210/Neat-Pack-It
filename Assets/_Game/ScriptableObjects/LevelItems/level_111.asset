@@ -17,54 +17,67 @@ MonoBehaviour:
   - defId: tuibaduigadonglanh_2x2
     sprite: {fileID: 21300000, guid: 0c5f158bd9c55fb49b8b6a7cc60f56ca, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daocanngan_1x2
     sprite: {fileID: 21300000, guid: d154bb84e6960a6469f40f218e53e149, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diarauxanh_2x1
     sprite: {fileID: 21300000, guid: 7bf4543b599c93243a73175cc7962a38, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sotottieucay_1x1
     sprite: {fileID: 21300000, guid: 1fab0555a469e534fb06dbc76c92bab0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diabovien_2x1
     sprite: {fileID: 21300000, guid: a751fe3ea5fa34b428c61672dbf7d50b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diathanhcua_2x1
     sprite: {fileID: 21300000, guid: edbef76f785b5564bbe7234bc2fe9e60, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diabapbothailat_1x2
     sprite: {fileID: 21300000, guid: b1bc5ed10e5ab034e8142d8f18078468, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: rohauchuatachvo_2x2
     sprite: {fileID: 21300000, guid: e0673db628da8e34880ccb9d3896c32f, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diabaduiga_2x1
     sprite: {fileID: 21300000, guid: 5a8be4155c2b93b40ac86c3bcadcbd21, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: votuiga_1x1
     sprite: {fileID: 21300000, guid: fff66539769a1cd47bc556e0dc0050fa, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diahautachvotren1_1x2
     sprite: {fileID: 21300000, guid: df67b78f7b9f41445b49781659b3b611, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nhieuvohau_1x1
     sprite: {fileID: 21300000, guid: 79a6420f1d608de4a8b5fe4f72b6f2c9, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: diabapbouopsotcay_1x2
     sprite: {fileID: 21300000, guid: 6bf9531f540271c478b7f137376ed2bb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tuitomdonglanh_2x2
     sprite: {fileID: 21300000, guid: 25eef4d2dcfc48dc82c86a2c186cb281, type: 3}

@@ -17,60 +17,75 @@ MonoBehaviour:
   - defId: cuonlento_2x2
     sprite: {fileID: 21300000, guid: 5b1866920a6c7b84cb85bb06879fe088, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: 2quedanlen_1x2
     sprite: {fileID: 21300000, guid: 823ec71019436b6419a80063196e97da, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khanlendadanxong_2x3
     sprite: {fileID: 21300000, guid: 2d3a9b23900f71b4ba7cc33294eb2fc5, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: soiruybangbuockhan_2x1
     sprite: {fileID: 21300000, guid: 25486189cbde12c4ca6c6efe34e0b1b4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khanlendabuocruybang_2x3
     sprite: {fileID: 21300000, guid: c63ae307dbd163f4e9e13c496ccbf5af, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: khung4anhcosan2anh_2x2
     sprite: {fileID: 21300000, guid: f3485960dbf71084bb0ba64c75f10535, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khung4anhcosan3anh01_2x2
     sprite: {fileID: 21300000, guid: 9c9b1ab73413c79469d4485d21af4af3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khung4anhcosan3anh02_2x2
     sprite: {fileID: 21300000, guid: aafe60eabc4735041a95ec246e6c18e1, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khung4anhdaydu_2x2
     sprite: {fileID: 21300000, guid: 8b87e40d51db4fe43afa0e6c656b050b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tamanhroi01_1x1
     sprite: {fileID: 21300000, guid: c0f98c89afabcc54e9c07defe14c4aec, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: tamanhroi02_1x1
     sprite: {fileID: 21300000, guid: 17aa2da83bdd32541858f3195407f133, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bitmat_2x1
     sprite: {fileID: 21300000, guid: 6655854f572e3d84dbcd2e5df1420ee2, type: 3}
-    scale: 1
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: -0.1}
   - defId: nenthom03_1x1
     sprite: {fileID: 21300000, guid: dac36c04e903a1a4080dbb3babf17e03, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: bohoa_1x2
     sprite: {fileID: 21300000, guid: 6517ff627b31a4744981fbf255cc68f6, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: thiepchucmung_1x1
     sprite: {fileID: 21300000, guid: 9d411759ccc209a45ab80e1a3d54cca5, type: 3}
-    scale: 1
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}

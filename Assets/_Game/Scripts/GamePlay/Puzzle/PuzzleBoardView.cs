@@ -267,6 +267,7 @@ public class PuzzleBoardView : MonoBehaviour
                     if (o.sprite == null) continue;
                     var ov = NewStatic(o.sprite.name, o.sprite, o.sortingOrder, o.center);
                     ov.transform.localScale = Vector3.one * k * (o.scale > 0f ? o.scale : 1f);
+                    if (o.ghostAlpha > 0f) ov.gameObject.AddComponent<WinRevealDecor>().ghostAlpha = o.ghostAlpha;
                 }
             }
         }
@@ -360,7 +361,7 @@ public class PuzzleBoardView : MonoBehaviour
         float bs = Art != null && Art.blockScale > 0f ? Art.blockScale : 1f;
         v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap) * bs, OrderFor(b));
         var it = Art != null && Art.itemConfig != null ? Art.itemConfig.Get(b.Def.Id) : null;
-        if (it != null && !it.IsDefault) v.SetArtTweak(it.scale, it.offset * Pitch);
+        if (it != null && !it.IsDefault) v.SetArtTweak(it.scale, it.offset * Pitch, it.scaleY);
         if (!string.IsNullOrEmpty(b.Def.Tag) && Art != null && Art.tagBadge != null)
             v.SetBadge(Art.tagBadge, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap));
         v.transform.position = BlockCenter(b.GridId, b.Pos, b.Def);

@@ -1,13 +1,13 @@
 {
   "_note": "Trang trí gắn vào giỏ picnic lúc thắng (v3, ChatGPT thiết kế, xếp theo bản phác, người dùng duyệt 2026-12-14). Gốc = tâm giopicnic.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau giỏ; order lớn vẽ trên. Mũ rơm, cuộn khăn, lọ hoa, bình giữ nhiệt sau giỏ; bình nước chanh, dưa hấu, khăn ăn dao nĩa, bát anh đào trước. Không có món treo (bỏ theo yêu cầu 2026-12-14).",
   "items": [
-    {"sprite": "decor_sun_hat", "x": -0.185, "y": 0.39, "width": 0.41, "rotation": 10.0, "front": false, "order": 0},
-    {"sprite": "decor_blanket_roll", "x": 0.246, "y": 0.316, "width": 0.48, "rotation": -22.0, "front": false, "order": 1},
+    {"sprite": "decor_sun_hat", "x": -0.185, "y": 0.39, "width": 0.41, "rotation": 10, "front": false, "order": 0},
+    {"sprite": "decor_blanket_roll", "x": 0.24, "y": 0.341, "width": 0.48, "rotation": -22, "front": false, "order": 1},
     {"sprite": "decor_flower_jar", "x": -0.503, "y": 0.254, "width": 0.29, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_thermos", "x": 0.53, "y": 0.1, "width": 0.19, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_lemonade_pitcher", "x": -0.558, "y": -0.147, "width": 0.287, "rotation": 0, "front": true, "order": 0},
-    {"sprite": "decor_cherry_bowl", "x": 0.542, "y": -0.243, "width": 0.234, "rotation": 0, "front": true, "order": 1},
-    {"sprite": "decor_watermelon", "x": -0.392, "y": -0.348, "width": 0.273, "rotation": -18.0, "front": true, "order": 2},
+    {"sprite": "decor_thermos", "x": 0.515, "y": 0.1, "width": 0.19, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_lemonade_pitcher", "x": -0.515, "y": -0.147, "width": 0.287, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_cherry_bowl", "x": 0.491, "y": -0.206, "width": 0.234, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "decor_watermelon", "x": -0.392, "y": -0.348, "width": 0.273, "rotation": -18, "front": true, "order": 2},
     {"sprite": "decor_napkin_cutlery", "x": 0.334, "y": -0.398, "width": 0.39, "rotation": 0, "front": true, "order": 3}
   ]
 }

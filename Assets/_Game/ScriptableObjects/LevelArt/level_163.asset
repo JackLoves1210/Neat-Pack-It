@@ -89,7 +89,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: bf6104cb838b4d4dbab688c751238ac3, type: 3}
-    pos: {x: -0.414, y: -0.315}
+    pos: {x: -0.328, y: -0.315}
     width: 0.72
     rotation: 0
     front: 0
@@ -97,7 +97,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 74d374da36034cafa47b620fc63569a8, type: 3}
-    pos: {x: -0.615, y: 0.193}
+    pos: {x: -0.605, y: 0.09}
     width: 0.273
     rotation: 0
     front: 0
@@ -105,7 +105,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 25b94cd0f1bb4cc889b28df7cb5f0829, type: 3}
-    pos: {x: 0.46, y: 0.2}
+    pos: {x: 0.348, y: 0.269}
     width: 0.52
     rotation: 0
     front: 0
@@ -113,15 +113,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 2be37a99e07f43f3a1121d03a6d970de, type: 3}
-    pos: {x: 0.623, y: 0.062}
+    pos: {x: 0.565, y: 0.062}
     width: 0.25
     rotation: 0
-    front: 1
-    order: 0
+    front: 0
+    order: 7
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: c502a9143a9c4dbbb9731f276814a70d, type: 3}
-    pos: {x: -0.625, y: -0.144}
+    pos: {x: -0.512, y: -0.263}
     width: 0.273
     rotation: 0
     front: 1
@@ -129,15 +129,15 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 9726925c86694263ae9303aef0a8b609, type: 3}
-    pos: {x: 0.39, y: -0.427}
+    pos: {x: 0.231, y: -0.419}
     width: 0.51
     rotation: 0
     front: 1
-    order: 2
+    order: -32
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 10ab027d40c14905801ce960781c3e6e, type: 3}
-    pos: {x: 0.645, y: -0.215}
+    pos: {x: 0.566, y: -0.215}
     width: 0.208
     rotation: 0
     front: 1
@@ -145,7 +145,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: ae47cca6469649a8b40bd82a81c461ce, type: 3}
-    pos: {x: 0.5, y: -0.263}
+    pos: {x: 0.376, y: -0.263}
     width: 0.197
     rotation: 0
     front: 1

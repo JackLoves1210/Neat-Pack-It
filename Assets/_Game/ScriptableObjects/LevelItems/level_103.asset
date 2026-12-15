@@ -17,48 +17,60 @@ MonoBehaviour:
   - defId: thutaytrang_3x2
     sprite: {fileID: 21300000, guid: 6d0a8b2ae3eb7ee4da29bf9b393fed6d, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: phongbimo_3x3
     sprite: {fileID: 21300000, guid: d9ae265d4ca00ef46abdd02c82eff979, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bonghoa01_3x3
     sprite: {fileID: 21300000, guid: c14188700d4c8a64b9a5b29bbae1f674, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: giaybohoa_3x3
     sprite: {fileID: 21300000, guid: 7495bb6c9839fb84987d6fd607b50889, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: daybuocbohoa_3x1
     sprite: {fileID: 21300000, guid: a18c15e91346e374792913633c36b348, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungnenmo_2x3
     sprite: {fileID: 21300000, guid: 791b1e97c587e09439fe8b9479c0ecac, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: nenthom_2x2
     sprite: {fileID: 21300000, guid: 178cad3e625604d458493678c8840c93, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sonmoi03_2x1
     sprite: {fileID: 21300000, guid: de67b2dc7a880d6468020fd8d5db0028, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thutay_3x2
     sprite: {fileID: 21300000, guid: 12b4a18eb9291bd4cbb7a694d7c4c7cc, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: giaybobuocday_3x3
     sprite: {fileID: 21300000, guid: e4211f0472c76de48b47c6bd800090e4, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: bohoa02_3x3
     sprite: {fileID: 21300000, guid: 9215ed162381d624c99ab33f4277fdc5, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: hopdungnen_2x2
     sprite: {fileID: 21300000, guid: 15058aa9e176a494e86d2f5392802b55, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

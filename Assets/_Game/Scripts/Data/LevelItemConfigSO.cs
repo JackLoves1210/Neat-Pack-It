@@ -15,12 +15,18 @@ public class LevelItemConfigSO : ScriptableObject
         public string defId;
         [Tooltip("Ảnh món (chỉ để xem, Build tự điền)")]
         public Sprite sprite;
-        [Tooltip("Phóng riêng ảnh món, nhân thêm sau khi khớp ô. 1 = như cũ")]
+        [Tooltip("Phóng riêng ảnh món, nhân thêm sau khi khớp ô (chiều ngang, và cả chiều dọc khi scaleY = 0). 1 = như cũ")]
         public float scale = 1f;
+        [Tooltip("Phóng chiều dọc riêng. 0 = bằng scale (phóng đều)")]
+        public float scaleY;
         [Tooltip("Dịch ảnh món theo cỡ một ô (x phải, y lên)")]
         public Vector2 offset;
 
-        public bool IsDefault => (scale <= 0f || Mathf.Approximately(scale, 1f)) && offset == Vector2.zero;
+        /// <summary>Scale chiều dọc thật (scaleY = 0 thì bằng scale).</summary>
+        public float ScaleY => scaleY > 0f ? scaleY : (scale > 0f ? scale : 1f);
+
+        public bool IsDefault => (scale <= 0f || Mathf.Approximately(scale, 1f)) && Mathf.Approximately(ScaleY, scale > 0f ? scale : 1f)
+                                 && offset == Vector2.zero;
     }
 
     [Header("Đồng hồ")]

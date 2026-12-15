@@ -17,52 +17,65 @@ MonoBehaviour:
   - defId: cucdatsettranglon_1x2
     sprite: {fileID: 21300000, guid: 63284cf79cf28a143b694764204fcc84, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: giaynham_1x1
     sprite: {fileID: 21300000, guid: 73d4cc3c6417efd4caee48cb92098446, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: quaidatsetmautrang_1x2
     sprite: {fileID: 21300000, guid: e5e3324eec62981498c17cc1cb02ea77, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: banxoay_2x2
     sprite: {fileID: 21300000, guid: 12ded0d154e0fb74b9f111348a91782b, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: lonung_2x2
     sprite: {fileID: 21300000, guid: c8a81e0f5aef4104d91725921062d9fb, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaynung_2x2
     sprite: {fileID: 21300000, guid: 05b46f701cd0fdb4c86788d703dbb211, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: xodungmenxanh_2x2
     sprite: {fileID: 21300000, guid: 3b7f0675ed7d909469591935b084567e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhnuocgommautrangnham_2x2
     sprite: {fileID: 21300000, guid: d310996656fb8534c806e6c74168c3ee, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhnuocgommautrang_2x2
     sprite: {fileID: 21300000, guid: 92f0454aa2654e84b9f0e89d5c65e2e3, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhnuocgomganquai_2x2
     sprite: {fileID: 21300000, guid: 6daa4810f20a11049970a373e593a31e, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhnuocgomphumenxanh_2x2
     sprite: {fileID: 21300000, guid: 69e3f1b7ba4e433408410f48306e50d6, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khaydungbinh_2x2
     sprite: {fileID: 21300000, guid: 7320c2dc17d9a1e40881a7b42c64d0b0, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}
   - defId: binhnuocgom_2x2
     sprite: {fileID: 21300000, guid: 393c013abb43e5a409fe2bbd6fc84f04, type: 3}
     scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

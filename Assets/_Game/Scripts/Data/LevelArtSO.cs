@@ -51,6 +51,8 @@ public class LevelArtSO : ScriptableObject
         public int sortingOrder = 40;
         [Tooltip("Nhân thêm vào tỉ lệ khung (ảnh trang trí vẽ ở độ phân giải khác)")]
         public float scale = 1f;
+        [Tooltip("> 0: đồ trang trí hiện mờ bằng độ đậm này lúc chơi, hiện rõ 100% khi thắng (WinRevealDecor). 0 = luôn rõ")]
+        [Range(0f, 1f)] public float ghostAlpha;
     }
 
     [Tooltip("Lớp vẽ đè khác (VD túi lưới trên nắp hộp) — sortingOrder 40 như phần trước")]
