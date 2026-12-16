@@ -44,7 +44,7 @@ Ghi chú về chữ trong cột "Gợi ý cơ chế":
 Các level cũ ghép đồ trang trí lên kệ.
 
 **Reading Nook (~14)**
-- Khung: kệ sách gỗ 3 tầng.
+- Khung: kệ treo tường hình chữ thập, giống các level cũ của chương (user chọn demo bản 1).
 - Món: chồng sách đổ (ghép 2 nửa thành chồng sách gọn), kẹp sách, nến, cây xương rồng, đèn đọc sách.
 - Gợi ý cơ chế:
   - Hai nửa chồng sách: công thức hai chiều.

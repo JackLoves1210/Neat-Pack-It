@@ -20,6 +20,27 @@ public class LevelEntry
     public string StageId = "";
     public string Name = "";
     public float Difficulty;        // 0 = không có
+
+    // Level dự kiến (Design/planned_levels.json): chưa có file JSON, chỉ để xem plan.
+    public bool Planned;
+    public double SortKey;          // thứ tự trong danh sách theo game; level dự kiến chen giữa theo độ khó
+    public PlannedLevelJson Plan;
+}
+
+[Serializable]
+public class PlannedLevelJson
+{
+    public string chapter;          // id chương trong chapters.json
+    public string stageId;
+    public string file;
+    public string name;
+    public float difficulty;
+    public string status;
+    public string frame;
+    public string items;
+    public string[] mechanics;
+    public string note;
+    public string demo;             // ảnh demo (đường dẫn từ gốc project, có thể nằm ngoài Assets)
 }
 
 /// <summary>Danh mục mọi level: ghép Assets/_Game/Levels/*.json với Design/chapters.json (nguồn của thứ tự chơi).</summary>
@@ -27,15 +48,19 @@ public static class LevelCatalog
 {
     public const string LevelDir = "Assets/_Game/Levels";
     public const string ChaptersPath = "Design/chapters.json";
+    public const string PlannedPath = "Design/planned_levels.json";
+    public const string PlanDocPath = "Design/new_levels_plan.md";
 
     [Serializable] class ChaptersFile { public ChapterJson[] chapters; }
-    [Serializable] class ChapterJson { public int chapter; public string title; public ChapterLevelJson[] levels; }
+    [Serializable] class PlannedFile { public PlannedLevelJson[] levels; }
+    [Serializable] class ChapterJson { public int chapter; public string id; public string title; public ChapterLevelJson[] levels; }
     [Serializable] class ChapterLevelJson { public string stageId; public string file; public string name; public float difficulty; }
 
     public static List<LevelEntry> Load(out string warning)
     {
         warning = null;
         var byFile = new Dictionary<string, LevelEntry>();
+        var chapterById = new Dictionary<string, (int number, string title, int size)>();
         if (Directory.Exists(LevelDir))
         {
             foreach (var path in Directory.GetFiles(LevelDir, "level_*.json"))
@@ -61,6 +86,7 @@ public static class LevelCatalog
                 foreach (var ch in data.chapters ?? new ChapterJson[0])
                 {
                     var levels = ch.levels ?? new ChapterLevelJson[0];
+                    if (!string.IsNullOrEmpty(ch.id)) chapterById[ch.id] = (ch.chapter, ch.title ?? "", levels.Length);
                     for (int i = 0; i < levels.Length; i++)
                     {
                         order++;
@@ -86,7 +112,58 @@ public static class LevelCatalog
             try { e.StageId = JsonUtility.FromJson<LevelModel>(File.ReadAllText(e.JsonPath)).stageId ?? ""; }
             catch (Exception) { /* JSON hỏng: báo khi mở level */ }
         }
-        return byFile.Values.OrderBy(e => e.FileNumber).ToList();
+        foreach (var e in byFile.Values) e.SortKey = e.GameNumber > 0 ? e.GameNumber : double.MaxValue;
+        var all = byFile.Values.ToList();
+        LoadPlanned(all, chapterById, ref warning);
+        return all.OrderBy(e => e.FileNumber).ToList();
+    }
+
+    /// <summary>Thêm level dự kiến chưa có file. Mỗi level chen vào chương của nó, sau level thật cuối cùng có độ khó không lớn hơn.</summary>
+    static void LoadPlanned(List<LevelEntry> all, Dictionary<string, (int number, string title, int size)> chapterById, ref string warning)
+    {
+        if (!File.Exists(PlannedPath)) return;
+        PlannedLevelJson[] planned;
+        try { planned = JsonUtility.FromJson<PlannedFile>(File.ReadAllText(PlannedPath)).levels ?? new PlannedLevelJson[0]; }
+        catch (Exception ex) { warning = $"Không đọc được {PlannedPath}: {ex.Message}"; return; }
+
+        var existingFiles = new HashSet<string>(all.Select(e => e.FileName));
+        var existingStages = new HashSet<string>(all.Select(e => e.StageId));
+        var added = new List<LevelEntry>();
+        foreach (var p in planned)
+        {
+            if (p == null || existingFiles.Contains(p.file ?? "") || existingStages.Contains(p.stageId ?? "")) continue;   // đã làm xong
+            var m = Regex.Match(p.file ?? "", @"^level_(\d+)$");
+            var e = new LevelEntry
+            {
+                Planned = true,
+                Plan = p,
+                FileNumber = m.Success ? int.Parse(m.Groups[1].Value) : 0,
+                FileName = string.IsNullOrEmpty(p.file) ? $"plan:{p.stageId}" : p.file,
+                StageId = p.stageId ?? "",
+                Name = p.name ?? "",
+                Difficulty = p.difficulty,
+                SortKey = double.MaxValue,
+            };
+            if (chapterById.TryGetValue(p.chapter ?? "", out var ch))
+            {
+                e.Chapter = ch.number;
+                e.ChapterTitle = ch.title;
+                var real = all.Where(x => !x.Planned && x.Chapter == ch.number && x.GameNumber > 0).OrderBy(x => x.GameNumber).ToList();
+                var before = real.LastOrDefault(x => x.Difficulty <= p.difficulty);
+                e.SortKey = before != null ? before.GameNumber + 0.5 : real.Count > 0 ? real[0].GameNumber - 0.5 : double.MaxValue;
+                e.SortKey += p.difficulty / 1000.0;   // hai level dự kiến cùng chỗ: xếp theo độ khó
+            }
+            added.Add(e);
+        }
+
+        // Vị trí trong chương và số level của chương tính cả level dự kiến.
+        foreach (var g in all.Concat(added).Where(x => x.Chapter > 0 && x.SortKey < double.MaxValue).GroupBy(x => x.Chapter))
+        {
+            if (!g.Any(x => x.Planned)) continue;
+            var ordered = g.OrderBy(x => x.SortKey).ToList();
+            for (int i = 0; i < ordered.Count; i++) { ordered[i].IndexInChapter = i + 1; ordered[i].ChapterSize = ordered.Count; }
+        }
+        all.AddRange(added);
     }
 }
 
