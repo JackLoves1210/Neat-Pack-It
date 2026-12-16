@@ -2456,83 +2456,54 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 4 món lên bảng: `diabanhoreomixvi_1x2`[2], `diabanhquygrahamcrackers_1x2`[2], `diakeomarshmellowlon_2x1`[2], `diathanhsocola_2x1`[2] — 8/9 ô (dư 1)
 
 ## L125 · campcook-a — "Campfire Feast" (Camp Cook)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 5x4:** `tocanhgasong_2x2`[4], `noidausoibepcamping_3x3`[9], `chaisotcay_1x2`[2]  → tổng 15 ô
-- **Công thức (2/2 dùng được):**
-  1. `tocanhgasong_2x2`[4] → `noidausoibepcamping_3x3`[9] ⇒ `tocanhgachien_2x2`[4]
-  2. `chaisotcay_1x2`[2] → `tocanhgachien_2x2`[4] ⇒ `diabuffalowings_2x2`[4]
-- **Lời giải (1 lần ghép, 3 trạng thái khả dĩ):**
-  1. #1: kéo `tocanhgasong_2x2` lên `noidausoibepcamping_3x3`
-  → còn 2 món lên bảng: `chaisotcay_1x2`[2], `tocanhgachien_2x2`[4] — 6/6 ô (khít)
+- **Bảng:** 20 ô — Grid_1 5x4
+- **Khay 8x5:** `noidausoibepcamping_3x3`[9] (công cụ, 2 lượt), `tocanhgasong_2x2`[4], `khoaitaycat_2x1`[2], `chaisotcay_1x2`[2], `banhtortilla_2x2`[4], `phomaibao_1x1`[1], `coctrong_1x1`[1], `goicacao_1x1`[1], `binhgiunhiet_1x2`[2], `batsalad_2x2`[4], `xienxucxich_3x1`[3]  → tổng 33 ô
+- **Công thức (5/5 dùng được, một chiều, reskin Neat Pack 2026-12-16):**
+  1. `tocanhgasong_2x2` → `noidausoibepcamping_3x3` (giữ, trừ 1 lượt) ⇒ `tocanhgachien_2x2`
+  2. `khoaitaycat_2x1` → `noidausoibepcamping_3x3` (giữ, hết lượt thì mất) ⇒ `khoaichien_2x1`
+  3. `chaisotcay_1x2` → `tocanhgachien_2x2` ⇒ `diabuffalowings_2x2`
+  4. `phomaibao_1x1` → `banhtortilla_2x2` ⇒ `dianachos_2x2`
+  5. `goicacao_1x1` → `coctrong_1x1` ⇒ `coccacao_1x1`
+- **Lời giải (5 lần ghép, 12 bước):** #1, #2 (bếp hết lượt), #3, #4, #5
+  → còn 7 món lên bảng: `diabuffalowings_2x2`[4], `dianachos_2x2`[4], `batsalad_2x2`[4], `xienxucxich_3x1`[3], `khoaichien_2x1`[2], `binhgiunhiet_1x2`[2], `coccacao_1x1`[1] — 20/20 ô (khít)
 
 ## L126 · campcook-b — "Riverside BBQ" (Camp Cook)
-- **Bảng:** 8 ô — Grid_1 4x2
-- **Khay 4x3:** `suonheo_2x1`[2], `sotbbqkemcayphet_1x1`[1], `vinuongbepthan_2x2`[4] (KHÓA, dùng 2 lần), `mangtaysong_2x1`[2]  → tổng 9 ô
-- **Công thức (3/3 dùng được):**
-  1. `sotbbqkemcayphet_1x1`[1] → `suonheo_2x1`[2] ⇒ `suonheolonphetsot_2x1`[2]
-  2. `suonheolonphetsot_2x1`[2] → `vinuongbepthan_2x2`[4] ⇒ `vinuongbepthan_2x2`[4] giữ lại + `suonheolonphetsotnuong_2x1`[2]
-  3. `mangtaysong_2x1`[2] → `vinuongbepthan_2x2`[4] ⇒ `vinuongbepthan_2x2`[4] giữ lại + `mangtaynuong_2x1`[2]
-- **Lời giải (3 lần ghép, 6 trạng thái khả dĩ):**
-  1. #1: kéo `sotbbqkemcayphet_1x1` lên `suonheo_2x1`
-  2. #2: kéo `suonheolonphetsot_2x1` lên `vinuongbepthan_2x2`
-  3. #3: kéo `mangtaysong_2x1` lên `vinuongbepthan_2x2` — vinuongbepthan_2x2 hết lượt
-  → còn 2 món lên bảng: `mangtaynuong_2x1`[2], `suonheolonphetsotnuong_2x1`[2] — 4/8 ô (dư 4)
+- **Bảng:** 20 ô — Grid_1 5x4; `vinuongbepthan_2x2` KHOÁ sẵn ở Grid_1(0,2), dùng 3 lần
+- **Khay 7x5:** `suonheo_2x1`[2], `sotbbqkemcayphet_1x1`[1], `mangtaysong_2x1`[2], `bapsong_2x1`[2], `quexientrong_2x1`[2], `raucuthai_1x1`[1], `coctra_1x1`[1], `latchanh_1x1`[1], `khoaitaybi_2x2`[4], `hopmuoitieu_1x2`[2], `banhmibaguette_3x1`[3], `diacachua_2x1`[2]  → tổng 23 ô
+- **Công thức (6/6 dùng được, một chiều, reskin Neat Pack 2026-12-16):**
+  1. `sotbbqkemcayphet_1x1` → `suonheo_2x1` ⇒ `suonheolonphetsot_2x1`
+  2. `suonheolonphetsot_2x1` → `vinuongbepthan_2x2` (giữ, trừ lượt) ⇒ `suonheolonphetsotnuong_2x1` (hiện cạnh vỉ trên bảng)
+  3. `mangtaysong_2x1` → `vinuongbepthan_2x2` ⇒ `mangtaynuong_2x1`
+  4. `bapsong_2x1` → `vinuongbepthan_2x2` (lượt cuối, vỉ biến mất) ⇒ `bapnuong_2x1`
+  5. `raucuthai_1x1` → `quexientrong_2x1` ⇒ `xienraucu_2x1`
+  6. `latchanh_1x1` → `coctra_1x1` ⇒ `coctrachanh_1x1`
+- **Lời giải (6 lần ghép, 12 bước):** #1 → #2, #3, #4 (vỉ hết lượt), #5, #6
+  → 9 món trên bảng: 3 món nướng + `xienraucu_2x1`, `coctrachanh_1x1`, `khoaitaybi_2x2`, `hopmuoitieu_1x2`, `banhmibaguette_3x1`, `diacachua_2x1` — 20/20 ô (khít)
 
 ## L127 · campcook-c — "Crispy Bites" (Camp Cook)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 4x4:** `haicuhanhtay_2x1`[2], `daongan_2x1`[2], `batbotuotchien_2x2`[4] (dùng 1 lần), `noidausoibepcamping_2x2`[4] (KHÓA, dùng 1 lần), `batsottuongca_1x1`[1], `batsotmayo_1x1`[1]  → tổng 14 ô
-- **Công thức (3/3 dùng được):**
-  1. `daongan_2x1`[2] → `haicuhanhtay_2x1`[2] ⇒ `nhieuhanhtaycatvong_2x2`[4]
-  2. `nhieuhanhtaycatvong_2x2`[4] ⇄ `batbotuotchien_2x2`[4] ⇒ `nhieuhanhtaycatvongtambot_2x2`[4]
-  3. `nhieuhanhtaycatvongtambot_2x2`[4] → `noidausoibepcamping_2x2`[4] ⇒ `roonionrings_2x2`[4]
-- **Lời giải (3 lần ghép, 4 trạng thái khả dĩ):**
-  1. #1: kéo `daongan_2x1` lên `haicuhanhtay_2x1`
-  2. #2: kéo `nhieuhanhtaycatvong_2x2` lên `batbotuotchien_2x2`
-  3. #3: kéo `nhieuhanhtaycatvongtambot_2x2` lên `noidausoibepcamping_2x2`
-  → còn 3 món lên bảng: `batsotmayo_1x1`[1], `batsottuongca_1x1`[1], `roonionrings_2x2`[4] — 6/6 ô (khít)
+- **Bảng:** 16 ô — Grid_1 4x4
+- **Khay 7x5:** `haicuhanhtay_2x1`[2], `daongan_2x1`[2] (công cụ, 2 lượt), `khoaitay_2x1`[2], `batbotuotchien_2x2`[4], `noidausoibepcamping_2x2`[4] (KHOÁ, công cụ 2 lượt), `khaychamtrong_2x1`[2], `batsottuongca_1x1`[1], `batsotmayo_1x1`[1], `diaxucxich_2x2`[4], `giobanhmitoi_2x1`[2], `haicocnuoc_2x1`[2]  → tổng 26 ô
+- **Công thức (7/7 dùng được, một chiều, reskin Neat Pack 2026-12-16):**
+  1. `daongan_2x1` → `haicuhanhtay_2x1` ⇒ `nhieuhanhtaycatvong_2x2` (dao giữ, trừ lượt)
+  2. `daongan_2x1` → `khoaitay_2x1` ⇒ `khoaicatmui_2x1` (dao hết lượt)
+  3. `nhieuhanhtaycatvong_2x2` → `batbotuotchien_2x2` ⇒ `nhieuhanhtaycatvongtambot_2x2`
+  4. `nhieuhanhtaycatvongtambot_2x2` → `noidausoibepcamping_2x2` ⇒ `roonionrings_2x2` (nồi giữ, trừ lượt)
+  5. `khoaicatmui_2x1` → `noidausoibepcamping_2x2` ⇒ `khoaimuichien_2x1` (nồi hết lượt)
+  6. `batsottuongca_1x1` → `khaychamtrong_2x1` ⇒ `khaychamtuongca_2x1`
+  7. `batsotmayo_1x1` → `khaychamtuongca_2x1` ⇒ `khaychamday_2x1`
+- **Lời giải (7 lần ghép, 13 bước):** #1 → #3 → #4 (onion rings), #2 → #5 (khoai múi), #6 → #7 (khay chấm)
+  → còn 6 món lên bảng: `roonionrings_2x2`[4], `diaxucxich_2x2`[4], `khoaimuichien_2x1`[2], `khaychamday_2x1`[2], `giobanhmitoi_2x1`[2], `haicocnuoc_2x1`[2] — 16/16 ô (khít)
 
 ## L128 · campcook-d — "Cozy Stew" (Camp Cook)
-- **Bảng:** 9 ô — Grid_1 3x3
-- **Khay 5x3:** `noigangnuocsoi_3x3`[9], `londaudomo_1x1`[1], `loncachuamo01_1x1`[1], `batotchuongxanhdo_2x1`[2], `diatthitbobam_2x1`[2]  → tổng 15 ô
-- **Công thức (32/32 dùng được):**
-  1. `diatthitbobam_2x1`[2] → `noigangnuocsoi_3x3`[9] ⇒ `noithit_3x3`[9]
-  2. `londaudomo_1x1`[1] → `noigangnuocsoi_3x3`[9] ⇒ `noidau_3x3`[9]
-  3. `loncachuamo01_1x1`[1] → `noigangnuocsoi_3x3`[9] ⇒ `noicachua_3x3`[9]
-  4. `batotchuongxanhdo_2x1`[2] → `noigangnuocsoi_3x3`[9] ⇒ `noiot_3x3`[9]
-  5. `londaudomo_1x1`[1] → `noithit_3x3`[9] ⇒ `noithitdau_3x3`[9]
-  6. `loncachuamo01_1x1`[1] → `noithit_3x3`[9] ⇒ `noithitcachua_3x3`[9]
-  7. `batotchuongxanhdo_2x1`[2] → `noithit_3x3`[9] ⇒ `noithitot_3x3`[9]
-  8. `diatthitbobam_2x1`[2] → `noidau_3x3`[9] ⇒ `noithitdau_3x3`[9]
-  9. `diatthitbobam_2x1`[2] → `noicachua_3x3`[9] ⇒ `noithitcachua_3x3`[9]
-  10. `diatthitbobam_2x1`[2] → `noiot_3x3`[9] ⇒ `noithitot_3x3`[9]
-  11. `loncachuamo01_1x1`[1] → `noithitdau_3x3`[9] ⇒ `noithitdaucachua_3x3`[9]
-  12. `batotchuongxanhdo_2x1`[2] → `noithitdau_3x3`[9] ⇒ `noithitdauot_3x3`[9]
-  13. `londaudomo_1x1`[1] → `noithitcachua_3x3`[9] ⇒ `noithitdaucachua_3x3`[9]
-  14. `londaudomo_1x1`[1] → `noithitot_3x3`[9] ⇒ `noithitdauot_3x3`[9]
-  15. `batotchuongxanhdo_2x1`[2] → `noithitdaucachua_3x3`[9] ⇒ `noichilli_3x3`[9]
-  16. `loncachuamo01_1x1`[1] → `noithitdauot_3x3`[9] ⇒ `noichilli_3x3`[9]
-  17. `diatthitbobam_2x1`[2] → `noidaucachuaot_3x3`[9] ⇒ `noichilli_3x3`[9]
-  18. `loncachuamo01_1x1`[1] → `noidau_3x3`[9] ⇒ `noidaucachua_3x3`[9]
-  19. `batotchuongxanhdo_2x1`[2] → `noidau_3x3`[9] ⇒ `noidauot_3x3`[9]
-  20. `londaudomo_1x1`[1] → `noicachua_3x3`[9] ⇒ `noidaucachua_3x3`[9]
-  21. `batotchuongxanhdo_2x1`[2] → `noicachua_3x3`[9] ⇒ `noicachuaot_3x3`[9]
-  22. `londaudomo_1x1`[1] → `noiot_3x3`[9] ⇒ `noidauot_3x3`[9]
-  23. `loncachuamo01_1x1`[1] → `noiot_3x3`[9] ⇒ `noicachuaot_3x3`[9]
-  24. `batotchuongxanhdo_2x1`[2] → `noithitcachua_3x3`[9] ⇒ `noithitcachuaot_3x3`[9]
-  25. `loncachuamo01_1x1`[1] → `noithitot_3x3`[9] ⇒ `noithitcachuaot_3x3`[9]
-  26. `diatthitbobam_2x1`[2] → `noidaucachua_3x3`[9] ⇒ `noithitdaucachua_3x3`[9]
-  27. `batotchuongxanhdo_2x1`[2] → `noidaucachua_3x3`[9] ⇒ `noidaucachuaot_3x3`[9]
-  28. `diatthitbobam_2x1`[2] → `noidauot_3x3`[9] ⇒ `noithitdauot_3x3`[9]
-  29. `loncachuamo01_1x1`[1] → `noidauot_3x3`[9] ⇒ `noidaucachuaot_3x3`[9]
-  30. `diatthitbobam_2x1`[2] → `noicachuaot_3x3`[9] ⇒ `noithitcachuaot_3x3`[9]
-  31. `londaudomo_1x1`[1] → `noicachuaot_3x3`[9] ⇒ `noidaucachuaot_3x3`[9]
-  32. `londaudomo_1x1`[1] → `noithitcachuaot_3x3`[9] ⇒ `noichilli_3x3`[9]
-- **Lời giải (4 lần ghép, 65 trạng thái khả dĩ):**
-  1. #1: kéo `diatthitbobam_2x1` lên `noigangnuocsoi_3x3`
-  2. #5: kéo `londaudomo_1x1` lên `noithit_3x3`
-  3. #11: kéo `loncachuamo01_1x1` lên `noithitdau_3x3`
-  4. #15: kéo `batotchuongxanhdo_2x1` lên `noithitdaucachua_3x3`
-  → còn 1 món lên bảng: `noichilli_3x3`[9] — 9/9 ô (khít)
+- **Bảng:** 20 ô — Grid_1 5x4 (bếp lửa đá chữ nhật có vỉ)
+- **Khay 8x5:** `noigangnuocsoi_3x3`[9], `londaudomo_1x1`[1], `loncachuamo01_1x1`[1], `batotchuongxanhdo_2x1`[2], `diatthitbobam_2x1`[2], `chaogangtrong_2x2`[4], `botngo_2x1`[2], `bo_1x1`[1], `quexienkeo_2x1`[2], `keodeo_1x1`[1], `banhquy_1x1`[1], `amcaphe_2x1`[2], `goicaphe_1x1`[1], `chongbatmen_3x1`[3]  → tổng 32 ô
+- **Công thức (37, một chiều, reskin Neat Pack 2026-12-16):**
+  - Nồi chili (giữ nguyên 32 luật cũ): đậu, cà chua, ớt chuông, thịt bò băm thả vào `noigangnuocsoi_3x3` theo thứ tự tuỳ ý, qua 14 nồi trung gian ⇒ `noichilli_3x3`
+  - `botngo_2x1` → `chaogangtrong_2x2` ⇒ `chaobanhngo_2x2`; `bo_1x1` → `chaobanhngo_2x2` ⇒ `banhngophetbo_2x2`
+  - `keodeo_1x1` → `quexienkeo_2x1` ⇒ `xienkeodeo_2x1`; `banhquy_1x1` → `xienkeodeo_2x1` ⇒ `smores_2x1`
+  - `goicaphe_1x1` → `amcaphe_2x1` ⇒ `amcapheday_2x1`
+- **Lời giải (9 lần ghép, 14 bước):** đậu → cà chua → ớt → thịt vào nồi; bột ngô → bơ; kẹo dẻo → bánh quy; cà phê
+  → 5 món lên bảng: `noichilli_3x3`[9], `banhngophetbo_2x2`[4], `smores_2x1`[2], `amcapheday_2x1`[2], `chongbatmen_3x1`[3] — 20/20 ô (khít)
 
 ## L129 · eventgift-a — "Event Gift A" (Event Gift)
 - **Bảng:** 12 ô — Grid_1 4x3

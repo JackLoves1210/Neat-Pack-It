@@ -88,3 +88,7 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 08:06 | 0db701d4 | 0 | L41=win | 0/0 | Tools/out/playtest_20261216_0806_*.png | L178 Meal Prep Sunday: level mới, 9 ghép, tủ lavender 2 kệ + 2 ngăn kéo |
 | 2026-12-16 08:11 | 0db701d4 | 0 | L42=win | 0/0 | Tools/out/playtest_20261216_0811_*.png | L179 Party Fridge: level mới, 10 ghép, tủ mát teal 2 kệ 6x2 |
 | 2026-12-16 08:52 | 0d7a8577 | 0 | L37=win L38=win L39=win L40=win L41=win L42=win | 0/0 | Tools/out/playtest_20261216_0852_*.png | Chapter 7 sau merge main (thùng rác, PuzzleBoardView mới) |
+| 2026-12-16 09:21 | a583bc89 | 0 | L43=win | 0/0 | Tools/out/playtest_20261216_0921_*.png | L125 Campfire Feast: reskin Neat Pack, 5 ghép, bếp chiên công cụ 2 lượt, khay 5x4 |
+| 2026-12-16 09:33 | a583bc89 | 0 | L44=win | 0/0 | Tools/out/playtest_20261216_0933_*.png | L126 Riverside BBQ: reskin Neat Pack, 6 ghép, vỉ nướng khoá trên bảng 3 lượt |
+| 2026-12-16 09:51 | a583bc89 | 0 | L45=win | 0/0 | Tools/out/playtest_20261216_0951_*.png | L127 Crispy Bites: reskin Neat Pack, 7 ghép, dao 2 lượt + nồi chiên khoá 2 lượt, khay 4x4 |
+| 2026-12-16 10:08 | a583bc89 | 0 | L46=win | 0/0 | Tools/out/playtest_20261216_1008_*.png | L128 Cozy Stew: reskin Neat Pack, 9 ghép, nồi chili thứ tự tuỳ ý + bánh ngô, s'mores, cà phê, bếp lửa 5x4 |
