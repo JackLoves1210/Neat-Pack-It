@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sprite": "Decor_17_6",
+      "x": -0.365,
+      "y": 0.58,
+      "width": 0.235,
+      "rotation": -5,
+      "front": true,
+      "order": 0
+    },
+    {
+      "sprite": "Decor_17_2",
+      "x": -0.11,
+      "y": 0.57,
+      "width": 0.134,
+      "rotation": 0,
+      "front": true,
+      "order": 1
+    },
+    {
+      "sprite": "Decor_17_3",
+      "x": 0.1,
+      "y": 0.57,
+      "width": 0.135,
+      "rotation": 0,
+      "front": true,
+      "order": 2
+    },
+    {
+      "sprite": "Decor_17_7",
+      "x": 0.36,
+      "y": 0.57,
+      "width": 0.207,
+      "rotation": 6,
+      "front": true,
+      "order": 3
+    },
+    {
+      "sprite": "Decor_17_4",
+      "x": -0.25,
+      "y": -0.64,
+      "width": 0.093,
+      "rotation": 10,
+      "front": true,
+      "order": 4
+    },
+    {
+      "sprite": "Decor_17_5",
+      "x": 0.22,
+      "y": -0.64,
+      "width": 0.191,
+      "rotation": -4,
+      "front": true,
+      "order": 5
+    }
+  ]
+}

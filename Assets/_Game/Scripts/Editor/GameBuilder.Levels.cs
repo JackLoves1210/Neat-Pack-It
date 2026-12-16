@@ -578,7 +578,11 @@ public static partial class GameBuilder
             foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75, 0f));   // dưới đồ trang trí lúc thắng (-70)
             foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0f));
             foreach (var kv in ov.ghostDecor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0.5f));
-            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, 0f));
+            foreach (var kv in ov.overlays)
+            {
+                float ghost = model.stageId == "asiahotpot-a" && kv.Key == "noilau" ? 0.5f : 0f;
+                layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, ghost));
+            }
             string levelDir = art.container != null
                 ? Path.GetDirectoryName(Path.GetDirectoryName(AssetDatabase.GetAssetPath(art.container))).Replace('\\', '/')
                 : null;
@@ -647,6 +651,12 @@ public static partial class GameBuilder
     /// món treo thêm "swing" (độ đung đưa) và "hookX"/"hookY" (điểm móc trong ảnh, tỉ lệ từ góc dưới-trái; mặc định 0.5/0.95),
     /// toạ độ / bề rộng theo bề ngang thân hộp, gốc = tâm hộp. Không có file thì trả rỗng (dùng winDecor tự rải).
     /// </summary>
+    internal static Sprite LoadFixedDecorSprite(string dir, string name)
+    {
+        var sprite = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{FixedDecorDir}/{name}.png");
+        return sprite != null ? sprite : AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/4_trang_tri_khi_thang/{name}.png");
+    }
+
     static LevelArtSO.FixedDecor[] LoadFixedDecor(string dir)
     {
         string path = dir != null ? $"{dir}/{FixedDecorDir}/decor_layout.json" : null;
@@ -656,7 +666,7 @@ public static partial class GameBuilder
         if (file?.items != null)
             foreach (var it in file.items)
             {
-                var s = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{FixedDecorDir}/{it.sprite}.png");
+                var s = LoadFixedDecorSprite(dir, it.sprite);
                 if (s == null) { Debug.LogWarning($"[{GameInfo.Name}] {path}: thiếu sprite '{it.sprite}'"); continue; }
                 list.Add(new LevelArtSO.FixedDecor
                 {

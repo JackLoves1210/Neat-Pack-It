@@ -183,10 +183,17 @@ public class PuzzleBoardView : MonoBehaviour
         if (IsBaked)
         {
             foreach (var a in anchors) if (a.origin != null) origins[a.gridId] = a.origin;
+            foreach (var (overlay, visual) in OverlayViews())
+            {
+                ApplyOverlayLayout(overlay, visual, art.containerWidth / art.container.bounds.size.x);
+                ApplyOverlayReveal(overlay, visual.gameObject);
+            }
             foreach (var g in Rules.Grids.Values)
                 if (!origins.ContainsKey(g.Id)) Debug.LogError($"[Puzzle] Scene level thiếu anchor lưới {g.Id}", this);
         }
         else BuildStage(art);
+        foreach (var decor in GetComponentsInChildren<WinRevealDecor>(false))
+            if (decor.enabled) decor.ResetOpacity();
         TightenTray();
         foreach (var g in Rules.Grids.Values) BuildGridCells(g);
         foreach (var b in Rules.Blocks.Values) CreateView(b).PopIn();
@@ -288,8 +295,8 @@ public class PuzzleBoardView : MonoBehaviour
                 {
                     if (o.sprite == null) continue;
                     var ov = NewStatic(o.sprite.name, o.sprite, o.sortingOrder, o.center);
-                    ov.transform.localScale = Vector3.one * k * (o.scale > 0f ? o.scale : 1f);
-                    if (o.ghostAlpha > 0f) ov.gameObject.AddComponent<WinRevealDecor>().ghostAlpha = o.ghostAlpha;
+                    ApplyOverlayLayout(o, ov.transform, k);
+                    ApplyOverlayReveal(o, ov.gameObject);
                 }
             }
         }
@@ -321,6 +328,52 @@ public class PuzzleBoardView : MonoBehaviour
                 panel.size = size + new Vector2(0.5f, 0.5f);
             }
         }
+    }
+
+    public IEnumerable<(LevelArtSO.Overlay overlay, Transform visual)> OverlayViews()
+    {
+        if (Art == null || Art.container == null || Art.overlays == null) yield break;
+        var matched = new HashSet<Transform>();
+        foreach (var overlay in Art.overlays)
+        {
+            if (overlay == null || overlay.sprite == null) continue;
+            foreach (Transform child in transform)
+            {
+                if (child.name != overlay.sprite.name || matched.Contains(child)) continue;
+                if (!child.TryGetComponent<SpriteRenderer>(out var renderer) || renderer.sprite != overlay.sprite) continue;
+                matched.Add(child);
+                yield return (overlay, child);
+                break;
+            }
+        }
+    }
+
+    static void ApplyOverlayReveal(LevelArtSO.Overlay overlay, GameObject visual)
+    {
+        var reveal = visual.GetComponent<WinRevealDecor>();
+        if (overlay.revealOnWin || overlay.ghostAlpha > 0f)
+        {
+            if (reveal == null) reveal = visual.AddComponent<WinRevealDecor>();
+            reveal.ghostAlpha = Mathf.Clamp01(overlay.ghostAlpha);
+            reveal.enabled = true;
+            reveal.ResetOpacity();
+        }
+        else if (reveal != null)
+        {
+            reveal.enabled = false;
+            var renderer = visual.GetComponent<SpriteRenderer>();
+            var color = renderer.color;
+            color.a = 1f;
+            renderer.color = color;
+        }
+    }
+
+    static void ApplyOverlayLayout(LevelArtSO.Overlay overlay, Transform visual, float factor)
+    {
+        float x = overlay.scale > 0f ? overlay.scale : 1f;
+        float y = overlay.scaleY > 0f ? overlay.scaleY : x;
+        visual.position = new Vector3(overlay.center.x, overlay.center.y, visual.position.z);
+        visual.localScale = new Vector3(factor * x, factor * y, factor * x);
     }
 
     SpriteRenderer NewStatic(string name, Sprite sprite, int order, Vector2 pos)
@@ -578,7 +631,7 @@ public class PuzzleBoardView : MonoBehaviour
         HideHint();   // người chơi bắt đầu thao tác: tắt gợi ý
         var v = ViewAt(world);
         if (v == null) return;
-        if (Rules.Blocks[v.Uid].Locked) { ShakeNo(v); return; }   // thiết bị cố định: không nhấc lên được
+        if (Rules.Blocks[v.Uid].Locked) return;
         held = v;
         pressed = true;
         dragging = false;
@@ -1352,7 +1405,7 @@ public class PuzzleBoardView : MonoBehaviour
             seq.Append(knife.transform.DOMove(Pivot(to, angle + 5f, 0f), seconds).SetEase(Ease.InOutSine));
             seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, angle + 5f), seconds).SetEase(Ease.InOutSine));
             // Contact feedback halfway along the cut, not a generic flash after the movement.
-            seq.InsertCallback(seq.Duration(false) - seconds * 0.45f, () => KnifeCutFeedback(Vector3.Lerp(from, to, 0.55f)));
+            seq.InsertCallback(seq.Duration(false) - seconds * 0.45f, () => PlayContactSparkle(Vector3.Lerp(from, to, 0.55f)));
             Recover(to, angle - 14f);
         }
 
@@ -1363,7 +1416,7 @@ public class PuzzleBoardView : MonoBehaviour
                 Vector3 point = center + axis * Mathf.Lerp(-spread, spread, i / (float)(count - 1));
                 Aim(point, 112f);
                 Land(point, 132f, 0.065f, new Vector3(1.06f, 0.92f, 1f));
-                seq.AppendCallback(() => KnifeCutFeedback(point));
+                seq.AppendCallback(() => PlayContactSparkle(point));
                 Recover(point, 112f, 0.06f);
             }
         }
@@ -1397,7 +1450,7 @@ public class PuzzleBoardView : MonoBehaviour
                     Land(point, 125f, 0.075f, new Vector3(1.02f, 0.97f, 1f));
                     seq.Append(knife.transform.DOMove(Pivot(point + Vector3.up * h * 0.055f, 154f, 0f), 0.11f).SetEase(Ease.InOutSine));
                     seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, 154f), 0.11f).SetEase(Ease.InOutSine));
-                    seq.AppendCallback(() => KnifeCutFeedback(point));
+                    seq.AppendCallback(() => PlayContactSparkle(point));
                     Recover(point, 112f);
                 }
                 break;
@@ -1424,9 +1477,9 @@ public class PuzzleBoardView : MonoBehaviour
         return seq.Duration(false);
     }
 
-    void KnifeCutFeedback(Vector3 point)
+    void PlayContactSparkle(Vector3 point)
     {
-        // Reuse the soft placement sound and small pooled sparkle, not a large merge flash at every cut.
+        // Small, pooled feedback for a precise contact point.
         SoundManager.Play(SFXType.Place);
         if (fxSparkleSprite == null) return;
         var sp = GetFx(fxSparkleSprite, 66);
@@ -1467,7 +1520,7 @@ public class PuzzleBoardView : MonoBehaviour
             case "othiem_1x1":
             case "toibam_1x1":
             case "otxanh_1x1": return HotpotMergeAction.Garnish;
-            case "boicaicuc_1x2" when target == "chaururau_2x2": return HotpotMergeAction.Wash;
+            case "boicaicuc_1x2" when target == "chaururau_2x2" && Art.stageId != "asiahotpot-b": return HotpotMergeAction.Wash;
             case "keobep_1x2": return HotpotMergeAction.Scissors;
             case "muichanh_1x1":
             case "chanhcat_1x1": return HotpotMergeAction.Squeeze;
@@ -1601,8 +1654,11 @@ public class PuzzleBoardView : MonoBehaviour
                     seq.AppendCallback(Tap);
                     Move(raised, -8f, 1f, 0.07f); ResetTarget(0.07f);
                 }
-                seq.AppendCallback(() => { HotpotDrops(raised - Vector3.up * Pitch * 0.12f, liquid, egg, 3, 0.19f); HotpotRipple(liquid, w * 0.65f, new Color(1f, .92f, .45f, .65f)); });
-                Move(liquid + Vector3.up * Pitch * 0.12f, -36f, 0.62f, 0.16f, Ease.InSine);
+                Vector3 crack = raised - Vector3.up * (Pitch * 0.12f);
+                seq.AppendCallback(() => HotpotDrops(crack, liquid, egg, 3, 0.19f));
+                Move(crack, -34f, 0.84f, 0.14f, Ease.OutSine);
+                seq.Join(source.sprite.DOFade(0f, 0.14f).SetEase(Ease.InSine));
+                seq.AppendCallback(() => HotpotRipple(liquid, w * 0.65f, new Color(1f, .92f, .45f, .65f)));
                 break;
             }
             case HotpotMergeAction.Grind:
@@ -1713,7 +1769,7 @@ public class PuzzleBoardView : MonoBehaviour
                     seq.Join(source.transform.DORotate(new Vector3(0f,0f,135f),.075f).SetEase(Ease.InQuad));
                     // Squeeze the handle silhouette on each snip, then spring open.
                     seq.Join(source.transform.DOScale(new Vector3(.80f,1.04f,1f)*source.BaseScale,.075f));
-                    seq.AppendCallback(() => KnifeCutFeedback(contact));
+                    seq.AppendCallback(() => PlayContactSparkle(contact));
                     Move(contact+offset+Vector3.up*Pitch*.10f,112f,1f,.08f);
                 }
                 break;
@@ -1727,7 +1783,7 @@ public class PuzzleBoardView : MonoBehaviour
                     Vector3 contact = At(i==0?-.12f:.12f,i==0?.12f:-.12f);
                     Move(contact+offset+Vector3.up*Pitch*.17f,140f,1f,i==0?.13f:.07f);
                     Move(contact+offset,140f,.92f,.10f,Ease.InQuad); PulseTarget(1.03f,.96f,.10f);
-                    seq.AppendCallback(() => KnifeCutFeedback(contact));
+                    seq.AppendCallback(() => PlayContactSparkle(contact));
                     Move(contact+offset+Vector3.up*Pitch*.14f,128f,1f,.07f); ResetTarget(.07f);
                 }
                 break;
@@ -1740,7 +1796,7 @@ public class PuzzleBoardView : MonoBehaviour
                 {
                     Move(blade, i%2==0?3f:-3f, .82f-i*.11f, .08f,Ease.InQuad);
                     seq.Join(target.transform.DORotate(new Vector3(0f,0f,i%2==0?2.5f:-2.5f),.08f));
-                    seq.AppendCallback(() => KnifeCutFeedback(blade));
+                    seq.AppendCallback(() => PlayContactSparkle(blade));
                     Move(tray, 0f, .81f-i*.11f, .065f);
                     seq.Join(target.transform.DORotate(Vector3.zero,.065f));
                 }
@@ -1760,6 +1816,75 @@ public class PuzzleBoardView : MonoBehaviour
         return seq.Duration(false);
     }
 
+    void PlayMemoryCardInsert(BlockView card, BlockView tray)
+    {
+        busyCount++;
+        views.Remove(card.Uid);
+        views.Remove(tray.Uid);
+        pendingKnifeInputs.Add(card);
+        pendingKnifeInputs.Add(tray);
+        card.transform.DOKill();
+        tray.transform.DOKill();
+        tray.transform.localScale = Vector3.one * tray.BaseScale;
+        tray.transform.localRotation = Quaternion.identity;
+        card.SetOrder(65);
+
+        // Slot centers measured on the 600 x 200 tray sprites, from the lower left.
+        float slotX = tray.Def.Id == "khaydungthenho1_3x1" ? 0.503f : 0.854f;
+        var trayBounds = tray.sprite.sprite.bounds;
+        Vector3 slot = tray.sprite.transform.TransformPoint(new Vector3(
+            Mathf.Lerp(trayBounds.min.x, trayBounds.max.x, slotX),
+            Mathf.Lerp(trayBounds.min.y, trayBounds.max.y, 0.508f), 0f));
+        // The visible card occupies 74% of the loose card sprite's width.
+        float seatedScale = card.BaseScale * (tray.sprite.bounds.size.x * 0.136f) /
+            (card.sprite.sprite.bounds.size.x * card.BaseScale * 0.74f);
+        Vector3 seatedPosition = slot - (Vector3)card.ArtOffset * (seatedScale / card.BaseScale);
+        Vector3 hover = seatedPosition + Vector3.up * (0.24f * Pitch);
+
+        var seq = DOTween.Sequence().SetTarget(this);
+        seq.Append(card.transform.DOMove(hover, 0.23f).SetEase(Ease.OutCubic));
+        seq.Join(card.transform.DOScale(seatedScale, 0.23f).SetEase(Ease.OutCubic));
+        seq.Join(card.transform.DOLocalRotate(new Vector3(0f, 0f, -9f), 0.15f).SetEase(Ease.OutSine));
+        seq.Append(card.transform.DOMove(seatedPosition, 0.13f).SetEase(Ease.InQuad));
+        seq.Join(card.transform.DOLocalRotate(Vector3.zero, 0.13f).SetEase(Ease.OutQuad));
+
+        float landing = seq.Duration(false);
+        seq.AppendCallback(() =>
+        {
+            ReleaseKnifeInput(card);
+            ReleaseKnifeInput(tray);
+            PlayContactSparkle(slot + Vector3.up * (0.12f * Pitch));
+        });
+        foreach (var e in events)
+        {
+            if (e.Type == PuzzleRules.EventType.Removed) continue;
+            var block = Rules.Blocks[e.Uid];
+            Vector3 destination = BlockCenter(block.GridId, block.Pos, block.Def);
+            if (e.Type == PuzzleRules.EventType.Moved)
+            {
+                if (views.TryGetValue(e.Uid, out var moved))
+                    seq.Insert(landing, moved.MoveTo(destination, snapDuration));
+                continue;
+            }
+
+            var result = CreateView(block);
+            result.transform.position = tray.transform.position;
+            result.sprite.color = Color.clear;
+            seq.InsertCallback(landing, () => result.sprite.color = Color.white);
+            if ((destination - result.transform.position).sqrMagnitude > 0.0001f)
+                seq.Insert(landing, result.transform.DOMove(destination, snapDuration).SetEase(Ease.OutQuad));
+            if (block.Def.Id == "khaydungthenhodong_3x1")
+                seq.Insert(landing, result.transform.DOPunchRotation(new Vector3(0f, 0f, 3f), 0.24f, 5, 0.55f));
+        }
+
+        seq.InsertCallback(landing, () => OnMerged?.Invoke());
+        seq.OnComplete(() =>
+        {
+            busyCount--;
+            if (Rules.IsWin) OnWin?.Invoke();
+        });
+    }
+
     /// <summary>
     /// Ghép (~0.75s, bản nhẹ nhàng): món kéo TRÔI vào món đích (ease mềm, xoay ít, thu nhỏ vừa) trong lúc món đích nén nhẹ
     /// -> chạm: quầng sáng dịu + vài hạt lấp lánh trôi chậm -> món đích phồng nhẹ rồi tan -> món mới nở ra êm (vượt cỡ ít, đung đưa nhẹ).
@@ -1767,6 +1892,18 @@ public class PuzzleBoardView : MonoBehaviour
     /// </summary>
     void PlayCombine(BlockView dragged, BlockView target)
     {
+        if (Art != null && Art.stageId == "kitpack-c")
+        {
+            var card = dragged.Def.Id == "thenho_1x1" ? dragged : target;
+            var tray = card == dragged ? target : dragged;
+            if (card.Def.Id == "thenho_1x1" && card.sprite.sprite != null && tray.sprite.sprite != null &&
+                (tray.Def.Id == "khaydungthenho1_3x1" || tray.Def.Id == "khaydungthenho2_3x1"))
+            {
+                PlayMemoryCardInsert(card, tray);
+                return;
+            }
+        }
+
         busyCount++;
         Vector3 center = target.transform.position;
         float size = Mathf.Max(FootprintSize(target), FootprintSize(dragged));
@@ -1774,6 +1911,8 @@ public class PuzzleBoardView : MonoBehaviour
         bool knifeCut = IsHotpotKnife(dragged);
         var specialAction = GetHotpotMergeAction(dragged.Def.Id, target.Def.Id);
         bool special = knifeCut || specialAction != HotpotMergeAction.None;
+        bool peelCorn = knifeCut && target.Def.Id == "bapngonguyenla_1x2";
+        bool crackEgg = specialAction == HotpotMergeAction.EggCrack;
 
         // Công cụ giữ lại (GDD 2.3): block vẫn còn trong Rules sau TryCombine.
         bool keepDrag = Rules.Blocks.ContainsKey(dragged.Uid);
@@ -1834,8 +1973,9 @@ public class PuzzleBoardView : MonoBehaviour
         }
         else
         {
-            seq.Append(target.transform.DOScale(target.BaseScale * 1.1f, 0.16f).SetEase(Ease.OutSine));
-            seq.Join(target.sprite.DOFade(0f, 0.16f));
+            float fadeTime = peelCorn || crackEgg ? 0.09f : 0.16f;
+            seq.Append(target.transform.DOScale(target.BaseScale * 1.1f, fadeTime).SetEase(Ease.OutSine));
+            seq.Join(target.sprite.DOFade(0f, fadeTime));
             seq.AppendCallback(() => ReleaseKnifeInput(target));
         }
 
@@ -1860,7 +2000,27 @@ public class PuzzleBoardView : MonoBehaviour
             bool inPlace = (dest - center).sqrMagnitude < 0.01f;
             v.SetOrder(62);
             int finalOrder = OrderFor(b);
-            if (inPlace)
+            bool husk = peelCorn && b.Def.Id == "lango_2x1";
+            bool shell = crackEgg && b.Def.Id == "votrungrac_1x1";
+            if (husk || shell)
+            {
+                Vector3 towardSlot = dest - center;
+                float side = towardSlot.x < 0f ? -1f : 1f;
+                Vector3 split = center + (husk
+                    ? new Vector3(side * 0.32f, -0.15f, 0f)
+                    : new Vector3(0.27f, 0.43f, 0f)) * Pitch;
+                t.position = split;
+                t.localRotation = Quaternion.Euler(0f, 0f, -side * (husk ? 20f : 30f));
+                seq.Insert(spawnAt, t.DOJump(dest, Pitch * (husk ? 0.28f : 0.40f), 1, 0.32f).SetEase(Ease.OutQuad));
+                seq.Insert(spawnAt, t.DOScale(v.BaseScale, 0.18f).SetEase(Ease.OutQuad));
+                seq.Insert(spawnAt, t.DOLocalRotate(Vector3.zero, 0.32f).SetEase(Ease.OutQuad));
+            }
+            else if ((peelCorn || crackEgg) && inPlace)
+            {
+                seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.06f, 0.12f).SetEase(Ease.OutQuad));
+                seq.Insert(spawnAt + 0.12f, t.DOScale(v.BaseScale, 0.14f).SetEase(Ease.OutSine));
+            }
+            else if (inPlace)
             {
                 seq.Insert(spawnAt, t.DOScale(v.BaseScale * 1.08f, 0.24f).SetEase(Ease.OutSine));
                 seq.Insert(spawnAt + 0.24f, t.DOScale(v.BaseScale, 0.26f).SetEase(Ease.InOutSine));

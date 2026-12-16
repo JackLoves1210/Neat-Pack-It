@@ -221,7 +221,9 @@ public class EndingDecorEditor : EditorWindow
             {
                 string dir = Path.GetDirectoryName(AssetDatabase.GetAssetPath(f.sprite)).Replace('\\', '/');
                 string p = $"{dir}/{JsonName}";
-                return File.Exists(p) ? p : null;
+                if (File.Exists(p)) return p;
+                p = $"{Path.GetDirectoryName(dir)}/4b_trang_tri_gan_hop/{JsonName}";
+                if (File.Exists(p)) return p;
             }
         return null;
     }
@@ -244,9 +246,16 @@ public class EndingDecorEditor : EditorWindow
 
         // Món thứ k trong winDecorFixed = món thứ k trong json có ảnh (Build bỏ qua món thiếu ảnh).
         string dir = Path.GetDirectoryName(path).Replace('\\', '/');
+        string levelDir = Path.GetDirectoryName(dir).Replace('\\', '/');
         var map = new List<int>();
+        var sprites = new List<Sprite>();
         for (int i = 0; i < file.items.Length; i++)
-            if (File.Exists($"{dir}/{file.items[i].sprite}.png")) map.Add(i);
+        {
+            var sprite = GameBuilder.LoadFixedDecorSprite(levelDir, file.items[i].sprite);
+            if (sprite == null) continue;
+            map.Add(i);
+            sprites.Add(sprite);
+        }
         if (map.Count != art.winDecorFixed.Length)
         {
             return "decor_layout.json đã khác LevelArt (số món không khớp). Build Game lại rồi chỉnh.";
@@ -254,7 +263,7 @@ public class EndingDecorEditor : EditorWindow
         for (int k = 0; k < map.Count; k++)
         {
             var f = art.winDecorFixed[k];
-            if (f == null || f.sprite == null || f.sprite.name != file.items[map[k]].sprite)
+            if (f == null || f.sprite != sprites[k])
             {
                 return $"Món {k} trong json ({file.items[map[k]].sprite}) khác LevelArt. Build Game lại rồi chỉnh.";
             }

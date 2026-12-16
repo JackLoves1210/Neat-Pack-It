@@ -16,13 +16,13 @@ MonoBehaviour:
   items:
   - defId: cabasanguyencon_3x1
     sprite: {fileID: 21300000, guid: 77e1365f9b41bfd40a06de9b9bfb21f2, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.05
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: dauphunonnguyen_2x1
     sprite: {fileID: 21300000, guid: 32e06aed9cd5c154dac25c4fd7316932, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 0.9
     offset: {x: 0, y: 0}
   - defId: daocanngan_1x2
     sprite: {fileID: 21300000, guid: 0a52cd860402a8d47856a2f1fda229cb, type: 3}
@@ -41,33 +41,33 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diatomsong_1x2
     sprite: {fileID: 21300000, guid: db338a9f3912fb647a9275dcbc8433ff, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.05
+    scaleY: 1.2
+    offset: {x: 0, y: 0.15}
   - defId: diasodiepnguyenvo_1x2
     sprite: {fileID: 21300000, guid: aeda6e68aa388e349bb058c81d4a3c2f, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.05
+    scaleY: 1.2
+    offset: {x: 0, y: 0.15}
   - defId: dianamhuong_2x1
     sprite: {fileID: 21300000, guid: e6fa0b352ae738048a8fea4270cf1a7d, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: diarausong_2x1
     sprite: {fileID: 21300000, guid: c3c953c67534b314fb3cc69cebfa2a1f, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 0.03}
   - defId: diacabasathailat_2x2
     sprite: {fileID: 21300000, guid: c5177187174f54c458ab26ef8c38e885, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.25}
   - defId: dauxuongca_1x1
     sprite: {fileID: 21300000, guid: 7a04b4a31e744ea4e8bde0a9d697bdd9, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.2
+    scaleY: 1.2
     offset: {x: 0, y: 0}
   - defId: dauphunoncat_2x1
     sprite: {fileID: 21300000, guid: 45c33f8932141fe418117850a50a8d30, type: 3}
@@ -81,14 +81,14 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: vogoivientha_1x1
     sprite: {fileID: 21300000, guid: 5412cfee3d211054ab34b4dd333018c3, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: boinamkimcham_1x2
     sprite: {fileID: 21300000, guid: a342d54f27fe48419456d493440d5ca7, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.15
+    offset: {x: 0, y: 0.25}
   - defId: dianamkimcham_2x1
     sprite: {fileID: 21300000, guid: fe554629b63841fea2005bb9d3141a2d, type: 3}
     scale: 1
@@ -101,13 +101,13 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: toibam_1x1
     sprite: {fileID: 21300000, guid: cc7a3f97f94d46b2a3a069f8326b4cc3, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: batxidau_1x1
     sprite: {fileID: 21300000, guid: 75349c60a6094573a4216303cf3c15bc, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: batnuocchamtoi_1x1
     sprite: {fileID: 21300000, guid: 80a41b20a7f542f498f5b70964ee4d83, type: 3}
@@ -116,8 +116,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diatrungcut_1x1
     sprite: {fileID: 21300000, guid: 8e8649842a59480484e027c97f474e0d, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: quexien_1x2
     sprite: {fileID: 21300000, guid: 25ad4212cebc4d1c91149338036c0d1f, type: 3}

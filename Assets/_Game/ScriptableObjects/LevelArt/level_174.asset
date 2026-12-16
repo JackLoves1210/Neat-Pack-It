@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 15cf4bcf2a398b147b5e4c4f1e19359d, type: 2}
   stageId: asiahotpot-e
+  gameplayLift: 0.022
   background: {fileID: 21300000, guid: 2493d9d38e4940a99889864db7b3954b, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: e62e2899b05a4ec6b02fa402a35882a2, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: 0, y: 5.926039}
     sortingOrder: 40
     scale: 0.7
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.1
   cellGap: 0.04
   grids:
@@ -88,7 +91,48 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 50e5e820b02247ec9dbf70063491a572, type: 3}
   - {fileID: 21300000, guid: 29e3c604702a4a87bc560b0f198e5228, type: 3}
   - {fileID: 21300000, guid: d75b027e1c8644b8a28ecc7cc1079fe3, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 8d02c5dcdad9474a913fcf60f4f43b96, type: 3}
+    pos: {x: -0.298, y: 0.474}
+    width: 0.233
+    rotation: -9
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 50e5e820b02247ec9dbf70063491a572, type: 3}
+    pos: {x: 0.274, y: 0.474}
+    width: 0.175
+    rotation: 8
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 25bbf7f0fbe545c99c285968423381c2, type: 3}
+    pos: {x: -0.267, y: -0.404}
+    width: 0.201
+    rotation: 2
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 8eebe7bcd989440e94be3e8482c7acd4, type: 3}
+    pos: {x: 0.376, y: -0.353}
+    width: 0.272
+    rotation: -16
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 29e3c604702a4a87bc560b0f198e5228, type: 3}
+    pos: {x: 0.007, y: -0.406}
+    width: 0.2
+    rotation: 4
+    front: 1
+    order: 4
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

@@ -103,7 +103,24 @@ MonoBehaviour:
   winDecor:
   - {fileID: 21300000, guid: 76603c59339b92448a10d0477b6d0896, type: 3}
   - {fileID: 21300000, guid: 856ed82d897f5c24bb7206f95b6ee35d, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 76603c59339b92448a10d0477b6d0896, type: 3}
+    pos: {x: -0.1018, y: 0.5064}
+    width: 0.23
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 856ed82d897f5c24bb7206f95b6ee35d, type: 3}
+    pos: {x: 0.135, y: 0.5304}
+    width: 0.1636
+    rotation: 0
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 1
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

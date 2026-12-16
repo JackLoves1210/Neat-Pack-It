@@ -12,7 +12,9 @@ public class WinRevealDecor : MonoBehaviour
 
     SpriteRenderer sr;
 
-    void OnEnable()
+    void OnEnable() => ResetOpacity();
+
+    public void ResetOpacity()
     {
         sr = GetComponent<SpriteRenderer>();
         sr.DOKill();
@@ -34,6 +36,7 @@ public class WinRevealDecor : MonoBehaviour
 
     public static void RevealAll(float duration)
     {
-        foreach (var d in FindObjectsByType<WinRevealDecor>(FindObjectsSortMode.None)) d.Reveal(duration);
+        foreach (var d in FindObjectsByType<WinRevealDecor>(FindObjectsSortMode.None))
+            if (d.isActiveAndEnabled) d.Reveal(duration);
     }
 }

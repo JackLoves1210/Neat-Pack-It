@@ -5,7 +5,12 @@
       "id": "Grid_1",
       "width": 4,
       "height": 4,
-      "inactive": []
+      "inactive": [
+        "1,1",
+        "1,2",
+        "2,1",
+        "2,2"
+      ]
     },
     {
       "id": "inventory",
@@ -39,20 +44,6 @@
     {
       "id": "sotottieucay_1x1",
       "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "diabovien_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "diathanhcua_2x1",
-      "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -207,18 +198,6 @@
       "y": 1
     },
     {
-      "def": "diabovien_2x1",
-      "grid": "inventory",
-      "x": 3,
-      "y": 2
-    },
-    {
-      "def": "diathanhcua_2x1",
-      "grid": "inventory",
-      "x": 1,
-      "y": 1
-    },
-    {
       "def": "diabapbothailat_1x2",
       "grid": "inventory",
       "x": 5,
@@ -361,11 +340,9 @@
     "discard:nhieuvohau_1x1",
     "place:diabaduiga_2x1@Grid_1:0,3",
     "place:diarauxanh_2x1@Grid_1:2,3",
-    "place:diabovien_2x1@Grid_1:0,2",
-    "place:diathanhcua_2x1@Grid_1:2,2",
-    "place:diabapbouopsotcay_1x2@Grid_1:0,0",
-    "place:diahautachvotren1_1x2@Grid_1:1,0",
-    "place:diatomboc_2x1@Grid_1:2,1",
+    "place:diabapbouopsotcay_1x2@Grid_1:0,1",
+    "place:diahautachvotren1_1x2@Grid_1:3,1",
+    "place:diatomboc_2x1@Grid_1:0,0",
     "place:batmuoiotxanh_1x1@Grid_1:2,0",
     "place:diangobaby_1x1@Grid_1:3,0"
   ]

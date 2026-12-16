@@ -773,12 +773,16 @@ public static partial class GameBuilder
         UseHandDrawnPanel(panel.GetComponent<Image>(), "popup_lose_panel");
 
         TitleRibbon(panel, "title", "Time's Up!", TopCenter, new Vector2(0, -8), 560f);
+        ui.btnClose = ArtButton(panel, "btn-close", ctx.btnClose, TopRight, new Vector2(-18, -22), 0.85f, ctx, null, out _);
         var art = UI(ctx, dir + "lose_timeup_art.png");
-        ArtImage(panel, "timeup", art, TopCenter, new Vector2(0, -300), 0.55f * 880f / art.rect.width);
+        ArtImage(panel, "timeup", art, TopCenter, new Vector2(0, -245), 0.45f * 880f / art.rect.width);
         ui.levelText = null;
-        ui.reasonText = Txt(panel, "reason", "Out of time!", 66, ColText, new Vector2(0, -575), new Vector2(760, 90),
+        ui.reasonText = Txt(panel, "reason", "Out of time!", 62, ColText, new Vector2(0, -455), new Vector2(760, 80),
             FontStyles.Bold, TopCenter);
 
+        ui.btnRevive = PillButton(panel, "btn-revive", UI(ctx, SettingArt + "set_btn_green.png"),
+            UI(ctx, "10_Trang_chu_Home/8_unlock/unlock_video.png"), "Watch Ad  +30s", new Vector2(0, -574), ctx,
+            width: 610f, height: 132f, anchor: TopCenter, fontSize: 58f, iconH: 0.6f);
         ui.btnHome = PillButton(panel, "btn-home", UI(ctx, SettingArt + "set_btn_blue.png"), UI(ctx, SettingArt + "set_ic_home.png"),
             "Home", new Vector2(-205, -720), ctx, anchor: TopCenter);
         ui.btnRetry = PillButton(panel, "btn-replay", UI(ctx, SettingArt + "set_btn_yellow.png"),

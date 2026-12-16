@@ -31,13 +31,13 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diacaphile_2x2
     sprite: {fileID: 21300000, guid: c3f4a8f1fe7f442190b610b6cf50bf82, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.05
+    scaleY: 1.05
     offset: {x: 0, y: 0}
   - defId: xuongca_1x1
     sprite: {fileID: 21300000, guid: 17e56c0da0d14de89443838f01e44d24, type: 3}
-    scale: 2
-    scaleY: 2
+    scale: 1.5
+    scaleY: 1.5
     offset: {x: 0, y: 0}
   - defId: caysa_1x2
     sprite: {fileID: 21300000, guid: abf83c5067a14c3eb3af8f8a1063f8c7, type: 3}
@@ -46,9 +46,9 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diasacatkhuc_1x1
     sprite: {fileID: 21300000, guid: 517166a80854418f89e673cdf0a1307a, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.2
+    scaleY: 1.2
+    offset: {x: 0, y: 0.05}
   - defId: tuiluoinghieu_2x2
     sprite: {fileID: 21300000, guid: d2e8fe5bc84d461d885fd9a70cca6119, type: 3}
     scale: 1
@@ -56,8 +56,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: dianghieu_2x1
     sprite: {fileID: 21300000, guid: fedb8afca58840028907ebdf9f1d2063, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: tuiluoirong_1x1
     sprite: {fileID: 21300000, guid: 4774fe789bd44318b1fe3e0eca3fed6e, type: 3}
@@ -71,8 +71,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: dianamrom_2x1
     sprite: {fileID: 21300000, guid: 70fb984a842a4c258777d3812e1557c2, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: mangboc_1x1
     sprite: {fileID: 21300000, guid: 5f25f5bb9653466ebaa41e5edfcea311, type: 3}
@@ -91,23 +91,23 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: chennuocchamthai_1x1
     sprite: {fileID: 21300000, guid: 52d61114036042e99702694d1427b613, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.2
+    scaleY: 1.2
     offset: {x: 0, y: 0}
   - defId: diamucong_1x2
     sprite: {fileID: 21300000, guid: f111bb3431d04623be297ca0c942529c, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.2}
   - defId: diaraumuong_2x2
     sprite: {fileID: 21300000, guid: 90461667b4714df681a8d07922c63253, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.05
+    scaleY: 1.05
+    offset: {x: 0, y: 0.02}
   - defId: diabun_2x2
     sprite: {fileID: 21300000, guid: bc8a5279e07e4e85a7a5aa386fd8dd7d, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.05
+    scaleY: 1.05
     offset: {x: 0, y: 0}
   - defId: othiem_1x1
     sprite: {fileID: 21300000, guid: bea0086233fa43aebe05483b93b95ed9, type: 3}

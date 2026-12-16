@@ -373,15 +373,15 @@ public static partial class GameBuilder
         // Chapter 5 (reskin Neat Pack 2026-12-15): mỗi level một khay gỗ (_top = viền trước, khớp đáy) + nồi lẩu trên bếp ga
         // đặt ngay trên mép trên của khay, không lấn (overlay: CameraFit chỉ tính khung + overlay vào vùng nội dung,
         // underlay thì bị bỏ qua nên nồi trồi lên sau HUD).
-        // lautuxuyen 1142x1130: lòng x 120..1024, y 135..1010 -> 4x4 ô 218 px. noilau 700x661 (x0.75).
+        // lautuxuyen 1142x1130: lòng x 120..1024, y 135..1010 -> 4x4 ô 218 px. noilau 700x661, upper central 2x2 cells.
         ["asiahotpot-a"] = new LayoutOverride
         {
             containerName = "lautuxuyen",
-            containerCenter = new Vector2(0f, 1.67f),
+            containerCenter = new Vector2(0f, 2.05f),
             cellPx = 218f,
-            cellSize = 1.1f,
+            cellSize = 1.22f,
             grids = { ["Grid_1"] = new Vector2(1f, -7.5f) },
-            overlays = { ["noilau"] = new Vector3(0f, 813f, 0.75f) },
+            overlays = { ["noilau"] = new Vector3(1f, 210.5f, 0.55f) },
         },
         // lauhaingan 1452x962: lòng x 126..1326, y 134..843 -> 6x4 ô 177 px; ô tắt (5,3) góc trên-phải đặt đĩa hành. noilau 699x700 (x0.7).
         ["asiahotpot-b"] = new LayoutOverride
@@ -391,7 +391,7 @@ public static partial class GameBuilder
             cellPx = 177f,
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(0f, -7.5f) },
-            overlays = { ["noilau"] = new Vector3(0f, 726f, 0.7f) },
+            overlays = { ["noilau"] = new Vector3(0f, -7.5f + 1.04f * 177f, 0.48f) },
             decor = { ["diahanhtaycat_1x1"] = new Vector3(442.5f, 258f, 0.75f) },
         },
         // khaylau 1142x1130 (như L109): 4x4 ô 218 px. Bỏ xe đẩy cũ BG19_2. noilau bốn ngăn 700x689 (x0.75).
@@ -402,7 +402,7 @@ public static partial class GameBuilder
             cellPx = 218f,
             cellSize = 1.1f,
             grids = { ["Grid_1"] = new Vector2(1f, -7.5f) },
-            overlays = { ["noilau"] = new Vector3(0f, 823f, 0.75f) },
+            overlays = { ["noilau"] = new Vector3(1f, -7.5f, 0.57f) },
         },
         // lauhaingan 1452x962 (như L110): 6x4 ô 177 px. Thiếu containerName thì lấy nhầm 1.png (khói).
         // Nồi lẩu sữa đặt GIỮA khay: 4 ô (2..3, 1..2) tắt trong level, decor 3_trang_tri/noilausua_2x2 671x700 (x0.55 ~ 2 ô) ở tâm lưới.
