@@ -78,7 +78,9 @@
    "levels": [
     { "stageId": "petspace-a", "file": "level_158", "name": "Kitty Haven", "difficulty": 6.6 },
     { "stageId": "petspace-c", "file": "level_160", "name": "Puppy Playground", "difficulty": 11.3 },
+    { "stageId": "petspace-e", "file": "level_176", "name": "Bunny Hutch", "difficulty": 11.4 },
     { "stageId": "petspace-b", "file": "level_159", "name": "Hamster Home", "difficulty": 11.6 },
+    { "stageId": "petspace-f", "file": "level_177", "name": "Grooming Day", "difficulty": 15.1 },
     { "stageId": "petspace-d", "file": "level_161", "name": "Little Pond", "difficulty": 18.6 }
    ],
    "missing": 2

@@ -1,0 +1,41 @@
+{
+ "_note": "Trang trí gắn quanh chuồng thỏ lúc thắng (L176, ChatGPT vẽ, 2026-12-15). Gốc = tâm chuongthogo.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau chuồng; order lớn vẽ trên. Đèn vườn, xô hoa sau chuồng; kiện rơm, nấm trước.",
+ "items": [
+  {
+   "sprite": "decor_gardenlantern",
+   "x": -0.5,
+   "y": 0.36,
+   "width": 0.13,
+   "rotation": 0,
+   "front": false,
+   "order": 0
+  },
+  {
+   "sprite": "decor_flowerbucket",
+   "x": 0.5,
+   "y": 0.37,
+   "width": 0.17,
+   "rotation": 0,
+   "front": false,
+   "order": 1
+  },
+  {
+   "sprite": "decor_haybale",
+   "x": 0.46,
+   "y": -0.4,
+   "width": 0.2,
+   "rotation": 0,
+   "front": true,
+   "order": 0
+  },
+  {
+   "sprite": "decor_mushrooms",
+   "x": -0.47,
+   "y": -0.42,
+   "width": 0.15,
+   "rotation": 0,
+   "front": true,
+   "order": 1
+  }
+ ]
+}

@@ -168,6 +168,8 @@ public class PuzzleRules
         // Bảng: block bị đè phải có chỗ trong khay (sau khi block đang kéo rời khay).
         var displaced = Overlaps(uid, gridId, pos);
         if (displaced.Count == 0) return true;
+        // Món khoá (VD ao đá L161) đứng yên: không được đè để đẩy nó về khay.
+        foreach (int d in displaced) if (Blocks[d].Locked) return false;
         var sim = Clone();
         sim.Blocks[uid].GridId = "__held";
         foreach (int d in displaced) sim.Blocks[d].GridId = "__held";

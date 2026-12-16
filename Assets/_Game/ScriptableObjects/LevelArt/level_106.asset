@@ -18,62 +18,85 @@ MonoBehaviour:
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: c00d132b12cdf424f8245c097f17da66, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.4}
-  containerWidth: 10.196235
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 10.244
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 0.9
+  overlays:
+  - sprite: {fileID: 21300000, guid: c89bc15896dfe7e42b7c21c5d15fd74b, type: 3}
+    center: {x: 2.3998, y: 3.7075999}
+    sortingOrder: 40
+    scale: 1
+    ghostAlpha: 0
+  - sprite: {fileID: 21300000, guid: c8ce6f3dbf2f9a943be398fd6ba43a19, type: 3}
+    center: {x: 2.3998, y: 1.1101999}
+    sortingOrder: 40
+    scale: 1
+    ghostAlpha: 0
+  - sprite: {fileID: 21300000, guid: c8ce6f3dbf2f9a943be398fd6ba43a19, type: 3}
+    center: {x: 2.3998, y: -0.46020007}
+    sortingOrder: 40
+    scale: 1
+    ghostAlpha: 0
+  cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 1.4321176, y: 4.6449413}
+    center: {x: 1.2116, y: 4.524}
   - gridId: Grid_2
-    center: {x: 3.478, y: 4.6449413}
+    center: {x: 3.588, y: 4.524}
   - gridId: Grid_3
-    center: {x: 1.4321176, y: 2.7096472}
+    center: {x: 1.2116, y: 1.9447999}
   - gridId: Grid_4
-    center: {x: 3.478, y: 2.7096472}
+    center: {x: 3.588, y: 1.9447999}
   - gridId: Grid_5
-    center: {x: 1.4321176, y: 1.0508237}
+    center: {x: 1.2116, y: -0.088400126}
   - gridId: Grid_6
-    center: {x: 3.478, y: 1.0508237}
+    center: {x: 3.588, y: -0.088400126}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: binhsualon01_2x2
-    sprite: {fileID: 21300000, guid: bc942cf001ade57439582bba043983ba, type: 3}
+  - defId: hopkinh01_2x2
+    sprite: {fileID: 21300000, guid: 524238143ead2444384d2d7fcd5f0eda, type: 3}
+  - defId: caithaouop_2x2
+    sprite: {fileID: 21300000, guid: fb3efc43af954abf9d09b88d6ad400b2, type: 3}
+  - defId: tuongot_1x1
+    sprite: {fileID: 21300000, guid: 22a43fc2f2264210b86fa297b544f211, type: 3}
+  - defId: naphopkinh01_2x2
+    sprite: {fileID: 21300000, guid: 2e909a7c10253da44a161da92af03e8a, type: 3}
   - defId: chaisotmo_1x2
     sprite: {fileID: 21300000, guid: 5fc164240e7885943ba50315b503acb9, type: 3}
   - defId: napchaisot_1x1
     sprite: {fileID: 21300000, guid: d98f83a86c973a944834aa4cf8ce1611, type: 3}
-  - defId: chaidauoliu_1x2
-    sprite: {fileID: 21300000, guid: be719983138f8624ca1db023d5fd5f76, type: 3}
-  - defId: khaydunglonxanh_2x1
-    sprite: {fileID: 21300000, guid: fba3e43da1023f748baeb85cf743f77c, type: 3}
   - defId: khaydunglondo_2x1
     sprite: {fileID: 21300000, guid: 609418b58111dce409ec212571900d04, type: 3}
   - defId: lonnuocmaudo_1x1
     sprite: {fileID: 21300000, guid: 3078487a61da6824bb2cce9f8fca81a1, type: 3}
+  - defId: khaydunglonxanh_2x1
+    sprite: {fileID: 21300000, guid: fba3e43da1023f748baeb85cf743f77c, type: 3}
   - defId: lonnuocmauxanh_1x1
     sprite: {fileID: 21300000, guid: f04742bb2eafdef44a1de21d680668d0, type: 3}
-  - defId: hopkinh01_2x2
-    sprite: {fileID: 21300000, guid: 524238143ead2444384d2d7fcd5f0eda, type: 3}
-  - defId: naphopkinh01_2x2
-    sprite: {fileID: 21300000, guid: 2e909a7c10253da44a161da92af03e8a, type: 3}
-  - defId: diakimchi_2x2
-    sprite: {fileID: 21300000, guid: 71af0fbe3943b5148a07f2f7bca6bb66, type: 3}
+  - defId: binhsualon01_2x2
+    sprite: {fileID: 21300000, guid: bc942cf001ade57439582bba043983ba, type: 3}
+  - defId: chaidauoliu_1x2
+    sprite: {fileID: 21300000, guid: be719983138f8624ca1db023d5fd5f76, type: 3}
   - defId: hopnutella_2x2
     sprite: {fileID: 21300000, guid: 7d02f9a20b5427f4b8c41caf860c6153, type: 3}
-  - defId: chaisot_1x2
-    sprite: {fileID: 21300000, guid: 6cadcaa136ceecb43ab4cb30ac67ea19, type: 3}
-  - defId: khaydunglonnuocdo_2x1
-    sprite: {fileID: 21300000, guid: 12467966ccbff974c8cf7799357a5f91, type: 3}
-  - defId: khaydunglonnuocxanh_2x1
-    sprite: {fileID: 21300000, guid: 75296eee290973d4c880917a468f819a, type: 3}
+  - defId: hopkinhcaithao_2x2
+    sprite: {fileID: 21300000, guid: 89d82c4582874c0aabd36daad70ecccf, type: 3}
   - defId: hopkinhkimchi_2x2
     sprite: {fileID: 21300000, guid: 0dcbed9b15db4124a82372bd9224e5ce, type: 3}
   - defId: hopkinhkimchidong_2x2
     sprite: {fileID: 21300000, guid: 2236b5846a9b11349a3fc0c43d2052ba, type: 3}
+  - defId: chaisot_1x2
+    sprite: {fileID: 21300000, guid: 6cadcaa136ceecb43ab4cb30ac67ea19, type: 3}
+  - defId: khaydunglondo1_2x1
+    sprite: {fileID: 21300000, guid: 67577210b704418ebea547743423d172, type: 3}
+  - defId: khaydunglonnuocdo_2x1
+    sprite: {fileID: 21300000, guid: 12467966ccbff974c8cf7799357a5f91, type: 3}
+  - defId: khaydunglonxanh1_2x1
+    sprite: {fileID: 21300000, guid: 930bd85cdf094cec8a88d5929284ed2a, type: 3}
+  - defId: khaydunglonnuocxanh_2x1
+    sprite: {fileID: 21300000, guid: 75296eee290973d4c880917a468f819a, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 76603c59339b92448a10d0477b6d0896, type: 3}

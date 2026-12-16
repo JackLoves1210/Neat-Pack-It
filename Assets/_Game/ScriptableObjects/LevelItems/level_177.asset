@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_177
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 210
+  items:
+  - defId: bontamtrong_3x2
+    sprite: {fileID: 21300000, guid: 984a0a6dcc3f48c98b7b87de7fc4e9dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cholongroi_2x2
+    sprite: {fileID: 21300000, guid: dc2c644c47ca42fe96f0968ac99e0e5b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: voisen_1x2
+    sprite: {fileID: 21300000, guid: 8ae71e3eeb97419598ad80de8a040380, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giokhansach_2x2
+    sprite: {fileID: 21300000, guid: 1f56c5ae640f48648827355787c702e4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: meouot_1x2
+    sprite: {fileID: 21300000, guid: 6dadced8ccff4da2ad7b57cf11e65fcb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: poodle_1x2
+    sprite: {fileID: 21300000, guid: 6e6e0bad31624a00808f304a8b7a8486, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhxitthom_1x2
+    sprite: {fileID: 21300000, guid: 8eb9f44a0dad48db9ce5c5dc93f111aa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daugoi_1x1
+    sprite: {fileID: 21300000, guid: 6fdd67b1e1504b269a145c09d6862f78, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: luocchai_1x1
+    sprite: {fileID: 21300000, guid: a83c5812748e4bd59a5866af466ad807, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chobanbun_2x1
+    sprite: {fileID: 21300000, guid: 720dd5cbfdd941a5a8f1ad833da4e2ee, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khantam_2x1
+    sprite: {fileID: 21300000, guid: c44a35e508a24a78be6e5b15ae0c3a42, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maysay_1x1
+    sprite: {fileID: 21300000, guid: 1c9cdbc2c143463cb9d0da42714bd4b1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nothatcho_1x1
+    sprite: {fileID: 21300000, guid: 3e872a90a16048f2b5dad264c5387c39, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vongcomeo_1x1
+    sprite: {fileID: 21300000, guid: eebd6cb433254a2495f248eb7fa09082, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: meocon_1x1
+    sprite: {fileID: 21300000, guid: 97c19bc3b4424affada548941df81661, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keotia_1x1
+    sprite: {fileID: 21300000, guid: 375b1bcbffab4b9d8c4923b2060aabc1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kemcatmong_1x1
+    sprite: {fileID: 21300000, guid: 86a9030ac3f64351a84c53b080c4cf1f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banchaitam_1x1
+    sprite: {fileID: 21300000, guid: 96564ea8421946a389a91fb15aa7619e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bontamconuoc_3x2
+    sprite: {fileID: 21300000, guid: b0b9a5b731124aeabd5e85199d61cec6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bontamdaybot_3x2
+    sprite: {fileID: 21300000, guid: c980f6f25d6441f08a73a7bc74f94560, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chotamtrongbon_3x2
+    sprite: {fileID: 21300000, guid: 2018d06092654c20af4770dddc6d9386, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: meoquankhan_1x2
+    sprite: {fileID: 21300000, guid: 4a08e9899ea04121a12747afc6524c40, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: meolongbong_1x2
+    sprite: {fileID: 21300000, guid: 9b7538f0bf8145f197d137c652fc00a6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cholongmuot_2x2
+    sprite: {fileID: 21300000, guid: 9f751cb24e23480e8391e541fa969f8e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: poodlethatno_1x2
+    sprite: {fileID: 21300000, guid: cfa0d47a4c2542658c8525cc708f194c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: meocondeovong_1x1
+    sprite: {fileID: 21300000, guid: f8ad2e80d1324bd18a6d49d9f9a9b2dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

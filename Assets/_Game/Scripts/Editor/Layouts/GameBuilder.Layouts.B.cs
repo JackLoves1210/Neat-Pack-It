@@ -904,6 +904,69 @@ public static partial class GameBuilder
                 ["Grid_1"] = new Vector2(-0.5f, 21f),
             },
         },
+        // chuongthogo 1385x1363 (chuồng thỏ gỗ lót rơm, Neat Pack 2026-12-15): lòng rơm x 92..1291, y 175..1134
+        // -> 5x4 ô 240 px, tâm lưới (-0.5, +26.5). _top 1385x235 (cổng + ván trước) căn đáy-giữa.
+        ["petspace-e"] = new LayoutOverride
+        {
+            containerName = "chuongthogo",
+            containerCenter = new Vector2(0f, 2.95f),
+            cellPx = 240f,
+            cellSize = 1.45f,
+            grids = { ["Grid_1"] = new Vector2(-0.5f, 26.5f) },
+        },
+        // bancatlong 1611x1245 (bàn chăm sóc thú cưng, Neat Pack 2026-12-15): thảm x 85..1524, y 135..1094
+        // -> 6x4 ô 240 px, tâm lưới (-0.5, +7.5). _top 1611x161 căn đáy-giữa.
+        ["petspace-f"] = new LayoutOverride
+        {
+            containerName = "bancatlong",
+            containerCenter = new Vector2(0f, 2.9f),
+            cellPx = 240f,
+            cellSize = 1.4f,
+            grids = { ["Grid_1"] = new Vector2(-0.5f, 7.5f) },
+        },
+        // Chapter 7 · tulanhdotuoi01 1564x1769 (reskin Neat Pack): lòng tủ x 69..1029; Grid_3 4x1 y 127..367,
+        // Grid_1 4x2 y 424..904, Grid_2 4x2 y 959..1439 -> ô 240 px. _top 1564x330 cắt ở y 1439, căn đáy.
+        ["thefridge-a"] = new LayoutOverride
+        {
+            containerName = "tulanhdotuoi01",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 240f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-233f, 220.5f), ["Grid_2"] = new Vector2(-233f, -314.5f), ["Grid_3"] = new Vector2(-233f, 637.5f) },
+        },
+        // tulanh2ngancaocap01 1829x1623 (reskin Neat Pack, tủ 2 cánh mint): lòng x 408..1408, ô 200 px.
+        // Grid_2 kệ 1 y 162..362, Grid_3 kệ 2 y 404..604, Grid_4 kệ 3 y 653..853, Grid_1 5x2 y 910..1310. _top 1829x313 cắt ở y 1310.
+        ["thefridge-d"] = new LayoutOverride
+        {
+            containerName = "tulanh2ngancaocap01",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-6.5f, -298.5f), ["Grid_2"] = new Vector2(-6.5f, 549.5f), ["Grid_3"] = new Vector2(-6.5f, 307.5f), ["Grid_4"] = new Vector2(-6.5f, 58.5f) },
+        },
+        // canhcuatulanhcovua01 1970x1538 (reskin Neat Pack, tủ vàng bơ cửa mở phải): 6 kệ cánh cửa, ô 200 px.
+        // Kệ (x0,y0,x1,y1): hàng 1 (1018,199,1418,599) (1475,199,1875,599); hàng 2 y 695..1095; hàng 3 2x1 y 1186..1386.
+        // Thanh chắn: ngan1 901x102 góc (996,505); ngan2_3 901x99 góc (996,1006) và (996,1308) -> tâm, gốc = tâm khung, y lên.
+        ["thefridge-b"] = new LayoutOverride
+        {
+            containerName = "canhcuatulanhcovua01",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 200f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(233f, 370f), ["Grid_2"] = new Vector2(690f, 370f), ["Grid_3"] = new Vector2(233f, -126f), ["Grid_4"] = new Vector2(690f, -126f), ["Grid_5"] = new Vector2(233f, -517f), ["Grid_6"] = new Vector2(690f, -517f) },
+            overlays = { ["canhcuatulanhngan1"] = new Vector3(461.5f, 213f, 0f), ["canhcuatulanhngan2_3"] = new Vector3(461.5f, -286.5f, 0f), ["canhcuatulanhngan2_3#2"] = new Vector3(461.5f, -588.5f, 0f) },
+        },
+        // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
+        // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
+        ["thefridge-c"] = new LayoutOverride
+        {
+            containerName = "tudong01",
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 240f,
+            cellSize = 1.35f,
+            grids = { ["Grid_1"] = new Vector2(0f, -47.5f) },
+        },
         // giopicnic 1054x736 (ChatGPT, lấy từ hộp thumbnail 13): lưới 5x3 ô 144 px, tâm (-5, 13). _top 1054x165.
         ["picnic-a"] = new LayoutOverride
         {

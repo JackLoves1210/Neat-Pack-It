@@ -58,3 +58,55 @@ Người dùng duyệt 2026-12-15. Trước đó: hai lưới 3x3 + 2x3 không k
 - Thêm món: tổ chim thu về 1 cột (khung tổ 1x2 + cột 1x2 ⇒ tổ chim 1x3), thêm đèn đá lồng 1x2 (không ghép) và hạt giống → chậu đất ⇒ chậu hoa nở. Nửa phải bảng giờ có 5 món thay vì 3.
 - Khay 6x5 xếp kín 28 ô, 9 lần ghép tiết kiệm đúng 19 ô; bỏ lần ghép nào cũng thừa ô.
 - Thời gian chơi: 180 s (9 ghép, 5 lần đặt: 40 + 6·5 + 12·9 = 178 → 180).
+
+## Thêm 2 level mới (người dùng duyệt 2026-12-15): Chapter 6 đủ 6 level
+
+Thứ tự: 31 Kitty Haven · 32 Puppy Playground · **33 Bunny Hutch (L176)** · 34 Hamster Home · **35 Grooming Day (L177)** · 36 Little Pond. Chapter 7 trở đi lùi 2 số level.
+
+### Level 33 · L176 petspace-e · Bunny Hutch (7 ghép)
+- Bảng 5x4 trong chuồng thỏ gỗ lót rơm; khay 6x5, 29 ô.
+- Chuỗi nhà thỏ 3 bước: mái → khung ⇒ nhà; biển tên → ⇒ nhà có biển; thỏ ngủ → ⇒ nhà có thỏ ngủ.
+- Lẻ: cỏ khô → máng; cà rốt → thỏ đói; thỏ con → giỏ lót vải; xà lách → đĩa trống.
+- Không ghép: khay vệ sinh 2x1, chậu cỏ lúa mì 1x2, bát nước.
+- Thời gian: 180 s (7 ghép, 8 lần đặt: 40 + 6·8 + 12·7 = 172 → 180).
+
+### Level 35 · L177 petspace-f · Grooming Day (8 ghép)
+- Bảng 6x4 trên bàn chăm sóc; khay 6x6, 35 ô.
+- Chuỗi bồn tắm 3 bước: vòi sen → bồn trống ⇒ bồn có nước; dầu gội → ⇒ bồn đầy bọt; chó lấm bẩn → ⇒ chó tắm trong bồn.
+- Chuỗi mèo 2 bước: khăn → mèo ướt ⇒ mèo quấn khăn; máy sấy → ⇒ mèo lông bông.
+- Lẻ: lược → chó lông rối; nơ → poodle; vòng cổ → mèo con.
+- Không ghép: giỏ khăn sạch 2x2, bình xịt thơm 1x2, kéo tỉa, kềm cắt móng, bàn chải.
+- Thời gian: 210 s (8 ghép, 10 lần đặt: 40 + 6·10 + 12·8 = 196 → 210).
+
+## Chapter 7 · The Fridge (bắt đầu reskin Neat Pack)
+
+### Level 37 · L105 thefridge-a · Cozy Fridge (5 ghép, người dùng duyệt 2026-12-15)
+- Giữ bảng 20 ô (tủ lạnh 3 ngăn: trên 4x1, giữa 4x2, dưới 4x2); khay 8x5, 33 ô.
+- Chuỗi hộp trái cây 2 bước: chùm nho → hộp nắp hồng trống ⇒ hộp nho; rổ trái cây → ⇒ hộp trái cây đầy.
+- Khay trứng giữ cũ; mới: xà lách → hộp nắp xanh trống ⇒ hộp rau; dưa chuột → lọ trống ⇒ lọ dưa muối.
+- Không ghép: lọ ô liu, hộp sữa chua, hộp bơ.
+- Thời gian: 150 s (7 lần đặt, 5 ghép: 40 + 42 + 60 = 142 → 150).
+- Layout thefridge-a chuyển từ Layouts.A.cs sang Layouts.B.cs.
+
+### Level 38 · L108 thefridge-d · Kitchen Pantry (6 ghép, người dùng duyệt 2026-12-15)
+- Bảng 25 ô: ngăn dưới 5x2 + 3 kệ 5x1; khay 8x5, 38 ô. Tổng món hoàn thành = 25 ô nên phải ghép hết.
+- Chuỗi hộp bánh 3 bước (một chiều): cốt bánh trơn → hộp bánh trống ⇒ hộp bánh trơn; túi bắt kem → ⇒ bánh phủ kem; sô-cô-la → ⇒ bánh kem sô-cô-la.
+- Dâu → hộp nhựa ⇒ hộp dâu; kiwi → hộp nhựa ⇒ hộp kiwi; khay thịt → hộp lớn trống ⇒ hộp thịt.
+- Không ghép: hộp mâm xôi, hộp việt quất, đĩa phô mai 3x1, khay sữa 3x1, hũ mứt 1x1 (kệ 5x1 phải chia 2+3 hoặc 2+2+1 nên món đứng 1x2 không dùng được).
+- Lon "Loke" (nhái nhãn) đổi thành lon nước chanh trơn.
+- Thời gian: 180 s (9 lần đặt, 6 ghép: 40 + 54 + 72 = 166 → 180).
+
+### Level 39 · L107 thefridge-c · Freezer Restock (7 ghép, người dùng duyệt 2026-12-15)
+- Bảng tủ đông nới 5x4 → 6x4 (24 ô); khay 8x6, 41 ô. Tổng món hoàn thành = 24 ô nên phải ghép hết.
+- Chuỗi kem que 3 bước (một chiều): hộp kem sữa → khuôn trống ⇒ khuôn có kem; bó que → ⇒ khuôn có que; hũ dâu xay → ⇒ khuôn kem que dâu.
+- Bình nước (thu về 2x2) → khay đá; pizza → túi hút chân không; muỗng kem xoài → hộp kem trống; bông cải → túi zip.
+- Không ghép: hộp gà viên 2x1. Nhãn bỏ chữ tiếng Anh.
+- Thời gian: 165 s (6 lần đặt, 7 ghép: 40 + 36 + 84 = 160 → 165).
+
+### Level 40 · L106 thefridge-b · Side refrigerator (8 ghép, cuối chapter 7; người dùng: "xong level 39 thì làm level 40", 2026-12-15)
+- Giữ bảng 20 ô trên kệ cánh cửa (4 kệ 2x2, 2 kệ 2x1); khay 8x5, 35 ô. Tổng món hoàn thành = 20 ô nên phải ghép hết.
+- Chuỗi kim chi 3 bước (một chiều): cải thảo ướp → hộp kính trống ⇒ hộp cải; tương ớt → ⇒ hộp kim chi; nắp → ⇒ hộp kim chi đóng.
+- Hai khay lon, mỗi khay 2 bước: lon → khay trống ⇒ khay 1 lon; lon → ⇒ khay 2 lon. Nắp → chai sốt mở ⇒ chai sốt.
+- Không ghép: bình sữa 2x2, chai dầu ô liu 1x2, hũ sô-cô-la 2x2.
+- Bỏ nhãn nhái: lon "Loke"/"Surprise" → lon đào hồng và lon chanh xanh trơn; "ChocoSpread", "Mustard", "Milk" → nhãn không chữ.
+- Thời gian: 180 s (7 lần đặt, 8 ghép: 40 + 42 + 96 = 178 → 180).

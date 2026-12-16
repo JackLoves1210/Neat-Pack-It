@@ -2037,59 +2037,62 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 
 ## L105 · thefridge-a — "Cozy Fridge" (The Fridge)
 - **Bảng:** 20 ô — Grid_1 4x2; Grid_2 4x2; Grid_3 4x1
-- **Khay 8x5:** `thungtraicaytrong01_2x2`[4], `thungrauday01_2x2`[4], `rotraicay_2x2`[4], `khaytrungmo_3x2`[6], `nhieutrungga_2x1`[2], `loduachuotmuoi_1x2`[2], `looliungam_1x2`[2], `hopsuachualon_2x2`[4], `hopbo_1x1`[1]  → tổng 29 ô
-- **Công thức (2/2 dùng được):**
-  1. `rotraicay_2x2`[4] ⇄ `thungtraicaytrong01_2x2`[4] ⇒ `thungtraicayday01_2x2`[4]  _[thungtraicayday01 Visual]_
-  2. `nhieutrungga_2x1`[2] ⇄ `khaytrungmo_3x2`[6] ⇒ `khaytrungdong_3x1`[3]  _[khaytrungdong Visual]_
-- **Lời giải (2 lần ghép, 4 trạng thái khả dĩ):**
-  1. #1: kéo `rotraicay_2x2` lên `thungtraicaytrong01_2x2`
-  2. #2: kéo `nhieutrungga_2x1` lên `khaytrungmo_3x2`
+- **Khay 8x5:** `khaytrungmo_3x2`[6], `nhieutrungga_2x1`[2], `thungtraicaytrong01_2x2`[4], `chumnho_1x1`[1], `rotraicay_2x2`[4], `hoprautrong_2x2`[4], `bosalach_2x1`[2], `lotrong_1x2`[2], `duachuot_1x1`[1], `looliungam_1x2`[2], `hopsuachualon_2x2`[4], `hopbo_1x1`[1]  → tổng 33 ô
+- **Công thức (5/5 dùng được, reskin Neat Pack 2026-12-15):**
+  1. `chumnho_1x1`[1] ⇄ `thungtraicaytrong01_2x2`[4] ⇒ `hopnho_2x2`[4]
+  2. `rotraicay_2x2`[4] ⇄ `hopnho_2x2`[4] ⇒ `thungtraicayday01_2x2`[4]
+  3. `nhieutrungga_2x1`[2] ⇄ `khaytrungmo_3x2`[6] ⇒ `khaytrungdong_3x1`[3]
+  4. `bosalach_2x1`[2] ⇄ `hoprautrong_2x2`[4] ⇒ `thungrauday01_2x2`[4]
+  5. `duachuot_1x1`[1] ⇄ `lotrong_1x2`[2] ⇒ `loduachuotmuoi_1x2`[2]
+- **Lời giải (5 lần ghép, 12 bước):**
+  1. #3: kéo `khaytrungmo_3x2` lên `nhieutrungga_2x1`
+  2. #1: kéo `thungtraicaytrong01_2x2` lên `chumnho_1x1`
+  3. #2: kéo `hopnho_2x2` lên `rotraicay_2x2`
+  4. #4: kéo `hoprautrong_2x2` lên `bosalach_2x1`
+  5. #5: kéo `lotrong_1x2` lên `duachuot_1x1`
   → còn 7 món lên bảng: `hopbo_1x1`[1], `hopsuachualon_2x2`[4], `khaytrungdong_3x1`[3], `loduachuotmuoi_1x2`[2], `looliungam_1x2`[2], `thungrauday01_2x2`[4], `thungtraicayday01_2x2`[4] — 20/20 ô (khít)
 
 ## L106 · thefridge-b — "Side refrigerator" (The Fridge)
 - **Bảng:** 20 ô — Grid_1 2x2; Grid_2 2x2; Grid_3 2x2; Grid_4 2x2; Grid_5 2x1; Grid_6 2x1
-- **Khay 7x5:** `binhsualon01_2x2`[4], `chaisotmo_1x2`[2], `napchaisot_1x1`[1], `chaidauoliu_1x2`[2], `khaydunglonxanh_2x1`[2], `khaydunglondo_2x1`[2], `lonnuocmaudo_1x1`[1], `lonnuocmauxanh_1x1`[1], `hopkinh01_2x2`[4], `naphopkinh01_2x2`[4], `diakimchi_2x2`[4], `hopnutella_2x2`[4]  → tổng 31 ô
-- **Công thức (5/5 dùng được):**
-  1. `napchaisot_1x1`[1] → `chaisotmo_1x2`[2] ⇒ `chaisot_1x2`[2]  _[chaisot Visual]_
-  2. `lonnuocmaudo_1x1`[1] → `khaydunglondo_2x1`[2] ⇒ `khaydunglonnuocdo_2x1`[2]  _[khaydunglonnuoc Visual]_
-  3. `lonnuocmauxanh_1x1`[1] → `khaydunglonxanh_2x1`[2] ⇒ `khaydunglonnuocxanh_2x1`[2]  _[khaydunglonnuoc Visual]_
-  4. `diakimchi_2x2`[4] → `hopkinh01_2x2`[4] ⇒ `hopkinhkimchi_2x2`[4]
-  5. `naphopkinh01_2x2`[4] → `hopkinhkimchi_2x2`[4] ⇒ `hopkinhkimchidong_2x2`[4]
-- **Lời giải (5 lần ghép, 24 trạng thái khả dĩ):**
-  1. #1: kéo `napchaisot_1x1` lên `chaisotmo_1x2`
-  2. #2: kéo `lonnuocmaudo_1x1` lên `khaydunglondo_2x1`
-  3. #3: kéo `lonnuocmauxanh_1x1` lên `khaydunglonxanh_2x1`
-  4. #4: kéo `diakimchi_2x2` lên `hopkinh01_2x2`
-  5. #5: kéo `naphopkinh01_2x2` lên `hopkinhkimchi_2x2`
-  → còn 7 món lên bảng: `binhsualon01_2x2`[4], `chaidauoliu_1x2`[2], `chaisot_1x2`[2], `hopkinhkimchidong_2x2`[4], `hopnutella_2x2`[4], `khaydunglonnuocdo_2x1`[2], `khaydunglonnuocxanh_2x1`[2] — 20/20 ô (khít)
+- **Khay 8x5:** `hopkinh01_2x2`[4], `caithaouop_2x2`[4], `tuongot_1x1`[1], `naphopkinh01_2x2`[4], `chaisotmo_1x2`[2], `napchaisot_1x1`[1], `khaydunglondo_2x1`[2], `lonnuocmaudo_1x1`[1]×2, `khaydunglonxanh_2x1`[2], `lonnuocmauxanh_1x1`[1]×2, `binhsualon01_2x2`[4], `chaidauoliu_1x2`[2], `hopnutella_2x2`[4]  → tổng 35 ô
+- **Công thức (8/8 dùng được, một chiều, reskin Neat Pack 2026-12-15):**
+  1. `caithaouop_2x2`[4] → `hopkinh01_2x2`[4] ⇒ `hopkinhcaithao_2x2`[4]
+  2. `tuongot_1x1`[1] → `hopkinhcaithao_2x2`[4] ⇒ `hopkinhkimchi_2x2`[4]
+  3. `naphopkinh01_2x2`[4] → `hopkinhkimchi_2x2`[4] ⇒ `hopkinhkimchidong_2x2`[4]
+  4. `napchaisot_1x1`[1] → `chaisotmo_1x2`[2] ⇒ `chaisot_1x2`[2]
+  5. `lonnuocmaudo_1x1`[1] → `khaydunglondo_2x1`[2] ⇒ `khaydunglondo1_2x1`[2]
+  6. `lonnuocmaudo_1x1`[1] → `khaydunglondo1_2x1`[2] ⇒ `khaydunglonnuocdo_2x1`[2]
+  7. `lonnuocmauxanh_1x1`[1] → `khaydunglonxanh_2x1`[2] ⇒ `khaydunglonxanh1_2x1`[2]
+  8. `lonnuocmauxanh_1x1`[1] → `khaydunglonxanh1_2x1`[2] ⇒ `khaydunglonnuocxanh_2x1`[2]
+- **Lời giải (8 lần ghép, 15 bước):** ghép #1 → #2 → #3 (chuỗi kim chi), #4, #5 → #6, #7 → #8
+  → còn 7 món lên bảng: `hopkinhkimchidong_2x2`[4], `binhsualon01_2x2`[4], `hopnutella_2x2`[4], `chaisot_1x2`[2], `chaidauoliu_1x2`[2], `khaydunglonnuocdo_2x1`[2], `khaydunglonnuocxanh_2x1`[2] — 20/20 ô (khít)
 
 ## L107 · thefridge-c — "Freezer Restock" (The Fridge)
-- **Bảng:** 20 ô — Grid_1 5x4
-- **Khay 7x6:** `hopkem03_2x2`[4], `binhnuoclon_2x3`[6], `khaylamdatrong_3x2`[6], `khuonlamkem_3x2`[6], `nhieuquelamkem_2x2`[4], `chaikemsua_2x2`[4], `pizza_2x2`[4], `tuihutchankhong_2x2`[4]  → tổng 38 ô
-- **Công thức (4/4 dùng được):**
-  1. `binhnuoclon_2x3`[6] ⇄ `khaylamdatrong_3x2`[6] ⇒ `khuonlamdadonuoc_3x2`[6]  _[khuonlamdadonuoc Visual]_
-  2. `nhieuquelamkem_2x2`[4] ⇄ `khuonlamkemdokemsua_3x2`[6] ⇒ `khuonlamkemhoanthien_3x2`[6]  _[khuonlamkemhoanthien Visual]_
-  3. `chaikemsua_2x2`[4] ⇄ `khuonlamkem_3x2`[6] ⇒ `khuonlamkemdokemsua_3x2`[6]  _[khuonlamdadonuoc Visual]_
-  4. `pizza_2x2`[4] ⇄ `tuihutchankhong_2x2`[4] ⇒ `pizzachankhong_2x2`[4]  _[pizzachankhong Visual]_
-- **Lời giải (4 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `binhnuoclon_2x3` lên `khaylamdatrong_3x2`
-  2. #3: kéo `chaikemsua_2x2` lên `khuonlamkem_3x2`
-  3. #2: kéo `nhieuquelamkem_2x2` lên `khuonlamkemdokemsua_3x2`
-  4. #4: kéo `pizza_2x2` lên `tuihutchankhong_2x2`
-  → còn 4 món lên bảng: `hopkem03_2x2`[4], `khuonlamdadonuoc_3x2`[6], `khuonlamkemhoanthien_3x2`[6], `pizzachankhong_2x2`[4] — 20/20 ô (khít)
+- **Bảng:** 24 ô — Grid_1 6x4
+- **Khay 8x6:** `khuonlamkem_3x2`[6], `hopkemsua_1x2`[2], `nhieuquelamkem_2x2`[4], `hudauxay_1x1`[1], `khaylamdatrong_3x2`[6], `binhnuoclon_2x2`[4], `pizza_2x2`[4], `tuihutchankhong_2x2`[4], `hopkemtrong_2x2`[4], `muongkemxoai_1x1`[1], `tuiziptrong_2x1`[2], `bongcai_1x1`[1], `hopgavien_2x1`[2]  → tổng 41 ô
+- **Công thức (7/7 dùng được, một chiều, reskin Neat Pack 2026-12-15):**
+  1. `hopkemsua_1x2`[2] → `khuonlamkem_3x2`[6] ⇒ `khuonlamkemdokemsua_3x2`[6]
+  2. `nhieuquelamkem_2x2`[4] → `khuonlamkemdokemsua_3x2`[6] ⇒ `khuonkemcoque_3x2`[6]
+  3. `hudauxay_1x1`[1] → `khuonkemcoque_3x2`[6] ⇒ `khuonlamkemhoanthien_3x2`[6]
+  4. `binhnuoclon_2x2`[4] → `khaylamdatrong_3x2`[6] ⇒ `khuonlamdadonuoc_3x2`[6]
+  5. `pizza_2x2`[4] → `tuihutchankhong_2x2`[4] ⇒ `pizzachankhong_2x2`[4]
+  6. `muongkemxoai_1x1`[1] → `hopkemtrong_2x2`[4] ⇒ `hopkem03_2x2`[4]
+  7. `bongcai_1x1`[1] → `tuiziptrong_2x1`[2] ⇒ `tuibongcai_2x1`[2]
+- **Lời giải (7 lần ghép, 13 bước):** ghép #1 → #2 → #3 (chuỗi kem que), #4, #5, #6, #7
+  → còn 6 món lên bảng: `khuonlamkemhoanthien_3x2`[6], `khuonlamdadonuoc_3x2`[6], `pizzachankhong_2x2`[4], `hopkem03_2x2`[4], `tuibongcai_2x1`[2], `hopgavien_2x1`[2] — 24/24 ô (khít)
 
 ## L108 · thefridge-d — "Kitchen Pantry" (The Fridge)
 - **Bảng:** 25 ô — Grid_1 5x2; Grid_2 5x1; Grid_3 5x1; Grid_4 5x1
-- **Khay 7x5:** `nhieudautay_2x1`[2], `hopdungvietquat_2x1`[2], `nhieumiengkiwi_2x1`[2], `hopdungmamxoi_2x1`[2], `hopnhua01_2x1`[2], `hopnhua01_2x1`[2], `hopbanhgatotrong_2x2`[4], `diabanhgato_2x2`[4], `diaphomailon_3x1`[3], `hopdungcatom_3x2`[6], `thitbohutchankhong_3x1`[3]  → tổng 32 ô
-- **Công thức (4/4 dùng được):**
-  1. `nhieudautay_2x1`[2] → `hopnhua01_2x1`[2] ⇒ `hopdungdautay_2x1`[2]  _[hopdungdoan Visual]_
-  2. `nhieumiengkiwi_2x1`[2] → `hopnhua01_2x1`[2] ⇒ `hopdungkiwi_2x1`[2]  _[hopdungdoan Visual]_
-  3. `diabanhgato_2x2`[4] → `hopbanhgatotrong_2x2`[4] ⇒ `hopbanhgato_2x2`[4]  _[hopdungdoan Visual]_
-  4. `thitbohutchankhong_3x1`[3] → `hopdungcatom_3x2`[6] ⇒ `hopdungcatomthit_3x2`[6]  _[hopdungdoan Visual]_
-- **Lời giải (2 lần ghép, 16 trạng thái khả dĩ):**
-  1. #3: kéo `diabanhgato_2x2` lên `hopbanhgatotrong_2x2`
-  2. #4: kéo `thitbohutchankhong_3x1` lên `hopdungcatom_3x2`
-  → còn 9 món lên bảng: `diaphomailon_3x1`[3], `hopbanhgato_2x2`[4], `hopdungcatomthit_3x2`[6], `hopdungmamxoi_2x1`[2], `hopdungvietquat_2x1`[2], `hopnhua01_2x1`[2], `hopnhua01_2x1`[2], `nhieudautay_2x1`[2], `nhieumiengkiwi_2x1`[2] — 25/25 ô (khít)
+- **Khay 8x5:** `hopbanhgatotrong_2x2`[4], `cotbanhtron_2x2`[4], `tuibatkem_1x1`[1], `thanhsocola_1x1`[1], `nhieudautay_2x1`[2], `nhieumiengkiwi_2x1`[2], `hopnhua01_2x1`[2], `hopnhua01_2x1`[2], `hoplontrong_3x2`[6], `thitbohutchankhong_3x1`[3], `hopdungmamxoi_2x1`[2], `hopdungvietquat_2x1`[2], `diaphomailon_3x1`[3], `humut_1x1`[1], `khaysua_3x1`[3]  → tổng 38 ô
+- **Công thức (6/6 dùng được, một chiều, reskin Neat Pack 2026-12-15):**
+  1. `cotbanhtron_2x2`[4] → `hopbanhgatotrong_2x2`[4] ⇒ `hopbanhtron_2x2`[4]
+  2. `tuibatkem_1x1`[1] → `hopbanhtron_2x2`[4] ⇒ `hopbanhkem_2x2`[4]
+  3. `thanhsocola_1x1`[1] → `hopbanhkem_2x2`[4] ⇒ `hopbanhgato_2x2`[4]
+  4. `nhieudautay_2x1`[2] → `hopnhua01_2x1`[2] ⇒ `hopdungdautay_2x1`[2]
+  5. `nhieumiengkiwi_2x1`[2] → `hopnhua01_2x1`[2] ⇒ `hopdungkiwi_2x1`[2]
+  6. `thitbohutchankhong_3x1`[3] → `hoplontrong_3x2`[6] ⇒ `hopthit_3x2`[6]
+- **Lời giải (6 lần ghép, 15 bước):** ghép #1 → #2 → #3 (chuỗi hộp bánh), #4, #5, #6
+  → còn 9 món lên bảng: `hopbanhgato_2x2`[4], `hopthit_3x2`[6], `hopdungdautay_2x1`[2], `hopdungkiwi_2x1`[2], `hopdungmamxoi_2x1`[2], `hopdungvietquat_2x1`[2], `diaphomailon_3x1`[3], `khaysua_3x1`[3], `humut_1x1`[1] — 25/25 ô (khít)
 
 ## L109 · asiahotpot-a — "Sichuan Hotpot" (Asia Hotpot)
 - **Thiết kế lại 2026-12-15 (Level 25):** bảng kín đúng bằng các món đã sơ chế; dao chỉ đủ lượt cho đúng số lần cắt, nên đặt đồ sống hay con dao lên bảng là thiếu chỗ. Bot (ít lần ghép trước) xác nhận không có đường tắt.
@@ -3243,6 +3246,37 @@ Level 34, Chapter 6 (cuối chapter) — thiết kế lại 2026-12-15, người
   18. `chimxanh_1x1`[1] → `bechimtamconuoc_1x2`[2] ⇒ `bechimtam_1x2`[2]
   19. `tuihatgiong_1x1`[1] → `chaudattrong_1x1`[1] ⇒ `chauhoano_1x1`[1]
 - **Lời giải (9 lần ghép, 14 bước):** đổ sen, cây, sỏi vào chậu (thứ tự nào cũng được) rồi thả koi; ghép cột + khung tổ (chiều nào cũng được) rồi chim sẻ; bình tưới vào bể tắm rồi chim xanh; hạt giống vào chậu đất (tiết kiệm 19 ô: 28 → 9); nửa phải: tổ chim 1x3, bể tắm trên con ếch, đèn đá trên chậu hoa — 18/18 ô (khít). Bỏ lần ghép nào cũng thừa ô.
+
+## L176 · petspace-e — "Bunny Hutch" (Pet Space)
+
+Level mới 2026-12-15 (Level 33, Chapter 6), người dùng duyệt. `Assets/_Game/Levels/level_176.json`.
+- **Bảng:** 20 ô — Grid_1 5x4 (chuồng thỏ gỗ lót rơm)
+- **Khay 6x5:** `khungnhatho_2x3`[6], `giolotvai_2x2`[4], `mangcotrong_2x1`[2], `bocokho_2x1`[2], `khayvesinhtho_2x1`[2], `maichuongtho_2x1`[2], `thodoi_1x2`[2], `chaucoluamach_1x2`[2], `carot_1x1`[1], `thocon_1x1`[1], `thongu_1x1`[1], `biententho_1x1`[1], `xalach_1x1`[1], `diatrongtho_1x1`[1], `batnuoctho_1x1`[1]  → tổng 29 ô
+- **Công thức (7, đều bắt buộc):**
+  1. `maichuongtho_2x1`[2] → `khungnhatho_2x3`[6] ⇒ `nhatho_2x3`[6]
+  2. `biententho_1x1`[1] → `nhatho_2x3`[6] ⇒ `nhathocobien_2x3`[6]
+  3. `thongu_1x1`[1] → `nhathocobien_2x3`[6] ⇒ `nhacothongu_2x3`[6]
+  4. `bocokho_2x1`[2] → `mangcotrong_2x1`[2] ⇒ `mangdaycokho_2x1`[2]
+  5. `carot_1x1`[1] → `thodoi_1x2`[2] ⇒ `thogamcarot_1x2`[2]
+  6. `thocon_1x1`[1] → `giolotvai_2x2`[4] ⇒ `giocothocon_2x2`[4]
+  7. `xalach_1x1`[1] → `diatrongtho_1x1`[1] ⇒ `diaxalach_1x1`[1]
+- **Lời giải (7 lần ghép, 15 bước):** ghép đủ 7 (tiết kiệm 9 ô: 29 → 20), đặt nhà có thỏ ngủ, giỏ có thỏ con, máng cỏ, thỏ gặm cà rốt, khay vệ sinh, chậu cỏ lúa mì, đĩa xà lách, bát nước — 20/20 ô (khít). Bỏ lần ghép nào cũng thừa ô.
+
+## L177 · petspace-f — "Grooming Day" (Pet Space)
+
+Level mới 2026-12-15 (Level 35, Chapter 6), người dùng duyệt. `Assets/_Game/Levels/level_177.json`.
+- **Bảng:** 24 ô — Grid_1 6x4 (bàn chăm sóc thú cưng)
+- **Khay 6x6:** `bontamtrong_3x2`[6], `cholongroi_2x2`[4], `giokhansach_2x2`[4], `voisen_1x2`[2], `meouot_1x2`[2], `poodle_1x2`[2], `binhxitthom_1x2`[2], `chobanbun_2x1`[2], `khantam_2x1`[2], `daugoi_1x1`[1], `luocchai_1x1`[1], `maysay_1x1`[1], `nothatcho_1x1`[1], `vongcomeo_1x1`[1], `meocon_1x1`[1], `keotia_1x1`[1], `kemcatmong_1x1`[1], `banchaitam_1x1`[1]  → tổng 35 ô
+- **Công thức (8, đều bắt buộc):**
+  1. `voisen_1x2`[2] → `bontamtrong_3x2`[6] ⇒ `bontamconuoc_3x2`[6]
+  2. `daugoi_1x1`[1] → `bontamconuoc_3x2`[6] ⇒ `bontamdaybot_3x2`[6]
+  3. `chobanbun_2x1`[2] → `bontamdaybot_3x2`[6] ⇒ `chotamtrongbon_3x2`[6]
+  4. `khantam_2x1`[2] → `meouot_1x2`[2] ⇒ `meoquankhan_1x2`[2]
+  5. `maysay_1x1`[1] → `meoquankhan_1x2`[2] ⇒ `meolongbong_1x2`[2]
+  6. `luocchai_1x1`[1] → `cholongroi_2x2`[4] ⇒ `cholongmuot_2x2`[4]
+  7. `nothatcho_1x1`[1] → `poodle_1x2`[2] ⇒ `poodlethatno_1x2`[2]
+  8. `vongcomeo_1x1`[1] → `meocon_1x1`[1] ⇒ `meocondeovong_1x1`[1]
+- **Lời giải (8 lần ghép, 18 bước):** ghép đủ 8 (tiết kiệm 11 ô: 35 → 24), đặt chó tắm trong bồn, chó lông mượt, giỏ khăn sạch, mèo lông bông, poodle thắt nơ, bình xịt thơm, mèo con đeo vòng, kéo tỉa, kềm cắt móng, bàn chải — 24/24 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
 ## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3

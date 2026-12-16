@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_107
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 165
   items:
   - defId: hopkem03_2x2
-    sprite: {fileID: 21300000, guid: 23d89428ea0607842a5474193521e0c9, type: 3}
+    sprite: {fileID: 21300000, guid: eb1be27d5cf6b6d4c9d2153e1b6c3fc3, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -71,6 +71,56 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: pizzachankhong_2x2
     sprite: {fileID: 21300000, guid: 85540378887720548aa0fabcb629b311, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopkemsua_1x2
+    sprite: {fileID: 21300000, guid: a2d962f86f5a4538bc6466b3933d4352, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hudauxay_1x1
+    sprite: {fileID: 21300000, guid: 65da665920c54882ad561f94349d1dc0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhnuoclon_2x2
+    sprite: {fileID: 21300000, guid: 720a72c6910c4290b9a479dcd632413a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopkemtrong_2x2
+    sprite: {fileID: 21300000, guid: 748d96ff7097417980f70d97467496dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: muongkemxoai_1x1
+    sprite: {fileID: 21300000, guid: 7a754cb18c76440b8eea9fecd22ee260, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuiziptrong_2x1
+    sprite: {fileID: 21300000, guid: d8d69551d15f41e1b96fd15ed24ac8da, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bongcai_1x1
+    sprite: {fileID: 21300000, guid: d120f517be194d91a617dd2927d5e7f9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopgavien_2x1
+    sprite: {fileID: 21300000, guid: 01e31d6c0ea34eb290ff1f2c48c09930, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khuonkemcoque_3x2
+    sprite: {fileID: 21300000, guid: e85512af6dcf4fe59d6f787a652c8059, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuibongcai_2x1
+    sprite: {fileID: 21300000, guid: 17c011a4aead4dce8a3b1c605d6a7f28, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
