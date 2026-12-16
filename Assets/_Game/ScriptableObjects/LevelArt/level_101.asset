@@ -17,53 +17,67 @@ MonoBehaviour:
   background: {fileID: 21300000, guid: 84c303c4a9d5f7c419b8bf4cd1bdbae2, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: f797117d558c0514fb97407efdae2fd4, type: 3}
-  containerFront: {fileID: 0}
+  containerFront: {fileID: 21300000, guid: 9b8c862ed7a74ed2af9d7dc40619b153, type: 3}
   containerCenter: {x: 0, y: 2.4}
-  containerWidth: 6.6634283
+  containerWidth: 7.249083
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1
+  cellSize: 1.15
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.11142857, y: 2.4}
+    center: {x: 0.004958333, y: 2.754521}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
   - defId: cocnuoc_2x2
     sprite: {fileID: 21300000, guid: 1d58c22ce7a14904db2cbbd04fe9b6d4, type: 3}
+  - defId: hoanho_1x1
+    sprite: {fileID: 21300000, guid: d156c1267b894deab71a1aceefa99b1b, type: 3}
   - defId: gaubong_2x3
     sprite: {fileID: 21300000, guid: cc7f437d299f123478484e3f6eb3027a, type: 3}
   - defId: mugaubongtotnghiep_2x1
     sprite: {fileID: 21300000, guid: db405195669126643abfd8a8b1734ab3, type: 3}
   - defId: sotay01_2x2
     sprite: {fileID: 21300000, guid: b13b7d1cccc90d045920b7dc6c5bc432, type: 3}
+  - defId: anhtotnghiep_1x1
+    sprite: {fileID: 21300000, guid: 1848746b0741416c8b54ffcc5884b79e, type: 3}
   - defId: hopdungbutmo01_2x2
     sprite: {fileID: 21300000, guid: 8ffd6dafeb7aef248af768d63d37cd47, type: 3}
   - defId: butmuc_2x1
     sprite: {fileID: 21300000, guid: 329d73de6bdd82349bad832586d7a37a, type: 3}
-  - defId: tagchucmung_1x2
-    sprite: {fileID: 21300000, guid: 6b71616e212320e4087c0cdef563b897, type: 3}
+  - defId: bangtotnghiep_1x2
+    sprite: {fileID: 21300000, guid: 5661243e52a14ab6966549403bc9a9a3, type: 3}
+  - defId: ruybangdo_1x1
+    sprite: {fileID: 21300000, guid: d99bdd1f09a543598ebdaec4c849f710, type: 3}
   - defId: lodungsaomo01_1x2
     sprite: {fileID: 21300000, guid: f05bff94d9b71a348a0bb5a33df935dc, type: 3}
   - defId: naplodungsao01_1x1
     sprite: {fileID: 21300000, guid: cce1a4c2b0c1b4142be9fd0554c65cc3, type: 3}
   - defId: nhieusaogap_2x2
     sprite: {fileID: 21300000, guid: 6055fdd6d0bd6304eb6ce5a33d1a6489, type: 3}
+  - defId: coccamhoa_2x2
+    sprite: {fileID: 21300000, guid: e502cdffc49642a5971dfbda99ae59f8, type: 3}
   - defId: gaubongtotnghiep_2x3
     sprite: {fileID: 21300000, guid: 67ae0a9b9f78e4f4dbc736caff77ba6c, type: 3}
+  - defId: sotaycoanh_2x2
+    sprite: {fileID: 21300000, guid: 8240c1c02403438db217c1b9394bca86, type: 3}
   - defId: hopdungbutdong01_2x1
     sprite: {fileID: 21300000, guid: 82fe12cc13b2e144abb208acdc8d3699, type: 3}
+  - defId: bangtotnghiepcono_1x2
+    sprite: {fileID: 21300000, guid: dfa4d66729a94fbdb42ad5f13313c6bd, type: 3}
   - defId: lodungsaokhong01_1x2
     sprite: {fileID: 21300000, guid: 29d029f01bb1a9c4cb5d28c884872003, type: 3}
   - defId: lodungsao01_1x2
     sprite: {fileID: 21300000, guid: 7d1498aa1c0b9394ebb4fe3e68ad17c6, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
+  - {fileID: 21300000, guid: 891efc78c0c444368c377f50e4e0b157, type: 3}
+  - {fileID: 21300000, guid: 223169f4b6fe49e1993944567fa85440, type: 3}
   - {fileID: 21300000, guid: e5d79061f632d2e4c8b77bceee7cbf4e, type: 3}
   - {fileID: 21300000, guid: 407b027c0c1de2b4c9c59d910d7bd165, type: 3}
   winDecorFixed: []
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: fa8e15d77c384181bb838e34bf366bf0, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

@@ -9,7 +9,7 @@
     },
     {
       "id": "inventory",
-      "width": 7,
+      "width": 8,
       "height": 6,
       "inactive": []
     }
@@ -30,8 +30,43 @@
       "usableTimes": 0
     },
     {
-      "id": "numvugia_1x1",
+      "id": "dolienthan01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dolienthan02_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tatembe_1x1",
       "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoptatembe_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuonggiotreonoichuacoday_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "3daychuonggio_3x1",
+      "width": 3,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -51,36 +86,15 @@
       "usableTimes": 0
     },
     {
-      "id": "dolienthan01_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "dolienthan02_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "numvugia_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
       "id": "dochoigamnuou_1x1",
       "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "tatembe_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "hoptatembe_2x1",
-      "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -93,9 +107,16 @@
       "usableTimes": 0
     },
     {
-      "id": "binhsua_1x2",
+      "id": "binhsuatrong_1x2",
       "width": 1,
       "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "suabot_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -107,15 +128,15 @@
       "usableTimes": 0
     },
     {
-      "id": "chuonggiotreonoichuacoday_3x2",
-      "width": 3,
+      "id": "giokhantrong_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "3daychuonggio_3x1",
-      "width": 3,
+      "id": "khansua_1x1",
+      "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -154,38 +175,34 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "binhsua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giokhanday_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
       "def": "hopsuatamnewborn_1x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 1
+      "x": 7,
+      "y": 4
     },
     {
       "def": "hopdungcombosuatamnewbornthieu_2x2",
       "grid": "inventory",
       "x": 3,
       "y": 4
-    },
-    {
-      "def": "numvugia_1x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "denngukhongcopin_1x2",
-      "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "2vienpinnho_1x1",
-      "grid": "inventory",
-      "x": 1,
-      "y": 0
     },
     {
       "def": "dolienthan01_2x2",
@@ -200,40 +217,16 @@
       "y": 2
     },
     {
-      "def": "dochoigamnuou_1x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
-    },
-    {
       "def": "tatembe_1x1",
       "grid": "inventory",
-      "x": 3,
-      "y": 0
+      "x": 5,
+      "y": 1
     },
     {
       "def": "hoptatembe_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
-      "def": "yemandamsilicon_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 2
-    },
-    {
-      "def": "binhsua_1x2",
-      "grid": "inventory",
       "x": 6,
-      "y": 1
-    },
-    {
-      "def": "tronglac_2x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 1
+      "y": 3
     },
     {
       "def": "chuonggiotreonoichuacoday_3x2",
@@ -244,8 +237,68 @@
     {
       "def": "3daychuonggio_3x1",
       "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "denngukhongcopin_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "2vienpinnho_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "numvugia_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "def": "dochoigamnuou_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "yemandamsilicon_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "binhsuatrong_1x2",
+      "grid": "inventory",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "def": "suabot_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "tronglac_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "giokhantrong_2x2",
+      "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 2
+    },
+    {
+      "def": "khansua_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
     }
   ],
   "rules": [
@@ -298,23 +351,46 @@
         "denngucopin_1x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "suabot_1x1",
+        "binhsuatrong_1x2"
+      ],
+      "outputs": [
+        "binhsua_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khansua_1x1",
+        "giokhantrong_2x2"
+      ],
+      "outputs": [
+        "giokhanday_2x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
+    "combine:hopsuatamnewborn_1x2>hopdungcombosuatamnewbornthieu_2x2",
     "combine:dolienthan01_2x2>dolienthan02_2x2",
+    "combine:tatembe_1x1>hoptatembe_2x1",
     "combine:chuonggiotreonoichuacoday_3x2>3daychuonggio_3x1",
-    "place:hopsuatamnewborn_1x2@Grid_1:0,3",
-    "place:hopdungcombosuatamnewbornthieu_2x2@Grid_1:1,3",
-    "place:numvugia_1x1@Grid_1:3,4",
-    "place:denngukhongcopin_1x2@Grid_1:4,3",
-    "place:2vienpinnho_1x1@Grid_1:5,4",
-    "place:dolienthandagap_2x1@Grid_1:0,2",
-    "place:dochoigamnuou_1x1@Grid_1:3,3",
-    "place:tatembe_1x1@Grid_1:5,3",
-    "place:hoptatembe_2x1@Grid_1:2,2",
-    "place:yemandamsilicon_2x2@Grid_1:4,1",
-    "place:binhsua_1x2@Grid_1:0,0",
-    "place:tronglac_2x1@Grid_1:4,0",
-    "place:chuonggiotreonoico3day_3x2@Grid_1:1,0"
+    "combine:2vienpinnho_1x1>denngukhongcopin_1x2",
+    "combine:suabot_1x1>binhsuatrong_1x2",
+    "combine:khansua_1x1>giokhantrong_2x2",
+    "place:hopdungcombosuatamnewborndaydu_2x2@Grid_1:0,3",
+    "place:dolienthandagap_2x1@Grid_1:2,4",
+    "place:hoptatembecotat_2x1@Grid_1:4,4",
+    "place:chuonggiotreonoico3day_3x2@Grid_1:2,2",
+    "place:denngucopin_1x2@Grid_1:5,2",
+    "place:numvugia_1x1@Grid_1:0,2",
+    "place:dochoigamnuou_1x1@Grid_1:0,1",
+    "place:yemandamsilicon_2x2@Grid_1:2,0",
+    "place:binhsua_1x2@Grid_1:1,1",
+    "place:tronglac_2x1@Grid_1:0,0",
+    "place:giokhanday_2x2@Grid_1:4,0"
   ]
 }

@@ -1127,18 +1127,18 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 7 món lên bảng: `banhsungbo_1x2`[2], `daophet_1x2`[2], `lomutdaumo_1x1`[1], `miengbanhmi01_1x1`[1], `napchairuou_1x1`[1], `ruouvangtrong_1x3`[3], `suadau_1x1`[1] — 11/12 ô (dư 1)
 
 ## L65 · eventbox-a — "Baby box" (Event box)
-- **Bảng:** 30 ô — Grid_1 6x5
-- **Khay 7x6:** `hopsuatamnewborn_1x2`[2], `hopdungcombosuatamnewbornthieu_2x2`[4], `numvugia_1x1`[1], `denngukhongcopin_1x2`[2], `2vienpinnho_1x1`[1], `dolienthan01_2x2`[4], `dolienthan02_2x2`[4], `dochoigamnuou_1x1`[1], `tatembe_1x1`[1], `hoptatembe_2x1`[2], `yemandamsilicon_2x2`[4], `binhsua_1x2`[2], `tronglac_2x1`[2], `chuonggiotreonoichuacoday_3x2`[6], `3daychuonggio_3x1`[3]  → tổng 39 ô
-- **Công thức (5/5 dùng được):**
-  1. `hopsuatamnewborn_1x2`[2] → `hopdungcombosuatamnewbornthieu_2x2`[4] ⇒ `hopdungcombosuatamnewborndaydu_2x2`[4]
-  2. `dolienthan01_2x2`[4] ⇄ `dolienthan02_2x2`[4] ⇒ `dolienthandagap_2x1`[2]
-  3. `tatembe_1x1`[1] → `hoptatembe_2x1`[2] ⇒ `hoptatembecotat_2x1`[2]
-  4. `chuonggiotreonoichuacoday_3x2`[6] ⇄ `3daychuonggio_3x1`[3] ⇒ `chuonggiotreonoico3day_3x2`[6]
-  5. `2vienpinnho_1x1`[1] → `denngukhongcopin_1x2`[2] ⇒ `denngucopin_1x2`[2]  _[nhetPinDenNgu 62 Visual]_
-- **Lời giải (2 lần ghép, 32 trạng thái khả dĩ):**
-  1. #2: kéo `dolienthan01_2x2` lên `dolienthan02_2x2`
-  2. #4: kéo `chuonggiotreonoichuacoday_3x2` lên `3daychuonggio_3x1`
-  → còn 13 món lên bảng: `2vienpinnho_1x1`[1], `binhsua_1x2`[2], `chuonggiotreonoico3day_3x2`[6], `denngukhongcopin_1x2`[2], `dochoigamnuou_1x1`[1], `dolienthandagap_2x1`[2], `hopdungcombosuatamnewbornthieu_2x2`[4], `hopsuatamnewborn_1x2`[2], `hoptatembe_2x1`[2], `numvugia_1x1`[1], `tatembe_1x1`[1], `tronglac_2x1`[2], `yemandamsilicon_2x2`[4] — 30/30 ô (khít)
+- **Bảng:** 30 ô — Grid_1 6x5 (hộp quà em bé)
+- **Khay 8x6:** `hopsuatamnewborn_1x2`[2], `hopdungcombosuatamnewbornthieu_2x2`[4], `dolienthan01_2x2`[4], `dolienthan02_2x2`[4], `tatembe_1x1`[1], `hoptatembe_2x1`[2], `chuonggiotreonoichuacoday_3x2`[6], `3daychuonggio_3x1`[3], `denngukhongcopin_1x2`[2], `2vienpinnho_1x1`[1], `numvugia_1x1`[1], `dochoigamnuou_1x1`[1], `yemandamsilicon_2x2`[4], `binhsuatrong_1x2`[2], `suabot_1x1`[1], `tronglac_2x1`[2], `giokhantrong_2x2`[4], `khansua_1x1`[1]  → tổng 45 ô
+- **Công thức (7, Level 53 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `hopsuatamnewborn_1x2` → `hopdungcombosuatamnewbornthieu_2x2` ⇒ `hopdungcombosuatamnewborndaydu_2x2`
+  2. `dolienthan01_2x2` ↔ `dolienthan02_2x2` ⇒ `dolienthandagap_2x1` (hai chiều)
+  3. `tatembe_1x1` → `hoptatembe_2x1` ⇒ `hoptatembecotat_2x1`
+  4. `chuonggiotreonoichuacoday_3x2` ↔ `3daychuonggio_3x1` ⇒ `chuonggiotreonoico3day_3x2` (hai chiều)
+  5. `2vienpinnho_1x1` → `denngukhongcopin_1x2` ⇒ `denngucopin_1x2`
+  6. `suabot_1x1` → `binhsuatrong_1x2` ⇒ `binhsua_1x2`
+  7. `khansua_1x1` → `giokhantrong_2x2` ⇒ `giokhanday_2x2`
+- **Lời giải (7 lần ghép, 18 bước)**
+  → 11 món lên bảng: `hopdungcombosuatamnewborndaydu_2x2`, `dolienthandagap_2x1`, `hoptatembecotat_2x1`, `chuonggiotreonoico3day_3x2`, `denngucopin_1x2`, `numvugia_1x1`, `dochoigamnuou_1x1`, `yemandamsilicon_2x2`, `binhsua_1x2`, `tronglac_2x1`, `giokhanday_2x2` — 30/30 ô (khít)
 
 ## L66 · eventbox-b — "Celebration gift" (Event box)
 - **Bảng:** 20 ô — Grid_1 5x4 (hộp quà chúc mừng)
@@ -1974,19 +1974,17 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 4 món lên bảng: `binhmokalaphinhchuL_2x1`[3], `hopbanhchurrosracduongkemsotchocola_2x1`[2], `hopbanhsukembomnhan_2x2`[4], `lothuytinhhatcaphe_1x2`[2] — 11/12 ô (dư 1)
 
 ## L101 · gift-d — "Graduation Gift" (Gift Box)
-- **Bảng:** 20 ô — Grid_1 5x4
-- **Khay 7x5:** `cocnuoc_2x2`[4], `gaubong_2x3`[6], `mugaubongtotnghiep_2x1`[2], `sotay01_2x2`[4], `hopdungbutmo01_2x2`[4], `butmuc_2x1`[2], `tagchucmung_1x2`[2], `lodungsaomo01_1x2`[2], `naplodungsao01_1x1`[1], `nhieusaogap_2x2`[4]  → tổng 31 ô
-- **Công thức (4/4 dùng được):**
-  1. `mugaubongtotnghiep_2x1`[2] → `gaubong_2x3`[6] ⇒ `gaubongtotnghiep_2x3`[6]  _[gaubongtotnghiep Visual]_
-  2. `butmuc_2x1`[2] → `hopdungbutmo01_2x2`[4] ⇒ `hopdungbutdong01_2x1`[2]  _[hopdungbutdong01 Visual]_
-  3. `nhieusaogap_2x2`[4] ⇄ `lodungsaomo01_1x2`[2] ⇒ `lodungsaokhong01_1x2`[2]  _[lodungsaokhong01 Visual]_
-  4. `naplodungsao01_1x1`[1] → `lodungsaokhong01_1x2`[2] ⇒ `lodungsao01_1x2`[2]  _[lodungsao01 Visual]_
-- **Lời giải (4 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `mugaubongtotnghiep_2x1` lên `gaubong_2x3`
-  2. #2: kéo `butmuc_2x1` lên `hopdungbutmo01_2x2`
-  3. #3: kéo `nhieusaogap_2x2` lên `lodungsaomo01_1x2`
-  4. #4: kéo `naplodungsao01_1x1` lên `lodungsaokhong01_1x2`
-  → còn 6 món lên bảng: `cocnuoc_2x2`[4], `gaubongtotnghiep_2x3`[6], `hopdungbutdong01_2x1`[2], `lodungsao01_1x2`[2], `sotay01_2x2`[4], `tagchucmung_1x2`[2] — 20/20 ô (khít)
+- **Bảng:** 20 ô — Grid_1 5x4 (hộp quà tốt nghiệp)
+- **Khay 7x6:** `cocnuoc_2x2`[4], `hoanho_1x1`[1], `gaubong_2x3`[6], `mugaubongtotnghiep_2x1`[2], `sotay01_2x2`[4], `anhtotnghiep_1x1`[1], `hopdungbutmo01_2x2`[4], `butmuc_2x1`[2], `bangtotnghiep_1x2`[2], `ruybangdo_1x1`[1], `lodungsaomo01_1x2`[2], `naplodungsao01_1x1`[1], `nhieusaogap_2x2`[4]  → tổng 34 ô
+- **Công thức (7, Level 54 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `hoanho_1x1` → `cocnuoc_2x2` ⇒ `coccamhoa_2x2`
+  2. `mugaubongtotnghiep_2x1` → `gaubong_2x3` ⇒ `gaubongtotnghiep_2x3`
+  3. `anhtotnghiep_1x1` → `sotay01_2x2` ⇒ `sotaycoanh_2x2`
+  4. `butmuc_2x1` → `hopdungbutmo01_2x2` ⇒ `hopdungbutdong01_2x1`
+  5. `ruybangdo_1x1` → `bangtotnghiep_1x2` ⇒ `bangtotnghiepcono_1x2`
+  6. `nhieusaogap_2x2` ↔ `lodungsaomo01_1x2` ⇒ `lodungsaokhong01_1x2` (hai chiều); `naplodungsao01_1x1` → ⇒ `lodungsao01_1x2`
+- **Lời giải (7 lần ghép, 13 bước)**
+  → 6 món lên bảng: `coccamhoa_2x2`, `gaubongtotnghiep_2x3`, `sotaycoanh_2x2`, `hopdungbutdong01_2x1`, `bangtotnghiepcono_1x2`, `lodungsao01_1x2` — 20/20 ô (khít)
 
 ## L102 · gift-b — "Lavender Stationery Box" (Gift Box)
 - **Bảng:** 25 ô — Grid_1 3x5, Grid_2 2x5 (hộp quà lavender 2 ngăn)

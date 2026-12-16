@@ -103,3 +103,5 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 15:08 | 421d3e7c | 0 | L49=win L50=win L51=win L52=win | 0/0 | Tools/out/playtest_20261216_1508_*.png | Ch9 49-52: mặt cute trả lại, L067 nền gỗ, L066 vẽ lại style Ch1 + 8 ghép |
 | 2026-12-16 15:11 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1511_*.png | L066: decor dời xuống hai góc trước hộp |
 | 2026-12-16 15:14 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1514_*.png | L066: nến decor dời ra dưới góc trái hộp |
+| 2026-12-16 15:42 | 7181a55d | 0 | L53=win | 0/0 | Tools/out/playtest_20261216_1542_*.png | L065 Baby box: vẽ lại style Ch1, 7 ghép, hộp 6x5 |
+| 2026-12-16 15:47 | 7181a55d | 0 | L53=win L54=win | 0/0 | Tools/out/playtest_20261216_1547_*.png | L065 decor to hơn; L101 Graduation Gift vẽ lại style Ch1, 7 ghép |

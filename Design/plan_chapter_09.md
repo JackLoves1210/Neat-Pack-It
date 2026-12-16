@@ -28,3 +28,17 @@ Thứ tự (sau gộp chương): Level 49 level_104 Birthday Gift · 50 level_10
 - Giữ: thiệp → khung, đất → chậu → cây, sổ + bút vào khay tuỳ thứ tự. Thêm: ruy băng → champagne, túi trà → cốc, sô cô la → hộp. Không ghép: pháo giấy.
 - Khay 7x6, 35 ô. Thời gian 180 s (7 đặt, 8 ghép: 40 + 42 + 96 = 178 → 180).
 - Art vẽ lại toàn bộ theo style Chương 1, có mặt cute được phép, không chữ.
+
+## Level 53 · L065 eventbox-a · Baby box (7 ghép, người dùng duyệt 2026-12-16)
+- Bản cũ: 5 công thức nhưng lời giải chỉ 2 ghép (pin, tất, sữa tắm để rời vẫn thắng); art painterly, có chữ/số ("2", "soft & cozy for little feet", vạch ml, "For You", "Baby").
+- Giữ hộp 6x5 (30 ô). Món hoàn thành = 30 ô nên phải ghép hết.
+- Giữ 5 công thức cũ. Thêm: sữa bột → bình sữa trống, khăn sữa → giỏ trống. Không ghép: núm vú, gặm nướu, yếm, trống lắc.
+- Khay 8x6, 45 ô. Thời gian 195 s (11 đặt, 7 ghép: 40 + 66 + 84 = 190 → 195).
+- Art vẽ lại toàn bộ theo style Chương 1, mặt cute, không chữ/số.
+
+## Level 54 · L101 gift-d · Graduation Gift (7 ghép, người dùng giao "xong 53 thì làm 54" 2026-12-16)
+- Bản cũ: 4 lần ghép, cốc và sổ để rời; thẻ chúc mừng có chữ "Congratulations on Your Graduation!"; art painterly.
+- Giữ hộp 5x4 (20 ô). Món hoàn thành = 20 ô nên phải ghép hết.
+- Giữ: mũ → gấu bông, bút → hộp bút (đóng lại thành 2x1), sao → lọ → nắp. Thêm: hoa nhỏ → cốc, ảnh tốt nghiệp → sổ tay, ruy băng → bằng tốt nghiệp (thay thẻ có chữ).
+- Khay 7x6, 34 ô. Thời gian 165 s (6 đặt, 7 ghép: 40 + 36 + 84 = 160 → 165).
+- Art vẽ lại toàn bộ theo style Chương 1, mặt cute, không chữ.

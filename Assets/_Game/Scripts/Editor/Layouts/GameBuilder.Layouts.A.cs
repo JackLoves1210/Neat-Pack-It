@@ -297,13 +297,16 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(-22f, -19f) },
             frontName = "",
         },
-        // hopquachucmungtotnghiep01 897x924: lòng hộp (giấy rơm) 706x686 -> 5x4 ô 140 px.
         ["gift-d"] = new LayoutOverride
         {
+            // hopquachucmungtotnghiep01 1462x1443 (vẽ lại style Ch1 2026-12-16, Level 54): lưới 5x4 ô 240 px x 132..1332, y 170..1130 (từ đỉnh) -> tâm (1, 71.5).
+            // hopquachucmungtotnghiep01_top 1462x313 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+            containerName = "hopquachucmungtotnghiep01",
             containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 140f,
-            cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(15f, 0f) },
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.15f,
+            grids = { ["Grid_1"] = new Vector2(1f, 71.5f) },
         },
         ["gift-b"] = new LayoutOverride
         {

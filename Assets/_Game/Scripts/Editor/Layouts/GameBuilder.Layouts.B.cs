@@ -254,23 +254,23 @@ public static partial class GameBuilder
                 ["Decor_7"] = new Vector3(540f, -300f, 0.55f),
             },
         },
-        // hopquaembe 842x814: hộp quà chấm bi, lòng ~620x550 px → lưới 6x5 ô 100 px. Bảng khít 30 ô nên 3 đồ trang trí
-        // gác lên mép hộp, ngoài lưới.
         ["eventbox-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 100f,
-            cellSize = 1.1f,
-            grids = { ["Grid_1"] = new Vector2(-11f, 32f) },
+            // hopquaembe 1726x1737 (vẽ lại style Ch1 2026-12-16, Level 53): lưới 6x5 ô 240 px x 142..1582, y 177..1377 (từ đỉnh) -> tâm (-1, 91.5).
+            // hopquaembe_top 1726x360 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô. Vịt, sao, khăn cuộn đứng ở hai góc trước hộp.
+            containerName = "hopquaembe",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 91.5f) },
             decor =
             {
-                ["Bag_62_02"] = new Vector3(-340f, 365f, 0.8f),
-                ["Decor_90"] = new Vector3(340f, 360f, 0.8f),
-                ["bag_62_01"] = new Vector3(390f, -330f, 0.8f),
+                ["Bag_62_02"] = new Vector3(-870f, -800f, 2.0f),
+                ["Decor_90"] = new Vector3(-610f, -930f, 1.5f),
+                ["bag_62_01"] = new Vector3(870f, -790f, 1.8f),
             },
         },
-        // hopquachucmung 1072x1082: hộp quà hồng có nơ, lòng ~866x685 px → lưới 5x4 ô 170 px. Bảng khít 20 ô:
-        // bó hoa (bohoa_1x2, chỉ là trang trí) và 2 đồ Bag_63 đặt ngoài hộp.
         ["eventbox-b"] = new LayoutOverride
         {
             // hopquachucmung 1560x1527 (vẽ lại style Ch1 2026-12-16, Level 52): lưới 5x4 ô 240 px x 177..1377, y 185..1145 (từ đỉnh) -> tâm (-3, 98.5).
