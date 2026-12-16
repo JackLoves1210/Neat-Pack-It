@@ -1,11 +1,20 @@
-level_031.json (cozycorners-c): THẮNG sau 10 bước (packsol: ghép theo dãy cho trước + xếp bảng)
+level_031.json (cozycorners-c): THẮNG sau 19 bước (8 lần ghép), bot nhanh
     ghép: kéo keo03_1x2 lên tuihatgiongtobanggiay_1x1
-    rác: bỏ votuihatgiong_1x1
     ghép: kéo tuihatgiong_1x1 lên chaucaycodat_1x1
     ghép: kéo binhtuoinuoccamtay_2x2 lên chaucaycohatgiong_1x1
+    ghép: kéo binhtuoinuoccamtay_2x2 lên chaucayheo_2x2
     ghép: kéo baodiem_1x1 lên nenthom_1x1
-    đặt chaucaytuoi_2x2 vào Grid_1(0,0)
-    đặt chaucaydano_2x2 vào Grid_2(0,0)
-    đặt dautuongdeokinh_1x2 vào Grid_2(2,0)
-    đặt chaucaysenda_1x1 vào Grid_2(3,0)
-    đặt nenthomdathapsang_1x1 vào Grid_2(4,0)
+    ghép: kéo vongnguyetque_1x1 lên dautuongdeokinhkhongcovong_1x2
+    ghép: kéo canholiu_1x1 lên binhgomtrong_1x2
+    ghép: kéo quaoliu_1x1 lên diatrong_2x1
+    rác: bỏ votuihatgiong_1x1
+    đặt chaucaydano_2x2 vào Grid_1(0,0)
+    đặt chaucaytuoi_2x2 vào Grid_2(0,0)
+    đặt nenthomdathapsang_1x1 vào Grid_2(2,1)
+    đặt dautuongdeokinh_1x2 vào Grid_2(3,0)
+    đặt binhgomcamoliu_1x2 vào Grid_2(4,0)
+    đặt diaoliu_2x1 vào Grid_3(0,1)
+    đặt chaucaysenda_1x1 vào Grid_2(2,0)
+    đặt chongsachdoc_1x2 vào Grid_3(2,0)
+    đặt tuongcu_1x1 vào Grid_3(0,0)
+    đặt voso_1x1 vào Grid_3(1,0)
