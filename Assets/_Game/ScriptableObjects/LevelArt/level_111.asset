@@ -79,6 +79,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: ca22c62b8ab546eeaa00f77bc04ac671, type: 3}
   - defId: batmuoiotxanh_1x1
     sprite: {fileID: 21300000, guid: d057d47efa43489b895e851f43b9f3dc, type: 3}
+  - defId: batmuoitieuot_1x1
+    sprite: {fileID: 21300000, guid: 2fd44864dce048368ffea66a718ab515, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 1beb961ccb733514b9188a2fd53c17ca, type: 3}

@@ -207,6 +207,41 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "binhsuachua_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopchiaga_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopchiabongcai_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopcombongcai_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopgabongcai_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -395,6 +430,116 @@
       ],
       "outputs": [
         "hoptrungluoc_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "suachua_1x1",
+        "binhxaytrong_1x2"
+      ],
+      "outputs": [
+        "binhsuachua_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dautay_1x1",
+        "binhsuachua_1x2"
+      ],
+      "outputs": [
+        "binhsinhto_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "garan_1x1",
+        "hopchiangan_3x2"
+      ],
+      "outputs": [
+        "hopchiaga_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bongcaixanh_1x1",
+        "hopchiangan_3x2"
+      ],
+      "outputs": [
+        "hopchiabongcai_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "comtrang_1x1",
+        "hopchiaga_3x2"
+      ],
+      "outputs": [
+        "hopcom2_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bongcaixanh_1x1",
+        "hopchiaga_3x2"
+      ],
+      "outputs": [
+        "hopgabongcai_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bongcaixanh_1x1",
+        "hopcom1_3x2"
+      ],
+      "outputs": [
+        "hopcombongcai_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "comtrang_1x1",
+        "hopchiabongcai_3x2"
+      ],
+      "outputs": [
+        "hopcombongcai_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "garan_1x1",
+        "hopchiabongcai_3x2"
+      ],
+      "outputs": [
+        "hopgabongcai_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "garan_1x1",
+        "hopcombongcai_3x2"
+      ],
+      "outputs": [
+        "hopcomday_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "comtrang_1x1",
+        "hopgabongcai_3x2"
+      ],
+      "outputs": [
+        "hopcomday_3x2"
       ],
       "isBidirectional": false
     }

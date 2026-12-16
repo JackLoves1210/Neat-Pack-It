@@ -171,6 +171,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "batmuoitieuot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -315,6 +322,26 @@
       "inputs": [
         "otxanh_1x1",
         "batmuoitieuchanh_1x1"
+      ],
+      "outputs": [
+        "batmuoiotxanh_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "otxanh_1x1",
+        "batmuoitieu_1x1"
+      ],
+      "outputs": [
+        "batmuoitieuot_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chanhcat_1x1",
+        "batmuoitieuot_1x1"
       ],
       "outputs": [
         "batmuoiotxanh_1x1"
