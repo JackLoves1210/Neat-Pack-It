@@ -28,27 +28,6 @@
   ],
   "defs": [
     {
-      "id": "thungtraicaytrong01_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "thungrauday01_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "rotraicay_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
       "id": "khaytrungmo_3x2",
       "width": 3,
       "height": 2,
@@ -63,9 +42,51 @@
       "usableTimes": 0
     },
     {
-      "id": "loduachuotmuoi_1x2",
+      "id": "thungtraicaytrong01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chumnho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "rotraicay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoprautrong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bosalach_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lotrong_1x2",
       "width": 1,
       "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duachuot_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -91,6 +112,13 @@
       "usableTimes": 0
     },
     {
+      "id": "hopnho_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
       "id": "thungtraicayday01_2x2",
       "width": 2,
       "height": 2,
@@ -103,27 +131,23 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "thungrauday01_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "loduachuotmuoi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
-    {
-      "def": "thungtraicaytrong01_2x2",
-      "grid": "inventory",
-      "x": 3,
-      "y": 3
-    },
-    {
-      "def": "thungrauday01_2x2",
-      "grid": "inventory",
-      "x": 5,
-      "y": 3
-    },
-    {
-      "def": "rotraicay_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
     {
       "def": "khaytrungmo_3x2",
       "grid": "inventory",
@@ -137,16 +161,52 @@
       "y": 2
     },
     {
-      "def": "loduachuotmuoi_1x2",
+      "def": "thungtraicaytrong01_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "chumnho_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "rotraicay_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "hoprautrong_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "bosalach_2x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "lotrong_1x2",
       "grid": "inventory",
       "x": 7,
       "y": 3
     },
     {
-      "def": "looliungam_1x2",
+      "def": "duachuot_1x1",
       "grid": "inventory",
       "x": 6,
       "y": 1
+    },
+    {
+      "def": "looliungam_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
     },
     {
       "def": "hopsuachualon_2x2",
@@ -158,14 +218,24 @@
       "def": "hopbo_1x1",
       "grid": "inventory",
       "x": 7,
-      "y": 2
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "rotraicay_2x2",
+        "chumnho_1x1",
         "thungtraicaytrong01_2x2"
+      ],
+      "outputs": [
+        "hopnho_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "rotraicay_2x2",
+        "hopnho_2x2"
       ],
       "outputs": [
         "thungtraicayday01_2x2"
@@ -181,14 +251,37 @@
         "khaytrungdong_3x1"
       ],
       "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "bosalach_2x1",
+        "hoprautrong_2x2"
+      ],
+      "outputs": [
+        "thungrauday01_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "duachuot_1x1",
+        "lotrong_1x2"
+      ],
+      "outputs": [
+        "loduachuotmuoi_1x2"
+      ],
+      "isBidirectional": true
     }
   ],
   "solution": [
-    "combine:thungtraicaytrong01_2x2>rotraicay_2x2",
     "combine:khaytrungmo_3x2>nhieutrungga_2x1",
-    "place:thungrauday01_2x2@Grid_1:0,0",
-    "place:thungtraicayday01_2x2@Grid_1:2,0",
+    "combine:thungtraicaytrong01_2x2>chumnho_1x1",
+    "combine:hopnho_2x2>rotraicay_2x2",
+    "combine:hoprautrong_2x2>bosalach_2x1",
+    "combine:lotrong_1x2>duachuot_1x1",
     "place:khaytrungdong_3x1@Grid_3:0,0",
+    "place:thungtraicayday01_2x2@Grid_1:0,0",
+    "place:thungrauday01_2x2@Grid_1:2,0",
     "place:loduachuotmuoi_1x2@Grid_2:0,0",
     "place:looliungam_1x2@Grid_2:1,0",
     "place:hopsuachualon_2x2@Grid_2:2,0",

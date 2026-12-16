@@ -1,0 +1,354 @@
+{
+  "stageId": "petspace-e",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 5,
+      "height": 4,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 6,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "khungnhatho_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giolotvai_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mangcotrong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bocokho_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khayvesinhtho_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "maichuongtho_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thodoi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucoluamach_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "carot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thocon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thongu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "biententho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xalach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diatrongtho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnuoctho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhatho_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhathocobien_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhacothongu_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mangdaycokho_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thogamcarot_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giocothocon_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diaxalach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "khungnhatho_2x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "giolotvai_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "mangcotrong_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "bocokho_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "khayvesinhtho_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "maichuongtho_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "thodoi_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "chaucoluamach_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "def": "carot_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "thocon_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "thongu_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "biententho_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "xalach_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "diatrongtho_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "batnuoctho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "maichuongtho_2x1",
+        "khungnhatho_2x3"
+      ],
+      "outputs": [
+        "nhatho_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "biententho_1x1",
+        "nhatho_2x3"
+      ],
+      "outputs": [
+        "nhathocobien_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thongu_1x1",
+        "nhathocobien_2x3"
+      ],
+      "outputs": [
+        "nhacothongu_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bocokho_2x1",
+        "mangcotrong_2x1"
+      ],
+      "outputs": [
+        "mangdaycokho_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "carot_1x1",
+        "thodoi_1x2"
+      ],
+      "outputs": [
+        "thogamcarot_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thocon_1x1",
+        "giolotvai_2x2"
+      ],
+      "outputs": [
+        "giocothocon_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xalach_1x1",
+        "diatrongtho_1x1"
+      ],
+      "outputs": [
+        "diaxalach_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:bocokho_2x1>mangcotrong_2x1",
+    "combine:maichuongtho_2x1>khungnhatho_2x3",
+    "combine:carot_1x1>thodoi_1x2",
+    "combine:thocon_1x1>giolotvai_2x2",
+    "combine:biententho_1x1>nhatho_2x3",
+    "combine:thongu_1x1>nhathocobien_2x3",
+    "combine:xalach_1x1>diatrongtho_1x1",
+    "place:nhacothongu_2x3@Grid_1:0,1",
+    "place:giocothocon_2x2@Grid_1:2,2",
+    "place:mangdaycokho_2x1@Grid_1:2,1",
+    "place:khayvesinhtho_2x1@Grid_1:0,0",
+    "place:thogamcarot_1x2@Grid_1:4,2",
+    "place:chaucoluamach_1x2@Grid_1:4,0",
+    "place:diaxalach_1x1@Grid_1:2,0",
+    "place:batnuoctho_1x1@Grid_1:3,0"
+  ]
+}

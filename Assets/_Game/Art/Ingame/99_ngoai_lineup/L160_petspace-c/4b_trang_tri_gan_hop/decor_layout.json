@@ -1,0 +1,59 @@
+{
+ "_note": "Trang trí gắn quanh sân chơi cho chó lúc thắng (L160, ChatGPT vẽ, 2026-12-15). Gốc = tâm sanchoichocho.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau sân; order lớn vẽ trên. Túi hạt, bồn tắm sau sân; bát nước, dây thừng, giỏ chải lông, bánh quy trước.",
+ "items": [
+  {
+   "sprite": "decor_foodbag",
+   "x": -0.5,
+   "y": 0.38,
+   "width": 0.2,
+   "rotation": 0,
+   "front": false,
+   "order": 0
+  },
+  {
+   "sprite": "decor_bathtub",
+   "x": 0.5,
+   "y": 0.4,
+   "width": 0.27,
+   "rotation": 0,
+   "front": false,
+   "order": 1
+  },
+  {
+   "sprite": "decor_waterbowl",
+   "x": 0.56,
+   "y": -0.06,
+   "width": 0.16,
+   "rotation": 0,
+   "front": true,
+   "order": 0
+  },
+  {
+   "sprite": "decor_ropetoy",
+   "x": -0.56,
+   "y": -0.08,
+   "width": 0.2,
+   "rotation": 20,
+   "front": true,
+   "order": 1
+  },
+  {
+   "sprite": "decor_groomingbasket",
+   "x": -0.43,
+   "y": -0.42,
+   "width": 0.28,
+   "rotation": 0,
+   "front": true,
+   "order": 2
+  },
+  {
+   "sprite": "decor_biscuits",
+   "x": 0.45,
+   "y": -0.44,
+   "width": 0.25,
+   "rotation": 0,
+   "front": true,
+   "order": 3
+  }
+ ]
+}

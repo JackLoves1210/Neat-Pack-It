@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_108
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: nhieudautay_2x1
     sprite: {fileID: 21300000, guid: 8aa476d71b982d44bbf3754d58506985, type: 3}
@@ -81,6 +81,51 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopdungcatomthit_3x2
     sprite: {fileID: 21300000, guid: fd839ebd45fb8314caec29e4dd7a0203, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cotbanhtron_2x2
+    sprite: {fileID: 21300000, guid: 19bfd9fd4db749e6bfe03b01b784c150, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuibatkem_1x1
+    sprite: {fileID: 21300000, guid: 941a8251a7cd43d6857d7c918893506d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thanhsocola_1x1
+    sprite: {fileID: 21300000, guid: 75ce5869e5df43d797ca4b301792eef8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hoplontrong_3x2
+    sprite: {fileID: 21300000, guid: 05311862152c4672bc1f8887aba07f07, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: humut_1x1
+    sprite: {fileID: 21300000, guid: 0853eed720aa46ec90432dab9fe5493c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaysua_3x1
+    sprite: {fileID: 21300000, guid: b2170b4e61354a89b93acfdb9522cf46, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbanhtron_2x2
+    sprite: {fileID: 21300000, guid: 8759cbe6a61946599a5deac09773411c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbanhkem_2x2
+    sprite: {fileID: 21300000, guid: 79b46198fe4b4c699288f26f204a0d6e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopthit_3x2
+    sprite: {fileID: 21300000, guid: 0f38ca708c4d4ca8aeb801a6bd7d3b8c, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

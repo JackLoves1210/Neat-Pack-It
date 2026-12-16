@@ -1,10 +1,16 @@
-level_159.json (petspace-b): THẮNG sau 9 bước, duyệt 355222 trạng thái
-    ghép: kéo chuothamster_1x1 lên vongchaychochuot_2x2
-    ghép: kéo khungnhachochuot_1x1 lên sannhago_3x3
-    ghép: kéo cauthanggo_1x2 lên nhavasan_3x3
-    ghép: kéo chainuoc01_1x2 lên binhnuochochuottrong_1x1
+level_159.json (petspace-b): THẮNG sau 15 bước (7 lần ghép), bot nhanh
     ghép: kéo tuidoanchochuot_2x2 lên chaudoanhamstertrong_2x2
-    đặt vongchaychuothamster_2x2 vào Grid_1(0,2)
-    đặt nhachuothamster_3x3 vào Grid_1(2,1)
-    đặt chaudoanchuotday_2x2 vào Grid_1(0,0)
-    đặt binhnuochochuotday_1x1 vào Grid_1(2,0)
+    ghép: kéo chainuoc01_1x2 lên binhnuochochuottrong_1x1
+    ghép: kéo cauthanggo_1x2 lên sannhago_3x3
+    ghép: kéo khungnhachochuot_1x1 lên sanvacauthang_3x3
+    ghép: kéo chuothamsterngu_1x1 lên nhachuothamster_3x3
+    ghép: kéo chuothamster_1x1 lên vongchaychochuot_2x2
+    ghép: kéo tuimunlot_1x1 lên ongugo_2x1
+    đặt nhacohamsterngu_3x3 vào Grid_1(0,1)
+    đặt vongchaychuothamster_2x2 vào Grid_1(3,2)
+    đặt chaudoanchuotday_2x2 vào Grid_1(3,0)
+    đặt ongchui_1x2 vào Grid_1(5,2)
+    đặt ongucolot_2x1 vào Grid_1(0,0)
+    đặt binhnuochochuotday_1x1 vào Grid_1(5,1)
+    đặt hathuongduong_1x1 vào Grid_1(2,0)
+    đặt damairang_1x1 vào Grid_1(5,0)

@@ -329,40 +329,10 @@ public static partial class GameBuilder
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(-216.5f, 22.5f), ["Grid_2"] = new Vector2(215.5f, 23f) },
         },
-        // tulanhdotuoi01 1488x2048 (tủ chiếm y348-1592): Grid_3 4x1 ngăn trên, Grid_1 4x2 giữa, Grid_2 4x2 dưới (đoán), ô 160 px.
-        ["thefridge-a"] = new LayoutOverride
-        {
-            containerName = "tulanhdotuoi01",
-            containerCenter = new Vector2(0f, 2.1f),
-            cellPx = 160f,
-            cellSize = 0.95f,
-            grids = { ["Grid_1"] = new Vector2(-94f, 195f), ["Grid_2"] = new Vector2(-94f, -174f), ["Grid_3"] = new Vector2(-94f, 470f) },
-        },
-        // canhcuatulanhcovua01 1844x1530: 6 lưới xếp trong cánh cửa phải (2 cột x 3 hàng), vị trí tự chọn, ô 170 px.
-        ["thefridge-b"] = new LayoutOverride
-        {
-            containerName = "canhcuatulanhcovua01",
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 170f,
-            cellSize = 0.9f,
-            grids = { ["Grid_1"] = new Vector2(259f, 406f), ["Grid_2"] = new Vector2(629f, 406f), ["Grid_3"] = new Vector2(259f, 56f), ["Grid_4"] = new Vector2(629f, 56f), ["Grid_5"] = new Vector2(259f, -244f), ["Grid_6"] = new Vector2(629f, -244f) },
-        },
-        // tudong01 1080x1241: lòng tủ đông 728x673 -> 5x4 ô 145 px.
-        ["thefridge-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 145f,
-            cellSize = 0.85f,
-            grids = { ["Grid_1"] = new Vector2(7.5f, -104.5f) },
-        },
-        // tulanh2ngancaocap01 1004x1142: Grid_1 5x2 ngăn dưới; Grid_2/3/4 5x1 ba ngăn trên (đoán), ô 150 px.
-        ["thefridge-d"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 150f,
-            cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-4f, -337f), ["Grid_2"] = new Vector2(-4f, 260f), ["Grid_3"] = new Vector2(-4f, 101f), ["Grid_4"] = new Vector2(-4f, -82f) },
-        },
+        // thefridge-a: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).
+        // thefridge-b: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).
+        // thefridge-c: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).
+        // thefridge-d: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).
         // Chapter 5 (reskin Neat Pack 2026-12-15): mỗi level một khay gỗ (_top = viền trước, khớp đáy) + nồi lẩu trên bếp ga
         // đặt ngay trên mép trên của khay, không lấn (overlay: CameraFit chỉ tính khung + overlay vào vùng nội dung,
         // underlay thì bị bỏ qua nên nồi trồi lên sau HUD).

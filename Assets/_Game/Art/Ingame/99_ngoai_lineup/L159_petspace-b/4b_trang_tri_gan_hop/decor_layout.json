@@ -1,0 +1,59 @@
+{
+ "_note": "Trang trí gắn quanh bể kính hamster lúc thắng (L159, ChatGPT vẽ, 2026-12-15). Gốc = tâm chaukinhthuytinhcoraicat.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau bể; order lớn vẽ trên. Nhà mặt hamster, chậu cỏ ba lá sau bể; cà rốt, hũ bánh, muỗng hạt, hộp tắm cát trước.",
+ "items": [
+  {
+   "sprite": "decor_hideout",
+   "x": -0.48,
+   "y": 0.37,
+   "width": 0.22,
+   "rotation": 0,
+   "front": false,
+   "order": 0
+  },
+  {
+   "sprite": "decor_cloverpot",
+   "x": 0.5,
+   "y": 0.38,
+   "width": 0.17,
+   "rotation": 0,
+   "front": false,
+   "order": 1
+  },
+  {
+   "sprite": "decor_treatjar",
+   "x": 0.55,
+   "y": -0.04,
+   "width": 0.13,
+   "rotation": 0,
+   "front": true,
+   "order": 0
+  },
+  {
+   "sprite": "decor_carrot",
+   "x": -0.55,
+   "y": -0.06,
+   "width": 0.15,
+   "rotation": -15,
+   "front": true,
+   "order": 1
+  },
+  {
+   "sprite": "decor_seedscoop",
+   "x": -0.44,
+   "y": -0.42,
+   "width": 0.17,
+   "rotation": 10,
+   "front": true,
+   "order": 2
+  },
+  {
+   "sprite": "decor_sandbath",
+   "x": 0.43,
+   "y": -0.42,
+   "width": 0.24,
+   "rotation": 0,
+   "front": true,
+   "order": 3
+  }
+ ]
+}

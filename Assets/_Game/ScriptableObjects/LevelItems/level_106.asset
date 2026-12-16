@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_106
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: binhsualon01_2x2
     sprite: {fileID: 21300000, guid: bc942cf001ade57439582bba043983ba, type: 3}
@@ -96,6 +96,31 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopkinhkimchidong_2x2
     sprite: {fileID: 21300000, guid: 2236b5846a9b11349a3fc0c43d2052ba, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caithaouop_2x2
+    sprite: {fileID: 21300000, guid: fb3efc43af954abf9d09b88d6ad400b2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuongot_1x1
+    sprite: {fileID: 21300000, guid: 22a43fc2f2264210b86fa297b544f211, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopkinhcaithao_2x2
+    sprite: {fileID: 21300000, guid: 89d82c4582874c0aabd36daad70ecccf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydunglondo1_2x1
+    sprite: {fileID: 21300000, guid: 67577210b704418ebea547743423d172, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydunglonxanh1_2x1
+    sprite: {fileID: 21300000, guid: 930bd85cdf094cec8a88d5929284ed2a, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

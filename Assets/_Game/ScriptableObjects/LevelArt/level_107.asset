@@ -17,43 +17,59 @@ MonoBehaviour:
   background: {fileID: 21300000, guid: 1200e35c909cf24499b56122c52f95bd, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: d2b6a49db39288a49b7baccd17cf7e67, type: 3}
-  containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.4}
-  containerWidth: 6.628966
+  containerFront: {fileID: 21300000, guid: c9067e09037e43469fd50abcedf9b800, type: 3}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 9.961666
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 0.85
+  cellSize: 1.35
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.046034485, y: 1.7585863}
+    center: {x: 0, y: 2.224896}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: hopkem03_2x2
-    sprite: {fileID: 21300000, guid: 23d89428ea0607842a5474193521e0c9, type: 3}
-  - defId: binhnuoclon_2x3
-    sprite: {fileID: 21300000, guid: 67a5ae24448037c4894f50a9bc5e471f, type: 3}
-  - defId: khaylamdatrong_3x2
-    sprite: {fileID: 21300000, guid: c70321c0d113d0945ab7190f3344928f, type: 3}
   - defId: khuonlamkem_3x2
     sprite: {fileID: 21300000, guid: d5d6f5240a9f67e438f0800ab2b52e43, type: 3}
+  - defId: hopkemsua_1x2
+    sprite: {fileID: 21300000, guid: a2d962f86f5a4538bc6466b3933d4352, type: 3}
   - defId: nhieuquelamkem_2x2
     sprite: {fileID: 21300000, guid: b79e865cf6d515f4aadd95471a679de3, type: 3}
-  - defId: chaikemsua_2x2
-    sprite: {fileID: 21300000, guid: d58bd5c5a17c625409f3cbf8fb9b2fc3, type: 3}
+  - defId: hudauxay_1x1
+    sprite: {fileID: 21300000, guid: 65da665920c54882ad561f94349d1dc0, type: 3}
+  - defId: khaylamdatrong_3x2
+    sprite: {fileID: 21300000, guid: c70321c0d113d0945ab7190f3344928f, type: 3}
+  - defId: binhnuoclon_2x2
+    sprite: {fileID: 21300000, guid: 720a72c6910c4290b9a479dcd632413a, type: 3}
   - defId: pizza_2x2
     sprite: {fileID: 21300000, guid: 3f7dd100a5cc68e4a9fa549ba5e2ebb5, type: 3}
   - defId: tuihutchankhong_2x2
     sprite: {fileID: 21300000, guid: 4b99308d60d8e3a4c853e62503cc5d4b, type: 3}
-  - defId: khuonlamdadonuoc_3x2
-    sprite: {fileID: 21300000, guid: fb274ec57c5223540a1d7bb0e4bc8e30, type: 3}
+  - defId: hopkemtrong_2x2
+    sprite: {fileID: 21300000, guid: 748d96ff7097417980f70d97467496dd, type: 3}
+  - defId: muongkemxoai_1x1
+    sprite: {fileID: 21300000, guid: 7a754cb18c76440b8eea9fecd22ee260, type: 3}
+  - defId: tuiziptrong_2x1
+    sprite: {fileID: 21300000, guid: d8d69551d15f41e1b96fd15ed24ac8da, type: 3}
+  - defId: bongcai_1x1
+    sprite: {fileID: 21300000, guid: d120f517be194d91a617dd2927d5e7f9, type: 3}
+  - defId: hopgavien_2x1
+    sprite: {fileID: 21300000, guid: 01e31d6c0ea34eb290ff1f2c48c09930, type: 3}
   - defId: khuonlamkemdokemsua_3x2
     sprite: {fileID: 21300000, guid: 12af422397b6803489e038c13d924fe8, type: 3}
+  - defId: khuonkemcoque_3x2
+    sprite: {fileID: 21300000, guid: e85512af6dcf4fe59d6f787a652c8059, type: 3}
   - defId: khuonlamkemhoanthien_3x2
     sprite: {fileID: 21300000, guid: 0c6f64d8e6a853644b7d4b582d973b1c, type: 3}
+  - defId: khuonlamdadonuoc_3x2
+    sprite: {fileID: 21300000, guid: fb274ec57c5223540a1d7bb0e4bc8e30, type: 3}
   - defId: pizzachankhong_2x2
     sprite: {fileID: 21300000, guid: 85540378887720548aa0fabcb629b311, type: 3}
+  - defId: hopkem03_2x2
+    sprite: {fileID: 21300000, guid: eb1be27d5cf6b6d4c9d2153e1b6c3fc3, type: 3}
+  - defId: tuibongcai_2x1
+    sprite: {fileID: 21300000, guid: 17c011a4aead4dce8a3b1c605d6a7f28, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: d61c8d8ba10c6fc4e9d4675690af1211, type: 3}

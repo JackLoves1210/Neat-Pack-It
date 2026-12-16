@@ -1,9 +1,12 @@
-level_105.json (thefridge-a): THẮNG sau 9 bước (2 lần ghép), bot nhanh
-    ghép: kéo thungtraicaytrong01_2x2 lên rotraicay_2x2
+level_105.json (thefridge-a): THẮNG sau 12 bước (5 lần ghép), bot nhanh
     ghép: kéo khaytrungmo_3x2 lên nhieutrungga_2x1
-    đặt thungrauday01_2x2 vào Grid_1(0,0)
-    đặt thungtraicayday01_2x2 vào Grid_1(2,0)
+    ghép: kéo thungtraicaytrong01_2x2 lên chumnho_1x1
+    ghép: kéo hopnho_2x2 lên rotraicay_2x2
+    ghép: kéo hoprautrong_2x2 lên bosalach_2x1
+    ghép: kéo lotrong_1x2 lên duachuot_1x1
     đặt khaytrungdong_3x1 vào Grid_3(0,0)
+    đặt thungtraicayday01_2x2 vào Grid_1(0,0)
+    đặt thungrauday01_2x2 vào Grid_1(2,0)
     đặt loduachuotmuoi_1x2 vào Grid_2(0,0)
     đặt looliungam_1x2 vào Grid_2(1,0)
     đặt hopsuachualon_2x2 vào Grid_2(2,0)
