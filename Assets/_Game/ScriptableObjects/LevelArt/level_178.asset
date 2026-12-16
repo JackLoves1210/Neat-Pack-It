@@ -86,6 +86,16 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: c1b5f5f9edb74fc3be90faca99dcb8f6, type: 3}
   - defId: hoptrungluoc_2x2
     sprite: {fileID: 21300000, guid: 7c30596a599a4a20865433b8bce27eef, type: 3}
+  - defId: binhsuachua_1x2
+    sprite: {fileID: 21300000, guid: 4ffd72891cb4460bb5bfe528a36e6574, type: 3}
+  - defId: hopchiaga_3x2
+    sprite: {fileID: 21300000, guid: fe96a0b708b443b5946e5c1d76ee5cbb, type: 3}
+  - defId: hopchiabongcai_3x2
+    sprite: {fileID: 21300000, guid: 5ab5f0ee774741cfa7288541203c6fb9, type: 3}
+  - defId: hopcombongcai_3x2
+    sprite: {fileID: 21300000, guid: 89208796d2354e00b3f6af20ecdebe17, type: 3}
+  - defId: hopgabongcai_3x2
+    sprite: {fileID: 21300000, guid: b7d42bae5dd0494aab5915ec639f8e6f, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 326f15baf3804d1781eaa4c85e1c6846, type: 3}

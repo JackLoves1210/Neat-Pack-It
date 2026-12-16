@@ -68,6 +68,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: b78fb7eae80187b4d911b7813c767b86, type: 3}
   - defId: loduachuotmuoi_1x2
     sprite: {fileID: 21300000, guid: 6d9515ceeaec4de44b3d327fc1acf821, type: 3}
+  - defId: thungcorotraicay_2x2
+    sprite: {fileID: 21300000, guid: 239bd7b167bf4f68a134ff1b63fff4f7, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 680da61bfec89774f82f6aff69883865, type: 3}

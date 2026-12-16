@@ -168,6 +168,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "nhacothongunobien_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -330,6 +337,26 @@
       ],
       "outputs": [
         "diaxalach_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thongu_1x1",
+        "nhatho_2x3"
+      ],
+      "outputs": [
+        "nhacothongunobien_2x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "biententho_1x1",
+        "nhacothongunobien_2x3"
+      ],
+      "outputs": [
+        "nhacothongu_2x3"
       ],
       "isBidirectional": false
     }
