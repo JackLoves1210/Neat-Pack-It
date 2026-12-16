@@ -1,0 +1,425 @@
+{
+  "stageId": "cozycorners-e",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 5,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "chongsachdoxanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nuachongsachxanh_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongsachdohong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nuachongsachhong_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopnen_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "denen_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diem_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 2
+    },
+    {
+      "id": "nenhu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bongden_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thandendocsach_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "kepsach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sachmo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "meocon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goitron_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xuongrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhhoakho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "donghocat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongsachxanh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongsachhong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nentrende_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vohopnen_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0,
+      "trash": true
+    },
+    {
+      "id": "nentrendesang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nenhusang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dendocsachsang_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "sachcokep_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "meongutrengoi_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "chongsachdoxanh_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "nuachongsachxanh_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "chongsachdohong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "nuachongsachhong_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "hopnen_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "denen_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "diem_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "nenhu_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "bongden_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "thandendocsach_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 3
+    },
+    {
+      "def": "kepsach_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "sachmo_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "meocon_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "goitron_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "xuongrong_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "binhhoakho_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "donghocat_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "nuachongsachxanh_1x2",
+        "chongsachdoxanh_2x2"
+      ],
+      "outputs": [
+        "chongsachxanh_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "nuachongsachhong_1x2",
+        "chongsachdohong_2x2"
+      ],
+      "outputs": [
+        "chongsachhong_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "hopnen_1x1",
+        "denen_1x1"
+      ],
+      "outputs": [
+        "nentrende_1x1",
+        "vohopnen_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diem_1x1",
+        "nentrende_1x1"
+      ],
+      "outputs": [
+        "nentrendesang_1x1",
+        "diem_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diem_1x1",
+        "nenhu_1x1"
+      ],
+      "outputs": [
+        "nenhusang_1x1",
+        "diem_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bongden_1x1",
+        "thandendocsach_1x2"
+      ],
+      "outputs": [
+        "dendocsachsang_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "kepsach_1x1",
+        "sachmo_2x1"
+      ],
+      "outputs": [
+        "sachcokep_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "meocon_1x1",
+        "goitron_2x1"
+      ],
+      "outputs": [
+        "meongutrengoi_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:chongsachdoxanh_2x2>nuachongsachxanh_1x2",
+    "combine:chongsachdohong_2x2>nuachongsachhong_1x2",
+    "combine:hopnen_1x1>denen_1x1",
+    "combine:diem_1x1>nentrende_1x1",
+    "combine:diem_1x1>nenhu_1x1",
+    "combine:bongden_1x1>thandendocsach_1x2",
+    "combine:kepsach_1x1>sachmo_2x1",
+    "combine:meocon_1x1>goitron_2x1",
+    "discard:vohopnen_1x1",
+    "place:chongsachxanh_2x2@Grid_1:0,0",
+    "place:chongsachhong_2x2@Grid_2:0,0",
+    "place:nentrendesang_1x1@Grid_2:2,1",
+    "place:nenhusang_1x1@Grid_2:3,1",
+    "place:dendocsachsang_1x2@Grid_2:4,0",
+    "place:sachcokep_2x1@Grid_2:2,0",
+    "place:meongutrengoi_2x1@Grid_3:0,1",
+    "place:xuongrong_1x1@Grid_3:0,0",
+    "place:binhhoakho_1x2@Grid_3:2,0",
+    "place:donghocat_1x1@Grid_3:1,0"
+  ]
+}

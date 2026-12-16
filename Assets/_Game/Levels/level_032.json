@@ -66,14 +66,14 @@
       "usableTimes": 0
     },
     {
-      "id": "diathan_1x1",
+      "id": "vucongnho_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "mayhatmo_2x1",
+      "id": "hopnhacmo_2x1",
       "width": 2,
       "height": 1,
       "cells": [],
@@ -164,7 +164,7 @@
       "usableTimes": 0
     },
     {
-      "id": "mayhatdangchoi_2x1",
+      "id": "hopnhacdangquay_2x1",
       "width": 2,
       "height": 1,
       "cells": [],
@@ -235,13 +235,13 @@
       "y": 3
     },
     {
-      "def": "diathan_1x1",
+      "def": "vucongnho_1x1",
       "grid": "inventory",
       "x": 4,
       "y": 2
     },
     {
-      "def": "mayhatmo_2x1",
+      "def": "hopnhacmo_2x1",
       "grid": "inventory",
       "x": 4,
       "y": 3
@@ -326,11 +326,11 @@
     },
     {
       "inputs": [
-        "diathan_1x1",
-        "mayhatmo_2x1"
+        "vucongnho_1x1",
+        "hopnhacmo_2x1"
       ],
       "outputs": [
-        "mayhatdangchoi_2x1"
+        "hopnhacdangquay_2x1"
       ],
       "isBidirectional": false
     },
@@ -398,7 +398,7 @@
   ],
   "solution": [
     "combine:munam_2x2>chandennam_2x1",
-    "combine:diathan_1x1>mayhatmo_2x1",
+    "combine:vucongnho_1x1>hopnhacmo_2x1",
     "combine:keo02_1x2>tuibocchanlen_2x2",
     "combine:chanlencuon_2x2>giomaytrong_1x1",
     "combine:nentealight_1x1>denlonggiay_1x2",
@@ -407,7 +407,7 @@
     "combine:canhdaylaru_2x2>chautrong_1x1",
     "discard:tuibocrong_1x1",
     "place:dennamsang_2x2@Grid_1:0,0",
-    "place:mayhatdangchoi_2x1@Grid_2:0,0",
+    "place:hopnhacdangquay_2x1@Grid_2:0,0",
     "place:giochanlen_2x2@Grid_3:0,0",
     "place:denlongsang_1x2@Grid_6:0,0",
     "place:hopthudecorsu_1x2@Grid_9:0,0",

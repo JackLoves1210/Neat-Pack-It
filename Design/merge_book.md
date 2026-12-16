@@ -503,10 +503,10 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 
 ## L32 · cozycorners-b — "Night Shelf" (Cozy Corners)
 - **Bảng:** 22 ô — Grid_1 2x2; Grid_2 2x1; Grid_3 2x2; Grid_5 2x2; Grid_6 1x2; Grid_8 2x2; Grid_9 1x2 (kệ vuông nhiều ngăn; thỏ sứ + 2 chồng sách là decor)
-- **Khay 7x6:** `munam_2x2`[4], `chandennam_2x1`[2], `diathan_1x1`[1], `mayhatmo_2x1`[2], `keo02_1x2`[2], `tuibocchanlen_2x2`[4], `giomaytrong_1x1`[1], `nentealight_1x1`[1], `denlonggiay_1x2`[2], `gaubongnho_1x1`[1], `hopquatrong_1x2`[2], `khungtranhtrong_2x2`[4], `tranhcuon_1x2`[2], `canhdaylaru_2x2`[4], `chautrong_1x1`[1]  → tổng 33 ô
+- **Khay 7x6:** `munam_2x2`[4], `chandennam_2x1`[2], `vucongnho_1x1`[1], `hopnhacmo_2x1`[2], `keo02_1x2`[2], `tuibocchanlen_2x2`[4], `giomaytrong_1x1`[1], `nentealight_1x1`[1], `denlonggiay_1x2`[2], `gaubongnho_1x1`[1], `hopquatrong_1x2`[2], `khungtranhtrong_2x2`[4], `tranhcuon_1x2`[2], `canhdaylaru_2x2`[4], `chautrong_1x1`[1]  → tổng 33 ô
 - **Công thức (8, Level 58 Chương 10, reskin Neat Pack 2026-12-16):**
   1. `munam_2x2` ⇄ `chandennam_2x1` ⇒ `dennamsang_2x2`
-  2. `diathan_1x1` → `mayhatmo_2x1` ⇒ `mayhatdangchoi_2x1`
+  2. `vucongnho_1x1` → `hopnhacmo_2x1` ⇒ `hopnhacdangquay_2x1`
   3. `keo02_1x2` → `tuibocchanlen_2x2` ⇒ `chanlencuon_2x2` + `tuibocrong_1x1` (rác)
   4. `chanlencuon_2x2` ⇄ `giomaytrong_1x1` ⇒ `giochanlen_2x2`
   5. `nentealight_1x1` ⇄ `denlonggiay_1x2` ⇒ `denlongsang_1x2`
@@ -514,7 +514,7 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   7. `tranhcuon_1x2` → `khungtranhtrong_2x2` ⇒ `buctranhhoala_2x2`
   8. `canhdaylaru_2x2` → `chautrong_1x1` ⇒ `chaudaylaru_2x2`
 - **Lời giải (8 lần ghép, 1 rác, 16 bước)**
-  → 7 món lên bảng: `dennamsang_2x2`, `mayhatdangchoi_2x1`, `giochanlen_2x2`, `denlongsang_1x2`, `hopthudecorsu_1x2`, `buctranhhoala_2x2`, `chaudaylaru_2x2` — 22/22 ô (khít)
+  → 7 món lên bảng: `dennamsang_2x2`, `hopnhacdangquay_2x1`, `giochanlen_2x2`, `denlongsang_1x2`, `hopthudecorsu_1x2`, `buctranhhoala_2x2`, `chaudaylaru_2x2` — 22/22 ô (khít)
 
 ## L33 · farmproduct-a — "Garden Harvest Box" (Farm's Product)
 - **Bảng:** 20 ô — Grid_1 5x4
@@ -3281,6 +3281,38 @@ Level mới 2026-12-15 (Level 35, Chapter 6), người dùng duyệt. `Assets/_G
   10. `xucxich_1x1` → `khayxucxichtrong_3x1` ⇒ `khayxucxich_3x1`
 - **Lời giải (10 lần ghép, 18 bước):** #1 → #2 → #3 (bình punch), #4 → #5 (cupcake), #6 → #7 (đĩa trái cây), #8, #9, #10
   → còn 8 món lên bảng: `binhpunch_2x2`[4], `diatraicay_2x2`[4], `hopkemdau_2x2`[4], `khaycupcakekem_3x1`[3], `khayxucxich_3x1`[3], `lythach_1x2`[2], `chainuocngot_1x2`[2]×2 — 24/24 ô (khít)
+
+## L180 · cozycorners-e — "Reading Nook" (Cozy Corners)
+- **Bảng:** 20 ô — Grid_1 2x2 (trên); Grid_2 5x2 (giữa); Grid_3 3x2 (dưới) (kệ chữ thập)
+- **Khay 7x5:** `chongsachdoxanh_2x2`[4], `nuachongsachxanh_1x2`[2], `chongsachdohong_2x2`[4], `nuachongsachhong_1x2`[2], `hopnen_1x1`[1], `denen_1x1`[1], `diem_1x1`[1], `nenhu_1x1`[1], `bongden_1x1`[1], `thandendocsach_1x2`[2], `kepsach_1x1`[1], `sachmo_2x1`[2], `meocon_1x1`[1], `goitron_2x1`[2], `xuongrong_1x1`[1], `binhhoakho_1x2`[2], `donghocat_1x1`[1]  → tổng 29 ô
+- **Công thức (8, level mới 2026-12-16):**
+  1. `nuachongsachxanh_1x2` ⇄ `chongsachdoxanh_2x2` ⇒ `chongsachxanh_2x2`
+  2. `nuachongsachhong_1x2` ⇄ `chongsachdohong_2x2` ⇒ `chongsachhong_2x2`
+  3. `hopnen_1x1` → `denen_1x1` ⇒ `nentrende_1x1` + `vohopnen_1x1` (rác)
+  4. `diem_1x1` → `nentrende_1x1` ⇒ `nentrendesang_1x1` + `diem_1x1`
+  5. `diem_1x1` → `nenhu_1x1` ⇒ `nenhusang_1x1` + `diem_1x1`
+  6. `bongden_1x1` → `thandendocsach_1x2` ⇒ `dendocsachsang_1x2`
+  7. `kepsach_1x1` → `sachmo_2x1` ⇒ `sachcokep_2x1`
+  8. `meocon_1x1` → `goitron_2x1` ⇒ `meongutrengoi_2x1`
+- **Lời giải (8 lần ghép, 1 rác, 19 bước):** `diem_1x1` dùng 2 lần (thắp nến trên đế, nến hũ).
+  → 10 món lên bảng — 20/20 ô (khít)
+
+## L181 · cozycorners-f — "Vinyl Corner" (Cozy Corners)
+- **Bảng:** 20 ô — Grid_1 4x2 (mặt trên kệ); Grid_2, Grid_3, Grid_4 2x2 (3 ngăn hàng trên; hàng dưới là decor)
+- **Khay 7x5:** `diathanxanh_1x1`[1], `vodiaxanh_1x2`[2], `diathanvang_1x1`[1], `vodiavang_1x2`[2], `hopdungdiatrong_2x2`[4], `diathanhong_1x1`[1], `mayquaydia_2x2`[4], `daydenled_1x1`[1], `khungtranhphongcanh_2x2`[4], `tainghe_1x1`[1], `giatreotainghe_1x2`[2], `sapmau_1x1`[1], `binhdenlava_1x2`[2], `loanho_1x2`[2], `chaucaytrauba_1x2`[2]  → tổng 30 ô
+- **Công thức (10, level mới 2026-12-16):**
+  1. `diathanxanh_1x1` → `vodiaxanh_1x2` ⇒ `albumxanh_1x2`
+  2. `diathanvang_1x1` → `vodiavang_1x2` ⇒ `albumvang_1x2`
+  3. `albumxanh_1x2` → `hopdungdiatrong_2x2` ⇒ `hopdungdiaxanh_2x2`
+  4. `albumvang_1x2` → `hopdungdiatrong_2x2` ⇒ `hopdungdiavang_2x2`
+  5. `albumvang_1x2` → `hopdungdiaxanh_2x2` ⇒ `hopdungdiadaydu_2x2`
+  6. `albumxanh_1x2` → `hopdungdiavang_2x2` ⇒ `hopdungdiadaydu_2x2`
+  7. `diathanhong_1x1` → `mayquaydia_2x2` ⇒ `mayquaydiadangphat_2x2`
+  8. `daydenled_1x1` → `khungtranhphongcanh_2x2` ⇒ `khungtranhdensang_2x2`
+  9. `tainghe_1x1` → `giatreotainghe_1x2` ⇒ `giatainghe_1x2`
+  10. `sapmau_1x1` → `binhdenlava_1x2` ⇒ `denlava_1x2`
+- **Lời giải (8 lần ghép, 15 bước):** 2 album vào hộp đựng đĩa theo thứ tự nào cũng được.
+  → 7 món lên bảng — 20/20 ô (khít)
 
 ## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3

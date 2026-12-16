@@ -135,9 +135,11 @@
     { "stageId": "cozycorners-c", "file": "level_031", "name": "Little Greek", "difficulty": 6.7 },
     { "stageId": "cozycorners-a", "file": "level_029", "name": "Around World", "difficulty": 7.3 },
     { "stageId": "cozycorners-d", "file": "level_030", "name": "Kitchen Cozy", "difficulty": 11.2 },
-    { "stageId": "cozycorners-b", "file": "level_032", "name": "Night Shelf", "difficulty": 18.6 }
+    { "stageId": "cozycorners-e", "file": "level_180", "name": "Reading Nook", "difficulty": 14 },
+    { "stageId": "cozycorners-b", "file": "level_032", "name": "Night Shelf", "difficulty": 18.6 },
+    { "stageId": "cozycorners-f", "file": "level_181", "name": "Vinyl Corner", "difficulty": 21 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 11,

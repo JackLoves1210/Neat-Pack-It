@@ -994,6 +994,40 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-61.5f, 289.5f), ["Grid_2"] = new Vector2(-61.5f, -268.5f) },
         },
+        // L180 level mới · kegocchuthap 1573x2312 (kệ chữ thập, style Ch1), ô 240 px, đáy lưới = giữa sàn hộp.
+        // Grid_1 2x2 trên (-1.5, 693), Grid_2 5x2 giữa (1.5, 49), Grid_3 3x2 dưới (0.5, -582). _top_1/2/3 = ván trước từng hộp.
+        ["cozycorners-e"] = new LayoutOverride
+        {
+            containerName = "kegocchuthap",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.75f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 693f), ["Grid_2"] = new Vector2(1.5f, 49f), ["Grid_3"] = new Vector2(0.5f, -582f) },
+            overlays = { ["kegocchuthap_top_1"] = new Vector2(-0.5f, 346.5f), ["kegocchuthap_top_2"] = new Vector2(0f, -289f), ["kegocchuthap_top_3"] = new Vector2(0f, -927f) },
+        },
+        // L181 level mới · kevuonggodia 2051x1556 (kệ vuông 2 hàng x 3 ngăn), ô 240 px. Grid_1 4x2 = mặt trên kệ (lưới nằm trên ảnh),
+        // Grid_2/3/4 2x2 = hàng ngăn trên; hàng dưới là decor đĩa xếp (3_trang_tri, sau _top_2).
+        ["cozycorners-f"] = new LayoutOverride
+        {
+            containerName = "kevuonggodia",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.0f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.85f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1.8f, 944.6f), ["Grid_2"] = new Vector2(-604.3f, 317.3f), ["Grid_3"] = new Vector2(-0.9f, 317.3f), ["Grid_4"] = new Vector2(602.4f, 317.3f) },
+            overlays = { ["kevuonggodia_top_1"] = new Vector2(0.5f, -13.5f), ["kevuonggodia_top_2"] = new Vector2(0f, -639f) },
+            decor =
+            {
+                ["decordiaxep01_2x2"] = new Vector3(-604.5f, -339.5f, 1f),
+                ["decordiaxep02_2x2"] = new Vector3(-0.5f, -326.5f, 1f),
+                ["decordiaxep03_2x2"] = new Vector3(602.5f, -326.5f, 1f),
+            },
+        },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

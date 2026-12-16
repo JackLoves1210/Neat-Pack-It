@@ -204,3 +204,18 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: vucongnho_1x1
+    sprite: {fileID: 21300000, guid: 7b21a96f9d80a1c498e71a3f3ca35be7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopnhacmo_2x1
+    sprite: {fileID: 21300000, guid: deddd99de95b1144f9f493b8301f2dcc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopnhacdangquay_2x1
+    sprite: {fileID: 21300000, guid: e381dad2ffacf804f87e490d8ec34951, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

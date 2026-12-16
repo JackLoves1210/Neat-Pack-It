@@ -35,3 +35,8 @@ Cơ chế, kích thước ô, lời giải và thời gian không đổi; chỉ 
 - L56: bảng huy hiệu → hộp trưng bày đồng xu (2 đồng xu); cối xay gió → khinh khí cầu (bóng → giỏ); thuyền trong chai → tàu hỏa (toa → đường ray).
 - L57: chồng bát → kệ gia vị (cặp hũ + hũ lẻ); hoa + lọ đèn → rổ dâu + hũ thủy tinh ⇒ hũ mứt dâu.
 - L58: đèn mặt trăng → đèn nấm (mũ nấm ⇄ chân đèn); cassette → máy hát (đĩa than); bó tulip + bình → túi bọc chăn len (kéo cắt, túi là rác) + giỏ mây ⇒ giỏ chăn; dây đèn + lọ → nến tealight + đèn lồng giấy.
+
+## Hai level mới (người dùng duyệt 2026-12-16, theo new_levels_plan.md)
+- Level 58 · L180 cozycorners-e · Reading Nook (d 14): kệ chữ thập 2x2 / 5x2 / 3x2. 8 ghép + 1 rác: 2 chồng sách (phần đổ ⇄ nửa còn lại), hộp nến → đế (vỏ hộp rác), diêm ×2 thắp nến trên đế và nến hũ, bóng đèn → thân đèn đọc sách, kẹp sách → sách mở, mèo con → gối. Không ghép: xương rồng, bình hoa khô, đồng hồ cát. Khay 7x5, 210 s.
+- Level 60 · L181 cozycorners-f · Vinyl Corner (d 21): kệ vuông, mặt trên 4x2 + 3 ngăn 2x2 (hàng dưới decor). 8 ghép: đĩa xanh/vàng → vỏ ⇒ album, 2 album → hộp đựng đĩa (thứ tự tuỳ), đĩa hồng → máy quay, dây đèn → khung tranh phong cảnh, tai nghe → giá, sáp → bình đèn lava. Không ghép: loa nhỏ, chậu trầu bà. Khay 7x5, 180 s.
+- Night Shelf thành Level 59. Để không trùng Vinyl Corner, máy hát ở Night Shelf đổi thành hộp nhạc (vũ công nhỏ → hộp nhạc mở ⇒ hộp nhạc đang quay).

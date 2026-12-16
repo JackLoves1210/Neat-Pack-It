@@ -114,3 +114,4 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 18:54 | 94871610 | 0 | L57=win | 0/0 | Tools/out/playtest_20261216_1854_*.png | L030 Kitchen Cozy: vẽ lại style Ch1, 7 ghép, tủ kệ 2 tầng + móc thớt |
 | 2026-12-16 19:10 | 94871610 | 0 | L58=win | 0/0 | Tools/out/playtest_20261216_1910_*.png | L032 Night Shelf: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 7 ngăn |
 | 2026-12-16 19:55 | 94871610 | 0 | L55=win L56=win L57=win L58=win | 0/0 | Tools/out/playtest_20261216_1955_*.png | Ch10: đổi món công thức giữ lại |
+| 2026-12-16 21:45 | fd85c054 | 0 | L58=win L59=win L60=win | 0/0 | Tools/out/playtest_20261216_2145_*.png | Ch10: 2 level mới Reading Nook, Vinyl Corner; Night Shelf hộp nhạc |
