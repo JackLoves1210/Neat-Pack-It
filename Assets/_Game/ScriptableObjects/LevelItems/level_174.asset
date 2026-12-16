@@ -36,8 +36,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: xuongca_1x1
     sprite: {fileID: 21300000, guid: 17e56c0da0d14de89443838f01e44d24, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 2
+    scaleY: 2
     offset: {x: 0, y: 0}
   - defId: caysa_1x2
     sprite: {fileID: 21300000, guid: abf83c5067a14c3eb3af8f8a1063f8c7, type: 3}

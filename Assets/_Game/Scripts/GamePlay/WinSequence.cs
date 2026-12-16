@@ -95,6 +95,128 @@ public class WinSequence : MonoBehaviour
     Vector3 camHomePos;
     float camHomeSize;
 
+    [Header("Hơi nước nồi lẩu khi thắng (Chapter 5)")]
+    [Tooltip("Độ đậm tối đa của làn hơi nước.")]
+    [Range(0f, 1f)] public float hotpotSteamAlpha = 0.72f;
+    [Min(0.5f)] public float hotpotSteamDuration = 2.6f;
+    [Range(1, 4)] public int hotpotSteamWispCount = 3;
+
+    static bool IsHotpotStage(string stageId) =>
+        !string.IsNullOrEmpty(stageId) && stageId.StartsWith("asiahotpot-", StringComparison.OrdinalIgnoreCase);
+
+    // The legacy visual smoke assets at L174/L175 are not loose table decorations.
+    static bool IsHotpotSteamDecor(LevelArtSO art, Sprite sprite) =>
+        art != null && IsHotpotStage(art.stageId) && sprite != null &&
+        (sprite.name.StartsWith("Ending_174_07", StringComparison.OrdinalIgnoreCase) ||
+         sprite.name.StartsWith("Ending_175_07", StringComparison.OrdinalIgnoreCase));
+
+    static bool IsHotpotSprite(Sprite sprite)
+    {
+        if (sprite == null) return false;
+        string n = sprite.name;
+        return n.StartsWith("noilau", StringComparison.OrdinalIgnoreCase) ||
+            n.StartsWith("nolauthai", StringComparison.OrdinalIgnoreCase) ||
+            n.StartsWith("nolaucanhan", StringComparison.OrdinalIgnoreCase);
+    }
+
+    /// <summary>Neo từng làn hơi lên mặt nước của nồi đã bake, kể cả L175 có hai nồi.
+    /// Dùng chung vòng đời spawned/Cleanup với decor thắng, không tạo hiệu ứng lúc chơi.</summary>
+    int StartHotpotSteam(PuzzleBoardView board, string stageId)
+    {
+        if (board == null || !IsHotpotStage(stageId)) return 0;
+        var steam = Resources.Load<Sprite>("Board/hotpot_win_steam");
+        if (steam == null) return 0;
+        int count = 0;
+        foreach (var pot in board.GetComponentsInChildren<SpriteRenderer>(false))
+        {
+            if (!IsHotpotSprite(pot.sprite)) continue;
+            Bounds b = pot.bounds;
+            float width = b.size.x;
+            if (width <= 0.01f) continue;
+            StartHotpotSimmer(board, pot, b);
+            int wisps = Mathf.Clamp(hotpotSteamWispCount, 1, 4);
+            float duration = Mathf.Max(0.5f, hotpotSteamDuration);
+            for (int i = 0; i < wisps; i++)
+            {
+                var go = new GameObject("WinHotpotSteam_" + count++);
+                go.transform.SetParent(board.transform, false);
+                var sr = go.AddComponent<SpriteRenderer>();
+                sr.sprite = steam;
+                sr.sortingLayerID = pot.sortingLayerID;
+                sr.sortingOrder = Mathf.Max(50, pot.sortingOrder + 1);
+                sr.flipX = i % 2 != 0;
+                sr.color = new Color(1f, 0.98f, 0.93f, 0f);
+                // Vị trí gốc nằm ở mặt nước (phần trên ảnh nồi, trên bếp).
+                float side = (i - (wisps - 1) * 0.5f) * width * 0.18f;
+                float height = width * (0.42f + (i % 2) * 0.1f);
+                float k = height / Mathf.Max(0.01f, steam.bounds.size.y);
+                Vector3 from = new Vector3(b.center.x + side, b.center.y + b.size.y * 0.21f + height * 0.12f, b.center.z);
+                Vector3 to = from + new Vector3(side * 0.28f, width * 0.43f, 0f);
+                go.transform.position = from;
+                go.transform.localScale = Vector3.one * k * 0.72f;
+                go.transform.localRotation = Quaternion.identity;
+                spawned.Add(go);
+                // Mờ vào -> bay lên, nở nhẹ -> mờ ra; lệch nhịp để luồng hơi luôn chuyển động.
+                var seq = DOTween.Sequence().SetTarget(go.transform);
+                seq.Append(sr.DOFade(hotpotSteamAlpha * (i % 2 == 0 ? 1f : 0.78f), duration * 0.28f).SetEase(Ease.OutSine));
+                seq.Join(go.transform.DOMove(to, duration).SetEase(Ease.OutSine));
+                seq.Join(go.transform.DOScale(k * 1.25f, duration).SetEase(Ease.OutSine));
+                seq.Join(go.transform.DORotate(new Vector3(0f, 0f, i % 2 == 0 ? 8f : -8f), duration).SetEase(Ease.InOutSine));
+                seq.Insert(duration * 0.48f, sr.DOFade(0f, duration * 0.52f).SetEase(Ease.InSine));
+                seq.SetDelay(i * duration / wisps).SetLoops(-1, LoopType.Restart);
+            }
+        }
+        return count;
+    }
+
+    /// <summary>Những bọt nước nhỏ và ánh lửa xanh nhấp nháy trên art bếp sẵn có.
+    /// Tất cả chỉ chạy ở ending và được Cleanup() cùng làn hơi.</summary>
+    void StartHotpotSimmer(PuzzleBoardView board, SpriteRenderer pot, Bounds b)
+    {
+        var ring = Resources.Load<Sprite>("Board/hotpot_fx_ripple");
+        var drop = Resources.Load<Sprite>("Board/hotpot_fx_drop");
+        if (ring != null)
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                var go = new GameObject("WinHotpotBubble_" + i);
+                go.transform.SetParent(board.transform, false);
+                var sr = go.AddComponent<SpriteRenderer>();
+                sr.sprite = ring; sr.sortingLayerID = pot.sortingLayerID; sr.sortingOrder = pot.sortingOrder + 1;
+                sr.color = new Color(1f,.97f,.81f,0f);
+                go.transform.position = b.center + new Vector3(b.size.x*(i-1)*.17f,b.size.y*(.10f+(i%2)*.08f),0f);
+                float k = b.size.x * .13f / Mathf.Max(.01f,ring.bounds.size.x);
+                go.transform.localScale = new Vector3(k*.25f,k*.20f,1f);
+                spawned.Add(go);
+                var seq=DOTween.Sequence().SetTarget(go.transform);
+                seq.Append(sr.DOFade(.70f,.17f));
+                seq.Join(go.transform.DOScale(new Vector3(k,k*.68f,1f),.65f).SetEase(Ease.OutQuad));
+                seq.Insert(.23f,sr.DOFade(0f,.42f));
+                seq.AppendInterval(.48f+i*.11f);
+                seq.SetDelay(i*.31f).SetLoops(-1,LoopType.Restart);
+            }
+        }
+        if (drop != null)
+        {
+            for(int i=0;i<2;i++)
+            {
+                var go=new GameObject("WinHotpotFlame_"+i);
+                go.transform.SetParent(board.transform,false);
+                var sr=go.AddComponent<SpriteRenderer>();
+                sr.sprite=drop;sr.sortingLayerID=pot.sortingLayerID;sr.sortingOrder=pot.sortingOrder+1;
+                sr.color=new Color(.45f,.88f,1f,.35f);
+                go.transform.position=b.center+new Vector3(b.size.x*(i==0?-.12f:.12f),-b.size.y*.26f,0f);
+                float k=b.size.x*.045f/Mathf.Max(.01f,drop.bounds.size.x);
+                go.transform.localScale=new Vector3(k*.76f,k*1.05f,1f);
+                spawned.Add(go);
+                var seq=DOTween.Sequence().SetTarget(go.transform);
+                seq.Append(go.transform.DOScale(new Vector3(k*.88f,k*1.35f,1f),.20f+i*.05f).SetEase(Ease.InOutSine));
+                seq.Join(sr.DOFade(.62f,.20f+i*.05f));
+                seq.SetDelay(i*.09f).SetLoops(-1,LoopType.Yoyo);
+            }
+        }
+    }
+
     #region Luồng
 
     public IEnumerator Play(PuzzleBoardView board, LevelArtSO art, float photoAspect, string stageId)
@@ -102,6 +224,8 @@ public class WinSequence : MonoBehaviour
         var cam = Camera.main;
         HideHud();
         WinRevealDecor.RevealAll(hudFade + 0.2f);   // đồ trang trí mờ lúc chơi hiện rõ dần
+        StartHotpotSteam(board, stageId); // hơi nước chỉ xuất hiện sau khi thắng
+        board.PlayHotpotWinGlints();
         yield return new WaitForSeconds(hudFade + 0.05f);
 
         Bounds frame = board.ContentBounds(false);
@@ -281,7 +405,7 @@ public class WinSequence : MonoBehaviour
         float maxSide = boxW * decorMaxBox;   // món chính tối đa ~1/3 bề ngang hộp
         // Nhiều món (≥8) thì co đều cả bộ thay vì phóng to từng món.
         int nDecor = 0;
-        foreach (var d in art.winDecor) if (d != null) nDecor++;
+        foreach (var d in art.winDecor) if (d != null && !IsHotpotSteamDecor(art, d)) nDecor++;
         float minSide = Mathf.Min(boxW * decorMinBox * Mathf.Min(1f, 9f / Mathf.Max(1, nDecor)), maxSide);
 
         float halfH = cam.orthographicSize, halfW = halfH * cam.aspect;
@@ -298,7 +422,7 @@ public class WinSequence : MonoBehaviour
         var items = new List<(Sprite sprite, Vector2 size)>();
         foreach (var s in art.winDecor)
         {
-            if (s == null) continue;
+            if (s == null || IsHotpotSteamDecor(art, s)) continue;
             Vector2 size = (Vector2)s.bounds.size * k;
             float longest = Mathf.Max(size.x, size.y);
             if (longest > maxSide) size *= maxSide / longest;
@@ -401,7 +525,7 @@ public class WinSequence : MonoBehaviour
         float W = body.size.x;
         foreach (var d in art.winDecorFixed)
         {
-            if (d == null || d.sprite == null) continue;
+            if (d == null || d.sprite == null || IsHotpotSteamDecor(art, d.sprite)) continue;
             float k = d.width * W / Mathf.Max(0.01f, d.sprite.bounds.size.x);
             Vector2 half = (Vector2)d.sprite.bounds.size * k * 0.5f;
             float a = d.rotation * Mathf.Deg2Rad, ca = Mathf.Abs(Mathf.Cos(a)), sa = Mathf.Abs(Mathf.Sin(a));
@@ -423,7 +547,7 @@ public class WinSequence : MonoBehaviour
         Vector2 c = body.center;
 
         var list = new List<LevelArtSO.FixedDecor>();
-        foreach (var d in art.winDecorFixed) if (d != null && d.sprite != null) list.Add(d);
+        foreach (var d in art.winDecorFixed) if (d != null && d.sprite != null && !IsHotpotSteamDecor(art, d.sprite)) list.Add(d);
         // Lớp sau trước, rồi lớp trước; trong lớp theo order (sau ra trước).
         list.Sort((a, b) => a.front != b.front ? a.front.CompareTo(b.front) : a.order.CompareTo(b.order));
 
