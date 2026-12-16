@@ -154,6 +154,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "khuonkemsuadau_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -304,6 +311,26 @@
       ],
       "outputs": [
         "tuibongcai_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hudauxay_1x1",
+        "khuonlamkemdokemsua_3x2"
+      ],
+      "outputs": [
+        "khuonkemsuadau_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nhieuquelamkem_2x2",
+        "khuonkemsuadau_3x2"
+      ],
+      "outputs": [
+        "khuonlamkemhoanthien_3x2"
       ],
       "isBidirectional": false
     }

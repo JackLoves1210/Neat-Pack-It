@@ -191,6 +191,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "caithaotuongot_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -363,6 +370,26 @@
       ],
       "outputs": [
         "khaydunglonnuocxanh_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuongot_1x1",
+        "caithaouop_2x2"
+      ],
+      "outputs": [
+        "caithaotuongot_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "caithaotuongot_2x2",
+        "hopkinh01_2x2"
+      ],
+      "outputs": [
+        "hopkinhkimchi_2x2"
       ],
       "isBidirectional": false
     }

@@ -1,0 +1,305 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text.RegularExpressions;
+using UnityEditor;
+using UnityEngine;
+
+/// <summary>Một dòng trong danh mục level: số file, vị trí chơi trong game, chapter, tên, độ khó.</summary>
+public class LevelEntry
+{
+    public int FileNumber;          // level_042 -> 42
+    public string FileName;         // "level_042"
+    public string JsonPath;         // Assets/_Game/Levels/level_042.json
+    public int GameNumber;          // "Level 91" trong game; 0 = không nằm trong chapters.json
+    public int Chapter;
+    public string ChapterTitle = "";
+    public int IndexInChapter;      // từ 1
+    public int ChapterSize;
+    public string StageId = "";
+    public string Name = "";
+    public float Difficulty;        // 0 = không có
+}
+
+/// <summary>Danh mục mọi level: ghép Assets/_Game/Levels/*.json với Design/chapters.json (nguồn của thứ tự chơi).</summary>
+public static class LevelCatalog
+{
+    public const string LevelDir = "Assets/_Game/Levels";
+    public const string ChaptersPath = "Design/chapters.json";
+
+    [Serializable] class ChaptersFile { public ChapterJson[] chapters; }
+    [Serializable] class ChapterJson { public int chapter; public string title; public ChapterLevelJson[] levels; }
+    [Serializable] class ChapterLevelJson { public string stageId; public string file; public string name; public float difficulty; }
+
+    public static List<LevelEntry> Load(out string warning)
+    {
+        warning = null;
+        var byFile = new Dictionary<string, LevelEntry>();
+        if (Directory.Exists(LevelDir))
+        {
+            foreach (var path in Directory.GetFiles(LevelDir, "level_*.json"))
+            {
+                var m = Regex.Match(Path.GetFileNameWithoutExtension(path), @"^level_(\d+)$");
+                if (!m.Success) continue;
+                byFile[m.Value] = new LevelEntry
+                {
+                    FileNumber = int.Parse(m.Groups[1].Value),
+                    FileName = m.Value,
+                    JsonPath = path.Replace('\\', '/'),
+                };
+            }
+        }
+        else warning = $"Không thấy thư mục {LevelDir}";
+
+        if (File.Exists(ChaptersPath))
+        {
+            try
+            {
+                var data = JsonUtility.FromJson<ChaptersFile>(File.ReadAllText(ChaptersPath));
+                int order = 0;
+                foreach (var ch in data.chapters ?? new ChapterJson[0])
+                {
+                    var levels = ch.levels ?? new ChapterLevelJson[0];
+                    for (int i = 0; i < levels.Length; i++)
+                    {
+                        order++;
+                        if (!byFile.TryGetValue(levels[i].file ?? "", out var e)) continue;
+                        e.GameNumber = order;
+                        e.Chapter = ch.chapter;
+                        e.ChapterTitle = ch.title ?? "";
+                        e.IndexInChapter = i + 1;
+                        e.ChapterSize = levels.Length;
+                        e.StageId = levels[i].stageId ?? "";
+                        e.Name = levels[i].name ?? "";
+                        e.Difficulty = levels[i].difficulty;
+                    }
+                }
+            }
+            catch (Exception ex) { warning = $"Không đọc được {ChaptersPath}: {ex.Message}"; }
+        }
+        else warning = $"Không thấy {ChaptersPath}, chỉ hiển thị được theo số file";
+
+        foreach (var e in byFile.Values)
+        {
+            if (!string.IsNullOrEmpty(e.StageId)) continue;
+            try { e.StageId = JsonUtility.FromJson<LevelModel>(File.ReadAllText(e.JsonPath)).stageId ?? ""; }
+            catch (Exception) { /* JSON hỏng: báo khi mở level */ }
+        }
+        return byFile.Values.OrderBy(e => e.FileNumber).ToList();
+    }
+}
+
+public enum ItemRole { Initial, Intermediate, Final }
+
+public class ItemInfo
+{
+    public BlockDefModel Def;
+    public ItemRole Role;
+    public int Count;               // số bản có sẵn lúc vào màn
+    public List<string> Uses = new List<string>();
+    public bool Locked;
+    public int RulesAsInput, RulesAsOutput;
+    public Sprite Sprite;
+    public string SpritePath;
+    public string SpriteFolder;
+    public LevelItemConfigSO.Item Tweak;
+    public Cell[] Cells;
+}
+
+public class SolutionStep
+{
+    public string Raw;
+    public string Kind;                         // combine | place | discard | khác
+    public string A, B;                         // combine: A kéo lên B; place/discard: A
+    public string[] Outputs = new string[0];
+    public string Grid;
+    public int X, Y;
+}
+
+/// <summary>Toàn bộ thông tin đã tính của một level, sẵn để vẽ.</summary>
+public class LevelDetails
+{
+    public LevelEntry Entry;
+    public LevelModel Model;
+    public string ArtDir;
+    public List<GridModel> Boards = new List<GridModel>();
+    public GridModel Tray;
+    public int BoardCells;
+    public int MergeCount;
+    public float TimeLimit;
+    public bool TimeIsOverride;
+    public List<ItemInfo> Items = new List<ItemInfo>();
+    public Dictionary<string, ItemInfo> ItemById = new Dictionary<string, ItemInfo>();
+    public List<SolutionStep> Steps = new List<SolutionStep>();
+    public List<string> Warnings = new List<string>();
+    public List<Sprite> Backgrounds = new List<Sprite>();
+    public List<Sprite> Containers = new List<Sprite>();
+
+    const string IngameArtDir = "Assets/_Game/Art/Ingame";
+    const string ItemConfigDir = "Assets/_Game/ScriptableObjects/LevelItems";
+    // Cùng thứ tự tìm ảnh với GameBuilder.CreateLevelArt.
+    static readonly string[] ItemFolders = { "5_mon_ban_dau", "6_mon_trung_gian", "7_mon_hoan_thanh" };
+
+    public static string ShortName(string defId) => Regex.Replace(defId ?? "", @"_\d+x\d+$", "");
+
+    public static LevelDetails Load(LevelEntry entry)
+    {
+        var d = new LevelDetails { Entry = entry };
+        d.Model = JsonUtility.FromJson<LevelModel>(File.ReadAllText(entry.JsonPath));
+        var m = d.Model;
+        m.grids = m.grids ?? new GridModel[0];
+        m.defs = m.defs ?? new BlockDefModel[0];
+        m.blocks = m.blocks ?? new BlockModel[0];
+        m.rules = m.rules ?? new CombineRuleModel[0];
+        m.solution = m.solution ?? new string[0];
+
+        foreach (var g in m.grids)
+        {
+            if (g.id == "inventory") { d.Tray = g; continue; }
+            d.Boards.Add(g);
+            d.BoardCells += g.width * g.height - (g.inactive?.Length ?? 0);
+        }
+        d.MergeCount = m.solution.Count(s => s.StartsWith("combine:"));
+
+        d.ArtDir = FindArtDir(entry.FileNumber, m.stageId);
+        if (d.ArtDir == null) d.Warnings.Add($"Không thấy thư mục art L{entry.FileNumber:000}_{m.stageId}");
+        else
+        {
+            d.Backgrounds = SpritesIn($"{d.ArtDir}/1_nen");
+            d.Containers = SpritesIn($"{d.ArtDir}/2_khung_chua");
+        }
+
+        string cfgPath = $"{ItemConfigDir}/{entry.FileName}.asset";
+        var cfg = AssetDatabase.LoadAssetAtPath<LevelItemConfigSO>(cfgPath);
+        if (cfg != null && cfg.timeToWin > 0f) { d.TimeLimit = cfg.timeToWin; d.TimeIsOverride = true; }
+        else
+        {
+            var guid = AssetDatabase.FindAssets("t:GameConfigSO").FirstOrDefault();
+            var game = guid != null ? AssetDatabase.LoadAssetAtPath<GameConfigSO>(AssetDatabase.GUIDToAssetPath(guid)) : null;
+            if (game != null) d.TimeLimit = game.timeToWin;
+        }
+
+        foreach (var def in m.defs)
+        {
+            if (d.ItemById.ContainsKey(def.id)) { d.Warnings.Add($"Món '{def.id}' khai báo 2 lần trong defs"); continue; }
+            var it = new ItemInfo { Def = def, Locked = def.locked, Tweak = cfg != null ? cfg.Get(def.id) : null };
+            try { it.Cells = BlockDef.From(def).Cells; }
+            catch (Exception) { it.Cells = new Cell[0]; d.Warnings.Add($"Món '{def.id}' có cells sai định dạng"); }
+
+            foreach (var b in m.blocks)
+            {
+                if (b.def != def.id) continue;
+                it.Count++;
+                it.Locked |= b.locked;
+                int uses = b.usableTimes > 0 ? b.usableTimes : def.usableTimes;
+                if (uses > 0) it.Uses.Add(uses.ToString());
+            }
+            if (it.Count == 0 && def.usableTimes > 0) it.Uses.Add(def.usableTimes.ToString());
+
+            foreach (var r in m.rules)
+            {
+                if (r.inputs != null && r.inputs.Contains(def.id)) it.RulesAsInput++;
+                if (r.outputs != null && r.outputs.Contains(def.id)) it.RulesAsOutput++;
+            }
+            it.Role = it.Count > 0 ? ItemRole.Initial : it.RulesAsInput > 0 ? ItemRole.Intermediate : ItemRole.Final;
+
+            if (d.ArtDir != null)
+            {
+                foreach (var folder in ItemFolders)
+                {
+                    string p = $"{d.ArtDir}/{folder}/{def.id}.png";
+                    var s = AssetDatabase.LoadAssetAtPath<Sprite>(p);
+                    if (s == null) continue;
+                    it.Sprite = s; it.SpritePath = p; it.SpriteFolder = folder;
+                    break;
+                }
+            }
+            if (it.Sprite == null) d.Warnings.Add($"Thiếu ảnh món '{def.id}'");
+
+            d.Items.Add(it);
+            d.ItemById[def.id] = it;
+        }
+        d.Items = d.Items.OrderBy(i => (int)i.Role).ToList();
+
+        foreach (var id in m.blocks.Select(b => b.def)
+                     .Concat(m.rules.SelectMany(r => (r.inputs ?? new string[0]).Concat(r.outputs ?? new string[0])))
+                     .Distinct())
+            if (!d.ItemById.ContainsKey(id)) d.Warnings.Add($"'{id}' được dùng nhưng chưa khai báo trong defs");
+
+        d.ParseSolution();
+        return d;
+    }
+
+    void ParseSolution()
+    {
+        // Nhiều rule cùng cặp input (công cụ N lần): lần ghép thứ k lấy rule thứ k theo thứ tự trong JSON.
+        var seen = new Dictionary<CombineRuleModel[], int>();
+        var groups = new Dictionary<string, CombineRuleModel[]>();
+        foreach (var raw in Model.solution)
+        {
+            int colon = raw.IndexOf(':');
+            var step = new SolutionStep { Raw = raw, Kind = colon > 0 ? raw.Substring(0, colon) : "?" };
+            string body = colon > 0 ? raw.Substring(colon + 1) : raw;
+            if (step.Kind == "combine")
+            {
+                var p = body.Split('>');
+                if (p.Length == 2)
+                {
+                    step.A = p[0]; step.B = p[1];
+                    string key = body;
+                    if (!groups.TryGetValue(key, out var rules))
+                    {
+                        rules = Model.rules.Where(r => Matches(r, step.A, step.B)).ToArray();
+                        groups[key] = rules;
+                    }
+                    if (rules.Length > 0)
+                    {
+                        seen.TryGetValue(rules, out int k);
+                        step.Outputs = rules[Math.Min(k, rules.Length - 1)].outputs ?? new string[0];
+                        seen[rules] = k + 1;
+                    }
+                }
+            }
+            else if (step.Kind == "place")
+            {
+                var match = Regex.Match(body, @"^(.+)@(.+):(-?\d+),(-?\d+)$");
+                if (match.Success)
+                {
+                    step.A = match.Groups[1].Value;
+                    step.Grid = match.Groups[2].Value;
+                    step.X = int.Parse(match.Groups[3].Value);
+                    step.Y = int.Parse(match.Groups[4].Value);
+                }
+            }
+            else if (step.Kind == "discard") step.A = body;
+            Steps.Add(step);
+        }
+    }
+
+    static bool Matches(CombineRuleModel r, string a, string b)
+    {
+        if (r.inputs == null || r.inputs.Length != 2) return false;
+        return (r.inputs[0] == a && r.inputs[1] == b) || (r.isBidirectional && r.inputs[0] == b && r.inputs[1] == a);
+    }
+
+    static string FindArtDir(int number, string stageId)
+    {
+        if (!Directory.Exists(IngameArtDir)) return null;
+        foreach (var dir in Directory.GetDirectories(IngameArtDir, $"L{number:000}_{stageId}", SearchOption.AllDirectories))
+            return dir.Replace('\\', '/');
+        return null;
+    }
+
+    static List<Sprite> SpritesIn(string dir)
+    {
+        var list = new List<Sprite>();
+        if (!Directory.Exists(dir)) return list;
+        foreach (var f in Directory.GetFiles(dir, "*.png").OrderBy(f => f, StringComparer.Ordinal))
+        {
+            var s = AssetDatabase.LoadAssetAtPath<Sprite>(f.Replace('\\', '/'));
+            if (s != null) list.Add(s);
+        }
+        return list;
+    }
+}
