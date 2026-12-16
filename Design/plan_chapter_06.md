@@ -110,3 +110,19 @@ Thứ tự: 31 Kitty Haven · 32 Puppy Playground · **33 Bunny Hutch (L176)** �
 - Không ghép: bình sữa 2x2, chai dầu ô liu 1x2, hũ sô-cô-la 2x2.
 - Bỏ nhãn nhái: lon "Loke"/"Surprise" → lon đào hồng và lon chanh xanh trơn; "ChocoSpread", "Mustard", "Milk" → nhãn không chữ.
 - Thời gian: 180 s (7 lần đặt, 8 ghép: 40 + 42 + 96 = 178 → 180).
+
+### Level 41 · L178 thefridge-e · Meal Prep Sunday (level mới, 9 ghép, người dùng duyệt 2026-12-16)
+- Level thứ 5 của chapter 7, sau Level 40; chapter sau lùi 1 số level.
+- Tủ lạnh 1 cánh: 2 kệ 4x2 + 2 ngăn kéo 2x2 (24 ô); khay 8x5, 33 ô. Tổng món hoàn thành = 24 ô nên phải ghép hết.
+- Hộp cơm 3 bước: cơm → hộp chia ngăn ⇒; gà → ⇒; bông cải → ⇒ hộp cơm đủ món.
+- Sinh tố 2 bước: dâu → bình xay ⇒; sữa chua → ⇒ bình sinh tố. Yến mạch 2 bước: yến mạch → hũ ⇒; việt quất → ⇒ hũ overnight oats.
+- Lẻ: cà rốt → túi lưới; trứng luộc → hộp trứng. Không ghép: chai nước cam, túi táo.
+- Thời gian: 195 s (7 lần đặt, 9 ghép: 40 + 42 + 108 = 190 → 195).
+
+### Level 42 · L179 thefridge-f · Party Fridge (level mới, 10 ghép, cuối chapter 7; người dùng: "xong level 41 thì làm level 42", 2026-12-16)
+- Tủ mát cửa kính 2 kệ 6x2 (24 ô); khay 8x5, 34 ô. Tổng món hoàn thành = 24 ô nên phải ghép hết.
+- Bình punch 3 bước: nước ép dứa → bình trống ⇒; đá → ⇒; lát cam → ⇒ bình punch.
+- Cupcake 2 bước: cupcake → khay trống ⇒; kem hồng → ⇒ khay cupcake phủ kem. Đĩa trái cây 2 bước: dưa hấu → đĩa ⇒; nho → ⇒.
+- Lẻ: thạch → ly cao; kem dâu → hộp kem; xúc xích → khay. Không ghép: 2 chai nước ngọt 1x2.
+- Ly thạch 1x2 (không phải khay 2x1) vì kệ 6x2 cần cột 1 ô.
+- Thời gian: 210 s (8 lần đặt, 10 ghép: 40 + 48 + 120 = 208 → 210).

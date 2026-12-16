@@ -957,6 +957,27 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(233f, 370f), ["Grid_2"] = new Vector2(690f, 370f), ["Grid_3"] = new Vector2(233f, -126f), ["Grid_4"] = new Vector2(690f, -126f), ["Grid_5"] = new Vector2(233f, -517f), ["Grid_6"] = new Vector2(690f, -517f) },
             overlays = { ["canhcuatulanhngan1"] = new Vector3(461.5f, 213f, 0f), ["canhcuatulanhngan2_3"] = new Vector3(461.5f, -286.5f, 0f), ["canhcuatulanhngan2_3#2"] = new Vector3(461.5f, -588.5f, 0f) },
         },
+        // L178 level mới · tulanhmealprep 1255x1970 (tủ lavender 1 cánh), ô 240 px. Kệ 1 (73,168,1033,648), kệ 2 (73,737,1033,1217),
+        // ngăn kéo trái (71,1316,551,1796), phải (560,1316,1040,1796). _top 1255x382 cắt ở y 1588 (mặt ngăn kéo), căn đáy.
+        ["thefridge-e"] = new LayoutOverride
+        {
+            containerName = "tulanhmealprep",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 240f,
+            cellSize = 1.15f,
+            grids = { ["Grid_1"] = new Vector2(-74.5f, 577f), ["Grid_2"] = new Vector2(-74.5f, 8f), ["Grid_3"] = new Vector2(-316.5f, -571f), ["Grid_4"] = new Vector2(172.5f, -571f) },
+        },
+        // L179 level mới · tumatcuakinh 1767x1495 (tủ mát teal cửa kính mở phải), ô 240 px.
+        // Kệ 1 (102,218,1542,698), kệ 2 (102,776,1542,1256). Không có _top.
+        ["thefridge-f"] = new LayoutOverride
+        {
+            containerName = "tumatcuakinh",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            cellPx = 240f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-61.5f, 289.5f), ["Grid_2"] = new Vector2(-61.5f, -268.5f) },
+        },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

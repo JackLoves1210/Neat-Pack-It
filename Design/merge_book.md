@@ -3278,6 +3278,39 @@ Level mới 2026-12-15 (Level 35, Chapter 6), người dùng duyệt. `Assets/_G
   8. `vongcomeo_1x1`[1] → `meocon_1x1`[1] ⇒ `meocondeovong_1x1`[1]
 - **Lời giải (8 lần ghép, 18 bước):** ghép đủ 8 (tiết kiệm 11 ô: 35 → 24), đặt chó tắm trong bồn, chó lông mượt, giỏ khăn sạch, mèo lông bông, poodle thắt nơ, bình xịt thơm, mèo con đeo vòng, kéo tỉa, kềm cắt móng, bàn chải — 24/24 ô (khít). Bỏ lần ghép nào cũng thừa ô.
 
+## L178 · thefridge-e — "Meal Prep Sunday" (The Fridge)
+- **Bảng:** 24 ô — Grid_1 4x2; Grid_2 4x2; Grid_3 2x2; Grid_4 2x2
+- **Khay 8x5:** `hopchiangan_3x2`[6], `comtrang_1x1`[1], `garan_1x1`[1], `bongcaixanh_1x1`[1], `binhxaytrong_1x2`[2], `dautay_1x1`[1], `suachua_1x1`[1], `hutrong_1x2`[2], `yenmach_1x1`[1], `vietquat_1x1`[1], `tuiraurong_2x2`[4], `carot_1x1`[1], `hoptrungtrong_2x2`[4], `trungluoc_1x1`[1], `chainuoccam_1x2`[2], `tuitao_2x2`[4]  → tổng 33 ô
+- **Công thức (9/9 dùng được, một chiều, level mới 2026-12-16):**
+  1. `comtrang_1x1`[1] → `hopchiangan_3x2`[6] ⇒ `hopcom1_3x2`[6]
+  2. `garan_1x1`[1] → `hopcom1_3x2`[6] ⇒ `hopcom2_3x2`[6]
+  3. `bongcaixanh_1x1`[1] → `hopcom2_3x2`[6] ⇒ `hopcomday_3x2`[6]
+  4. `dautay_1x1`[1] → `binhxaytrong_1x2`[2] ⇒ `binhdau_1x2`[2]
+  5. `suachua_1x1`[1] → `binhdau_1x2`[2] ⇒ `binhsinhto_1x2`[2]
+  6. `yenmach_1x1`[1] → `hutrong_1x2`[2] ⇒ `huyenmach_1x2`[2]
+  7. `vietquat_1x1`[1] → `huyenmach_1x2`[2] ⇒ `huoats_1x2`[2]
+  8. `carot_1x1`[1] → `tuiraurong_2x2`[4] ⇒ `tuicarot_2x2`[4]
+  9. `trungluoc_1x1`[1] → `hoptrungtrong_2x2`[4] ⇒ `hoptrungluoc_2x2`[4]
+- **Lời giải (9 lần ghép, 16 bước):** #1 → #2 → #3 (hộp cơm), #4 → #5 (sinh tố), #6 → #7 (yến mạch), #8, #9
+  → còn 7 món lên bảng: `hopcomday_3x2`[6], `binhsinhto_1x2`[2], `huoats_1x2`[2], `chainuoccam_1x2`[2], `tuicarot_2x2`[4], `hoptrungluoc_2x2`[4], `tuitao_2x2`[4] — 24/24 ô (khít)
+
+## L179 · thefridge-f — "Party Fridge" (The Fridge)
+- **Bảng:** 24 ô — Grid_1 6x2; Grid_2 6x2
+- **Khay 8x5:** `binhthuytinhtrong_2x2`[4], `nuocepdua_1x1`[1], `dabien_1x1`[1], `latcam_1x1`[1], `khaycupcaketrong_3x1`[3], `cupcake_1x1`[1], `tuibatkemhong_1x1`[1], `diatrong_2x2`[4], `duahau_1x1`[1], `chumnhoxanh_1x1`[1], `lytrong_1x2`[2], `thachdo_1x1`[1], `hopkemtrong2_2x2`[4], `vienkemdau_1x1`[1], `khayxucxichtrong_3x1`[3], `xucxich_1x1`[1], `chainuocngot_1x2`[2]×2  → tổng 34 ô
+- **Công thức (10/10 dùng được, một chiều, level mới 2026-12-16):**
+  1. `nuocepdua_1x1` → `binhthuytinhtrong_2x2` ⇒ `binhnuocdua_2x2`
+  2. `dabien_1x1` → `binhnuocdua_2x2` ⇒ `binhnuocdua_da_2x2`
+  3. `latcam_1x1` → `binhnuocdua_da_2x2` ⇒ `binhpunch_2x2`
+  4. `cupcake_1x1` → `khaycupcaketrong_3x1` ⇒ `khaycupcake_3x1`
+  5. `tuibatkemhong_1x1` → `khaycupcake_3x1` ⇒ `khaycupcakekem_3x1`
+  6. `duahau_1x1` → `diatrong_2x2` ⇒ `diaduahau_2x2`
+  7. `chumnhoxanh_1x1` → `diaduahau_2x2` ⇒ `diatraicay_2x2`
+  8. `thachdo_1x1` → `lytrong_1x2` ⇒ `lythach_1x2`
+  9. `vienkemdau_1x1` → `hopkemtrong2_2x2` ⇒ `hopkemdau_2x2`
+  10. `xucxich_1x1` → `khayxucxichtrong_3x1` ⇒ `khayxucxich_3x1`
+- **Lời giải (10 lần ghép, 18 bước):** #1 → #2 → #3 (bình punch), #4 → #5 (cupcake), #6 → #7 (đĩa trái cây), #8, #9, #10
+  → còn 8 món lên bảng: `binhpunch_2x2`[4], `diatraicay_2x2`[4], `hopkemdau_2x2`[4], `khaycupcakekem_3x1`[3], `khayxucxich_3x1`[3], `lythach_1x2`[2], `chainuocngot_1x2`[2]×2 — 24/24 ô (khít)
+
 ## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3
 - **Khay 6x4:** `diatraicay_2x2`[4], `binhnuocrong_1x2`[2], `banhbun_2x1`[2], `diaxucxich_2x1`[2], `hopsuachua_1x1`[1], `banhsandwich_2x1`[2], `latchanh_1x1`[1], `batdautay_1x1`[1], `khoaitaychien_1x1`[1], `hopsotcachua_1x1`[1], `hopbanhquy_1x1`[1], `quatao_1x1`[1]  → tổng 19 ô

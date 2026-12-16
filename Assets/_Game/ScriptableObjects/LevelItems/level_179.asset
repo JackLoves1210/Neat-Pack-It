@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_179
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 210
+  items:
+  - defId: binhthuytinhtrong_2x2
+    sprite: {fileID: 21300000, guid: 9c88e3610f674bdfbe60b94db2b21f09, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nuocepdua_1x1
+    sprite: {fileID: 21300000, guid: 6edd944c66b245f9a9213703b2b6eae4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dabien_1x1
+    sprite: {fileID: 21300000, guid: 1b07633fbb0f4fd9bded35aab6131139, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latcam_1x1
+    sprite: {fileID: 21300000, guid: a2fa4dc57cb7420390cc46c415f8c57c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycupcaketrong_3x1
+    sprite: {fileID: 21300000, guid: 311ed365862f4b529f7c3ee4f84130b9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cupcake_1x1
+    sprite: {fileID: 21300000, guid: 7aea6b49ae7945688e61de670abf160c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuibatkemhong_1x1
+    sprite: {fileID: 21300000, guid: b9f1a2e90ec84f7b866810fa9521de77, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diatrong_2x2
+    sprite: {fileID: 21300000, guid: c40424f2230c49048f2e85f15eaca0d5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duahau_1x1
+    sprite: {fileID: 21300000, guid: 2d989e2bf59e4c36854d6eee0574b6a5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chumnhoxanh_1x1
+    sprite: {fileID: 21300000, guid: 5a55468fb2bb416d86bee6fff8f38aae, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lytrong_1x2
+    sprite: {fileID: 21300000, guid: 1ef532ad25694d1badb7882173cc61f4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thachdo_1x1
+    sprite: {fileID: 21300000, guid: a6138bd2a4df46f99238fe07f99c22fe, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopkemtrong2_2x2
+    sprite: {fileID: 21300000, guid: 362cfd3497fb4d4aa8f6b2620d3868df, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vienkemdau_1x1
+    sprite: {fileID: 21300000, guid: e373d92e6a12486593ed49c7e27eea4b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khayxucxichtrong_3x1
+    sprite: {fileID: 21300000, guid: b53461b571834d6faf673b013ec52ee1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xucxich_1x1
+    sprite: {fileID: 21300000, guid: d4dead04eb564261a11310d5065fab93, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chainuocngot_1x2
+    sprite: {fileID: 21300000, guid: 466ccadd84034285b61e925b33281741, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhnuocdua_2x2
+    sprite: {fileID: 21300000, guid: c75660a75fd243ccbd15e8bde5a58251, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhnuocdua_da_2x2
+    sprite: {fileID: 21300000, guid: 83bbaf8d923b4a5a8c1ddd6111147adc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhpunch_2x2
+    sprite: {fileID: 21300000, guid: e462c01ab3a142619854da9511ffc4c4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycupcake_3x1
+    sprite: {fileID: 21300000, guid: 6d47ebab2d2c4fbe962d187e22a9181e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycupcakekem_3x1
+    sprite: {fileID: 21300000, guid: 08f1e663e81345d4800315766b8fa4cd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diaduahau_2x2
+    sprite: {fileID: 21300000, guid: ffc4cab2526b4bae8f47ba4e18867b3f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diatraicay_2x2
+    sprite: {fileID: 21300000, guid: 5ce9d7a9ebeb4f35ad67bbbf5657a9aa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lythach_1x2
+    sprite: {fileID: 21300000, guid: 3f7a631233da4c14a05a757dd6d67b93, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopkemdau_2x2
+    sprite: {fileID: 21300000, guid: d6b962307ef4451486fca4e61a5d9991, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khayxucxich_3x1
+    sprite: {fileID: 21300000, guid: 6a42d02cfd9b4ef989399420865df046, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

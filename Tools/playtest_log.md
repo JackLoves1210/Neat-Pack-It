@@ -85,3 +85,5 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-15 23:40 | 205364bd | 0 | L38=win | 0/0 | Tools/out/playtest_20261215_2340_*.png | L108 Kitchen Pantry: reskin Neat Pack, 6 ghép, chuỗi hộp bánh 3 bước |
 | 2026-12-15 23:55 | 205364bd | 0 | L39=win | 0/0 | Tools/out/playtest_20261215_2355_*.png | L107 Freezer Restock: reskin Neat Pack, 7 ghép, tủ đông 6x4 |
 | 2026-12-16 00:05 | 205364bd | 0 | L40=win | 0/0 | Tools/out/playtest_20261216_0005_*.png | L106 Side refrigerator: reskin Neat Pack, 8 ghép, kệ cánh cửa + thanh chắn overlay |
+| 2026-12-16 08:06 | 0db701d4 | 0 | L41=win | 0/0 | Tools/out/playtest_20261216_0806_*.png | L178 Meal Prep Sunday: level mới, 9 ghép, tủ lavender 2 kệ + 2 ngăn kéo |
+| 2026-12-16 08:11 | 0db701d4 | 0 | L42=win | 0/0 | Tools/out/playtest_20261216_0811_*.png | L179 Party Fridge: level mới, 10 ghép, tủ mát teal 2 kệ 6x2 |

@@ -83,7 +83,7 @@
     { "stageId": "petspace-f", "file": "level_177", "name": "Grooming Day", "difficulty": 15.1 },
     { "stageId": "petspace-d", "file": "level_161", "name": "Little Pond", "difficulty": 18.6 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 7,
@@ -93,9 +93,11 @@
     { "stageId": "thefridge-a", "file": "level_105", "name": "Cozy Fridge", "difficulty": 10.2 },
     { "stageId": "thefridge-d", "file": "level_108", "name": "Kitchen Pantry", "difficulty": 12.2 },
     { "stageId": "thefridge-c", "file": "level_107", "name": "Freezer Restock", "difficulty": 12.6 },
-    { "stageId": "thefridge-b", "file": "level_106", "name": "Side refrigerator", "difficulty": 20.3 }
+    { "stageId": "thefridge-b", "file": "level_106", "name": "Side refrigerator", "difficulty": 20.3 },
+    { "stageId": "thefridge-e", "file": "level_178", "name": "Meal Prep Sunday", "difficulty": 21 },
+    { "stageId": "thefridge-f", "file": "level_179", "name": "Party Fridge", "difficulty": 22 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 8,

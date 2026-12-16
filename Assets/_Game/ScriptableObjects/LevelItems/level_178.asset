@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_178
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 195
+  items:
+  - defId: hopchiangan_3x2
+    sprite: {fileID: 21300000, guid: fac76e7615394cdfb5c34cebf2bcdb6e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comtrang_1x1
+    sprite: {fileID: 21300000, guid: fa18e7a5ffaf47fb84659bb6ec97c051, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: garan_1x1
+    sprite: {fileID: 21300000, guid: c9ac2326faad4a90a792af4c83d59ddc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bongcaixanh_1x1
+    sprite: {fileID: 21300000, guid: 01618722159b46678cf8aa584bc4036f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhxaytrong_1x2
+    sprite: {fileID: 21300000, guid: fc09e798d398481c90a6be6c71a2eeb5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dautay_1x1
+    sprite: {fileID: 21300000, guid: 3423d1b026d24b6bad36b0babb0f54f9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: suachua_1x1
+    sprite: {fileID: 21300000, guid: 6dd998bf715049288b86c6b476c8ae7f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hutrong_1x2
+    sprite: {fileID: 21300000, guid: dee5de7b8a744b72beab13ea3851ad41, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: yenmach_1x1
+    sprite: {fileID: 21300000, guid: 688d24a68f4c4988adeac28b65a38a8e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vietquat_1x1
+    sprite: {fileID: 21300000, guid: 59909fabe1aa4f5c8c45d8a60909e742, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuiraurong_2x2
+    sprite: {fileID: 21300000, guid: 37da913684e64545988c4aa54ed97bbb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: carot_1x1
+    sprite: {fileID: 21300000, guid: da0a93f6a6184b6ab7fa9f72bd83f079, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hoptrungtrong_2x2
+    sprite: {fileID: 21300000, guid: 2e4042372bea4e15b75869db959b2bc7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trungluoc_1x1
+    sprite: {fileID: 21300000, guid: f56919624b204185880673fedfc94c60, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chainuoccam_1x2
+    sprite: {fileID: 21300000, guid: e485125bde504955996345544e69133e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuitao_2x2
+    sprite: {fileID: 21300000, guid: 9757fa9b916048dbb5cdea55d889c244, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopcom1_3x2
+    sprite: {fileID: 21300000, guid: 09dfffd59eb14a84a8c29a05a6934bf6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopcom2_3x2
+    sprite: {fileID: 21300000, guid: 60f0bc5d32eb4da7bb81d758cbdafd18, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopcomday_3x2
+    sprite: {fileID: 21300000, guid: 51e3f30fe777408ab8521e5e28d28b51, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhdau_1x2
+    sprite: {fileID: 21300000, guid: c69f532ad7f84caa85689b1fac793b22, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhsinhto_1x2
+    sprite: {fileID: 21300000, guid: 9b1bf5330a614639b2b8e5cbbab89dce, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huyenmach_1x2
+    sprite: {fileID: 21300000, guid: 7c3fad8313a942ad806a0eb05bf47984, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huoats_1x2
+    sprite: {fileID: 21300000, guid: 02945841618942f38d10239bc85ccc2d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuicarot_2x2
+    sprite: {fileID: 21300000, guid: c1b5f5f9edb74fc3be90faca99dcb8f6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hoptrungluoc_2x2
+    sprite: {fileID: 21300000, guid: 7c30596a599a4a20865433b8bce27eef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

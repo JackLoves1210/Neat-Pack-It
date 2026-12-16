@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_178
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: b081c581230d4f14881c25db747f0717, type: 2}
+  stageId: thefridge-e
+  background: {fileID: 21300000, guid: 0989a10a50d94ae7a506dc7c5a479dd3, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: b4975e53eba14053a71b0d3c8b36e6a5, type: 3}
+  containerFront: {fileID: 21300000, guid: 09d7ac473a2947c396b7b92b42e15e1c, type: 3}
+  containerCenter: {x: 0, y: 2.6}
+  containerWidth: 6.2227077
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.15
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.3693958, y: 5.460958}
+  - gridId: Grid_2
+    center: {x: -0.3693958, y: 2.6396666}
+  - gridId: Grid_3
+    center: {x: -1.5693123, y: -0.23120832}
+  - gridId: Grid_4
+    center: {x: 0.85531247, y: -0.23120832}
+  - gridId: inventory
+    center: {x: 0, y: -4.3}
+  blocks:
+  - defId: hopchiangan_3x2
+    sprite: {fileID: 21300000, guid: fac76e7615394cdfb5c34cebf2bcdb6e, type: 3}
+  - defId: comtrang_1x1
+    sprite: {fileID: 21300000, guid: fa18e7a5ffaf47fb84659bb6ec97c051, type: 3}
+  - defId: garan_1x1
+    sprite: {fileID: 21300000, guid: c9ac2326faad4a90a792af4c83d59ddc, type: 3}
+  - defId: bongcaixanh_1x1
+    sprite: {fileID: 21300000, guid: 01618722159b46678cf8aa584bc4036f, type: 3}
+  - defId: binhxaytrong_1x2
+    sprite: {fileID: 21300000, guid: fc09e798d398481c90a6be6c71a2eeb5, type: 3}
+  - defId: dautay_1x1
+    sprite: {fileID: 21300000, guid: 3423d1b026d24b6bad36b0babb0f54f9, type: 3}
+  - defId: suachua_1x1
+    sprite: {fileID: 21300000, guid: 6dd998bf715049288b86c6b476c8ae7f, type: 3}
+  - defId: hutrong_1x2
+    sprite: {fileID: 21300000, guid: dee5de7b8a744b72beab13ea3851ad41, type: 3}
+  - defId: yenmach_1x1
+    sprite: {fileID: 21300000, guid: 688d24a68f4c4988adeac28b65a38a8e, type: 3}
+  - defId: vietquat_1x1
+    sprite: {fileID: 21300000, guid: 59909fabe1aa4f5c8c45d8a60909e742, type: 3}
+  - defId: tuiraurong_2x2
+    sprite: {fileID: 21300000, guid: 37da913684e64545988c4aa54ed97bbb, type: 3}
+  - defId: carot_1x1
+    sprite: {fileID: 21300000, guid: da0a93f6a6184b6ab7fa9f72bd83f079, type: 3}
+  - defId: hoptrungtrong_2x2
+    sprite: {fileID: 21300000, guid: 2e4042372bea4e15b75869db959b2bc7, type: 3}
+  - defId: trungluoc_1x1
+    sprite: {fileID: 21300000, guid: f56919624b204185880673fedfc94c60, type: 3}
+  - defId: chainuoccam_1x2
+    sprite: {fileID: 21300000, guid: e485125bde504955996345544e69133e, type: 3}
+  - defId: tuitao_2x2
+    sprite: {fileID: 21300000, guid: 9757fa9b916048dbb5cdea55d889c244, type: 3}
+  - defId: hopcom1_3x2
+    sprite: {fileID: 21300000, guid: 09dfffd59eb14a84a8c29a05a6934bf6, type: 3}
+  - defId: hopcom2_3x2
+    sprite: {fileID: 21300000, guid: 60f0bc5d32eb4da7bb81d758cbdafd18, type: 3}
+  - defId: hopcomday_3x2
+    sprite: {fileID: 21300000, guid: 51e3f30fe777408ab8521e5e28d28b51, type: 3}
+  - defId: binhdau_1x2
+    sprite: {fileID: 21300000, guid: c69f532ad7f84caa85689b1fac793b22, type: 3}
+  - defId: binhsinhto_1x2
+    sprite: {fileID: 21300000, guid: 9b1bf5330a614639b2b8e5cbbab89dce, type: 3}
+  - defId: huyenmach_1x2
+    sprite: {fileID: 21300000, guid: 7c3fad8313a942ad806a0eb05bf47984, type: 3}
+  - defId: huoats_1x2
+    sprite: {fileID: 21300000, guid: 02945841618942f38d10239bc85ccc2d, type: 3}
+  - defId: tuicarot_2x2
+    sprite: {fileID: 21300000, guid: c1b5f5f9edb74fc3be90faca99dcb8f6, type: 3}
+  - defId: hoptrungluoc_2x2
+    sprite: {fileID: 21300000, guid: 7c30596a599a4a20865433b8bce27eef, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 326f15baf3804d1781eaa4c85e1c6846, type: 3}
+  - {fileID: 21300000, guid: 817b0b18d5b44c599b7910b6c63d9da8, type: 3}
+  - {fileID: 21300000, guid: 9b3851d8496c463293fe23e545a3f702, type: 3}
+  - {fileID: 21300000, guid: 416c31a5a2734a34980ecfe12192176c, type: 3}
+  winDecorFixed: []
+  winDecorScale: 1
+  slotSprite: {fileID: 0}
+  tagBadge: {fileID: 0}
+  blockScale: 1
