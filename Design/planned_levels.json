@@ -1,0 +1,245 @@
+{
+  "_comment": "Level dự kiến (Design/new_levels_plan.md). Level Inspector hiện các level này trong chapter của chúng cho tới khi có file level_###.json. 'chapter' là id chương trong chapters.json.",
+  "plan": "Design/new_levels_plan.md",
+  "levels": [
+    {
+      "chapter": "cozycorners",
+      "stageId": "cozycorners-e",
+      "file": "level_180",
+      "name": "Reading Nook",
+      "difficulty": 14,
+      "status": "Chưa làm",
+      "frame": "Kệ treo tường hình chữ thập (3 tầng, giống các level Cozy Corners cũ)",
+      "items": "Chồng sách đổ (2 nửa), kẹp sách, nến, xương rồng, đèn đọc sách, diêm",
+      "mechanics": [
+        "Hai nửa chồng sách ghép hai chiều",
+        "Diêm là dụng cụ x2: thắp nến và đèn",
+        "Vỏ hộp nến bỏ thùng rác"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L180_cozycorners-e.png"
+    },
+    {
+      "chapter": "cozycorners",
+      "stageId": "cozycorners-f",
+      "file": "level_181",
+      "name": "Vinyl Corner",
+      "difficulty": 21,
+      "status": "Chưa làm",
+      "frame": "Kệ vuông có máy quay đĩa",
+      "items": "Vỏ đĩa than, 2 màu đĩa than, máy quay đĩa, loa nhỏ, dây đèn, khung tranh phong cảnh",
+      "mechanics": [
+        "Đĩa → vỏ đĩa ⇒ đĩa trong vỏ (chuỗi 2 màu)",
+        "Máy quay đĩa là thiết bị khoá",
+        "Dây đèn quấn khung tranh (không lặp lọ đèn của Night Shelf)"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L181_cozycorners-f.png"
+    },
+    {
+      "chapter": "lunchbox",
+      "stageId": "lunchbox-f",
+      "file": "level_182",
+      "name": "Sandwich Box",
+      "difficulty": 16,
+      "status": "Chưa làm",
+      "frame": "Hộp cơm 2 ngăn",
+      "items": "Ổ bánh mì sandwich, xà lách, cà chua, phô mai, trứng",
+      "mechanics": [
+        "Dao x3 cắt bánh, cà chua, trứng",
+        "Chuỗi xếp lớp bánh → xà lách → phô mai → nắp bánh",
+        "Máy nướng bánh là thiết bị khoá"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L182_lunchbox-f.png"
+    },
+    {
+      "chapter": "farmproduct",
+      "stageId": "farmproduct-e",
+      "file": "level_183",
+      "name": "Orchard Juice Crate",
+      "difficulty": 17,
+      "status": "Chưa làm",
+      "frame": "Thùng gỗ",
+      "items": "Táo, lê, giỏ, chai rỗng, máy ép",
+      "mechanics": [
+        "Máy ép là thiết bị khoá x2: táo và lê ra nước",
+        "Nước → chai rỗng ⇒ chai nước",
+        "Táo lẻ → giỏ ⇒ giỏ táo",
+        "Lõi táo bỏ thùng rác"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L183_farmproduct-e.png"
+    },
+    {
+      "chapter": "farmproduct",
+      "stageId": "farmproduct-f",
+      "file": "level_184",
+      "name": "Mill & Bakery",
+      "difficulty": 20,
+      "status": "Chưa làm",
+      "frame": "Thùng gỗ",
+      "items": "Bó lúa mì, cối xay, bao bột, tô, trứng, bơ, khay nướng",
+      "mechanics": [
+        "Lúa → cối xay (thiết bị khoá) ⇒ bao bột",
+        "Chuỗi dài: bột → tô, trứng → tô bột, bột nhào → khay ⇒ ổ bánh mộc",
+        "Giữ là bánh mì nông trại, tránh trùng Sweet Box"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L184_farmproduct-f.png"
+    },
+    {
+      "chapter": "sushi",
+      "stageId": "sushi-e",
+      "file": "level_185",
+      "name": "Nigiri Counter",
+      "difficulty": 20,
+      "status": "Chưa làm",
+      "frame": "Thớt gỗ dài",
+      "items": "Phi lê cá ngừ, phi lê cá hồi, tôm, cơm, wasabi",
+      "mechanics": [
+        "Dao Nhật x3 cắt cá",
+        "Lát cá → nắm cơm ⇒ nigiri",
+        "Tôm luộc qua nồi (thiết bị khoá) trước",
+        "Dùng lại art dao, cơm, wasabi của chương"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L185_sushi-e.png"
+    },
+    {
+      "chapter": "sushi",
+      "stageId": "sushi-f",
+      "file": "level_186",
+      "name": "Chirashi Bowl",
+      "difficulty": 23,
+      "status": "Chưa làm",
+      "frame": "Khay sơn mài đỏ",
+      "items": "Tô cơm giấm, các lát cá, trứng cuộn, dưa leo, trứng cá",
+      "mechanics": [
+        "Chuỗi phủ tô nhiều bước, ít nhánh hơn Ratatouille",
+        "Dao x2"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L186_sushi-f.png"
+    },
+    {
+      "chapter": "garden",
+      "stageId": "garden-e",
+      "file": "level_187",
+      "name": "Herb Planter",
+      "difficulty": 14,
+      "status": "Chưa làm",
+      "frame": "Bồn cây dài trên bậu cửa",
+      "items": "Túi hạt húng quế, túi hạt bạc hà, bao đất, chậu, xẻng nhỏ, bình tưới, bảng tên",
+      "mechanics": [
+        "Xẻng → bao đất ⇒ chậu đất",
+        "Hạt → chậu ⇒ chậu gieo",
+        "Bình tưới là dụng cụ x2: chậu gieo ⇒ chậu mầm"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L187_garden-e.png"
+    },
+    {
+      "chapter": "garden",
+      "stageId": "garden-f",
+      "file": "level_188",
+      "name": "Greenhouse Shelf",
+      "difficulty": 22,
+      "status": "Chưa làm",
+      "frame": "Kệ nhà kính 2 tầng",
+      "items": "Cây non, chậu lớn, giàn leo, cà chua bi, đèn trồng cây, kéo cắt tỉa",
+      "mechanics": [
+        "Chuỗi trồng → cắm giàn → đèn (thiết bị khoá)",
+        "Kéo cắt tỉa x2",
+        "Cành tỉa bỏ thùng rác"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L188_garden-f.png"
+    },
+    {
+      "chapter": "westernfood",
+      "stageId": "westernfood-e",
+      "file": "level_189",
+      "name": "Roast Chicken Dinner",
+      "difficulty": 17,
+      "status": "Chưa làm",
+      "frame": "Khay đá đen",
+      "items": "Gà nguyên con, hương thảo, chanh, khoai tây, cà rốt, lò nướng",
+      "mechanics": [
+        "Chanh → gà ⇒ gà nhồi chanh; hương thảo → gà ⇒ gà ướp",
+        "Gà ướp → lò (thiết bị khoá) ⇒ gà quay",
+        "Dao x2 cắt khoai và cà rốt"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L189_westernfood-e.png"
+    },
+    {
+      "chapter": "westernfood",
+      "stageId": "westernfood-f",
+      "file": "level_190",
+      "name": "Mushroom Risotto",
+      "difficulty": 23,
+      "status": "Chưa làm",
+      "frame": "Bàn gỗ",
+      "items": "Nồi gang, gạo arborio, nấm, hành, bơ, phô mai parmesan, bào phô mai",
+      "mechanics": [
+        "Chuỗi nồi nhiều bước, nồi là thiết bị khoá",
+        "Bào → phô mai ⇒ phô mai bào, cho vào cuối"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L190_westernfood-f.png"
+    },
+    {
+      "chapter": "jobskit",
+      "stageId": "jobskit-e",
+      "file": "level_191",
+      "name": "Mechanic Toolbox",
+      "difficulty": 14,
+      "status": "Chưa làm",
+      "frame": "Hộp đồ nghề kim loại 2 tầng",
+      "items": "Cờ lê, tua vít, hộp ốc vít, bánh răng, can dầu",
+      "mechanics": [
+        "Ốc → hộp ốc thiếu ⇒ hộp ốc đầy",
+        "Hai nửa bộ cờ lê ghép hai chiều",
+        "Can dầu là dụng cụ x2: bánh răng ⇒ bánh răng tra dầu"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L191_jobskit-e.png"
+    },
+    {
+      "chapter": "jobskit",
+      "stageId": "jobskit-f",
+      "file": "level_192",
+      "name": "Photographer Bag",
+      "difficulty": 22,
+      "status": "Chưa làm",
+      "frame": "Túi máy ảnh có ngăn chia",
+      "items": "Thân máy, ống kính, nắp ống kính, cuộn phim, pin, sạc, khăn lau, chân máy gấp",
+      "mechanics": [
+        "Ống kính → thân máy ⇒ máy hoàn chỉnh; phim → máy ⇒ máy có phim",
+        "Pin → sạc (thiết bị khoá)",
+        "Khăn lau là dụng cụ x2",
+        "Vỏ hộp phim bỏ thùng rác"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L192_jobskit-f.png"
+    },
+    {
+      "chapter": "noodle",
+      "stageId": "noodle-e",
+      "file": "level_193",
+      "name": "Udon Bowl",
+      "difficulty": 18,
+      "status": "Chưa làm",
+      "frame": "Khay tre",
+      "items": "Tô udon, nồi nước dùng, mì udon, chả cá, hành lá, tempura tôm",
+      "mechanics": [
+        "Dao x2 cắt hành và chả cá",
+        "Mì → nồi (thiết bị khoá) ⇒ mì chín → tô ⇒ tô mì",
+        "Tô mì nhận topping theo chuỗi; không dùng xá xíu, trứng (tránh giống Ramen)"
+      ],
+      "note": "",
+      "demo": "Design/ref/plan_demo/L193_noodle-e.png"
+    }
+  ]
+}

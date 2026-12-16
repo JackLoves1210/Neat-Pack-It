@@ -582,3 +582,44 @@
 .li-warnings {
     margin-bottom: 10px;
 }
+
+/* ---------- Level dự kiến ---------- */
+
+.li-row--planned {
+    opacity: 0.7;
+}
+
+.li-root .li-row--planned .li-row-num {
+    background-color: rgba(251, 191, 36, 0.18);
+    color: rgb(252, 211, 77);
+}
+
+.li-root .li-row--planned .li-row-name {
+    -unity-font-style: bold-and-italic;
+}
+
+.li-plan-body {
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.li-plan-demo {
+    width: 300px;
+    flex-shrink: 0;
+    margin: 0 16px 12px 0;
+    padding: 10px 12px 12px 12px;
+    align-items: center;
+}
+
+.li-plan-demo-img {
+    width: 276px;
+    height: 490px;
+    cursor: link;
+}
+
+.li-plan-texts {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 200px;
+}
+

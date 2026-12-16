@@ -27,6 +27,8 @@ public class LevelInspectorWindow : EditorWindow
     List<LevelEntry> catalog = new List<LevelEntry>();
     readonly List<object> rows = new List<object>();   // string = tiêu đề chapter, LevelEntry = level
     LevelDetails details;
+    LevelEntry planned;      // level dự kiến đang chọn (chưa có JSON)
+    readonly Dictionary<string, Texture2D> demoCache = new Dictionary<string, Texture2D>();
     string catalogWarning;
 
     ListView list;
@@ -44,7 +46,12 @@ public class LevelInspectorWindow : EditorWindow
     }
 
     void OnEnable() => EditorApplication.projectChanged += Reload;
-    void OnDisable() => EditorApplication.projectChanged -= Reload;
+    void OnDisable()
+    {
+        EditorApplication.projectChanged -= Reload;
+        foreach (var t in demoCache.Values) if (t != null) DestroyImmediate(t);
+        demoCache.Clear();
+    }
 
     void CreateGUI()
     {
@@ -139,6 +146,14 @@ public class LevelInspectorWindow : EditorWindow
         if (header != null) { name.text = header; return; }
 
         var e = (LevelEntry)rows[i];
+        row.EnableInClassList("li-row--planned", e.Planned);
+        if (e.Planned)
+        {
+            num.text = "+";
+            name.text = e.Name;
+            sub.text = $"Dự kiến  ·  độ khó ~{e.Difficulty:0.#}  ·  {e.FileName}";
+            return;
+        }
         num.text = byFile ? e.FileNumber.ToString("000") : e.GameNumber > 0 ? e.GameNumber.ToString() : "–";
         name.text = string.IsNullOrEmpty(e.Name) ? e.StageId : e.Name;
         sub.text = byFile
@@ -156,6 +171,8 @@ public class LevelInspectorWindow : EditorWindow
     void Reload()
     {
         if (list == null) return;
+        foreach (var t in demoCache.Values) if (t != null) DestroyImmediate(t);
+        demoCache.Clear();
         catalog = LevelCatalog.Load(out catalogWarning);
         var entry = catalog.FirstOrDefault(e => e.FileName == selectedFile) ?? Ordered().FirstOrDefault();
         LoadDetails(entry);
@@ -165,7 +182,7 @@ public class LevelInspectorWindow : EditorWindow
 
     IEnumerable<LevelEntry> Ordered() => byFile
         ? catalog.OrderBy(e => e.FileNumber)
-        : catalog.OrderBy(e => e.GameNumber == 0 ? int.MaxValue : e.GameNumber).ThenBy(e => e.FileNumber);
+        : catalog.OrderBy(e => e.SortKey).ThenBy(e => e.FileNumber);
 
     void RebuildRows()
     {
@@ -182,7 +199,7 @@ public class LevelInspectorWindow : EditorWindow
                 if (!byFile && e.Chapter != lastChapter)
                 {
                     lastChapter = e.Chapter;
-                    rows.Add(e.GameNumber > 0 ? $"CHAPTER {e.Chapter}  ·  {e.ChapterTitle}" : "NGOÀI CHAPTER");
+                    rows.Add(e.Chapter > 0 ? $"CHAPTER {e.Chapter}  ·  {e.ChapterTitle}" : "NGOÀI CHAPTER");
                 }
                 rows.Add(e);
             }
@@ -225,8 +242,10 @@ public class LevelInspectorWindow : EditorWindow
     void LoadDetails(LevelEntry e)
     {
         details = null;
+        planned = null;
         if (e == null) return;
         selectedFile = e.FileName;
+        if (e.Planned) { planned = e; return; }
         try { details = LevelDetails.Load(e); }
         catch (Exception ex)
         {
@@ -249,6 +268,11 @@ public class LevelInspectorWindow : EditorWindow
     {
         main.Clear();
         if (!string.IsNullOrEmpty(catalogWarning)) main.Add(new HelpBox(catalogWarning, HelpBoxMessageType.Warning));
+        if (planned != null)
+        {
+            RenderPlanned(planned);
+            return;
+        }
         if (details == null)
         {
             main.Add(Text("Chọn một level ở danh sách bên trái", "li-empty"));
@@ -360,6 +384,102 @@ public class LevelInspectorWindow : EditorWindow
         stats.Add(Stat("Công thức", d.Model.rules.Length.ToString()));
         stats.Add(Stat(d.TimeIsOverride ? "Thời gian (riêng)" : "Thời gian (chung)", d.TimeLimit > 0 ? $"{d.TimeLimit:0}s" : "–"));
         return stats;
+    }
+
+    // ------------------------------------------------------------------ Level dự kiến
+
+    void RenderPlanned(LevelEntry e)
+    {
+        var p = e.Plan;
+        var header = Div("li-header");
+        var top = Div("li-header-top");
+        var titles = Div("li-header-titles");
+        titles.Add(Text(e.FileNumber > 0 ? $"Dự kiến · File {e.FileNumber:000}" : "Dự kiến", "li-kicker"));
+        titles.Add(Text(e.Name, "li-title"));
+        top.Add(titles);
+        var nav = Div("li-nav");
+        nav.Add(Btn("‹", "Level trước", () => Step(-1), "li-nav-btn"));
+        nav.Add(Btn("›", "Level sau", () => Step(1), "li-nav-btn"));
+        top.Add(nav);
+        header.Add(top);
+
+        var chips = Div("li-wrap");
+        chips.Add(Chip(string.IsNullOrEmpty(p.status) ? "Chưa làm" : p.status, "li-chip--mid"));
+        if (e.Chapter > 0) chips.Add(Chip($"Chapter {e.Chapter} · {e.ChapterTitle} · {e.IndexInChapter}/{e.ChapterSize}", null));
+        else chips.Add(Chip($"Không thấy chương \"{p.chapter}\" trong chapters.json", "li-chip--danger"));
+        chips.Add(Chip(e.FileName, null));
+        chips.Add(Chip(e.StageId, null));
+        header.Add(chips);
+
+        var actions = Div("li-wrap");
+        actions.Add(Btn("Mở plan", LevelCatalog.PlanDocPath, () => OpenFile(LevelCatalog.PlanDocPath), "li-action"));
+        var demoBtn = Btn("Mở ảnh demo", p.demo, () => OpenFile(p.demo), "li-action");
+        demoBtn.SetEnabled(!string.IsNullOrEmpty(p.demo) && File.Exists(p.demo));
+        actions.Add(demoBtn);
+        actions.Add(Btn("Mở danh sách dự kiến", LevelCatalog.PlannedPath, () => OpenFile(LevelCatalog.PlannedPath), "li-action"));
+        actions.Add(Btn("Tải lại", "Đọc lại data từ đĩa", Reload, "li-action"));
+        header.Add(actions);
+        main.Add(header);
+
+        var stats = Div("li-stats");
+        stats.Add(Stat("Độ khó mục tiêu", e.Difficulty > 0 ? $"~{e.Difficulty:0.#}" : "–"));
+        stats.Add(Stat("Vị trí trong chương", e.Chapter > 0 ? $"{e.IndexInChapter}/{e.ChapterSize}" : "–"));
+        main.Add(stats);
+
+        content = new ScrollView(ScrollViewMode.Vertical);
+        content.AddToClassList("li-content");
+        main.Add(content);
+        content.Add(new HelpBox("Level chưa có file JSON. Đây là ý tưởng trong plan; món và công thức sẽ chốt khi làm level.", HelpBoxMessageType.Info));
+
+        var body = Div("li-plan-body");
+        var demo = LoadDemo(p.demo);
+        if (demo != null)
+        {
+            var card = Div("li-card li-plan-demo");
+            card.Add(Text("Ảnh demo", "li-card-title"));
+            var img = new Image { image = demo, scaleMode = ScaleMode.ScaleToFit, tooltip = p.demo };
+            img.AddToClassList("li-plan-demo-img");
+            img.RegisterCallback<ClickEvent>(_ => OpenFile(p.demo));
+            card.Add(img);
+            body.Add(card);
+        }
+        else if (!string.IsNullOrEmpty(p.demo))
+            content.Add(new HelpBox($"Không thấy ảnh demo {p.demo}", HelpBoxMessageType.Warning));
+        var texts = Div("li-plan-texts");
+        body.Add(texts);
+        content.Add(body);
+
+        PlanSection(texts, "Khung chứa", p.frame);
+        PlanSection(texts, "Món", p.items);
+        if (p.mechanics != null && p.mechanics.Length > 0)
+        {
+            texts.Add(Text("Cơ chế", "li-section"));
+            foreach (var m in p.mechanics) texts.Add(Text("•  " + m, "li-line"));
+        }
+        PlanSection(texts, "Ghi chú", p.note);
+    }
+
+    static void PlanSection(VisualElement parent, string title, string body)
+    {
+        if (string.IsNullOrEmpty(body)) return;
+        parent.Add(Text(title, "li-section"));
+        parent.Add(Text(body, "li-line"));
+    }
+
+    /// <summary>Ảnh demo có thể nằm ngoài Assets (Design/ref/...), nên đọc thẳng file PNG thay vì qua AssetDatabase.</summary>
+    Texture2D LoadDemo(string path)
+    {
+        if (string.IsNullOrEmpty(path) || !File.Exists(path)) return null;
+        if (demoCache.TryGetValue(path, out var cached) && cached != null) return cached;
+        var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+        if (!tex.LoadImage(File.ReadAllBytes(path))) { DestroyImmediate(tex); return null; }
+        demoCache[path] = tex;
+        return tex;
+    }
+
+    static void OpenFile(string path)
+    {
+        if (File.Exists(path)) EditorUtility.OpenWithDefaultApp(Path.GetFullPath(path));
     }
 
     // ------------------------------------------------------------------ Tab: Lưới
