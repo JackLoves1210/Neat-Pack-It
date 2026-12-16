@@ -172,6 +172,20 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "banhkem_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhgato_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -324,6 +338,46 @@
       ],
       "outputs": [
         "hopthit_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatkem_1x1",
+        "cotbanhtron_2x2"
+      ],
+      "outputs": [
+        "banhkem_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thanhsocola_1x1",
+        "banhkem_2x2"
+      ],
+      "outputs": [
+        "banhgato_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banhkem_2x2",
+        "hopbanhgatotrong_2x2"
+      ],
+      "outputs": [
+        "hopbanhkem_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banhgato_2x2",
+        "hopbanhgatotrong_2x2"
+      ],
+      "outputs": [
+        "hopbanhgato_2x2"
       ],
       "isBidirectional": false
     }
