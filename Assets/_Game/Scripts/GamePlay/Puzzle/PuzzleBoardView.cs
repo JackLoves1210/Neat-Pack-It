@@ -73,7 +73,7 @@ public class PuzzleBoardView : MonoBehaviour
     public Color invalidColor = new Color(0.95f, 0.35f, 0.35f, 0.55f);
 
     [Header("Thùng rác (GDD isTrash)")]
-    [Tooltip("ui_trashcan: chỉ hiện khi đang cầm món rác, đặt giữa vùng bảng")]
+    [Tooltip("ui_trashcan: chỉ hiện khi đang cầm món rác, góc dưới phải màn hình")]
     public Sprite trashBinSprite;
     public float trashBinSize = 1.8f;
 
@@ -121,6 +121,7 @@ public class PuzzleBoardView : MonoBehaviour
     public bool IsBusy => busyCount > 0;
 
     readonly Dictionary<int, BlockView> views = new Dictionary<int, BlockView>();
+    readonly HashSet<BlockView> pendingKnifeInputs = new HashSet<BlockView>();
     readonly Dictionary<string, Transform> origins = new Dictionary<string, Transform>();
     float cellSize = 1.25f, cellGap = 0.04f;
     readonly List<SpriteRenderer> previewCells = new List<SpriteRenderer>();
@@ -196,6 +197,8 @@ public class PuzzleBoardView : MonoBehaviour
     {
         HideHint();
         DOTween.Kill(this);
+        RestoreMortar();
+        ReleasePendingKnifeInputs();
         foreach (var v in views.Values) if (v != null) Release(v);
         views.Clear();
         ClearSlots();
@@ -204,7 +207,7 @@ public class PuzzleBoardView : MonoBehaviour
         origins.Clear();
         HidePreview();
         HideHoverGlow();
-        if (trashBin != null) { trashBin.transform.DOKill(); trashBin.gameObject.SetActive(false); }
+        ResetTrashBin();
         foreach (var fx in fxPool) if (fx != null) { fx.transform.DOKill(); fx.DOKill(); fx.gameObject.SetActive(false); }
         if (wrongPivot != null) wrongPivot.gameObject.SetActive(false);
         held = null; hoverTarget = null; pressed = dragging = false; busyCount = 0;
@@ -590,11 +593,11 @@ public class PuzzleBoardView : MonoBehaviour
 
         UpdateHover();
         if (hoverTarget == null) UpdatePreview(); else HidePreview();
-        if (held.Def.Trash && trashBin != null && trashBin.gameObject.activeSelf)
+        if (held.Def.Trash)
         {
             bool over = OverTrashBin(held);
-            float k = ScaleFor(trashBinSprite, trashBinSize) * (over ? 1.18f : 1f);
-            trashBin.transform.localScale = Vector3.Lerp(trashBin.transform.localScale, Vector3.one * k, 0.35f);
+            SetTrashHover(over);
+            if (over) HidePreview();
         }
     }
 
@@ -844,67 +847,325 @@ public class PuzzleBoardView : MonoBehaviour
     #region Thùng rác
 
     SpriteRenderer trashBin;
+    SpriteRenderer trashLidOpen, trashLidClosed;
+    Sprite trashBodySprite;
+    Transform trashMouth, trashInside, trashHinge;
+    Vector3 trashBodyBaseScale = Vector3.one;
+    Vector3 trashOpenPos, trashClosedPos, trashOpenScale, trashClosedScale;
+    Color trashBodyTint = Color.white, trashOpenTint = Color.white, trashClosedTint = Color.white;
+    float trashAlpha, trashLidProgress;
+    Tween trashLidTween;
+    Transform trashRoot;                 // reveal / hide / squash độc lập với scale hover của sprite con
+    Tween trashVisibility, trashHoverTween;
+    Vector3 trashAnchor;
+    bool trashVisible, trashHovered;
+    BlockView discardingBlock;           // đã bỏ khỏi rules/views, vẫn phải trả pool nếu reset giữa tween
 
     [Tooltip("Khoảng cách (world unit) từ mép phải / mép dưới màn hình tới viền thùng rác")]
     public float trashBinMargin = 0.35f;
+    const float TrashRevealDuration = 0.24f;
+    const float TrashHideDuration = 0.19f;
+    const float TrashSlide = 0.5f;
+    const float TrashLidDuration = 0.18f;
 
-    /// <summary>Hiện thùng rác ở góc phải dưới cùng màn hình (tính theo camera lúc hiện, nên đúng cả khi CameraFit zoom).</summary>
+    // The visual prefab is loaded from Resources, keeping existing baked scenes
+    // compatible. Edit Body / LidOpen / LidClosed and the three markers in Prefab Mode.
+    bool TryCreateTrashPrefab()
+    {
+        var prefab = Resources.Load<GameObject>("Board/TrashBin");
+        if (prefab == null) return false;
+        var instance = Instantiate(prefab, transform, false);
+        var visual = instance.transform.Find("Body");
+        var body = visual != null ? visual.GetComponent<SpriteRenderer>() : null;
+        var openPose = visual != null ? visual.Find("LidOpen") : null;
+        var closedPose = visual != null ? visual.Find("LidClosed") : null;
+        var open = openPose != null ? openPose.GetComponent<SpriteRenderer>() : null;
+        var closed = closedPose != null ? closedPose.GetComponent<SpriteRenderer>() : null;
+        if (body == null || body.sprite == null || open == null || open.sprite == null || closed == null || closed.sprite == null)
+        {
+            Debug.LogWarning("TrashBin prefab missing required Body, LidOpen or LidClosed; using fallback art.");
+            Destroy(instance);
+            return false;
+        }
+        trashRoot = instance.transform;
+        trashBin = body;
+        trashLidOpen = open;
+        trashLidClosed = closed;
+        trashBodySprite = body.sprite;
+        trashMouth = visual.Find("Mouth");
+        trashInside = visual.Find("Inside");
+        trashHinge = visual.Find("Hinge");
+        // LidOpen can be inactive in the prefab for a clean closed-pose preview.
+        open.gameObject.SetActive(true);
+        closed.gameObject.SetActive(true);
+        return true;
+    }
+
+    void CacheTrashVisual()
+    {
+        trashBodyBaseScale = trashBin.transform.localScale;
+        trashBodyTint = trashBin.color;
+        if (trashLidOpen == null || trashLidClosed == null) return;
+        trashOpenPos = trashLidOpen.transform.localPosition;
+        trashClosedPos = trashLidClosed.transform.localPosition;
+        trashOpenScale = trashLidOpen.transform.localScale;
+        trashClosedScale = trashLidClosed.transform.localScale;
+        trashOpenTint = trashLidOpen.color;
+        trashClosedTint = trashLidClosed.color;
+    }
+
+    Vector3 TrashBodyScale(float multiplier = 1f) =>
+        trashBodyBaseScale * (ScaleFor(trashBinSprite, trashBinSize) * multiplier);
+
+    static Color TrashWithAlpha(Color tint, float alpha) => new Color(tint.r, tint.g, tint.b, tint.a * alpha);
+
+    Vector3 TrashMarkerPosition(Transform marker, float defaultOffset)
+    {
+        if (marker == null) return trashAnchor + Vector3.up * trashBinSize * defaultOffset;
+        // Compute the resting position, independent of the current hover/reveal scale.
+        Vector3 local = trashBin.transform.localPosition +
+            trashBin.transform.localRotation * Vector3.Scale(TrashBodyScale(), marker.localPosition);
+        return trashAnchor + trashRoot.parent.TransformVector(trashRoot.localRotation * local);
+    }
+
+    // Sprite layers retain the original full canvas and pivot. Only the two
+    // lid poses move/fade, so the bottom of the bin never shifts.
+    void LoadTrashLid()
+    {
+        trashBodySprite = Resources.Load<Sprite>("Board/trash_bin_body");
+        var open = Resources.Load<Sprite>("Board/trash_bin_lid_open");
+        var closed = Resources.Load<Sprite>("Board/trash_bin_lid_closed");
+        if (trashBodySprite == null || open == null || closed == null)
+        {
+            trashBodySprite = null; // fall back to existing combined art
+            return;
+        }
+        trashLidOpen = NewFxRenderer("lid-open");
+        trashLidOpen.transform.SetParent(trashBin.transform, false);
+        trashLidOpen.sprite = open;
+        trashLidOpen.sortingOrder = 59;
+        trashLidClosed = NewFxRenderer("lid-closed");
+        trashLidClosed.transform.SetParent(trashBin.transform, false);
+        trashLidClosed.sprite = closed;
+        trashLidClosed.sortingOrder = 59;
+    }
+
+    void SetTrashAlpha(float alpha)
+    {
+        trashAlpha = alpha;
+        if (trashBin == null) return;
+        trashBin.color = TrashWithAlpha(trashBodyTint, alpha);
+        SetTrashLidPose(trashLidProgress);
+    }
+
+    void SetTrashLidPose(float progress)
+    {
+        trashLidProgress = Mathf.Clamp01(progress);
+        if (trashLidOpen == null || trashLidClosed == null) return;
+        float t = trashLidProgress;
+        float blend = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.25f, 0.75f, t));
+        // Compress around the hinge, not around the sprite centre. Both
+        // views overlap briefly at the nearly-flat intermediate position.
+        float hinge = trashHinge != null ? trashHinge.localPosition.y : 1.55f;
+        float openY = Mathf.Lerp(0.40f, 1f, t);
+        float closedY = Mathf.Lerp(1f, 0.38f, t);
+        trashLidOpen.transform.localScale = Vector3.Scale(trashOpenScale, new Vector3(1f, openY, 1f));
+        trashLidOpen.transform.localPosition = trashOpenPos + Vector3.up * (hinge - trashOpenPos.y) * (1f - openY);
+        trashLidClosed.transform.localScale = Vector3.Scale(trashClosedScale, new Vector3(1f, closedY, 1f));
+        trashLidClosed.transform.localPosition = trashClosedPos + Vector3.up * (hinge - trashClosedPos.y) * (1f - closedY);
+        trashLidOpen.color = TrashWithAlpha(trashOpenTint, trashAlpha * blend);
+        trashLidClosed.color = TrashWithAlpha(trashClosedTint, trashAlpha * (1f - blend));
+    }
+
+    Tween TrashFade(float alpha, float duration) =>
+        DOTween.To(() => trashAlpha, SetTrashAlpha, alpha, duration);
+
+    Tween TrashLid(float open, float duration) =>
+        DOTween.To(() => trashLidProgress, SetTrashLidPose, open, duration);
+
+    void AnimateTrashLid(bool open)
+    {
+        trashLidTween?.Kill();
+        trashLidTween = TrashLid(open ? 1f : 0f, TrashLidDuration)
+            .SetEase(open ? Ease.OutCubic : Ease.InOutSine).SetTarget(this);
+    }
+
+    /// <summary>Trượt nhẹ từ dưới lên + fade, không tranh scale với hiệu ứng hover.</summary>
     void ShowTrashBin()
     {
         if (trashBinSprite == null) return;
-        if (trashBin == null) trashBin = NewFxRenderer("TrashBin");
-        trashBin.sprite = trashBinSprite;
-        trashBin.sortingOrder = 58;
-        trashBin.color = Color.white;
-        trashBin.transform.position = TrashBinCorner();
-        trashBin.transform.DOKill();
-        trashBin.gameObject.SetActive(true);
-        trashBin.transform.localScale = Vector3.zero;
-        trashBin.transform.DOScale(ScaleFor(trashBinSprite, trashBinSize), 0.2f).SetEase(Ease.OutBack);
+        if (trashBin == null)
+        {
+            if (!TryCreateTrashPrefab())
+            {
+                trashRoot = new GameObject("TrashBin").transform;
+                trashRoot.SetParent(transform, false);
+                trashBin = NewFxRenderer("bin-sprite");
+                trashBin.transform.SetParent(trashRoot, false);
+                trashBin.sortingOrder = 58;
+                LoadTrashLid();
+            }
+            CacheTrashVisual();
+            trashRoot.localScale = Vector3.zero;
+            SetTrashLidPose(0f);
+            SetTrashAlpha(0f);
+            trashRoot.gameObject.SetActive(false);
+        }
+        trashVisibility?.Kill();
+        trashHoverTween?.Kill();
+        trashLidTween?.Kill();
+        bool wasActive = trashRoot.gameObject.activeSelf && trashVisible;
+        trashAnchor = TrashBinCorner();
+        trashBin.sprite = trashBodySprite != null ? trashBodySprite : trashBinSprite;
+        trashBin.transform.localScale = TrashBodyScale();
+        trashHovered = false;
+        trashVisible = true;
+        trashRoot.gameObject.SetActive(true);
+        if (!wasActive)
+        {
+            // Nếu hint vừa tắt hoặc kéo lại nhanh, tiếp tục từ trạng thái đang chạy thay vì reset giữa chừng.
+            if (trashBin.color.a <= 0.01f || trashRoot.localScale.x <= 0.01f)
+            {
+                trashRoot.position = trashAnchor - Vector3.up * TrashSlide;
+                trashRoot.localScale = Vector3.one * 0.82f;
+                SetTrashAlpha(0f);
+                SetTrashLidPose(0f);
+            }
+        }
+        trashVisibility = DOTween.Sequence().SetTarget(this)
+            .Append(trashRoot.DOMove(trashAnchor, TrashRevealDuration).SetEase(Ease.OutCubic))
+            .Join(trashRoot.DOScale(1f, TrashRevealDuration).SetEase(Ease.OutBack))
+            .Join(TrashFade(1f, 0.17f).SetEase(Ease.OutSine));
+        AnimateTrashLid(false);
     }
 
-    /// <summary>Tâm thùng rác: góc phải dưới vùng camera nhìn thấy, lùi vào nửa cỡ thùng + lề.</summary>
+    /// <summary>Vùng thả ổn định trong lúc thùng đang trượt; tính cả chiều cao thật để không cắt đáy ảnh.</summary>
     Vector3 TrashBinCorner()
     {
         var cam = Camera.main;
         if (cam == null || !cam.orthographic) return Vector3.zero;
         float h = cam.orthographicSize, w = h * cam.aspect;
         Vector3 c = cam.transform.position;
-        float half = trashBinSize * 0.5f + trashBinMargin;
-        return new Vector3(c.x + w - half, c.y - h + half, 0f);
+        float k = ScaleFor(trashBinSprite, trashBinSize);
+        float height = trashBinSprite != null ? trashBinSprite.bounds.size.y * k : trashBinSize;
+        return new Vector3(c.x + w - trashBinSize * 0.5f - trashBinMargin,
+            c.y - h + height * 0.5f + trashBinMargin, 0f);
+    }
+
+    void SetTrashHover(bool over)
+    {
+        if (!trashVisible || trashBin == null || trashHovered == over) return;
+        trashHovered = over;
+        trashHoverTween?.Kill();
+        trashHoverTween = trashBin.transform.DOScale(TrashBodyScale(over ? 1.12f : 1f), 0.14f)
+            .SetEase(Ease.OutCubic).SetTarget(this);
+        AnimateTrashLid(over);
     }
 
     void HideTrashBin()
     {
-        if (trashBin == null || !trashBin.gameObject.activeSelf) return;
-        trashBin.transform.DOKill();
-        trashBin.transform.DOScale(0f, 0.15f).SetEase(Ease.InBack).OnComplete(() => trashBin.gameObject.SetActive(false));
+        if (!trashVisible || trashRoot == null) return;
+        trashVisible = trashHovered = false;
+        trashVisibility?.Kill();
+        trashHoverTween?.Kill();
+        trashLidTween?.Kill();
+        trashVisibility = DOTween.Sequence().SetTarget(this)
+            .Append(trashRoot.DOMove(trashAnchor - Vector3.up * TrashSlide, TrashHideDuration).SetEase(Ease.InCubic))
+            .Join(trashRoot.DOScale(0.82f, TrashHideDuration).SetEase(Ease.InQuad))
+            .Join(TrashFade(0f, TrashHideDuration).SetEase(Ease.InSine))
+            .Join(TrashLid(0f, TrashHideDuration).SetEase(Ease.InOutSine))
+            .OnComplete(() => trashRoot.gameObject.SetActive(false));
     }
 
-    bool OverTrashBin(BlockView v) => trashBin != null && trashBin.gameObject.activeSelf
-        && Vector2.Distance(v.transform.position, trashBin.transform.position) <= trashBinSize * 0.75f;
+    bool OverTrashBin(BlockView v) => trashVisible && trashRoot != null && trashRoot.gameObject.activeSelf
+        && Vector2.Distance(v.transform.position, trashAnchor) <= trashBinSize * 0.75f;
 
-    /// <summary>Món rác bay vào thùng, thu nhỏ rồi biến mất; thùng nảy lên rồi ẩn.</summary>
+    void ResetTrashBin()
+    {
+        trashVisibility?.Kill(); trashVisibility = null;
+        trashHoverTween?.Kill(); trashHoverTween = null;
+        trashLidTween?.Kill(); trashLidTween = null;
+        trashVisible = trashHovered = false;
+        if (trashRoot != null)
+        {
+            trashRoot.gameObject.SetActive(false);
+            trashRoot.localScale = Vector3.zero;
+            SetTrashAlpha(0f);
+            SetTrashLidPose(0f);
+        }
+        if (discardingBlock != null)
+        {
+            Release(discardingBlock);
+            discardingBlock = null;
+            busyCount = Mathf.Max(0, busyCount - 1);
+        }
+    }
+
+    /// <summary>Món rác lướt qua miệng thùng, thu nhỏ và chìm vào trong; thùng nhún nhận rác rồi trượt xuống.</summary>
     void PlayDiscard(BlockView v)
     {
         views.Remove(v.Uid);
+        discardingBlock = v;
         busyCount++;
+        trashVisible = trashHovered = false;
+        trashVisibility?.Kill();
+        trashHoverTween?.Kill();
+        trashLidTween?.Kill();
         v.transform.DOKill();
-        float k = ScaleFor(trashBinSprite, trashBinSize);
+        v.SetOrder(60);
+        Vector3 mouth = TrashMarkerPosition(trashMouth, 0.09f);
+        Vector3 inside = TrashMarkerPosition(trashInside, 0.03f);
+        float travel = Mathf.Clamp(Vector3.Distance(v.transform.position, mouth) * 0.055f, 0.12f, 0.24f);
         var seq = DOTween.Sequence().SetTarget(this);
-        seq.Append(v.transform.DOMove(trashBin.transform.position, 0.18f).SetEase(Ease.InQuad));
-        seq.Join(v.transform.DOScale(0f, 0.22f).SetEase(Ease.InBack));
-        seq.Append(trashBin.transform.DOScale(k * 1.25f, 0.08f));
-        seq.Append(trashBin.transform.DOScale(k, 0.15f).SetEase(Ease.OutBack));
-        seq.AppendInterval(0.1f);
-        seq.OnComplete(() =>
+        // Kể cả thả ngay khi thùng đang xuất hiện, cả hai vẫn đi tiếp từ trạng thái hiện tại.
+        seq.Append(v.transform.DOMove(mouth, travel).SetEase(Ease.OutCubic));
+        seq.Join(v.transform.DOScale(v.BaseScale * 0.58f, travel).SetEase(Ease.OutQuad));
+        seq.Join(v.transform.DORotate(Vector3.zero, travel).SetEase(Ease.OutQuad));
+        seq.Join(trashRoot.DOMove(trashAnchor, travel).SetEase(Ease.OutCubic));
+        seq.Join(trashRoot.DOScale(1f, travel).SetEase(Ease.OutCubic));
+        seq.Join(trashBin.transform.DOScale(TrashBodyScale(), travel).SetEase(Ease.OutCubic));
+        seq.Join(TrashFade(1f, travel));
+        seq.Join(TrashLid(1f, travel).SetEase(Ease.OutCubic));
+        seq.Append(v.transform.DOMove(inside, 0.14f).SetEase(Ease.InQuad));
+        seq.Join(v.transform.DOScale(0.05f, 0.14f).SetEase(Ease.InQuad));
+        seq.Join(v.sprite.DOFade(0f, 0.14f).SetEase(Ease.InQuad));
+        seq.AppendCallback(() =>
         {
             Release(v);
-            HideTrashBin();
-            busyCount--;
+            discardingBlock = null;
             OnPlaced?.Invoke();
+            PlayTrashSparkles(mouth);
+        });
+        // Một nhịp squash & stretch nhỏ thay vì phóng to thùng đột ngột.
+        seq.Append(trashRoot.DOScale(new Vector3(1.08f, 0.90f, 1f), 0.07f).SetEase(Ease.OutQuad));
+        seq.Join(TrashLid(0f, TrashLidDuration).SetEase(Ease.InOutSine));
+        seq.Append(trashRoot.DOScale(1f, 0.13f).SetEase(Ease.OutBack));
+        seq.Append(trashRoot.DOMove(trashAnchor - Vector3.up * TrashSlide, TrashHideDuration).SetEase(Ease.InCubic));
+        seq.Join(trashRoot.DOScale(0.82f, TrashHideDuration).SetEase(Ease.InQuad));
+        seq.Join(TrashFade(0f, TrashHideDuration).SetEase(Ease.InSine));
+        seq.OnComplete(() =>
+        {
+            trashRoot.gameObject.SetActive(false);
+            busyCount--;
             if (Rules.IsWin) OnWin?.Invoke();
         });
+    }
+
+    /// <summary>Ba hạt nhỏ, dùng lại FX pool sẵn có; chỉ bay vào trong màn hình.</summary>
+    void PlayTrashSparkles(Vector3 mouth)
+    {
+        if (fxSparkleSprite == null) return;
+        for (int i = 0; i < 3; i++)
+        {
+            var sp = GetFx(fxSparkleSprite, 70);
+            sp.color = new Color(1f, 0.94f, 0.68f, 0.9f);
+            sp.transform.position = mouth;
+            sp.transform.localScale = Vector3.one * ScaleFor(fxSparkleSprite, 0.21f);
+            Vector3 offset = new Vector3(-0.14f - i * 0.22f, 0.48f + (i % 2) * 0.18f, 0f);
+            sp.transform.DOMove(mouth + offset, 0.29f).SetEase(Ease.OutCubic);
+            sp.transform.DOScale(0.03f, 0.29f).SetEase(Ease.InQuad);
+            sp.DOFade(0f, 0.29f).SetEase(Ease.InQuad).OnComplete(() => sp.gameObject.SetActive(false));
+        }
     }
 
     #endregion
@@ -972,6 +1233,511 @@ public class PuzzleBoardView : MonoBehaviour
 
     float FootprintSize(BlockView v) => Mathf.Max(v.Def.Width, v.Def.Height) * Pitch;
 
+    bool IsHotpotKnife(BlockView v) => Art != null && !string.IsNullOrEmpty(Art.stageId) &&
+        Art.stageId.StartsWith("asiahotpot-", StringComparison.OrdinalIgnoreCase) &&
+        (v.Def.Id == "daongan_1x2" || v.Def.Id == "daocanngan_1x2");
+
+    void ReleaseKnifeInput(BlockView v)
+    {
+        pendingKnifeInputs.Remove(v);
+        Release(v);
+    }
+
+    void ReleasePendingKnifeInputs()
+    {
+        foreach (var v in pendingKnifeInputs) if (v != null) Release(v);
+        pendingKnifeInputs.Clear();
+    }
+
+    enum KnifeMaterialAction
+    {
+        MeatSlice, FishFillet, CrossCut, StemCut, LeafCut, TrimRoot, OpenPack, PryShell, PeelCorn
+    }
+
+    // Explicit recipe targets: the object name alone (e.g. "tui") is not
+    // enough to determine what the player is doing. Unknown new foods use a safe chop.
+    KnifeMaterialAction GetKnifeMaterialAction(string defId)
+    {
+        switch (defId)
+        {
+            case "miengnambo_2x2":
+            case "tangthitbolon_2x2": return KnifeMaterialAction.MeatSlice;
+            case "cadieuhongnguyencon_3x1":
+            case "cabasanguyencon_3x1": return KnifeMaterialAction.FishFillet;
+            case "conmucnguyen_1x2":
+            case "caysa_1x2":
+            case "namduiga_1x2": return KnifeMaterialAction.StemCut;
+            case "caithaonguyen_2x2": return KnifeMaterialAction.LeafCut;
+            case "boicaicucsach_1x2":
+            case "boinamkimcham_1x2":
+            case "hanhbaro_1x2": return KnifeMaterialAction.TrimRoot;
+            case "goicavien_1x2":
+            case "tuinamhuong_2x2":
+            case "tuidauphunon_1x2":
+            case "goithalau_2x2":
+            case "tuibaduigadonglanh_2x2":
+            case "tuitomdonglanh_2x2": return KnifeMaterialAction.OpenPack;
+            case "rohauchuatachvo_2x2": return KnifeMaterialAction.PryShell;
+            case "bapngonguyenla_1x2": return KnifeMaterialAction.PeelCorn;
+            // Lotus root, taro, tofu, and other solid ingredients.
+            default: return KnifeMaterialAction.CrossCut;
+        }
+    }
+
+    /// <summary>Chọn đường đi lưỡi dao theo nguyên liệu. Tất cả các nhát cắt
+    /// chạy trong cùng sequence merge; chỉ sinh output sau khi thao tác kết thúc.</summary>
+    float AppendKnifeCut(Sequence seq, BlockView knife, BlockView food, Vector3 center)
+    {
+        var action = GetKnifeMaterialAction(food.Def.Id);
+        float w = food.Def.Width * Pitch, h = food.Def.Height * Pitch;
+        float reach = Mathf.Clamp(FootprintSize(knife) * 0.30f, 0.35f, 0.85f);
+        float lift = Mathf.Clamp(Pitch * 0.22f, 0.16f, 0.32f);
+        bool first = true;
+
+        // Rotate about the actual contact point: the upright sprite's blade
+        // points along +Y, so its pivot is offset opposite the blade direction.
+        Vector3 Pivot(Vector3 contact, float angle, float height) =>
+            contact - Quaternion.Euler(0f, 0f, angle) * Vector3.up * reach + Vector3.up * height;
+        Vector3 At(float x, float y) => center + new Vector3(x * w, y * h, 0f);
+
+        void Aim(Vector3 point, float angle)
+        {
+            float t = first ? 0.13f : 0.07f;
+            seq.Append(knife.transform.DOMove(Pivot(point, angle, lift), t).SetEase(Ease.OutCubic));
+            seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, angle), t).SetEase(Ease.OutCubic));
+            if (first) seq.Join(knife.transform.DOScale(knife.BaseScale * 1.04f, t).SetEase(Ease.OutSine));
+            first = false;
+        }
+
+        void Land(Vector3 point, float angle, float seconds, Vector3 squash)
+        {
+            seq.Append(knife.transform.DOMove(Pivot(point, angle, 0f), seconds).SetEase(Ease.InQuad));
+            seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, angle), seconds).SetEase(Ease.InQuad));
+            seq.Join(food.transform.DOScale(Vector3.Scale(Vector3.one * food.BaseScale, squash), seconds).SetEase(Ease.OutQuad));
+        }
+
+        void Recover(Vector3 point, float angle, float seconds = 0.065f)
+        {
+            seq.Append(knife.transform.DOMove(Pivot(point, angle, lift), seconds).SetEase(Ease.OutQuad));
+            seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, angle), seconds).SetEase(Ease.OutQuad));
+            seq.Join(food.transform.DOScale(food.BaseScale, seconds).SetEase(Ease.OutSine));
+        }
+
+        void Sweep(Vector3 from, Vector3 to, float angle, float seconds, Vector3 squash)
+        {
+            Aim(from, angle - 18f);
+            Land(from, angle, 0.055f, squash);
+            seq.Append(knife.transform.DOMove(Pivot(to, angle + 5f, 0f), seconds).SetEase(Ease.InOutSine));
+            seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, angle + 5f), seconds).SetEase(Ease.InOutSine));
+            // Contact feedback halfway along the cut, not a generic flash after the movement.
+            seq.InsertCallback(seq.Duration(false) - seconds * 0.45f, () => KnifeCutFeedback(Vector3.Lerp(from, to, 0.55f)));
+            Recover(to, angle - 14f);
+        }
+
+        void Chops(Vector3 axis, int count, float spread)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                Vector3 point = center + axis * Mathf.Lerp(-spread, spread, i / (float)(count - 1));
+                Aim(point, 112f);
+                Land(point, 132f, 0.065f, new Vector3(1.06f, 0.92f, 1f));
+                seq.AppendCallback(() => KnifeCutFeedback(point));
+                Recover(point, 112f, 0.06f);
+            }
+        }
+
+        switch (action)
+        {
+            case KnifeMaterialAction.MeatSlice:
+                // Long, smooth draw cuts across the meat slab.
+                Sweep(At(-0.18f, 0.21f), At(-0.12f, -0.20f), 130f, 0.125f, new Vector3(1.025f, 0.97f, 1f));
+                Sweep(At(0.14f, 0.20f), At(0.20f, -0.21f), 130f, 0.125f, new Vector3(1.025f, 0.97f, 1f));
+                break;
+            case KnifeMaterialAction.FishFillet:
+                // Head-to-tail passes along the horizontal fish, rather than chopping across the plate.
+                Sweep(At(-0.30f, 0.08f), At(0.31f, 0.06f), 115f, 0.19f, new Vector3(1.02f, 0.96f, 1f));
+                Sweep(At(-0.24f, -0.07f), At(0.25f, -0.06f), 115f, 0.16f, new Vector3(1.02f, 0.96f, 1f));
+                break;
+            case KnifeMaterialAction.OpenPack:
+                // One clean cut along the bag's top seam. Avoid cutting into the food inside.
+                Sweep(At(-0.28f, 0.31f), At(0.28f, 0.31f), 123f, 0.19f, new Vector3(1.02f, 0.96f, 1f));
+                break;
+            case KnifeMaterialAction.TrimRoot:
+                // Bok choy, enoki and scallion have roots at the lower end.
+                Sweep(At(-0.16f, -0.32f), At(0.16f, -0.32f), 137f, 0.12f, new Vector3(1.04f, 0.94f, 1f));
+                break;
+            case KnifeMaterialAction.PryShell:
+                // Prying a shell: short pivoting tip action, a slight rocking cut on each side.
+                for (int i = 0; i < 2; i++)
+                {
+                    Vector3 point = At(i == 0 ? -0.19f : 0.18f, i == 0 ? 0.10f : -0.10f);
+                    Aim(point, 111f);
+                    Land(point, 125f, 0.075f, new Vector3(1.02f, 0.97f, 1f));
+                    seq.Append(knife.transform.DOMove(Pivot(point + Vector3.up * h * 0.055f, 154f, 0f), 0.11f).SetEase(Ease.InOutSine));
+                    seq.Join(knife.transform.DORotate(new Vector3(0f, 0f, 154f), 0.11f).SetEase(Ease.InOutSine));
+                    seq.AppendCallback(() => KnifeCutFeedback(point));
+                    Recover(point, 112f);
+                }
+                break;
+            case KnifeMaterialAction.PeelCorn:
+                // Trace both long husk edges, then reveal the cleaned corn.
+                Sweep(At(-0.13f, 0.26f), At(-0.16f, -0.27f), 130f, 0.15f, new Vector3(1.03f, 0.96f, 1f));
+                Sweep(At(0.13f, 0.25f), At(0.16f, -0.27f), 130f, 0.15f, new Vector3(1.03f, 0.96f, 1f));
+                break;
+            case KnifeMaterialAction.StemCut:
+                // Squid rings, lemongrass, and mushrooms are long upright ingredients.
+                Chops(Vector3.up, 3, Mathf.Min(h * 0.22f, Pitch * 0.43f));
+                break;
+            case KnifeMaterialAction.LeafCut:
+                // Match the diagonal cabbage silhouette.
+                Chops(new Vector3(0.7f, 0.7f, 0f), 3, Mathf.Min(Mathf.Max(w, h) * 0.20f, Pitch * 0.42f));
+                break;
+            default:
+                // Lotus root, taro and tofu: spaced transverse cuts through solid food.
+                Chops(w >= h ? Vector3.right : Vector3.up,
+                    food.Def.Width * food.Def.Height >= 4 || w >= Pitch * 1.8f ? 3 : 2,
+                    Mathf.Min(Mathf.Max(w, h) * 0.20f, Pitch * 0.40f));
+                break;
+        }
+        return seq.Duration(false);
+    }
+
+    void KnifeCutFeedback(Vector3 point)
+    {
+        // Reuse the soft placement sound and small pooled sparkle, not a large merge flash at every cut.
+        SoundManager.Play(SFXType.Place);
+        if (fxSparkleSprite == null) return;
+        var sp = GetFx(fxSparkleSprite, 66);
+        sp.color = new Color(1f, 0.98f, 0.83f, 0.88f);
+        sp.transform.position = point;
+        float scale = ScaleFor(fxSparkleSprite, Pitch * 0.24f);
+        sp.transform.localScale = new Vector3(scale * 0.55f, scale * 1.25f, scale);
+        sp.transform.localRotation = Quaternion.Euler(0f, 0f, -32f);
+        sp.transform.DOMove(point + Vector3.up * (Pitch * 0.12f), 0.18f).SetEase(Ease.OutQuad);
+        sp.transform.DOScale(scale * 0.18f, 0.18f).SetEase(Ease.InSine);
+        sp.DOFade(0f, 0.18f).SetEase(Ease.InSine).OnComplete(() => sp.gameObject.SetActive(false));
+    }
+
+
+    enum HotpotMergeAction
+    {
+        None, EggCrack, Grind, Pour, Garnish, Wash, Scissors, Squeeze, Skewer, MachineSlice, ScoopRice
+    }
+
+    Sprite hotpotDropSprite, hotpotRippleSprite;
+    BlockView activeMortarTarget;
+    Sprite activeMortarOriginal;
+    SpriteRenderer activePestle;
+
+    HotpotMergeAction GetHotpotMergeAction(string source, string target)
+    {
+        if (Art == null || string.IsNullOrEmpty(Art.stageId) ||
+            !Art.stageId.StartsWith("asiahotpot-", StringComparison.OrdinalIgnoreCase)) return HotpotMergeAction.None;
+        switch (source)
+        {
+            case "haiquatrung_1x1":
+            case "trungga_1x1": return HotpotMergeAction.EggCrack;
+            case "ottuoi_1x1" when target == "coida_1x1": return HotpotMergeAction.Grind;
+            case "chenotgia_1x1":
+            case "chaixidau_1x2":
+            case "sotottieucay_1x1": return HotpotMergeAction.Pour;
+            case "hanhlacat_1x1":
+            case "othiem_1x1":
+            case "toibam_1x1":
+            case "otxanh_1x1": return HotpotMergeAction.Garnish;
+            case "boicaicuc_1x2" when target == "chaururau_2x2": return HotpotMergeAction.Wash;
+            case "keobep_1x2": return HotpotMergeAction.Scissors;
+            case "muichanh_1x1":
+            case "chanhcat_1x1": return HotpotMergeAction.Squeeze;
+            case "quexien_1x2": return HotpotMergeAction.Skewer;
+            case "tangbodong_2x2":
+            case "tangheodong_2x2": return HotpotMergeAction.MachineSlice;
+            case "battrong_1x1" when target == "noicomdien_2x2": return HotpotMergeAction.ScoopRice;
+            default: return HotpotMergeAction.None;
+        }
+    }
+
+    // Small droplets are pooled with the existing board FX; sequences are
+    // owned by their renderer/transform so Clear can kill them immediately.
+    void HotpotDrops(Vector3 from, Vector3 to, Color tint, int count = 4, float size = 0.13f)
+    {
+        if (hotpotDropSprite == null) hotpotDropSprite = Resources.Load<Sprite>("Board/hotpot_fx_drop");
+        if (hotpotDropSprite == null) return;
+        for (int i = 0; i < count; i++)
+        {
+            var sr = GetFx(hotpotDropSprite, 64);
+            var tr = sr.transform;
+            float k = ScaleFor(hotpotDropSprite, Pitch * size);
+            Vector3 delta = Vector3.right * ((i % 3 - 1) * Pitch * 0.075f);
+            Vector3 start = from + delta * 0.25f, end = to + delta;
+            tr.position = start;
+            tr.localScale = Vector3.one * k;
+            tr.localRotation = Quaternion.Euler(0f, 0f, Vector2.SignedAngle(Vector2.down, (Vector2)(end - start)));
+            sr.color = new Color(tint.r, tint.g, tint.b, 0f);
+            float d = 0.18f + (i % 2) * 0.035f;
+            var seq = DOTween.Sequence().SetTarget(tr);
+            seq.AppendInterval(i * 0.035f);
+            seq.Append(sr.DOFade(tint.a, 0.035f));
+            seq.Join(tr.DOMove(end, d).SetEase(Ease.InQuad));
+            seq.Insert(i * 0.035f + d * 0.65f, sr.DOFade(0f, d * 0.35f));
+            seq.OnComplete(() => sr.gameObject.SetActive(false));
+        }
+    }
+
+    void HotpotRipple(Vector3 center, float width, Color tint, float duration = 0.28f)
+    {
+        if (hotpotRippleSprite == null) hotpotRippleSprite = Resources.Load<Sprite>("Board/hotpot_fx_ripple");
+        if (hotpotRippleSprite == null) return;
+        var sr = GetFx(hotpotRippleSprite, 63);
+        float k = ScaleFor(hotpotRippleSprite, width);
+        sr.transform.position = center;
+        sr.transform.localScale = new Vector3(k * 0.28f, k * 0.16f, 1f);
+        sr.color = tint;
+        sr.transform.DOScale(new Vector3(k, k * 0.54f, 1f), duration).SetEase(Ease.OutQuad);
+        sr.DOFade(0f, duration).SetEase(Ease.InSine).OnComplete(() => sr.gameObject.SetActive(false));
+    }
+
+    /// <summary>Chỉ một nhịp lấp lánh nhỏ trên các đĩa đã xếp, không che ảnh thắng.</summary>
+    public void PlayHotpotWinGlints()
+    {
+        if (Art == null || !Rules.IsWin || fxSparkleSprite == null ||
+            string.IsNullOrEmpty(Art.stageId) || !Art.stageId.StartsWith("asiahotpot-", StringComparison.OrdinalIgnoreCase)) return;
+        int n = 0;
+        foreach (var block in Rules.Blocks.Values)
+        {
+            if (block.GridId == PuzzleRules.InventoryId || !views.TryGetValue(block.Uid, out var v)) continue;
+            string id = block.Def.Id;
+            if (!id.StartsWith("dia", StringComparison.Ordinal) && !id.StartsWith("bat", StringComparison.Ordinal)
+                && !id.StartsWith("chen", StringComparison.Ordinal)) continue;
+            var sr = GetFx(fxSparkleSprite, 72);
+            var b = v.sprite.bounds;
+            sr.transform.position = b.center + new Vector3(b.extents.x * .40f, b.extents.y * .48f, 0f);
+            sr.transform.localScale = Vector3.zero;
+            sr.color = new Color(1f,.96f,.78f,0f);
+            float k = ScaleFor(fxSparkleSprite, Pitch*.22f);
+            var seq = DOTween.Sequence().SetTarget(sr.transform);
+            seq.AppendInterval(n*.10f);
+            seq.Append(sr.transform.DOScale(k,.13f).SetEase(Ease.OutBack));
+            seq.Join(sr.DOFade(.85f,.10f));
+            seq.Append(sr.transform.DOScale(k*.35f,.23f).SetEase(Ease.InSine));
+            seq.Join(sr.DOFade(0f,.23f));
+            seq.OnComplete(() => sr.gameObject.SetActive(false));
+            if (++n >= 5) break;
+        }
+    }
+
+    void RestoreMortar()
+    {
+        if (activeMortarTarget != null && activeMortarOriginal != null)
+            activeMortarTarget.sprite.sprite = activeMortarOriginal;
+        if (activePestle != null)
+        {
+            activePestle.transform.DOKill();
+            activePestle.DOKill();
+            activePestle.gameObject.SetActive(false);
+        }
+        activeMortarTarget = null; activeMortarOriginal = null; activePestle = null;
+    }
+
+    /// <summary>Recipe-specific preparation; only visual transforms and FX are changed.
+    /// The normal merge sequence still owns consumption, spawning and tool returns.</summary>
+    float AppendHotpotAction(Sequence seq, BlockView source, BlockView target, Vector3 center, HotpotMergeAction action)
+    {
+        float w = target.Def.Width * Pitch, h = target.Def.Height * Pitch;
+        Vector3 At(float x, float y) => center + new Vector3(x * w, y * h, 0f);
+        Vector3 liquid = At(0f, 0.12f);
+        Color water = new Color(0.51f, 0.88f, 1f, 0.9f);
+        Color lime = new Color(0.86f, 0.94f, 0.35f, 0.95f);
+        Color egg = new Color(1f, 0.80f, 0.22f, 0.95f);
+        Color rice = new Color(1f, 0.98f, 0.88f, 0.95f);
+
+        void Move(Vector3 to, float angle, float scale, float time, Ease ease = Ease.OutQuad)
+        {
+            seq.Append(source.transform.DOMove(to, time).SetEase(ease));
+            seq.Join(source.transform.DORotate(new Vector3(0f, 0f, angle), time).SetEase(ease));
+            seq.Join(source.transform.DOScale(source.BaseScale * scale, time).SetEase(ease));
+        }
+        void PulseTarget(float x, float y, float time)
+        {
+            seq.Join(target.transform.DOScale(new Vector3(x, y, 1f) * target.BaseScale, time).SetEase(Ease.OutSine));
+        }
+        void ResetTarget(float time)
+        {
+            seq.Join(target.transform.DOScale(target.BaseScale, time).SetEase(Ease.OutSine));
+        }
+        void Tap() => SoundManager.Play(SFXType.Place);
+
+        switch (action)
+        {
+            case HotpotMergeAction.EggCrack:
+            {
+                Vector3 lip = At(0.27f, 0.23f), raised = At(0.32f, 0.55f);
+                Move(raised, -12f, 1f, 0.13f);
+                for (int i = 0; i < 2; i++)
+                {
+                    Move(lip, -27f, 0.94f, 0.07f, Ease.InQuad); PulseTarget(1.035f, 0.96f, 0.07f);
+                    seq.AppendCallback(Tap);
+                    Move(raised, -8f, 1f, 0.07f); ResetTarget(0.07f);
+                }
+                seq.AppendCallback(() => { HotpotDrops(raised - Vector3.up * Pitch * 0.12f, liquid, egg, 3, 0.19f); HotpotRipple(liquid, w * 0.65f, new Color(1f, .92f, .45f, .65f)); });
+                Move(liquid + Vector3.up * Pitch * 0.12f, -36f, 0.62f, 0.16f, Ease.InSine);
+                break;
+            }
+            case HotpotMergeAction.Grind:
+            {
+                var baseArt = Resources.Load<Sprite>("Board/hotpot_mortar_base");
+                var pestleArt = Resources.Load<Sprite>("Board/hotpot_pestle");
+                SpriteRenderer pestle = null;
+                Vector3 pestleHome = target.sprite.transform.position;
+                if (baseArt != null && pestleArt != null)
+                {
+                    RestoreMortar();
+                    activeMortarTarget = target;
+                    activeMortarOriginal = target.sprite.sprite;
+                    pestle = activePestle = GetFx(pestleArt, 66);
+                    pestle.transform.position = target.sprite.transform.position;
+                    var worldScale = target.sprite.transform.lossyScale;
+                    var parentScale = pestle.transform.parent.lossyScale;
+                    pestle.transform.localScale = new Vector3(worldScale.x / Mathf.Max(.001f,parentScale.x), worldScale.y / Mathf.Max(.001f,parentScale.y), 1f);
+                    pestle.color = new Color(1f,1f,1f,0f);
+                }
+                Move(liquid + Vector3.up * Pitch * .16f, -12f, 0.92f, 0.13f);
+                if (pestle != null)
+                {
+                    seq.AppendCallback(() => { target.sprite.sprite = baseArt; pestle.color = Color.white; });
+                }
+                for (int i = 0; i < 3; i++)
+                {
+                    float lift = Pitch * .16f;
+                    Move(liquid + Vector3.up * lift, i%2==0 ? 9f : -9f, 0.77f, 0.065f);
+                    if (pestle != null) seq.Join(pestle.transform.DOMove(pestleHome + Vector3.up * lift, 0.065f).SetEase(Ease.OutQuad));
+                    Move(liquid, 0f, 0.53f, 0.065f, Ease.InQuad);
+                    if (pestle != null) seq.Join(pestle.transform.DOMove(pestleHome, 0.065f).SetEase(Ease.InQuad));
+                    PulseTarget(1.035f, 0.96f, 0.065f);
+                    seq.AppendCallback(() => { Tap(); HotpotDrops(liquid, liquid + Vector3.up * Pitch * .15f, new Color(.96f,.37f,.18f,.8f), 2, .09f); });
+                }
+                seq.Append(target.transform.DOScale(target.BaseScale, 0.07f));
+                seq.AppendCallback(RestoreMortar);
+                break;
+            }
+            case HotpotMergeAction.Pour:
+            {
+                bool bottle = source.Def.Id == "chaixidau_1x2";
+                Color tint = bottle ? new Color(.48f,.24f,.10f,.95f) : new Color(1f,.39f,.15f,.95f);
+                Vector3 raised = liquid + new Vector3(w * .30f, h * .47f,0f);
+                Move(raised, bottle ? 90f : 32f, 1f, .16f);
+                Move(raised + Vector3.left * w * .07f, bottle ? 121f : 52f, .94f, .095f);
+                seq.AppendCallback(() =>
+                {
+                    Vector3 spout = liquid + Vector3.up * h * .28f;
+                    HotpotDrops(spout, liquid, tint, 6, .14f);
+                    HotpotRipple(liquid, w * .72f, new Color(1f,.78f,.48f,.72f), .35f);
+                    Tap();
+                });
+                seq.AppendInterval(.22f);
+                Move(liquid + Vector3.up * h * .20f, bottle ? 58f : 22f, .85f, .10f);
+                break;
+            }
+            case HotpotMergeAction.Garnish:
+            {
+                Color tint = source.Def.Id == "toibam_1x1" ? rice : source.Def.Id == "othiem_1x1" ? new Color(1f,.32f,.19f,.95f) : new Color(.51f,.83f,.31f,.95f);
+                Vector3 above = liquid + Vector3.up * h * .46f;
+                Move(above, -13f, 1f, .13f);
+                Move(above + Vector3.right * w * .12f, 18f, .85f, .08f);
+                seq.AppendCallback(() => { HotpotDrops(above, liquid, tint, 5, .10f); HotpotRipple(liquid,w*.55f,new Color(1f,.95f,.72f,.55f)); Tap(); });
+                Move(above + Vector3.left * w * .09f, -14f, .7f, .08f);
+                Move(liquid, 0f, .42f, .14f, Ease.InQuad);
+                break;
+            }
+            case HotpotMergeAction.Squeeze:
+            {
+                Vector3 above = liquid + Vector3.up * h * .44f;
+                Move(above, -12f, 1f, .13f);
+                for(int i=0;i<2;i++)
+                {
+                    Move(above - Vector3.up * h * .09f, i==0 ? 14f : -14f, .79f, .085f);
+                    seq.AppendCallback(() => { HotpotDrops(above, liquid, lime, 3,.12f); HotpotRipple(liquid,w*.6f,new Color(.92f,1f,.6f,.66f)); });
+                    Move(above, 0f, .95f, .075f);
+                }
+                Move(liquid, 0f, .47f, .11f, Ease.InQuad);
+                break;
+            }
+            case HotpotMergeAction.Wash:
+            {
+                Vector3 above = At(0f,.48f);
+                Move(above, -8f, 1f, .13f);
+                for(int i=0;i<2;i++)
+                {
+                    Move(liquid + Vector3.right * w * (i==0?-.10f:.10f), i==0?15f:-15f, .76f, .09f, Ease.InQuad);
+                    seq.AppendCallback(() =>
+                    {
+                        HotpotDrops(liquid, liquid + new Vector3(-w*.31f,h*.32f,0f), water, 3,.15f);
+                        HotpotDrops(liquid, liquid + new Vector3(w*.31f,h*.32f,0f), water, 3,.15f);
+                        HotpotRipple(liquid,w*.72f,water,.32f); Tap();
+                    });
+                    Move(above, 0f, .96f, .10f);
+                }
+                break;
+            }
+            case HotpotMergeAction.Scissors:
+            {
+                float reach = Mathf.Clamp(FootprintSize(source)*.28f,.25f,.8f);
+                Vector3 offset = new Vector3(reach*.74f,reach*.67f,0f);
+                for(int i=0;i<2;i++)
+                {
+                    Vector3 contact = At(Mathf.Lerp(-.23f,.23f,i),.22f);
+                    Move(contact+offset+Vector3.up*Pitch*.12f,112f,1f,i==0?.13f:.08f);
+                    seq.Append(source.transform.DOMove(contact+offset,.075f).SetEase(Ease.InQuad));
+                    seq.Join(source.transform.DORotate(new Vector3(0f,0f,135f),.075f).SetEase(Ease.InQuad));
+                    // Squeeze the handle silhouette on each snip, then spring open.
+                    seq.Join(source.transform.DOScale(new Vector3(.80f,1.04f,1f)*source.BaseScale,.075f));
+                    seq.AppendCallback(() => KnifeCutFeedback(contact));
+                    Move(contact+offset+Vector3.up*Pitch*.10f,112f,1f,.08f);
+                }
+                break;
+            }
+            case HotpotMergeAction.Skewer:
+            {
+                float reach = Mathf.Clamp(FootprintSize(source)*.30f,.3f,.85f);
+                Vector3 offset = new Vector3(reach*.64f,reach*.77f,0f);
+                for(int i=0;i<2;i++)
+                {
+                    Vector3 contact = At(i==0?-.12f:.12f,i==0?.12f:-.12f);
+                    Move(contact+offset+Vector3.up*Pitch*.17f,140f,1f,i==0?.13f:.07f);
+                    Move(contact+offset,140f,.92f,.10f,Ease.InQuad); PulseTarget(1.03f,.96f,.10f);
+                    seq.AppendCallback(() => KnifeCutFeedback(contact));
+                    Move(contact+offset+Vector3.up*Pitch*.14f,128f,1f,.07f); ResetTarget(.07f);
+                }
+                break;
+            }
+            case HotpotMergeAction.MachineSlice:
+            {
+                Vector3 tray = At(-.25f,-.09f), blade = At(.18f,.02f);
+                Move(tray, 0f, .90f, .15f);
+                for(int i=0;i<3;i++)
+                {
+                    Move(blade, i%2==0?3f:-3f, .82f-i*.11f, .08f,Ease.InQuad);
+                    seq.Join(target.transform.DORotate(new Vector3(0f,0f,i%2==0?2.5f:-2.5f),.08f));
+                    seq.AppendCallback(() => KnifeCutFeedback(blade));
+                    Move(tray, 0f, .81f-i*.11f, .065f);
+                    seq.Join(target.transform.DORotate(Vector3.zero,.065f));
+                }
+                break;
+            }
+            case HotpotMergeAction.ScoopRice:
+            {
+                Vector3 bowl = At(.28f,.34f);
+                Move(bowl, -12f, 1f, .15f);
+                Move(liquid, -18f, .92f, .10f,Ease.InQuad);
+                seq.AppendCallback(() => { HotpotDrops(liquid, bowl, rice, 7,.10f); Tap(); });
+                Move(bowl, 0f, 1.08f, .18f);
+                seq.AppendInterval(.08f);
+                break;
+            }
+        }
+        return seq.Duration(false);
+    }
+
     /// <summary>
     /// Ghép (~0.75s, bản nhẹ nhàng): món kéo TRÔI vào món đích (ease mềm, xoay ít, thu nhỏ vừa) trong lúc món đích nén nhẹ
     /// -> chạm: quầng sáng dịu + vài hạt lấp lánh trôi chậm -> món đích phồng nhẹ rồi tan -> món mới nở ra êm (vượt cỡ ít, đung đưa nhẹ).
@@ -982,13 +1748,21 @@ public class PuzzleBoardView : MonoBehaviour
         busyCount++;
         Vector3 center = target.transform.position;
         float size = Mathf.Max(FootprintSize(target), FootprintSize(dragged));
-        const float absorb = 0.28f;
+        float absorb = 0.28f;
+        bool knifeCut = IsHotpotKnife(dragged);
+        var specialAction = GetHotpotMergeAction(dragged.Def.Id, target.Def.Id);
+        bool special = knifeCut || specialAction != HotpotMergeAction.None;
 
         // Công cụ giữ lại (GDD 2.3): block vẫn còn trong Rules sau TryCombine.
         bool keepDrag = Rules.Blocks.ContainsKey(dragged.Uid);
         bool keepTarget = Rules.Blocks.ContainsKey(target.Uid);
         if (!keepDrag) views.Remove(dragged.Uid);
         if (!keepTarget) views.Remove(target.Uid);
+        if (special)
+        {
+            if (!keepDrag) pendingKnifeInputs.Add(dragged);
+            if (!keepTarget) pendingKnifeInputs.Add(target);
+        }
         dragged.transform.DOKill();
         target.transform.DOKill();
         target.transform.localScale = Vector3.one * target.BaseScale;
@@ -996,28 +1770,39 @@ public class PuzzleBoardView : MonoBehaviour
 
         var seq = DOTween.Sequence().SetTarget(this);
         // 1) Hút vào + nén đón (công cụ giữ lại: chỉ "chấm" vào món đích rồi về chỗ)
-        Vector3 dip = keepDrag ? Vector3.Lerp(dragged.transform.position, center, 0.75f) : center;
-        seq.Append(dragged.transform.DOMove(dip, absorb).SetEase(Ease.InOutSine));
-        if (!keepDrag)
+        if (knifeCut) absorb = AppendKnifeCut(seq, dragged, target, center);
+        else if (specialAction != HotpotMergeAction.None) absorb = AppendHotpotAction(seq, dragged, target, center, specialAction);
+        else
         {
-            seq.Join(dragged.transform.DOScale(dragged.BaseScale * 0.7f, absorb).SetEase(Ease.InSine));
-            seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -8f), absorb));
+            Vector3 dip = keepDrag ? Vector3.Lerp(dragged.transform.position, center, 0.75f) : center;
+            seq.Append(dragged.transform.DOMove(dip, absorb).SetEase(Ease.InOutSine));
+            if (!keepDrag)
+            {
+                seq.Join(dragged.transform.DOScale(dragged.BaseScale * 0.7f, absorb).SetEase(Ease.InSine));
+                seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -8f), absorb));
+            }
+            else seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -12f), absorb));
+            seq.Join(target.transform.DOScale(new Vector3(target.BaseScale * 1.05f, target.BaseScale * 0.95f, 1f), absorb).SetEase(Ease.OutSine));
         }
-        else seq.Join(dragged.transform.DORotate(new Vector3(0f, 0f, -12f), absorb));
-        seq.Join(target.transform.DOScale(new Vector3(target.BaseScale * 1.05f, target.BaseScale * 0.95f, 1f), absorb).SetEase(Ease.OutSine));
 
         // 2) Chạm
         seq.AppendCallback(() =>
         {
-            if (!keepDrag) Release(dragged);
+            if (!keepDrag) ReleaseKnifeInput(dragged);
             Burst(center, size);
             OnMerged?.Invoke();
         });
         if (keepDrag)
         {
             var kb = Rules.Blocks[dragged.Uid];
-            seq.Insert(absorb + 0.02f, dragged.transform.DORotate(Vector3.zero, 0.2f));
-            seq.Insert(absorb + 0.02f, dragged.MoveTo(BlockCenter(kb.GridId, kb.Pos, kb.Def), snapDuration));
+            seq.Insert(absorb + 0.02f, dragged.transform.DORotate(Vector3.zero, 0.2f).SetEase(Ease.OutQuad));
+            if (special)
+            {
+                // All return tweens belong to this sequence; don't reset the knife rotation while building it.
+                seq.Insert(absorb + 0.02f, dragged.transform.DOMove(BlockCenter(kb.GridId, kb.Pos, kb.Def), snapDuration).SetEase(Ease.OutQuad));
+                seq.Insert(absorb + 0.02f, dragged.transform.DOScale(dragged.BaseScale, snapDuration).SetEase(Ease.OutQuad));
+            }
+            else seq.Insert(absorb + 0.02f, dragged.MoveTo(BlockCenter(kb.GridId, kb.Pos, kb.Def), snapDuration));
             seq.InsertCallback(absorb + 0.02f + snapDuration, () => dragged.SetOrder(OrderFor(kb)));
         }
         if (keepTarget)
@@ -1029,7 +1814,7 @@ public class PuzzleBoardView : MonoBehaviour
         {
             seq.Append(target.transform.DOScale(target.BaseScale * 1.1f, 0.16f).SetEase(Ease.OutSine));
             seq.Join(target.sprite.DOFade(0f, 0.16f));
-            seq.AppendCallback(() => Release(target));
+            seq.AppendCallback(() => ReleaseKnifeInput(target));
         }
 
         // 3) Món mới
@@ -1041,6 +1826,7 @@ public class PuzzleBoardView : MonoBehaviour
             Vector3 dest = BlockCenter(b.GridId, b.Pos, b.Def);
             if (e.Type == PuzzleRules.EventType.Moved)
             {
+                if (special && e.Uid == dragged.Uid && keepDrag) continue;
                 if (views.TryGetValue(e.Uid, out var mv)) seq.Insert(spawnAt, mv.MoveTo(dest, snapDuration));
                 continue;
             }
@@ -1205,7 +1991,8 @@ public class PuzzleBoardView : MonoBehaviour
             default:
                 ShowTrashBin();
                 hintShowsBin = trashBin != null;
-                to = hintShowsBin ? trashBin.transform.position : from + Vector3.up * Pitch;
+                if (hintShowsBin) AnimateTrashLid(true);
+                to = hintShowsBin ? trashAnchor : from + Vector3.up * Pitch;
                 break;
         }
 
@@ -1325,7 +2112,7 @@ public class PuzzleBoardView : MonoBehaviour
             default:
                 ShowTrashBin();
                 if (!Rules.TryDiscard(m.Uid, events)) { HideTrashBin(); return false; }
-                if (trashBin != null) PlayDiscard(v); else PlayEvents();
+                if (trashVisible && trashBin != null) PlayDiscard(v); else PlayEvents();
                 return true;
         }
     }
@@ -1382,6 +2169,9 @@ public class PuzzleBoardView : MonoBehaviour
     void OnDisable()
     {
         DOTween.Kill(this);
+        RestoreMortar();
+        ReleasePendingKnifeInputs();
+        ResetTrashBin();
         if (wrongPivot != null) wrongPivot.DOKill();
     }
 }

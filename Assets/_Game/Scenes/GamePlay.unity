@@ -199,7 +199,7 @@ MonoBehaviour:
   camBoxViewportY: 0.58
   camCenterOnBox: 1
   liveHeight: 900
-  waitForShutter: 0
+  waitForShutter: 1
   fixedBackOrder: -80
   fixedFrontOrder: 45
   fixedDrop: 0.08
