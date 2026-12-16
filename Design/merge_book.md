@@ -708,14 +708,15 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 
 ## L46 · jobskit-b — "Barista Set" (Jobs Kit)
 - **Bảng:** 24 ô — Grid_1 3x4; Grid_2 3x4
-- **Khay 6x5:** `binhcafethuytinhmo_2x2`[4], `napbinhcafethuytinhmo_1x1`[1], `thanmayxaycaphecamtay_1x2`[2], `demayxaycaphecamtay_1x1`[1], `amdunnuoc_2x2`[4], `pheuloccaphe_2x2`[4], `can_2x2`[4], `batinoxdongcaphe_1x1`[1], `cocthuytinh_1x1`[1], `miengxuccaphe_1x1`[1], `canxuccaphe_1x2`[2]  → tổng 25 ô
-- **Công thức (3/3 dùng được):**
-  1. `napbinhcafethuytinhmo_1x1`[1] → `binhcafethuytinhmo_2x2`[4] ⇒ `binhcafethuytinh_2x2`[4]  _[chaidongnap Visual]_
-  2. `thanmayxaycaphecamtay_1x2`[2] ⇄ `demayxaycaphecamtay_1x1`[1] ⇒ `mayxaycaphecamtay_1x3`[3]
-  3. `miengxuccaphe_1x1`[1] ⇄ `canxuccaphe_1x2`[2] ⇒ `xuccaphe_1x3`[3]  _[chaidongnap Visual]_
-- **Lời giải (1 lần ghép, 8 trạng thái khả dĩ):**
+- **Khay 6x5:** `binhcafethuytinhmo_2x2`[4], `napbinhcafethuytinhmo_1x1`[1], `thanmayxaycaphecamtay_1x2`[2], `demayxaycaphecamtay_1x1`[1], `miengxuccaphe_1x1`[1], `canxuccaphe_1x2`[2], `hatcaphe_2x1`[2], `amdunnuoc_2x2`[4], `pheuloccaphe_2x2`[4], `can_1x2`[2], `batinoxdongcaphe_1x1`[1], `cocthuytinh_1x1`[1]  → tổng 25 ô
+- **Công thức (4/4 dùng được):**
+  1. `napbinhcafethuytinhmo_1x1`[1] → `binhcafethuytinhmo_2x2`[4] ⇒ `binhcafethuytinh_2x2`[4]
+  2. `thanmayxaycaphecamtay_1x2`[2] → `demayxaycaphecamtay_1x1`[1] ⇒ `mayxaycaphecamtay_1x3`[3]
+  3. `miengxuccaphe_1x1`[1] ⇄ `canxuccaphe_1x2`[2] ⇒ `xuccaphe_1x3`[3]
+  4. `hatcaphe_2x1`[2] → `xuccaphe_1x3`[3] ⇒ `xuccapheday_2x2`[4]
+- **Lời giải (1 lần ghép, 12 trạng thái khả dĩ):**
   1. #1: kéo `napbinhcafethuytinhmo_1x1` lên `binhcafethuytinhmo_2x2`
-  → còn 10 món lên bảng: `amdunnuoc_2x2`[4], `batinoxdongcaphe_1x1`[1], `binhcafethuytinh_2x2`[4], `can_2x2`[4], `canxuccaphe_1x2`[2], `cocthuytinh_1x1`[1], `demayxaycaphecamtay_1x1`[1], `miengxuccaphe_1x1`[1], `pheuloccaphe_2x2`[4], `thanmayxaycaphecamtay_1x2`[2] — 24/24 ô (khít)
+  → còn 11 món lên bảng: `amdunnuoc_2x2`[4], `batinoxdongcaphe_1x1`[1], `binhcafethuytinh_2x2`[4], `can_1x2`[2], `cocthuytinh_1x1`[1], `demayxaycaphecamtay_1x1`[1], `hatcaphe_2x1`[2], `miengxuccaphe_1x1`[1], `pheuloccaphe_2x2`[4], `thanmayxaycaphecamtay_1x2`[2], `canxuccaphe_1x2`[2] — 24/24 ô (khít)
 
 ## L47 · jobskit-c — "First Aid Box" (Jobs Kit)
 - **Bảng:** 30 ô — Grid_1 6x5

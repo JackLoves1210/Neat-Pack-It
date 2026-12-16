@@ -583,6 +583,188 @@
     margin-bottom: 10px;
 }
 
+/* ---------- Chế độ sửa ---------- */
+
+.li-root .li-action--on {
+    background-color: rgba(94, 220, 184, 0.2);
+    border-color: rgb(94, 220, 184);
+    color: rgb(130, 240, 208);
+}
+
+.li-root .li-action--primary {
+    background-color: rgb(94, 220, 184);
+    border-color: rgb(94, 220, 184);
+    color: rgb(14, 30, 26);
+    -unity-font-style: bold;
+}
+
+.li-root .li-action--primary:hover {
+    background-color: rgb(130, 240, 208);
+}
+
+.li-root .li-action--primary:disabled {
+    background-color: rgb(40, 45, 55);
+    border-color: rgb(60, 67, 82);
+    color: rgb(110, 118, 133);
+}
+
+.li-root .li-action--danger {
+    color: rgb(252, 165, 165);
+}
+
+.li-root .li-action--danger:hover {
+    border-color: rgb(248, 113, 113);
+}
+
+.li-editbar {
+    margin-top: 4px;
+    padding-top: 6px;
+    border-top-width: 1px;
+    border-top-color: rgb(48, 54, 66);
+    align-items: center;
+}
+
+.li-inforow {
+    align-items: flex-end;
+}
+
+.li-field {
+    flex-direction: row;
+    align-items: center;
+    margin: 2px 10px 2px 0;
+}
+
+.li-root .li-field-label {
+    font-size: 10px;
+    color: rgb(125, 132, 147);
+    margin-right: 6px;
+    white-space: normal;
+    max-width: 150px;
+}
+
+.li-banner {
+    margin: 0 16px 8px 16px;
+    padding: 10px 14px;
+    border-color: rgb(94, 220, 184);
+}
+
+.li-toolbar,
+.li-selpanel,
+.li-newitem,
+.li-addstep,
+.li-sim {
+    margin: 0 0 12px 0;
+    padding: 10px 12px;
+}
+
+.li-palette {
+    margin-top: 4px;
+}
+
+.li-pal {
+    width: 70px;
+    margin: 0 6px 6px 0;
+    padding: 3px;
+    align-items: center;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0);
+    background-color: rgb(27, 30, 37);
+}
+
+.li-pal:hover {
+    border-color: rgb(94, 220, 184);
+}
+
+.li-pal--on {
+    border-color: rgb(94, 220, 184);
+    background-color: rgba(94, 220, 184, 0.18);
+}
+
+.li-pal-img {
+    width: 56px;
+    height: 44px;
+    border-radius: 5px;
+    background-color: rgb(233, 236, 240);
+}
+
+.li-pal-name {
+    font-size: 9px;
+    max-width: 64px;
+    white-space: normal;
+    -unity-text-align: upper-center;
+}
+
+.li-occ--sel {
+    background-color: rgba(250, 204, 21, 0.28);
+    border-color: rgb(250, 204, 21);
+    border-width: 2px;
+}
+
+.li-picker {
+    align-items: center;
+    margin-right: 4px;
+}
+
+.li-arrow {
+    width: 34px;
+    font-size: 16px;
+}
+
+.li-rowacts {
+    flex-wrap: nowrap;
+}
+
+.li-issue {
+    flex-direction: row;
+    align-items: center;
+    margin: 1px 0;
+}
+
+.li-root .li-issue-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    white-space: normal;
+    font-size: 11px;
+}
+
+.li-edit {
+    margin-top: 6px;
+}
+
+.li-shape-edit {
+    margin: 2px 0 6px 0;
+    align-self: flex-start;
+}
+
+.li-shape-row {
+    flex-direction: row;
+}
+
+.li-root .li-shape-btn--on,
+.li-root .li-shape-btn--off {
+    margin: 1px;
+    padding: 0;
+    border-width: 0;
+    border-radius: 4px;
+}
+
+.li-root .li-shape-btn--on {
+    background-color: rgb(94, 220, 184);
+}
+
+.li-root .li-shape-btn--off {
+    background-color: rgb(48, 54, 67);
+}
+
+.li-simout {
+    margin-top: 6px;
+    min-height: 70px;
+    max-height: 260px;
+    white-space: pre;
+    font-size: 11px;
+}
+
 /* ---------- Level dự kiến ---------- */
 
 .li-row--planned {
