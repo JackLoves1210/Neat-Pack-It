@@ -76,6 +76,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 356cddf00758411468e30da91ae1abd3, type: 3}
   - defId: hopthit_3x2
     sprite: {fileID: 21300000, guid: 0f38ca708c4d4ca8aeb801a6bd7d3b8c, type: 3}
+  - defId: banhkem_2x2
+    sprite: {fileID: 21300000, guid: 875477d64b3344189e8ec878ae291e83, type: 3}
+  - defId: banhgato_2x2
+    sprite: {fileID: 21300000, guid: 017334303b044674bfe07a1452d96155, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: b3fdcea9fc2802b43836778e093a533e, type: 3}
