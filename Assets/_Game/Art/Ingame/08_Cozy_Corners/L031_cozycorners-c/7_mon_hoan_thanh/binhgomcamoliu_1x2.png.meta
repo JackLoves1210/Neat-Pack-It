@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cb5db5a0660efbc4d8029af98c28433a
+guid: 5361626ad80b472eb55fc8966bae8695
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8601911781882490274
-    second: nenthom_1x1_0
+      213: -3847873974145807061
+    second: binhgomcamoliu_1x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: nenthom_1x1_0
+      name: binhgomcamoliu_1x2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 137
-        height: 130
+        width: 226
+        height: 239
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2ad6a54d031206770800000000000000
-      internalID: 8601911781882490274
+      spriteID: b2d8196e10b999ac0800000000000000
+      internalID: -3847873974145807061
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      nenthom_1x1_0: 8601911781882490274
+      binhgomcamoliu_1x2_0: -3847873974145807061
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

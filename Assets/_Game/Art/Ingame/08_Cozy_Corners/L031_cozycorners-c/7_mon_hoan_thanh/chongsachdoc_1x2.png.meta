@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4cf6afe964d871f458fa1586f6a220e4
+guid: d819ebc82bf541ca80433dad969bf20b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5034424599872229679
-    second: chaucaytuoi_2x2_0
+      213: -3847873974145807061
+    second: chongsachdoc_1x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: chaucaytuoi_2x2_0
+      name: chongsachdoc_1x2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 216
-        height: 254
+        width: 226
+        height: 239
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f215fd3008eddd540800000000000000
-      internalID: 5034424599872229679
+      spriteID: b2d8196e10b999ac0800000000000000
+      internalID: -3847873974145807061
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      chaucaytuoi_2x2_0: 5034424599872229679
+      chongsachdoc_1x2_0: -3847873974145807061
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

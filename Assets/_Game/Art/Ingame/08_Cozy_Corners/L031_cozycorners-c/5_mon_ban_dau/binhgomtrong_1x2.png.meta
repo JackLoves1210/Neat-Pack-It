@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5b4ff51aeb8c8da489c77485bb47502a
+guid: 99a947b8d6d349019e4942a1a553581a
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: 7101480660543716661
-    second: baodiem_1x1_0
+    second: binhgomtrong_1x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: baodiem_1x1_0
+      name: binhgomtrong_1x2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      baodiem_1x1_0: 7101480660543716661
+      binhgomtrong_1x2_0: 7101480660543716661
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -480,16 +480,19 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 8 món lên bảng: `1caithottreo_1x2`[1], `2caibattochong_2x2`[4], `3caibatconchong_2x1`[2], `caicoctrangtri01_1x1`[1], `caicoctrangtri02_1x1`[1], `caicoctrangtri03_1x1`[1], `caicoctrangtri04_1x1`[1], `lothuytinhcodenvahoa_1x2`[2] — 13/13 ô (khít)
 
 ## L31 · cozycorners-c — "Little Greek" (Cozy Corners)
-- **Bảng:** 20 ô — Grid_1 2x2; Grid_2 5x2; Grid_3 3x2
-- **Khay 6x5:** `tuihatgiongtobanggiay_1x1`[1], `chaucaycodat_1x1`[1], `nenthom_1x1`[1], `baodiem_1x1`[1], `chaucaysenda_1x1`[1], `binhtuoinuoccamtay_2x2`[4] (dùng 2 lần), `chaucaytuoi_2x2`[4], `keo03_1x2`[2], `dautuongdeokinh_1x2`[2]  → tổng 17 ô
-- **Công thức (4/5 dùng được):**
-  1. `keo03_1x2`[2] → `tuihatgiongtobanggiay_1x1`[1] ⇒ `tuihatgiong_1x1`[1] + `votuihatgiong_1x1`[1] (rác)
-  2. `tuihatgiong_1x1`[1] → `chaucaycodat_1x1`[1] ⇒ `chaucaycohatgiong_1x1`[1]
-  3. `binhtuoinuoccamtay_2x2`[4] → `chaucaycohatgiong_1x1`[1] ⇒ `chaucaydano_2x2`[4]
-  4. `baodiem_1x1`[1] → `nenthom_1x1`[1] ⇒ `nenthomdathapsang_1x1`[1]
-  5. ✗ `vongnguyetque_1x1`[1] → `dautuongdeokinhkhongcovong_1x2`[2] ⇒ `dautuongdeokinh_1x2`[2]
-- **Lời giải (0 lần ghép, 8 trạng thái khả dĩ):**
-  → còn 9 món lên bảng: `baodiem_1x1`[1], `binhtuoinuoccamtay_2x2`[4], `chaucaycodat_1x1`[1], `chaucaysenda_1x1`[1], `chaucaytuoi_2x2`[4], `dautuongdeokinh_1x2`[2], `keo03_1x2`[2], `nenthom_1x1`[1], `tuihatgiongtobanggiay_1x1`[1] — 17/20 ô (dư 3)
+- **Bảng:** 20 ô — Grid_1 2x2; Grid_2 5x2; Grid_3 3x2 (kệ treo tường 3 tầng)
+- **Khay 7x6:** `keo03_1x2`[2], `tuihatgiongtobanggiay_1x1`[1], `chaucaycodat_1x1`[1], `binhtuoinuoccamtay_2x2`[4] (dùng 2 lần), `chaucayheo_2x2`[4], `baodiem_1x1`[1], `nenthom_1x1`[1], `vongnguyetque_1x1`[1], `dautuongdeokinhkhongcovong_1x2`[2], `binhgomtrong_1x2`[2], `canholiu_1x1`[1], `diatrong_2x1`[2], `quaoliu_1x1`[1], `chaucaysenda_1x1`[1], `chongsachdoc_1x2`[2], `tuongcu_1x1`[1], `voso_1x1`[1]  → tổng 28 ô
+- **Công thức (8, Level 55 Chương 10, reskin Neat Pack 2026-12-16):**
+  1. `keo03_1x2` → `tuihatgiongtobanggiay_1x1` ⇒ `tuihatgiong_1x1` + `votuihatgiong_1x1` (rác)
+  2. `tuihatgiong_1x1` → `chaucaycodat_1x1` ⇒ `chaucaycohatgiong_1x1`
+  3. `binhtuoinuoccamtay_2x2` → `chaucaycohatgiong_1x1` ⇒ `chaucaydano_2x2` (bình giữ lại, còn 1 lần)
+  4. `binhtuoinuoccamtay_2x2` → `chaucayheo_2x2` ⇒ `chaucaytuoi_2x2`
+  5. `baodiem_1x1` → `nenthom_1x1` ⇒ `nenthomdathapsang_1x1`
+  6. `vongnguyetque_1x1` → `dautuongdeokinhkhongcovong_1x2` ⇒ `dautuongdeokinh_1x2`
+  7. `canholiu_1x1` → `binhgomtrong_1x2` ⇒ `binhgomcamoliu_1x2`
+  8. `quaoliu_1x1` → `diatrong_2x1` ⇒ `diaoliu_2x1`
+- **Lời giải (8 lần ghép, 1 rác, 19 bước)**
+  → 10 món lên bảng: `chaucaydano_2x2`, `chaucaytuoi_2x2`, `nenthomdathapsang_1x1`, `dautuongdeokinh_1x2`, `binhgomcamoliu_1x2`, `diaoliu_2x1`, `chaucaysenda_1x1`, `chongsachdoc_1x2`, `tuongcu_1x1`, `voso_1x1` — 20/20 ô (khít)
 
 ## L32 · cozycorners-b — "Night Shelf" (Cozy Corners)
 - **Bảng:** 14 ô — Grid_2 2x1; Grid_3 2x2; Grid_5 2x2; Grid_6 1x2; Grid_9 1x2

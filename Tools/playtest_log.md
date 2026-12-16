@@ -105,3 +105,8 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 15:14 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1514_*.png | L066: nến decor dời ra dưới góc trái hộp |
 | 2026-12-16 15:42 | 7181a55d | 0 | L53=win | 0/0 | Tools/out/playtest_20261216_1542_*.png | L065 Baby box: vẽ lại style Ch1, 7 ghép, hộp 6x5 |
 | 2026-12-16 15:47 | 7181a55d | 0 | L53=win L54=win | 0/0 | Tools/out/playtest_20261216_1547_*.png | L065 decor to hơn; L101 Graduation Gift vẽ lại style Ch1, 7 ghép |
+| 2026-12-16 16:49 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1649_*.png | L031 Little Greek: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 3 tầng |
+| 2026-12-16 16:52 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1652_*.png | L031: khay đồ hạ xuống dưới tủ thấp |
+| 2026-12-16 16:55 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1655_*.png | L031: bỏ tủ thấp BG31_2 (chồng khay đồ) |
+| 2026-12-16 17:03 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1703_*.png | L031: tủ thấp trở lại, kệ thu 0.78 + tâm 2.6 |
+| 2026-12-16 17:06 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1706_*.png | L031: tủ thấp x0.8 đỡ tầng dưới |

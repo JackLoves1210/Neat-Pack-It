@@ -64,31 +64,31 @@ public static partial class GameBuilder
             underlays = { ["kebeptreo2tang_2"] = new Vector2(0f, -612f), ["kebeptreo2tang_3"] = new Vector2(780f, 170f) },
             overlays = { ["kebeptreo2tang_2-1"] = new Vector2(780f, 170f) },
         },
-        // ketreotuong3tang 1275x1636: 3 ngăn (lòng, tâm px): trên 567x313 (-1, 530.5), giữa 1016x308 (0.5, 41), dưới 360x325 (1.5, -454.5).
-        // Ô 160 px, đáy lưới = sàn ngăn: 3x2 trên, 5x2 giữa (lệch trái, chồng sách trang trí bên phải), 2x2 dưới.
-        // _top_1/2/3 = mép trước từng tầng (fastmatch). BG31_2 = mặt bàn dưới kệ.
+        // ketreotuong3tang 1413x1935 (vẽ lại style Ch1 2026-12-16, Level 55): 3 tầng ô 240 px, đáy lưới = giữa sàn tầng.
+        // Trên 3x2 (0.5, 636.5), giữa 5x2 (0.5, -4.5), dưới 2x2 (0.5, -645.5). _top_1/2/3 = ván trước từng tầng. BG31_2 = tủ thấp (x0.8) đỡ tầng dưới, kéo lên sát kệ để ít chồng khay đồ.
+        // Chồng sách giờ là món chơi (không còn decor cố định).
         ["cozycorners-c"] = new LayoutOverride
         {
             containerName = "ketreotuong3tang",
-            containerCenter = new Vector2(0f, 2.2f),
-            cellPx = 160f,
-            cellSize = 0.8f,
-            trayCenter = new Vector2(0f, -4.7f),
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.78f,
+            trayCenter = new Vector2(0f, -4.8f),
             grids =
             {
-                ["Grid_3"] = new Vector2(0f, 534f),
-                ["Grid_2"] = new Vector2(-108f, 47f),
-                ["Grid_1"] = new Vector2(1.5f, -457f),
+                ["Grid_3"] = new Vector2(0.5f, 636.5f),
+                ["Grid_2"] = new Vector2(0.5f, -4.5f),
+                ["Grid_1"] = new Vector2(0.5f, -645.5f),
             },
             frontName = "",
             overlays =
             {
-                ["ketreotuong3tang_top_1"] = new Vector2(-3.5f, 698f),
-                ["ketreotuong3tang_top_2"] = new Vector2(-0.5f, 219f),
-                ["ketreotuong3tang_top_3"] = new Vector2(-1f, -252.5f),
+                ["ketreotuong3tang_top_1"] = new Vector2(0f, 346f),
+                ["ketreotuong3tang_top_2"] = new Vector2(0f, -295f),
+                ["ketreotuong3tang_top_3"] = new Vector2(0f, -936f),
             },
-            underlays = { ["BG31_2"] = new Vector2(0f, -1250f) },
-            decor = { ["chongsachdoc_1x2"] = new Vector3(400f, 43f, 0.7f) },
+            underlays = { ["BG31_2"] = new Vector3(0f, -1075f, 0.8f) },
         },
         // kevuongtreotuong 1483x1898: kệ 3 tầng nhiều ngăn, ô 175 px, đáy lưới = sàn ngăn.
         // Lưới: 1x2 ngăn trái tầng 1, 2x2 trái + 1x2 phải tầng 2, 2x1 dưới ngăn kéo + 2x2 phải tầng 3. Các ngăn còn lại: đồ trang trí.
