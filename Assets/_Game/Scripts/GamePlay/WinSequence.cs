@@ -133,7 +133,7 @@ public class WinSequence : MonoBehaviour
             Bounds b = pot.bounds;
             float width = b.size.x;
             if (width <= 0.01f) continue;
-            StartHotpotSimmer(board, pot, b);
+            StartHotpotSimmer(board, pot, b, stageId != "asiahotpot-c");
             int wisps = Mathf.Clamp(hotpotSteamWispCount, 1, 4);
             float duration = Mathf.Max(0.5f, hotpotSteamDuration);
             for (int i = 0; i < wisps; i++)
@@ -171,7 +171,7 @@ public class WinSequence : MonoBehaviour
 
     /// <summary>Những bọt nước nhỏ và ánh lửa xanh nhấp nháy trên art bếp sẵn có.
     /// Tất cả chỉ chạy ở ending và được Cleanup() cùng làn hơi.</summary>
-    void StartHotpotSimmer(PuzzleBoardView board, SpriteRenderer pot, Bounds b)
+    void StartHotpotSimmer(PuzzleBoardView board, SpriteRenderer pot, Bounds b, bool showFlame)
     {
         var ring = Resources.Load<Sprite>("Board/hotpot_fx_ripple");
         var drop = Resources.Load<Sprite>("Board/hotpot_fx_drop");
@@ -196,7 +196,7 @@ public class WinSequence : MonoBehaviour
                 seq.SetDelay(i*.31f).SetLoops(-1,LoopType.Restart);
             }
         }
-        if (drop != null)
+        if (showFlame && drop != null)
         {
             for(int i=0;i<2;i++)
             {
@@ -222,6 +222,7 @@ public class WinSequence : MonoBehaviour
     public IEnumerator Play(PuzzleBoardView board, LevelArtSO art, float photoAspect, string stageId)
     {
         var cam = Camera.main;
+        bool hotpot = IsHotpotStage(stageId);
         HideHud();
         WinRevealDecor.RevealAll(hudFade + 0.2f);   // đồ trang trí mờ lúc chơi hiện rõ dần
         StartHotpotSteam(board, stageId); // hơi nước chỉ xuất hiện sau khi thắng
@@ -242,17 +243,19 @@ public class WinSequence : MonoBehaviour
         // Khung ảnh chụp: mặc định ôm frame; trang trí gắn cố định + photoBoxWidth > 0 thì ôm sát thân hộp.
         Bounds shotArea = frame;
         float shotRing = ring;
-        if (ring == 0f && photoBoxWidth > 0f && art != null && art.winDecorFixed != null && art.winDecorFixed.Length > 0)
+        if (!hotpot && ring == 0f && photoBoxWidth > 0f && art != null && !art.frameWinDecor && art.winDecorFixed != null && art.winDecorFixed.Length > 0)
         {
             Bounds body = BoxBody(board, box);
             shotArea = new Bounds(body.center, new Vector3(body.size.x * photoBoxWidth, body.size.y, 0f));
             shotRing = -1f;   // không thêm lề: bề ngang đã tính sẵn
         }
-        float focusTime = FocusCamera(cam, shotArea, box, PhotoSize(shotArea, photoAspect, shotRing), board, wScale, hScale);
+        float focusTime = FocusCamera(cam, shotArea, box, PhotoSize(shotArea, photoAspect, shotRing), board, wScale, hScale, hotpot);
         if (focusTime > 0f) yield return new WaitForSeconds(focusTime);
         Rect photoWorld = PhotoRect(shotArea, photoAspect, cam, shotRing);
         float duration = SpawnDecor(board, art, frame, cam, photoWorld);
-        if (duration > 0f) yield return new WaitForSeconds(duration + decorHold);
+        if (duration > 0f) yield return new WaitForSeconds(duration);
+        if (hotpot || duration > 0f)
+            yield return new WaitForSeconds(hotpot ? Mathf.Max(1f, decorHold) : decorHold);
 
         // Chờ người chơi bấm nút máy ảnh (không tự chụp khi đồ trang trí vừa bay xong).
         var ui = Overlay();
@@ -324,7 +327,7 @@ public class WinSequence : MonoBehaviour
     /// Lia + zoom camera về hộp. camCenterOnBox (mặc định): tâm hộp nằm đúng giữa màn, camera không bị kẹp, nền giãn theo
     /// khung nhìn (CoverView). Tắt thì như cũ: tâm khung ảnh ở camBoxViewportY, kẹp trong vùng nền khi zoom vào. Trả về thời gian lia.
     /// </summary>
-    float FocusCamera(Camera cam, Bounds frame, Bounds box, Vector2 photo, PuzzleBoardView board, float widthScale, float heightScale)
+    float FocusCamera(Camera cam, Bounds frame, Bounds box, Vector2 photo, PuzzleBoardView board, float widthScale, float heightScale, bool hotpot)
     {
         if (cam == null || !cam.orthographic || camFocusTime <= 0f) return 0f;
         RestoreCamera();
@@ -346,6 +349,9 @@ public class WinSequence : MonoBehaviour
         // Hộp là nhân vật chính: không lùi xa tới mức hộp hẹp hơn camBoxMinView bề ngang màn (nhưng vẫn đủ cao cho hộp).
         if (camBoxMinView > 0f)
             size = Mathf.Max(Mathf.Min(size, frame.size.x / (2f * aspect * camBoxMinView)), frame.size.y * 0.5f / 0.8f);
+        // Keep the whole photo frame in view when pushing in on the hotpot table.
+        if (hotpot)
+            size = Mathf.Max(fitW, fitH, Mathf.Min(size, curSize * 0.94f));
         float x = anchor.x;
         float y = anchor.y - (vy - 0.5f) * 2f * size;
         // Vùng nền chắc chắn phủ: khung thiết kế (CameraFit, tâm gốc toạ độ) gộp với khung nhìn hiện tại.

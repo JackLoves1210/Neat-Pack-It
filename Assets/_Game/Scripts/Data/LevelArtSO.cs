@@ -28,6 +28,7 @@ public class LevelArtSO : ScriptableObject
     public LevelItemConfigSO itemConfig;
 
     public string stageId;
+    [Range(0f, 0.08f)] public float gameplayLift;
 
     [Header("Nền + khung chứa")]
     public Sprite background;
@@ -51,8 +52,11 @@ public class LevelArtSO : ScriptableObject
         public int sortingOrder = 40;
         [Tooltip("Nhân thêm vào tỉ lệ khung (ảnh trang trí vẽ ở độ phân giải khác)")]
         public float scale = 1f;
+        public float scaleY;
         [Tooltip("> 0: đồ trang trí hiện mờ bằng độ đậm này lúc chơi, hiện rõ 100% khi thắng (WinRevealDecor). 0 = luôn rõ")]
         [Range(0f, 1f)] public float ghostAlpha;
+        [Tooltip("Enable the win reveal even if the initial opacity is zero.")]
+        public bool revealOnWin;
     }
 
     [Tooltip("Lớp vẽ đè khác (VD túi lưới trên nắp hộp) — sortingOrder 40 như phần trước")]
@@ -93,6 +97,9 @@ public class LevelArtSO : ScriptableObject
 
     [Tooltip("Có thì màn thắng dùng bộ này (gắn cố định vào hộp, art 4b_trang_tri_gan_hop + decor_layout.json) thay cho winDecor tự rải.")]
     public FixedDecor[] winDecorFixed = new FixedDecor[0];
+
+    [Tooltip("Include all fixed ending decorations in the completion photo.")]
+    public bool frameWinDecor;
 
     [Tooltip("Hệ số phóng đồ trang trí lúc thắng. Khung có ảnh to (tỉ lệ world/pixel nhỏ) thì tăng lên để món không bị bé.")]
     public float winDecorScale = 1f;

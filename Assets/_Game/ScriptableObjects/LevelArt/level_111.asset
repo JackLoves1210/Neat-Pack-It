@@ -23,9 +23,9 @@ MonoBehaviour:
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 118d3c1fac024f0a9f316ac6c72338bf, type: 3}
-    center: {x: 0, y: 5.9537616}
+    center: {x: 0.0052293576, y: 1.6107798}
     sortingOrder: 40
-    scale: 0.75
+    scale: 0.57
     ghostAlpha: 0
   cellSize: 1.1
   cellGap: 0.04
@@ -43,10 +43,6 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 7bf4543b599c93243a73175cc7962a38, type: 3}
   - defId: sotottieucay_1x1
     sprite: {fileID: 21300000, guid: 1fab0555a469e534fb06dbc76c92bab0, type: 3}
-  - defId: diabovien_2x1
-    sprite: {fileID: 21300000, guid: a751fe3ea5fa34b428c61672dbf7d50b, type: 3}
-  - defId: diathanhcua_2x1
-    sprite: {fileID: 21300000, guid: edbef76f785b5564bbe7234bc2fe9e60, type: 3}
   - defId: diabapbothailat_1x2
     sprite: {fileID: 21300000, guid: b1bc5ed10e5ab034e8142d8f18078468, type: 3}
   - defId: rohauchuatachvo_2x2
@@ -86,7 +82,31 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 1beb961ccb733514b9188a2fd53c17ca, type: 3}
   - {fileID: 21300000, guid: 8128cb65f729ddb4785aa16228e4b76e, type: 3}
   - {fileID: 21300000, guid: 420dd1e63b3b2204aa9aeaf17f56c9f5, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 420dd1e63b3b2204aa9aeaf17f56c9f5, type: 3}
+    pos: {x: -0.402, y: 0.71}
+    width: 0.236
+    rotation: -7
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 8128cb65f729ddb4785aa16228e4b76e, type: 3}
+    pos: {x: 0.405, y: 0.72}
+    width: 0.232
+    rotation: 5
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 1beb961ccb733514b9188a2fd53c17ca, type: 3}
+    pos: {x: 0.25, y: -0.635}
+    width: 0.186
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

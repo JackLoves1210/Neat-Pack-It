@@ -32,6 +32,7 @@ public class CameraFit : MonoBehaviour
     Vector3 homePos;
     bool hasFocus;
     Bounds focus;
+    float gameplayLift;
 
     void Awake()
     {
@@ -45,9 +46,10 @@ public class CameraFit : MonoBehaviour
         if (Screen.width != lastW || Screen.height != lastH) Apply();
     }
 
-    public void Focus(Bounds content)
+    public void Focus(Bounds content, float lift = 0f)
     {
         focus = content;
+        gameplayLift = lift;
         hasFocus = true;
         Apply();
     }
@@ -83,7 +85,7 @@ public class CameraFit : MonoBehaviour
 
         // Tâm nội dung rơi vào tâm vùng chơi (lệch xuống vì HUD trên dày hơn)
         float playCenterVp = insetBottom + fh * 0.5f;            // 0..1
-        float y = focus.center.y + (0.5f - playCenterVp) * 2f * size;
+        float y = focus.center.y + (0.5f - playCenterVp - gameplayLift) * 2f * size;
         float x = focus.center.x;
 
         // Không lộ ngoài khung nền thiết kế (zoom ra thì nền được giãn theo khung nhìn, không cần kẹp)

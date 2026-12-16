@@ -345,6 +345,16 @@ public class LevelManager : Singleton<LevelManager>
         UIManager.Ins.OpenUI<PopupLose>().OnInitt(index, reason);
     }
 
+    public bool CanRevive => !IsPlaying && GameController.Ins != null
+        && GameController.Ins.HasBoard && GameController.Ins.Clock.IsTimeUp;
+
+    public bool TryReviveAfterTimeout()
+    {
+        if (!CanRevive || !GameController.Ins.Clock.TryResumeAfterTimeout(30f)) return false;
+        IsPlaying = true;
+        return true;
+    }
+
     /// <summary>Sau Win: level kế của level vừa chơi (chơi lại level cũ thì đi tiếp từ đó).</summary>
     public void LoadNextLevel()
     {

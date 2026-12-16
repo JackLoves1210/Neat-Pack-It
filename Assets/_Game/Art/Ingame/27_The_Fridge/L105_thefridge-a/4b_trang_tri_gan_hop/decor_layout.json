@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "sprite": "Decor_Cay",
+      "x": -0.2604,
+      "y": 0.7055,
+      "width": 0.1742,
+      "rotation": 0,
+      "front": true,
+      "order": 0
+    },
+    {
+      "sprite": "Decor_Cay_2",
+      "x": -0.0279,
+      "y": 0.7055,
+      "width": 0.2109,
+      "rotation": 0,
+      "front": true,
+      "order": 1
+    },
+    {
+      "sprite": "Decor_Tham",
+      "x": 0.2326,
+      "y": 0.6286,
+      "width": 0.23,
+      "rotation": 0,
+      "front": true,
+      "order": 2
+    }
+  ]
+}
