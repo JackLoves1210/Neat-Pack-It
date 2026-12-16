@@ -175,6 +175,27 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "sancohamster_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nhavasancohamster_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "santhangcohamster_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -357,6 +378,76 @@
       ],
       "outputs": [
         "ongucolot_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chuothamsterngu_1x1",
+        "sannhago_3x3"
+      ],
+      "outputs": [
+        "sancohamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chuothamsterngu_1x1",
+        "nhavasan_3x3"
+      ],
+      "outputs": [
+        "nhavasancohamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chuothamsterngu_1x1",
+        "sanvacauthang_3x3"
+      ],
+      "outputs": [
+        "santhangcohamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khungnhachochuot_1x1",
+        "sancohamster_3x3"
+      ],
+      "outputs": [
+        "nhavasancohamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cauthanggo_1x2",
+        "sancohamster_3x3"
+      ],
+      "outputs": [
+        "santhangcohamster_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cauthanggo_1x2",
+        "nhavasancohamster_3x3"
+      ],
+      "outputs": [
+        "nhacohamsterngu_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khungnhachochuot_1x1",
+        "santhangcohamster_3x3"
+      ],
+      "outputs": [
+        "nhacohamsterngu_3x3"
       ],
       "isBidirectional": false
     }

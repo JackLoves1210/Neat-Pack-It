@@ -129,3 +129,18 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: sancohamster_3x3
+    sprite: {fileID: 21300000, guid: 181b6076c18e45c5b8e0e0cb49ccc9ea, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhavasancohamster_3x3
+    sprite: {fileID: 21300000, guid: 3229301bd305453793de79ef44d7eaf1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: santhangcohamster_3x3
+    sprite: {fileID: 21300000, guid: fdaf0d472ad648bb8ff0d8f735612d21, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

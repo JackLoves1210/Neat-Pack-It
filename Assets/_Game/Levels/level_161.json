@@ -274,6 +274,13 @@
       "cells": [],
       "usableTimes": 0,
       "locked": true
+    },
+    {
+      "id": "khungtochimse_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -747,6 +754,36 @@
       ],
       "outputs": [
         "chaudalonthacakoi_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chimse_1x1",
+        "khungtochimbanggo_1x2"
+      ],
+      "outputs": [
+        "khungtochimse_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khungtochimse_1x2",
+        "cotgo_1x2"
+      ],
+      "outputs": [
+        "tochimse_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cotgo_1x2",
+        "khungtochimse_1x2"
+      ],
+      "outputs": [
+        "tochimse_1x3"
       ],
       "isBidirectional": false
     }
