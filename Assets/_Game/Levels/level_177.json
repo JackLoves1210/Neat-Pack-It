@@ -203,6 +203,13 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "bontamchokhongnuoc_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -413,6 +420,26 @@
       ],
       "outputs": [
         "chotamtrongbon_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chobanbun_2x1",
+        "bontamtrong_3x2"
+      ],
+      "outputs": [
+        "bontamchokhongnuoc_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "voisen_1x2",
+        "bontamchokhongnuoc_3x2"
+      ],
+      "outputs": [
+        "bontamcocho_3x2"
       ],
       "isBidirectional": false
     }
