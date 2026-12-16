@@ -1141,36 +1141,32 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 13 món lên bảng: `2vienpinnho_1x1`[1], `binhsua_1x2`[2], `chuonggiotreonoico3day_3x2`[6], `denngukhongcopin_1x2`[2], `dochoigamnuou_1x1`[1], `dolienthandagap_2x1`[2], `hopdungcombosuatamnewbornthieu_2x2`[4], `hopsuatamnewborn_1x2`[2], `hoptatembe_2x1`[2], `numvugia_1x1`[1], `tatembe_1x1`[1], `tronglac_2x1`[2], `yemandamsilicon_2x2`[4] — 30/30 ô (khít)
 
 ## L66 · eventbox-b — "Celebration gift" (Event box)
-- **Bảng:** 20 ô — Grid_1 5x4
-- **Khay 6x5:** `thiepchucmung_2x2`[4], `khungthiepbanggo_2x2`[4], `cocinchu_1x1`[1], `champagnemini_1x3`[3], `chaucaynho_1x1`[1], `caynho_1x1`[1], `dat_1x1`[1], `notebook_2x2`[4], `but_1x2`[2], `hopdungsobut_3x2`[6]  → tổng 27 ô
-- **Công thức (7/7 dùng được):**
-  1. `thiepchucmung_2x2`[4] → `khungthiepbanggo_2x2`[4] ⇒ `thiepchucmungcokhung_2x2`[4]
-  2. `dat_1x1`[1] → `chaucaynho_1x1`[1] ⇒ `chaucaynhocodat_1x1`[1]
-  3. `caynho_1x1`[1] → `chaucaynhocodat_1x1`[1] ⇒ `chaycaynhocodatcocay_1x1`[1]
-  4. `notebook_2x2`[4] → `hopdungsobut_3x2`[6] ⇒ `hopdungsobutcoso_3x2`[6]  _[hopDungSoBut 63 Visual]_
-  5. `but_1x2`[2] → `hopdungsobut_3x2`[6] ⇒ `hopdungsobutcobut_3x2`[6]  _[hopDungSoBut 63 Visual]_
-  6. `notebook_2x2`[4] → `hopdungsobutcobut_3x2`[6] ⇒ `hopdungsobutcosocobut_3x2`[6]  _[hopDungSoBut 63 Visual]_
-  7. `but_1x2`[2] → `hopdungsobutcoso_3x2`[6] ⇒ `hopdungsobutcosocobut_3x2`[6]  _[hopDungSoBut 63 Visual]_
-- **Lời giải (3 lần ghép, 30 trạng thái khả dĩ):**
-  1. #1: kéo `thiepchucmung_2x2` lên `khungthiepbanggo_2x2`
-  2. #2: kéo `dat_1x1` lên `chaucaynho_1x1`
-  3. #5: kéo `but_1x2` lên `hopdungsobut_3x2`
-  → còn 7 món lên bảng: `caynho_1x1`[1], `champagnemini_1x3`[3], `chaucaynhocodat_1x1`[1], `cocinchu_1x1`[1], `hopdungsobutcobut_3x2`[6], `notebook_2x2`[4], `thiepchucmungcokhung_2x2`[4] — 20/20 ô (khít)
+- **Bảng:** 20 ô — Grid_1 5x4 (hộp quà chúc mừng)
+- **Khay 7x6:** `thiepchucmung_2x2`[4], `khungthiepbanggo_2x2`[4], `chaucaynho_1x1`[1], `dat_1x1`[1], `caynho_1x1`[1], `notebook_2x2`[4], `but_1x2`[2], `hopdungsobut_3x2`[6], `champagnemini_1x3`[3], `ruybang_1x1`[1], `cocinchu_1x1`[1], `tuitra_1x1`[1], `hopsocola_2x2`[4], `socola_1x1`[1], `phaogiay_1x1`[1]  → tổng 35 ô
+- **Công thức (10, một chiều, Level 52 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `thiepchucmung_2x2` → `khungthiepbanggo_2x2` ⇒ `thiepchucmungcokhung_2x2`
+  2. `dat_1x1` → `chaucaynho_1x1` ⇒ `chaucaynhocodat_1x1`; `caynho_1x1` → ⇒ `chaycaynhocodatcocay_1x1`
+  3. Sổ và bút vào `hopdungsobut_3x2` theo thứ tự tuỳ ý (4 luật) ⇒ `hopdungsobutcosocobut_3x2`
+  4. `ruybang_1x1` → `champagnemini_1x3` ⇒ `champagnecono_1x3`
+  5. `tuitra_1x1` → `cocinchu_1x1` ⇒ `coctra_1x1`
+  6. `socola_1x1` → `hopsocola_2x2` ⇒ `hopsocoladay_2x2`
+- **Lời giải (8 lần ghép, 15 bước)**
+  → 7 món lên bảng: `thiepchucmungcokhung_2x2`, `chaycaynhocodatcocay_1x1`, `hopdungsobutcosocobut_3x2`, `champagnecono_1x3`, `coctra_1x1`, `hopsocoladay_2x2`, `phaogiay_1x1` — 20/20 ô (khít)
 
 ## L67 · eventbox-c — "Christmas Present" (Event box)
-- **Bảng:** 30 ô — Grid_1 6x5
-- **Khay 6x7:** `thiepgiangsinh_2x2`[4], `thuchucmung_2x2`[4], `nenthom02_1x1`[1], `quatreocaythong_1x1`[1], `vongnguyetquegiangsinh_3x3`[9], `gaubongnoel_1x2`[2], `mugaubongnoel_1x1`[1], `tatgiangsinh_1x2`[2], `goiquanho_1x1`[1], `banhgung_1x1`[1], `gangtaytrai_1x2`[2], `gangtayphai_1x2`[2], `hopdunggangtay_2x2`[4]  → tổng 34 ô
-- **Công thức (7/7 dùng được):**
-  1. `thuchucmung_2x2`[4] ⇄ `thiepgiangsinh_2x2`[4] ⇒ `thiepgiangsinhcothu_2x2`[4]
-  2. `mugaubongnoel_1x1`[1] → `gaubongnoel_1x2`[2] ⇒ `gaubongnoeldoimu_1x2`[2]  _[Nhet A vao B Visual]_
-  3. `goiquanho_1x1`[1] → `tatgiangsinh_1x2`[2] ⇒ `tatgiangsinhcogoiquanho_1x2`[2]  _[Nhet A vao B Visual]_
-  4. `gangtaytrai_1x2`[2] → `hopdunggangtay_2x2`[4] ⇒ `hopdunggangtayco1gangtay_2x2`[4]  _[Nhet A vao B Visual]_
-  5. `gangtayphai_1x2`[2] → `hopdunggangtay_2x2`[4] ⇒ `hopdunggangtayco1gangtay1_2x2`[4]  _[Nhet A vao B Visual]_
-  6. `gangtayphai_1x2`[2] → `hopdunggangtayco1gangtay_2x2`[4] ⇒ `hopdunggangtayco2gangtay_2x2`[4]  _[Nhet A vao B Visual]_
-  7. `gangtaytrai_1x2`[2] → `hopdunggangtayco1gangtay1_2x2`[4] ⇒ `hopdunggangtayco2gangtay_2x2`[4]  _[Nhet A vao B Visual]_
-- **Lời giải (1 lần ghép, 40 trạng thái khả dĩ):**
-  1. #1: kéo `thuchucmung_2x2` lên `thiepgiangsinh_2x2`
-  → còn 12 món lên bảng: `banhgung_1x1`[1], `gangtayphai_1x2`[2], `gangtaytrai_1x2`[2], `gaubongnoel_1x2`[2], `goiquanho_1x1`[1], `hopdunggangtay_2x2`[4], `mugaubongnoel_1x1`[1], `nenthom02_1x1`[1], `quatreocaythong_1x1`[1], `tatgiangsinh_1x2`[2], `thiepgiangsinhcothu_2x2`[4], `vongnguyetquegiangsinh_3x3`[9] — 30/30 ô (khít)
+- **Bảng:** 30 ô — Grid_1 6x5 (hộp quà Noel)
+- **Khay 8x6:** `vongnguyetquegiangsinh_3x3`[9], `nodo_1x1`[1], `thiepgiangsinh_2x2`[4], `thuchucmung_2x2`[4], `gaubongnoel_1x2`[2], `mugaubongnoel_1x1`[1], `tatgiangsinh_1x2`[2], `goiquanho_1x1`[1], `hopdunggangtay_2x2`[4], `gangtaytrai_1x2`[2], `gangtayphai_1x2`[2], `quatreocaythong_1x1`[1], `hopbanhthiec_2x1`[2], `banhgung_1x1`[1], `cocsu_1x1`[1], `keodeo_1x1`[1], `denlong_1x2`[2], `nentealight_1x1`[1], `keogay_1x2`[2], `chuonggiangsinh_1x1`[1]  → tổng 44 ô
+- **Công thức (11, Level 51 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `nodo_1x1` → `vongnguyetquegiangsinh_3x3` ⇒ `vongnguyetquecono_3x3`
+  2. `thuchucmung_2x2` ↔ `thiepgiangsinh_2x2` ⇒ `thiepgiangsinhcothu_2x2` (hai chiều)
+  3. `mugaubongnoel_1x1` → `gaubongnoel_1x2` ⇒ `gaubongnoeldoimu_1x2`
+  4. `goiquanho_1x1` → `tatgiangsinh_1x2` ⇒ `tatgiangsinhcogoiquanho_1x2`
+  5. Găng trái/phải vào `hopdunggangtay_2x2` theo thứ tự tuỳ ý (4 luật) ⇒ `hopdunggangtayco2gangtay_2x2`
+  6. `banhgung_1x1` → `hopbanhthiec_2x1` ⇒ `hopbanhgung_2x1`
+  7. `keodeo_1x1` → `cocsu_1x1` ⇒ `cocacao_1x1`
+  8. `nentealight_1x1` → `denlong_1x2` ⇒ `denlongsang_1x2`
+- **Lời giải (9 lần ghép, 20 bước)**
+  → 11 món lên bảng: `vongnguyetquecono_3x3`, `thiepgiangsinhcothu_2x2`, `gaubongnoeldoimu_1x2`, `tatgiangsinhcogoiquanho_1x2`, `hopdunggangtayco2gangtay_2x2`, `quatreocaythong_1x1`, `hopbanhgung_2x1`, `cocacao_1x1`, `denlongsang_1x2`, `keogay_1x2`, `chuonggiangsinh_1x1` — 30/30 ô (khít)
 
 ## L68 · eventbox-d — "Halloween set" (Event box)
 - **Bảng:** 25 ô — Grid_1 5x5

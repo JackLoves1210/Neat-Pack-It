@@ -14,3 +14,17 @@ Thứ tự (sau gộp chương): Level 49 level_104 Birthday Gift · 50 level_10
 - Giữ 2 ngăn 3x5 + 2x5 (25 ô), hộp đổi màu lavender. Món hoàn thành = 25 ô nên phải ghép hết.
 - Giữ: bộ tinh dầu 2 bước, thẻ hoa ép. Thêm: pin → đồng hồ, nhãn dán → sổ tay, bút màu → hộp bút, washi → giá. Không ghép: bịt mắt, hũ nến, cục gôm. Bỏ bình giữ nhiệt 2x3.
 - Khay 8x5, 40 ô. Thời gian 180 s (9 đặt, 7 ghép: 40 + 54 + 84 = 178 → 180).
+
+## Level 51 · L067 eventbox-c · Christmas Present (9 ghép, người dùng duyệt 2026-12-16)
+- Bản cũ: 1 lần ghép (thư vào thiệp), găng/mũ gấu/quà trong tất để rời vẫn thắng; art painterly, có chữ ("Dear, Santa", "Merry Christmas", nhãn nến).
+- Giữ hộp 6x5 (30 ô). Món hoàn thành = 30 ô nên phải ghép hết.
+- Giữ: thư ↔ thiệp, mũ → gấu, quà → tất, găng trái/phải vào hộp tuỳ thứ tự. Thêm: nơ → vòng nguyệt quế, bánh gừng → hộp thiếc, kẹo dẻo → cốc cacao, nến nhỏ → đèn lồng. Không ghép: quả châu, kẹo gậy, chuông. Bỏ nến thơm cũ.
+- Khay 8x6, 44 ô. Thời gian 225 s (11 đặt, 9 ghép: 40 + 66 + 108 = 214 → 225).
+- Art vẽ lại toàn bộ theo style Chương 1.
+
+## Level 52 · L066 eventbox-b · Celebration gift (8 ghép, người dùng giao "xong 51 thì làm 52" 2026-12-16)
+- Bản cũ: 2 lần ghép, cây/đất/chậu, bút để rời vẫn thắng; art painterly, nhiều chữ ("For You", "Best Wishes", "Good Day", "CHEERS", "SOIL", "Peach Blossom", "Cotton Dream", "Note: You are amazing").
+- Giữ hộp 5x4 (20 ô). Món hoàn thành = 20 ô nên phải ghép hết.
+- Giữ: thiệp → khung, đất → chậu → cây, sổ + bút vào khay tuỳ thứ tự. Thêm: ruy băng → champagne, túi trà → cốc, sô cô la → hộp. Không ghép: pháo giấy.
+- Khay 7x6, 35 ô. Thời gian 180 s (7 đặt, 8 ghép: 40 + 42 + 96 = 178 → 180).
+- Art vẽ lại toàn bộ theo style Chương 1, có mặt cute được phép, không chữ.

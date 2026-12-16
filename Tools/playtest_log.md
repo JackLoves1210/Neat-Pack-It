@@ -99,3 +99,7 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 13:45 | 7ecbc06b | 0 | L49=win | 0/0 | Tools/out/playtest_20261216_1345_*.png | L104 Birthday Gift: reskin bỏ chữ/nhãn hiệu, 8 ghép, hộp 2 ngăn 3x5 |
 | 2026-12-16 14:06 | 7ecbc06b | 0 | L50=win | 0/0 | Tools/out/playtest_20261216_1406_*.png | L102 Lavender Stationery Box: reskin lavender, 7 ghép, hộp 3x5 + 2x5 |
 | 2026-12-16 14:24 | 7ecbc06b | 0 | L49=win L50=win | 0/0 | Tools/out/playtest_20261216_1424_*.png | L104, L102 vẽ lại style Ch1 (viền cacao), hộp mới + _top + khung_o |
+| 2026-12-16 14:51 | 421d3e7c | 0 | L51=win | 0/0 | Tools/out/playtest_20261216_1451_*.png | L067 Christmas Present: vẽ lại style Ch1, 9 ghép, hộp 6x5 |
+| 2026-12-16 15:08 | 421d3e7c | 0 | L49=win L50=win L51=win L52=win | 0/0 | Tools/out/playtest_20261216_1508_*.png | Ch9 49-52: mặt cute trả lại, L067 nền gỗ, L066 vẽ lại style Ch1 + 8 ghép |
+| 2026-12-16 15:11 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1511_*.png | L066: decor dời xuống hai góc trước hộp |
+| 2026-12-16 15:14 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1514_*.png | L066: nến decor dời ra dưới góc trái hộp |
