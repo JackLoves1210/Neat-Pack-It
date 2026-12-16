@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6222bdec97cd46a4eab6a1fb6e79b9ee
+guid: f7d51dd4e0afabf4cacd0a078967bfd8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5719248779837028703
-    second: napbinhcafethuytinhmo_1x1_0
+      213: 1127020750645971103
+    second: tuihatcaphemo_2x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: napbinhcafethuytinhmo_1x1_0
+      name: tuihatcaphemo_2x2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 120
-        height: 124
+        width: 269
+        height: 342
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f59b540a67ade5f40800000000000000
-      internalID: 5719248779837028703
+      spriteID: f984fb8c66bf3af00800000000000000
+      internalID: 1127020750645971103
       vertices: []
       indices: 
       edges: []
@@ -147,8 +147,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      napbinhcafethuytinhmo_1x1_0: 5719248779837028703
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
