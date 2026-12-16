@@ -503,6 +503,8 @@ public partial class LevelInspectorWindow
 
     void AfterArtChange(string msg)
     {
+        string built;
+        if (!GameBuilder.BuildLevel(details.Entry.FileNumber, false, out built)) msg += " " + built;
         Refresh();
         RenderBody();
         Notify(msg);

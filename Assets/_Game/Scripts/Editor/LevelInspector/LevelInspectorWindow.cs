@@ -472,7 +472,7 @@ public partial class LevelInspectorWindow : EditorWindow
         }
 
         string newGrid = GridSig(draft.Model), newDef = DefSig(draft.Model);
-        bool gridChanged = newGrid != loadedGridSig, defsChanged = newDef != loadedDefSig;
+        bool gridChanged = newGrid != loadedGridSig;
         string backup;
         try { backup = draft.Save(); }
         catch (Exception ex)
@@ -486,13 +486,22 @@ public partial class LevelInspectorWindow : EditorWindow
         externalChange = false;
         AssetDatabase.ImportAsset(draft.Path, ImportAssetOptions.ForceUpdate);
 
+        // Dựng luôn level này. Đổi lưới/khay thì scene cũng phải dựng lại, hỏi trước vì mất chỉnh tay.
+        int number = details.Entry.FileNumber;
+        bool rebuild = gridChanged && !EditorApplication.isPlayingOrWillChangePlaymode
+            && EditorUtility.DisplayDialog("Dựng lại scene level?",
+                "Lưới/khay đã đổi. Dựng lại scene Level_" + number.ToString("000") + "?\nChỉnh tay trong scene đó sẽ mất.", "Dựng lại", "Để sau");
+        string built;
+        bool builtOk = GameBuilder.BuildLevel(number, rebuild, out built);
+        bool sceneStale = gridChanged && !(rebuild && builtOk);
+
         var todo = new List<string>();
-        if (gridChanged) todo.Add("Đổi lưới/khay: mở scene level rồi MakeItFit > Rebuild This Level Scene (Build Game không ghi đè scene đã có).");
-        if (defsChanged) todo.Add("Đổi món: MakeItFit > Build Game để nối sprite. Log \"thiếu sprite block\" = tên PNG chưa khớp id.");
+        todo.Add(built);
+        if (sceneStale) todo.Add("Đổi lưới/khay: mở scene level rồi MakeItFit > Rebuild This Level Scene (Build Game không ghi đè scene đã có).");
         todo.Add("Chạy kiểm thắng ở tab Lời giải, rồi ghi lời giải của bot nếu thắng.");
         todo.Add("Cập nhật Design/merge_book.md (nút \"Copy công thức\" ở tab Công thức) và chạy python scan_levels.py nếu cần bảng levels_info.md.");
         banner = "Đã lưu " + selectedFile + (backup != null ? " (backup: " + backup + ")" : "") + "\n- " + string.Join("\n- ", todo);
-        bannerGrid = gridChanged;
+        bannerGrid = sceneStale;
 
         Refresh();
         UpdateChrome();
