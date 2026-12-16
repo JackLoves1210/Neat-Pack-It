@@ -94,3 +94,5 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 10:08 | a583bc89 | 0 | L46=win | 0/0 | Tools/out/playtest_20261216_1008_*.png | L128 Cozy Stew: reskin Neat Pack, 9 ghép, nồi chili thứ tự tuỳ ý + bánh ngô, s'mores, cà phê, bếp lửa 5x4 |
 | 2026-12-16 10:26 | a409aee2 | 0 | L43=win L44=win L45=win L46=win | 0/0 | Tools/out/playtest_20261216_1026_*.png | Ch8 sau khi gộp main (cell frame chung) |
 | 2026-12-16 10:38 | a409aee2 | 0 | L99=win L103=win | 0/0 | Tools/out/playtest_20261216_1038_*.png | Sau khi bỏ chapter Event Gift (GD): Picnic Seasons đầu = Level 99, Jobs Kit đầu = Level 103 |
+| 2026-12-16 12:03 | 91e93fb7 | 0 | L44=win | 0/0 | Tools/out/playtest_20261216_1203_*.png | L012 Grand Grill Party: công thức mới 9 ghép, bát sốt 3 lượt, vỉ 6x3 |
+| 2026-12-16 12:10 | 91e93fb7 | 0 | L46=win L44=win | 0/0 | Tools/out/playtest_20261216_1210_*.png | L011 Hearty Skewers: công thức mới 10 ghép, bếp 4x4; L012 kiểm lại sau khi đổi trái dừa |

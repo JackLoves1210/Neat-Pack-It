@@ -32,3 +32,17 @@
 - Giữ nồi chili 4 nguyên liệu theo thứ tự tuỳ ý (32 luật, 14 nồi trung gian).
 - Thêm: bánh ngô chảo gang 2 bước (bột ngô → chảo; bơ → chảo bánh ngô), s'mores 2 bước (kẹo dẻo → que; bánh quy → xiên kẹo), cà phê (gói → ấm). Không ghép: chồng bát men 3x1.
 - Thời gian 180 s (5 lần đặt, 9 ghép: 40 + 30 + 108 = 178 → 180). Lon đậu/cà chua bỏ chữ. Cảnh đêm.
+
+## Level 44 (sau gộp chương) · L012 grill-d · Grand Grill Party (9 ghép, người dùng duyệt 2026-12-16)
+- Chương 8 giờ là Grill & Camp (6 level): 125, 012, 126, 011, 127, 128. Level 43–46 cũ dời thành 43, 45, 47, 48.
+- Bản cũ: vỉ 6x3, lời giải 0 lần ghép, dư 1 ô.
+- Giữ vỉ 6x3 bãi biển và art Neat Pack. Món hoàn thành = 18 ô nên phải ghép hết.
+- Cá hồng 3 bước (dao khứa, chanh và gia vị tuỳ thứ tự). Bát sốt bơ tỏi 3 lượt: 2 nửa tôm hùm + sò điệp.
+- Thêm: muối ớt → khay tôm; dầu ô liu → khay rau củ; ống hút → trái dừa.
+- Khay 7x5, 26 ô. Thời gian 195 s (7 đặt, 9 ghép: 40 + 42 + 108 = 190 → 195). Decor món ăn thay bằng đồ biển.
+
+## Level 46 (sau gộp chương) · L011 grill-c · Hearty Skewers (10 ghép, người dùng bảo làm sau Grand Grill Party, 2026-12-16)
+- Bản cũ: bếp 4x3 có 2 ô chết, lời giải 2 lần ghép; tên "xiên" nhưng không có xiên.
+- Bếp nướng điện vẽ lại lòng 4x4 (16 ô). Món hoàn thành = 16 ô nên phải ghép hết.
+- 2 khay que xiên dày: bò + ớt chuông; gà + sốt teriyaki. Nui phô mai (kem, phô mai tuỳ thứ tự). Dao + chanh cho cá hồi. Burger. Sườn không ghép.
+- Khay 7x5, 30 ô. Thời gian 210 s (6 đặt, 10 ghép: 40 + 36 + 120 = 196 → 210). Decor món ăn thay bằng đồ tiệc nướng sân vườn.

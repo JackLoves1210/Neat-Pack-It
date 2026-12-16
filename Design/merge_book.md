@@ -139,35 +139,31 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
   → còn 7 món lên bảng: `batthitbootcat_1x1`[1], `cucbo_1x1`[1], `gaphetsot_2x2`[4], `khaykhoaitaycat_2x2`[4], `xiengo_1x2`[2], `xienraucu_1x2`[2], `xienxucxich_2x1`[2] — 16/16 ô (khít)
 
 ## L11 · grill-c — "Hearty Skewers" (Grill)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 5x4:** `khaybac1_2x2`[4], `goinui_1x2`[2], `chaikemsua_1x2`[2], `batphomai_1x1`[1], `tangsuonlongiavi_2x1`[2], `thitboburger_1x1`[1], `khaydungcahoi_2x1`[2], `daocanngan_1x2`[2]  → tổng 16 ô
-- **Công thức (6/6 dùng được):**
-  1. `goinui_1x2`[2] → `khaybac1_2x2`[4] ⇒ `khaybacnui1_2x2`[4]
-  2. `chaikemsua_1x2`[2] → `khaybacnui1_2x2`[4] ⇒ `khaynuikem_2x2`[4]  _[Do Nuoc Set Visual]_
-  3. `daocanngan_1x2`[2] → `khaydungcahoi_2x1`[2] ⇒ `miengfilletcahoi_2x1`[2]
-  4. `batphomai_1x1`[1] → `khaybacnui1_2x2`[4] ⇒ `khaynuiphomai1_2x2`[4]
-  5. `chaikemsua_1x2`[2] → `khaynuiphomai1_2x2`[4] ⇒ `khaynuiphomaihoanthien_2x2`[4]
-  6. `batphomai_1x1`[1] → `khaynuikem_2x2`[4] ⇒ `khaynuiphomaihoanthien_2x2`[4]  _[racphomai Visual]_
-- **Khi thắng:** `khaynuiphomai_2x2` → Cooked, `miengfilletcahoi_2x1` → Cooked, `tangsuonlongiavi_2x1` → Cooked, `thitboburger_1x1` → Cooked
-- **Lời giải (2 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `goinui_1x2` lên `khaybac1_2x2`
-  2. #2: kéo `chaikemsua_1x2` lên `khaybacnui1_2x2`
-  → còn 6 món lên bảng: `batphomai_1x1`[1], `daocanngan_1x2`[2], `khaydungcahoi_2x1`[2], `khaynuikem_2x2`[4], `tangsuonlongiavi_2x1`[2], `thitboburger_1x1`[1] — 12/12 ô (khít)
+- **Bảng:** 16 ô — Grid_1 4x4 (bếp nướng điện, bỏ 2 ô chết và cà chua trang trí)
+- **Khay 7x5:** `quexientrong_2x1`[2] x2, `thitbokhoi_1x1`[1], `otchuong_1x1`[1], `gakhoi_1x1`[1], `sotteriyaki_1x1`[1], `khaybac1_2x2`[4], `goinui_1x2`[2], `chaikemsua_1x2`[2], `batphomai_1x1`[1], `khaydungcahoi_2x1`[2], `daocanngan_1x2`[2], `latchanh_1x1`[1], `tangsuonlongiavi_2x1`[2], `banhburgermo_2x2`[4], `thitboburger_1x1`[1]  → tổng 30 ô
+- **Công thức (12, một chiều, đổi 2026-12-16):**
+  1. `thitbokhoi_1x1` → `quexientrong_2x1` ⇒ `xienbo_2x1`; `otchuong_1x1` → `xienbo_2x1` ⇒ `xienborau_2x1`
+  2. `gakhoi_1x1` → `quexientrong_2x1` ⇒ `xienga_2x1`; `sotteriyaki_1x1` → `xienga_2x1` ⇒ `xiengateriyaki_2x1`
+  3. Nui: `goinui_1x2` → `khaybac1_2x2` ⇒ `khaybacnui1_2x2`; rồi kem và phô mai theo thứ tự tuỳ ý (4 luật cũ) ⇒ `khaynuiphomaihoanthien_2x2`
+  4. `daocanngan_1x2` → `khaydungcahoi_2x1` ⇒ `miengfilletcahoi_2x1`; `latchanh_1x1` → ⇒ `filletcahoichanh_2x1`
+  5. `thitboburger_1x1` → `banhburgermo_2x2` ⇒ `burger_2x2`
+- **Lời giải (10 lần ghép, 16 bước)**
+  → 6 món lên bảng: `xienborau_2x1`, `xiengateriyaki_2x1`, `khaynuiphomaihoanthien_2x2`, `filletcahoichanh_2x1`, `tangsuonlongiavi_2x1`, `burger_2x2` — 16/16 ô (khít)
 
 ## L12 · grill-d — "Grand Grill Party" (Grill)
-- **Bảng:** 18 ô — Grid_1 6x3
-- **Khay 5x4:** `cahongsong_3x1`[3], `logiavicanuong_1x1`[1], `latchanhvang_1x1`[1], `daongan_1x2`[2] (dùng 1 lần), `tomhumcatnua_1x2`[2], `tomhumcatnua_1x2`[2], `sotbotoikemcayquet_1x1`[1] (dùng 2 lần), `sodiepnuong_1x1`[1], `khayraucunuong_2x2`[4]  → tổng 17 ô
-- **Công thức (7/7 dùng được):**
-  1. `daongan_1x2`[2] → `cahongsong_3x1`[3] ⇒ `cahongkhua_3x1`[3] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  2. `latchanhvang_1x1`[1] → `cahongkhua_3x1`[3] ⇒ `cahongchanh_3x1`[3]
-  3. `logiavicanuong_1x1`[1] → `cahongchanh_3x1`[3] ⇒ `cahongtamgiavichanh_3x1`[3]
-  4. `logiavicanuong_1x1`[1] → `cahongkhua_3x1`[3] ⇒ `cahongtamgiavi_3x1`[3]  _[racphomai Visual]_
-  5. `latchanhvang_1x1`[1] → `cahongtamgiavi_3x1`[3] ⇒ `cahongtamgiavichanh_3x1`[3]
-  6. `sotbotoikemcayquet_1x1`[1] → `tomhumcatnua_1x2`[2] ⇒ `tomhumcatnuanuong_1x2`[2] + `sotbotoikemcayquet_1x1`[1] giữ lại
-  7. `sotbotoikemcayquet_1x1`[1] → `tomhumcatnua_1x2`[2] ⇒ `tomhumcatnuanuong_1x2`[2] + `sotbotoikemcayquet_1x1`[1] giữ lại
-- **Khi thắng:** `cahongtamgiavichanh_3x1` → Cooked, `bachtuocsonggiavi_2x2` → Cooked
-- **Lời giải (0 lần ghép, 18 trạng thái khả dĩ):**
-  → còn 9 món lên bảng: `cahongsong_3x1`[3], `daongan_1x2`[2], `khayraucunuong_2x2`[4], `latchanhvang_1x1`[1], `logiavicanuong_1x1`[1], `sodiepnuong_1x1`[1], `sotbotoikemcayquet_1x1`[1], `tomhumcatnua_1x2`[2], `tomhumcatnua_1x2`[2] — 17/18 ô (dư 1)
+- **Bảng:** 18 ô — Grid_1 6x3 (vỉ nướng bãi biển)
+- **Khay 7x5:** `cahongsong_3x1`[3], `daongan_1x2`[2], `latchanhvang_1x1`[1], `logiavicanuong_1x1`[1], `tomhumcatnua_1x2`[2] x2, `sotbotoikemcayquet_1x1`[1] (công cụ, 3 lượt), `sodiepsong_1x1`[1], `tomsong_2x1`[2], `muoiot_1x1`[1], `khayraucusong_2x2`[4], `dauoliu_1x1`[1], `traidua_2x2`[4], `onghut_1x1`[1]  → tổng 26 ô
+- **Công thức (10, một chiều, đổi 2026-12-16):**
+  1. `daongan_1x2` → `cahongsong_3x1` ⇒ `cahongkhua_3x1` (dao hết)
+  2. `latchanhvang_1x1` → `cahongkhua_3x1` ⇒ `cahongchanh_3x1`; `logiavicanuong_1x1` → `cahongchanh_3x1` ⇒ `cahongtamgiavichanh_3x1`
+  3. `logiavicanuong_1x1` → `cahongkhua_3x1` ⇒ `cahongtamgiavi_3x1`; `latchanhvang_1x1` → `cahongtamgiavi_3x1` ⇒ `cahongtamgiavichanh_3x1`
+  4. `sotbotoikemcayquet_1x1` → `tomhumcatnua_1x2` ⇒ `tomhumcatnuanuong_1x2` (bát giữ, trừ lượt; 2 lần)
+  5. `sotbotoikemcayquet_1x1` → `sodiepsong_1x1` ⇒ `sodiepnuong_1x1` (lượt cuối, bát biến mất)
+  6. `muoiot_1x1` → `tomsong_2x1` ⇒ `tommuoiot_2x1`
+  7. `dauoliu_1x1` → `khayraucusong_2x2` ⇒ `khayraucunuong_2x2`
+  8. `onghut_1x1` → `traidua_2x2` ⇒ `duacongonghut_2x2`
+- **Lời giải (9 lần ghép, 16 bước):** cá 3 bước, tôm hùm x2 + sò điệp bằng bát sốt, tôm, rau củ, dừa
+  → 7 món lên bảng: `cahongtamgiavichanh_3x1`[3], `tomhumcatnuanuong_1x2`[2] x2, `sodiepnuong_1x1`[1], `tommuoiot_2x1`[2], `khayraucunuong_2x2`[4], `duacongonghut_2x2`[4] — 18/18 ô (khít)
 
 ## L13 · sweetbox-a — "Donut Day" (Sweet Box)
 - **Bảng:** 16 ô — Grid_1 2x2; Grid_2 2x2; Grid_3 2x2; Grid_4 2x2
