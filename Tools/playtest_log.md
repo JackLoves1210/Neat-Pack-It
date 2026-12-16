@@ -110,3 +110,7 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 16:55 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1655_*.png | L031: bỏ tủ thấp BG31_2 (chồng khay đồ) |
 | 2026-12-16 17:03 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1703_*.png | L031: tủ thấp trở lại, kệ thu 0.78 + tâm 2.6 |
 | 2026-12-16 17:06 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1706_*.png | L031: tủ thấp x0.8 đỡ tầng dưới |
+| 2026-12-16 17:24 | 94871610 | 0 | L56=win | 0/0 | Tools/out/playtest_20261216_1724_*.png | L029 Around World: vẽ lại style Ch1, 9 ghép, kệ 3 ngăn |
+| 2026-12-16 18:54 | 94871610 | 0 | L57=win | 0/0 | Tools/out/playtest_20261216_1854_*.png | L030 Kitchen Cozy: vẽ lại style Ch1, 7 ghép, tủ kệ 2 tầng + móc thớt |
+| 2026-12-16 19:10 | 94871610 | 0 | L58=win | 0/0 | Tools/out/playtest_20261216_1910_*.png | L032 Night Shelf: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 7 ngăn |
+| 2026-12-16 19:55 | 94871610 | 0 | L55=win L56=win L57=win L58=win | 0/0 | Tools/out/playtest_20261216_1955_*.png | Ch10: đổi món công thức giữ lại |

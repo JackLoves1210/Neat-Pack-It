@@ -1,17 +1,17 @@
 level_031.json (cozycorners-c): THẮNG sau 19 bước (8 lần ghép), bot nhanh
-    ghép: kéo keo03_1x2 lên tuihatgiongtobanggiay_1x1
-    ghép: kéo tuihatgiong_1x1 lên chaucaycodat_1x1
-    ghép: kéo binhtuoinuoccamtay_2x2 lên chaucaycohatgiong_1x1
+    ghép: kéo keo03_1x2 lên luoibocuhoa_1x1
+    ghép: kéo cuhoa_1x1 lên chaucaycodat_1x1
+    ghép: kéo binhtuoinuoccamtay_2x2 lên chaucocuhoa_1x1
     ghép: kéo binhtuoinuoccamtay_2x2 lên chaucayheo_2x2
-    ghép: kéo baodiem_1x1 lên nenthom_1x1
-    ghép: kéo vongnguyetque_1x1 lên dautuongdeokinhkhongcovong_1x2
+    ghép: kéo lotinhdau_1x1 lên denxong_1x1
+    ghép: kéo saobien_1x1 lên chuonggiovoso_1x2
     ghép: kéo canholiu_1x1 lên binhgomtrong_1x2
     ghép: kéo quaoliu_1x1 lên diatrong_2x1
-    rác: bỏ votuihatgiong_1x1
-    đặt chaucaydano_2x2 vào Grid_1(0,0)
+    rác: bỏ luoirong_1x1
+    đặt chauthuytien_2x2 vào Grid_1(0,0)
     đặt chaucaytuoi_2x2 vào Grid_2(0,0)
-    đặt nenthomdathapsang_1x1 vào Grid_2(2,1)
-    đặt dautuongdeokinh_1x2 vào Grid_2(3,0)
+    đặt denxongtoahuong_1x1 vào Grid_2(2,1)
+    đặt chuonggiohoanchinh_1x2 vào Grid_2(3,0)
     đặt binhgomcamoliu_1x2 vào Grid_2(4,0)
     đặt diaoliu_2x1 vào Grid_3(0,1)
     đặt chaucaysenda_1x1 vào Grid_2(2,0)

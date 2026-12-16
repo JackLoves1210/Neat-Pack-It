@@ -454,62 +454,67 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 
 ## L29 · cozycorners-a — "Around World" (Cozy Corners)
 - **Bảng:** 20 ô — Grid_1 2x2; Grid_2 3x2; Grid_3 5x2
-- **Khay 5x4:** `bangtrungbaybosuutapco2slottrong_2x2`[4], `canhcuacoixaygio_1x1`[1], `thancuacoixaygio_1x2`[2], `chaithuytinhrong_2x1`[2], `huoucaocodochoi_2x2`[3], `snowglobe_1x1`[1], `huyhieuluuniem01_1x1`[1], `huyhieuluuniem02_1x1`[1], `hopgodungbutmausap_2x1`[2], `thuyenmohinh_2x1`[2]  → tổng 19 ô
-- **Công thức (6/6 dùng được):**
-  1. `huyhieuluuniem01_1x1`[1] → `bangtrungbaybosuutapco2slottrong_2x2`[4] ⇒ `bangtrungbaybosuutapco1slottrong01_2x2`[4]
-  2. `huyhieuluuniem02_1x1`[1] → `bangtrungbaybosuutapco2slottrong_2x2`[4] ⇒ `bangtrungbaybosuutapco1slottrong02_2x2`[4]
-  3. `huyhieuluuniem02_1x1`[1] → `bangtrungbaybosuutapco1slottrong01_2x2`[4] ⇒ `bangtrungbaybosuutapdaydu_2x2`[4]
-  4. `huyhieuluuniem01_1x1`[1] → `bangtrungbaybosuutapco1slottrong02_2x2`[4] ⇒ `bangtrungbaybosuutapdaydu_2x2`[4]
-  5. `canhcuacoixaygio_1x1`[1] → `thancuacoixaygio_1x2`[2] ⇒ `coixaygiohoanthien_1x2`[2]
-  6. `thuyenmohinh_2x1`[2] → `chaithuytinhrong_2x1`[2] ⇒ `thuyenmohinhtrongchai_2x1`[2]
-- **Lời giải (0 lần ghép, 20 trạng thái khả dĩ):**
-  → còn 10 món lên bảng: `bangtrungbaybosuutapco2slottrong_2x2`[4], `canhcuacoixaygio_1x1`[1], `chaithuytinhrong_2x1`[2], `hopgodungbutmausap_2x1`[2], `huoucaocodochoi_2x2`[3], `huyhieuluuniem01_1x1`[1], `huyhieuluuniem02_1x1`[1], `snowglobe_1x1`[1], `thancuacoixaygio_1x2`[2], `thuyenmohinh_2x1`[2] — 19/20 ô (dư 1)
+- **Khay 7x5:** `hoptrungbayxutrong_2x2`[4], `dongxuluuniem01_1x1`[1], `dongxuluuniem02_1x1`[1], `bongkhinhkhicau_1x1`[1], `giokhinhkhicau_1x2`[2], `toataumohinh_2x1`[2], `duongraymohinh_2x1`[2], `huoucaocodochoi_2x2`[4], `khanquanghuoucao_1x1`[1], `buuthiep_2x1`[2], `temthu_1x1`[1], `mayanhcu_1x1`[1], `cuonphim_1x1`[1], `dequadiacau_1x2`[2], `quadiacau_1x1`[1], `buptebenho_1x1`[1], `buptebelon_1x1`[1], `snowglobe_1x1`[1], `meomayman_1x1`[1]  → tổng 30 ô
+- **Công thức (11, 9 lần ghép; Level 56 Chương 10, reskin Neat Pack 2026-12-16):**
+  1. `dongxuluuniem01_1x1` → `hoptrungbayxutrong_2x2` ⇒ `hoptrungbayxu01_2x2`
+  2. `dongxuluuniem02_1x1` → `hoptrungbayxutrong_2x2` ⇒ `hoptrungbayxu02_2x2`
+  3. `dongxuluuniem02_1x1` → `hoptrungbayxu01_2x2` ⇒ `hoptrungbayxudaydu_2x2`
+  4. `dongxuluuniem01_1x1` → `hoptrungbayxu02_2x2` ⇒ `hoptrungbayxudaydu_2x2`
+  5. `bongkhinhkhicau_1x1` → `giokhinhkhicau_1x2` ⇒ `khinhkhicaumohinh_1x2`
+  6. `toataumohinh_2x1` → `duongraymohinh_2x1` ⇒ `tauhoamohinh_2x1`
+  7. `khanquanghuoucao_1x1` → `huoucaocodochoi_2x2` ⇒ `huoucaodeokhan_2x2`
+  8. `temthu_1x1` → `buuthiep_2x1` ⇒ `buuthiepdantem_2x1`
+  9. `cuonphim_1x1` → `mayanhcu_1x1` ⇒ `mayanhcophim_1x1`
+  10. `quadiacau_1x1` → `dequadiacau_1x2` ⇒ `quadiacau_1x2`
+  11. `buptebenho_1x1` → `buptebelon_1x1` ⇒ `bupbenga_1x1`
+- **Lời giải (9 lần ghép, 19 bước)**
+  → 10 món lên bảng: `hoptrungbayxudaydu_2x2`, `khinhkhicaumohinh_1x2`, `tauhoamohinh_2x1`, `huoucaodeokhan_2x2`, `buuthiepdantem_2x1`, `mayanhcophim_1x1`, `quadiacau_1x2`, `bupbenga_1x1`, `snowglobe_1x1`, `meomayman_1x1` — 20/20 ô (khít)
 
 ## L30 · cozycorners-d — "Kitchen Cozy" (Cozy Corners)
-- **Bảng:** 13 ô — Grid_1 4x1; Grid_2 4x2; Grid_3 1x1 tag A
-- **Khay 5x4:** `2caibatconchong_2x1`[2], `2caibattochong_2x2`[4], `1caibatcon_1x1`[1], `1caithottreo_1x2`[1] (tag A), `lothuytinhrongcoden_1x2`[2], `bohoagia_2x2`[4], `caicoctrangtri01_1x1`[1], `caicoctrangtri02_1x1`[1], `caicoctrangtri03_1x1`[1], `caicoctrangtri04_1x1`[1]  → tổng 18 ô
-- **Công thức (5/5 dùng được):**
-  1. `2caibatconchong_2x1`[2] → `2caibattochong_2x2`[4] ⇒ `4caibatchong_2x2`[4]
-  2. `1caibatcon_1x1`[1] → `2caibatconchong_2x1`[2] ⇒ `3caibatconchong_2x1`[2]
-  3. `3caibatconchong_2x1`[2] → `2caibattochong_2x2`[4] ⇒ `chongbatdaydu_2x2`[4]
-  4. `1caibatcon_1x1`[1] → `4caibatchong_2x2`[4] ⇒ `chongbatdaydu_2x2`[4]
-  5. `bohoagia_2x2`[4] → `lothuytinhrongcoden_1x2`[2] ⇒ `lothuytinhcodenvahoa_1x2`[2]
-- **Lời giải (2 lần ghép, 10 trạng thái khả dĩ):**
-  1. #2: kéo `1caibatcon_1x1` lên `2caibatconchong_2x1`
-  2. #5: kéo `bohoagia_2x2` lên `lothuytinhrongcoden_1x2`
-  → còn 8 món lên bảng: `1caithottreo_1x2`[1], `2caibattochong_2x2`[4], `3caibatconchong_2x1`[2], `caicoctrangtri01_1x1`[1], `caicoctrangtri02_1x1`[1], `caicoctrangtri03_1x1`[1], `caicoctrangtri04_1x1`[1], `lothuytinhcodenvahoa_1x2`[2] — 13/13 ô (khít)
+- **Bảng:** 17 ô — Grid_1 4x2; Grid_2 4x2; Grid_3 1x1 tag A (móc treo thớt)
+- **Khay 7x5:** `caphugiavi_2x1`[2], `kegiavitrong_2x2`[4], `hugiavi_1x1`[1], `huthuytinhrong_1x2`[2], `rodautay_2x2`[4], `amtrarong_2x2`[4], `tuitra_1x1`[1], `giomayrong_2x1`[2], `banhmi_1x1`[1], `caicoctrangtri01_1x1`[1], `latchanh_1x1`[1], `caicoctrangtri04_1x1`[1], `goicacao_1x1`[1], `caicoctrangtri02_1x1`[1], `caicoctrangtri03_1x1`[1], `1caithottreo_1x2`[1] (tag A)  → tổng 29 ô
+- **Công thức (9, 7 lần ghép; Level 57 Chương 10, reskin Neat Pack 2026-12-16):**
+  1. `caphugiavi_2x1` → `kegiavitrong_2x2` ⇒ `kegiavicaphu_2x2`
+  2. `hugiavi_1x1` → `caphugiavi_2x1` ⇒ `bobahugiavi_2x1`
+  3. `bobahugiavi_2x1` → `kegiavitrong_2x2` ⇒ `kegiavidaydu_2x2`
+  4. `hugiavi_1x1` → `kegiavicaphu_2x2` ⇒ `kegiavidaydu_2x2`
+  5. `rodautay_2x2` → `huthuytinhrong_1x2` ⇒ `humutdau_1x2`
+  6. `tuitra_1x1` → `amtrarong_2x2` ⇒ `amtradapha_2x2`
+  7. `banhmi_1x1` → `giomayrong_2x1` ⇒ `giobanhmi_2x1`
+  8. `latchanh_1x1` → `caicoctrangtri01_1x1` ⇒ `coctrachanh_1x1`
+  9. `goicacao_1x1` → `caicoctrangtri04_1x1` ⇒ `coccacao_1x1`
+- **Lời giải (7 lần ghép, 16 bước)**
+  → 9 món lên bảng: `kegiavidaydu_2x2`, `humutdau_1x2`, `amtradapha_2x2`, `giobanhmi_2x1`, `coctrachanh_1x1`, `coccacao_1x1`, `caicoctrangtri02_1x1`, `caicoctrangtri03_1x1`, `1caithottreo_1x2` — 17/17 ô (khít)
 
 ## L31 · cozycorners-c — "Little Greek" (Cozy Corners)
 - **Bảng:** 20 ô — Grid_1 2x2; Grid_2 5x2; Grid_3 3x2 (kệ treo tường 3 tầng)
-- **Khay 7x6:** `keo03_1x2`[2], `tuihatgiongtobanggiay_1x1`[1], `chaucaycodat_1x1`[1], `binhtuoinuoccamtay_2x2`[4] (dùng 2 lần), `chaucayheo_2x2`[4], `baodiem_1x1`[1], `nenthom_1x1`[1], `vongnguyetque_1x1`[1], `dautuongdeokinhkhongcovong_1x2`[2], `binhgomtrong_1x2`[2], `canholiu_1x1`[1], `diatrong_2x1`[2], `quaoliu_1x1`[1], `chaucaysenda_1x1`[1], `chongsachdoc_1x2`[2], `tuongcu_1x1`[1], `voso_1x1`[1]  → tổng 28 ô
+- **Khay 7x6:** `keo03_1x2`[2], `luoibocuhoa_1x1`[1], `chaucaycodat_1x1`[1], `binhtuoinuoccamtay_2x2`[4] (dùng 2 lần), `chaucayheo_2x2`[4], `lotinhdau_1x1`[1], `denxong_1x1`[1], `saobien_1x1`[1], `chuonggiovoso_1x2`[2], `binhgomtrong_1x2`[2], `canholiu_1x1`[1], `diatrong_2x1`[2], `quaoliu_1x1`[1], `chaucaysenda_1x1`[1], `chongsachdoc_1x2`[2], `tuongcu_1x1`[1], `voso_1x1`[1]  → tổng 28 ô
 - **Công thức (8, Level 55 Chương 10, reskin Neat Pack 2026-12-16):**
-  1. `keo03_1x2` → `tuihatgiongtobanggiay_1x1` ⇒ `tuihatgiong_1x1` + `votuihatgiong_1x1` (rác)
-  2. `tuihatgiong_1x1` → `chaucaycodat_1x1` ⇒ `chaucaycohatgiong_1x1`
-  3. `binhtuoinuoccamtay_2x2` → `chaucaycohatgiong_1x1` ⇒ `chaucaydano_2x2` (bình giữ lại, còn 1 lần)
+  1. `keo03_1x2` → `luoibocuhoa_1x1` ⇒ `cuhoa_1x1` + `luoirong_1x1` (rác)
+  2. `cuhoa_1x1` → `chaucaycodat_1x1` ⇒ `chaucocuhoa_1x1`
+  3. `binhtuoinuoccamtay_2x2` → `chaucocuhoa_1x1` ⇒ `chauthuytien_2x2` (bình giữ lại, còn 1 lần)
   4. `binhtuoinuoccamtay_2x2` → `chaucayheo_2x2` ⇒ `chaucaytuoi_2x2`
-  5. `baodiem_1x1` → `nenthom_1x1` ⇒ `nenthomdathapsang_1x1`
-  6. `vongnguyetque_1x1` → `dautuongdeokinhkhongcovong_1x2` ⇒ `dautuongdeokinh_1x2`
+  5. `lotinhdau_1x1` → `denxong_1x1` ⇒ `denxongtoahuong_1x1`
+  6. `saobien_1x1` → `chuonggiovoso_1x2` ⇒ `chuonggiohoanchinh_1x2`
   7. `canholiu_1x1` → `binhgomtrong_1x2` ⇒ `binhgomcamoliu_1x2`
   8. `quaoliu_1x1` → `diatrong_2x1` ⇒ `diaoliu_2x1`
 - **Lời giải (8 lần ghép, 1 rác, 19 bước)**
-  → 10 món lên bảng: `chaucaydano_2x2`, `chaucaytuoi_2x2`, `nenthomdathapsang_1x1`, `dautuongdeokinh_1x2`, `binhgomcamoliu_1x2`, `diaoliu_2x1`, `chaucaysenda_1x1`, `chongsachdoc_1x2`, `tuongcu_1x1`, `voso_1x1` — 20/20 ô (khít)
+  → 10 món lên bảng: `chauthuytien_2x2`, `chaucaytuoi_2x2`, `denxongtoahuong_1x1`, `chuonggiohoanchinh_1x2`, `binhgomcamoliu_1x2`, `diaoliu_2x1`, `chaucaysenda_1x1`, `chongsachdoc_1x2`, `tuongcu_1x1`, `voso_1x1` — 20/20 ô (khít)
 
 ## L32 · cozycorners-b — "Night Shelf" (Cozy Corners)
-- **Bảng:** 14 ô — Grid_2 2x1; Grid_3 2x2; Grid_5 2x2; Grid_6 1x2; Grid_9 1x2
-- **Khay 6x4:** `daicassettemo_2x1`[2], `denmattrangkhongsang_2x2`[4], `dedenmattrang_2x1`[2], `binhhoatrong_1x1`[1], `bohoatulip_2x2`[4], `keo02_1x2`[2] (xoay 270°), `lothuytinhrong_1x2`[2], `daydenleddomdom_1x1`[1], `hopthudecorsu_1x2`[2], `bangcassette_1x1`[1]  → tổng 21 ô
-- **Công thức (5/5 dùng được):**
-  1. `denmattrangkhongsang_2x2`[4] ⇄ `dedenmattrang_2x1`[2] ⇒ `denmattranghoanthien_2x2`[4]
-  2. `bangcassette_1x1`[1] → `daicassettemo_2x1`[2] ⇒ `daicassette_2x1`[2]
-  3. `keo02_1x2`[2] → `bohoatulip_2x2`[4] ⇒ `bohoatulipdatia_2x2`[4] + `vogiaybochoa_1x1`[1] (rác)
-  4. `bohoatulipdatia_2x2`[4] ⇄ `binhhoatrong_1x1`[1] ⇒ `binhhoatulip_2x2`[4]
-  5. `daydenleddomdom_1x1`[1] ⇄ `lothuytinhrong_1x2`[2] ⇒ `lothuytinhcodendomdom_1x2`[2]
-- **Lời giải (5 lần ghép, 24 trạng thái khả dĩ):**
-  1. #1: kéo `denmattrangkhongsang_2x2` lên `dedenmattrang_2x1`
-  2. #2: kéo `bangcassette_1x1` lên `daicassettemo_2x1`
-  3. #3: kéo `keo02_1x2` lên `bohoatulip_2x2` — vogiaybochoa_1x1 → thùng rác
-  4. #4: kéo `bohoatulipdatia_2x2` lên `binhhoatrong_1x1`
-  5. #5: kéo `daydenleddomdom_1x1` lên `lothuytinhrong_1x2`
-  → còn 5 món lên bảng: `binhhoatulip_2x2`[4], `daicassette_2x1`[2], `denmattranghoanthien_2x2`[4], `hopthudecorsu_1x2`[2], `lothuytinhcodendomdom_1x2`[2] — 14/14 ô (khít)
+- **Bảng:** 22 ô — Grid_1 2x2; Grid_2 2x1; Grid_3 2x2; Grid_5 2x2; Grid_6 1x2; Grid_8 2x2; Grid_9 1x2 (kệ vuông nhiều ngăn; thỏ sứ + 2 chồng sách là decor)
+- **Khay 7x6:** `munam_2x2`[4], `chandennam_2x1`[2], `diathan_1x1`[1], `mayhatmo_2x1`[2], `keo02_1x2`[2], `tuibocchanlen_2x2`[4], `giomaytrong_1x1`[1], `nentealight_1x1`[1], `denlonggiay_1x2`[2], `gaubongnho_1x1`[1], `hopquatrong_1x2`[2], `khungtranhtrong_2x2`[4], `tranhcuon_1x2`[2], `canhdaylaru_2x2`[4], `chautrong_1x1`[1]  → tổng 33 ô
+- **Công thức (8, Level 58 Chương 10, reskin Neat Pack 2026-12-16):**
+  1. `munam_2x2` ⇄ `chandennam_2x1` ⇒ `dennamsang_2x2`
+  2. `diathan_1x1` → `mayhatmo_2x1` ⇒ `mayhatdangchoi_2x1`
+  3. `keo02_1x2` → `tuibocchanlen_2x2` ⇒ `chanlencuon_2x2` + `tuibocrong_1x1` (rác)
+  4. `chanlencuon_2x2` ⇄ `giomaytrong_1x1` ⇒ `giochanlen_2x2`
+  5. `nentealight_1x1` ⇄ `denlonggiay_1x2` ⇒ `denlongsang_1x2`
+  6. `gaubongnho_1x1` → `hopquatrong_1x2` ⇒ `hopthudecorsu_1x2`
+  7. `tranhcuon_1x2` → `khungtranhtrong_2x2` ⇒ `buctranhhoala_2x2`
+  8. `canhdaylaru_2x2` → `chautrong_1x1` ⇒ `chaudaylaru_2x2`
+- **Lời giải (8 lần ghép, 1 rác, 16 bước)**
+  → 7 món lên bảng: `dennamsang_2x2`, `mayhatdangchoi_2x1`, `giochanlen_2x2`, `denlongsang_1x2`, `hopthudecorsu_1x2`, `buctranhhoala_2x2`, `chaudaylaru_2x2` — 22/22 ô (khít)
 
 ## L33 · farmproduct-a — "Garden Harvest Box" (Farm's Product)
 - **Bảng:** 20 ô — Grid_1 5x4

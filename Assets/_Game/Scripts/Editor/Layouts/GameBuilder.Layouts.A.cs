@@ -32,37 +32,55 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-0.5f, 8f) },
         },
-        // ketreotuong2tang 1209x970: kệ bậc thang, 4 mặt kệ (mép trên y ảnh): trên-trái x0-890 @1, trên-phải x900-1209 @216,
-        // dưới-trái x0-500 @827, dưới-phải x560-1209 @603. Ô 160 px: 5x2 trên-trái (đồ nhô khỏi đỉnh ảnh), 3x2 dưới-trái, 2x2 dưới-phải.
+        // ketreotuong2tang 1630x1394 (vẽ lại style Ch1 2026-12-16, Level 56): 3 ngăn gỗ óc chó, ô 240 px, đáy lưới = giữa sàn ngăn.
+        // Trên 5x2 (-1, 339); dưới trái 3x2 (-345, -352); dưới phải 2x2 (464, -352). _top_1/2/3 = ván trước từng ngăn.
         ["cozycorners-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 1.3f),
-            cellPx = 160f,
-            cellSize = 1.0f,
+            containerName = "ketreotuong2tang",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.05f,
+            trayCenter = new Vector2(0f, -4.8f),
             grids =
             {
-                ["Grid_3"] = new Vector2(-157f, 619f),
-                ["Grid_2"] = new Vector2(-354.5f, -207f),
-                ["Grid_1"] = new Vector2(275.5f, 17f),
+                ["Grid_3"] = new Vector2(-1f, 339f),
+                ["Grid_2"] = new Vector2(-345f, -352f),
+                ["Grid_1"] = new Vector2(464f, -352f),
+            },
+            frontName = "",
+            overlays =
+            {
+                ["ketreotuong2tang_top_3"] = new Vector2(-0.5f, 37.5f),
+                ["ketreotuong2tang_top_2"] = new Vector2(-344.5f, -653.5f),
+                ["ketreotuong2tang_top_1"] = new Vector2(464.5f, -653.5f),
             },
         },
-        // kebeptreo2tang_1/_2: 2 kệ treo 1276x351 (mặt kệ y ảnh 146) xếp chồng; ô 240 px: 4x1 trên kệ 1, 4x2 trên kệ 2.
-        // _3 = đế móc treo, _2-1 = núm móc vẽ đè lên thớt treo (khe tag A, thớt 1x2 chỉ chiếm ô trên).
+        // kebeptreo2tang_1 1184x1390 (vẽ lại style Ch1 2026-12-16, Level 57): tủ kệ 2 tầng, ô 240 px, đáy lưới = giữa sàn tầng.
+        // Grid_1 4x2 trên (0, 338), Grid_2 4x2 dưới (0, -351). _top_1/2 = ván trước. Móc thớt (tag A) bên phải tầng trên:
+        // ô Grid_3 tâm (740, 458); _3 = đế móc sau thớt, _2-1 = núm móc vẽ đè lỗ thớt.
         ["cozycorners-d"] = new LayoutOverride
         {
             containerName = "kebeptreo2tang_1",
-            containerCenter = new Vector2(-0.55f, 3.9f),
+            containerCenter = new Vector2(-0.6f, 2.6f),
+            itemScale = 1.07f,
             cellPx = 240f,
-            trayCenter = new Vector2(0f, -4.9f),
             cellSize = 1.0f,
+            trayCenter = new Vector2(0f, -4.8f),
             grids =
             {
-                ["Grid_1"] = new Vector2(0f, 135.5f),
-                ["Grid_2"] = new Vector2(0f, -356.5f),
-                ["Grid_3"] = new Vector2(780f, 100f),
+                ["Grid_1"] = new Vector2(0f, 338f),
+                ["Grid_2"] = new Vector2(0f, -351f),
+                ["Grid_3"] = new Vector2(740f, 458f),
             },
-            underlays = { ["kebeptreo2tang_2"] = new Vector2(0f, -612f), ["kebeptreo2tang_3"] = new Vector2(780f, 170f) },
-            overlays = { ["kebeptreo2tang_2-1"] = new Vector2(780f, 170f) },
+            frontName = "",
+            overlays =
+            {
+                ["kebeptreo2tang_1_top_1"] = new Vector2(0f, 37.5f),
+                ["kebeptreo2tang_1_top_2"] = new Vector2(0f, -651.5f),
+                ["kebeptreo2tang_2-1"] = new Vector2(739.5f, 562.7f),
+            },
+            underlays = { ["kebeptreo2tang_3"] = new Vector2(739.5f, 573.2f) },
         },
         // ketreotuong3tang 1413x1935 (vẽ lại style Ch1 2026-12-16, Level 55): 3 tầng ô 240 px, đáy lưới = giữa sàn tầng.
         // Trên 3x2 (0.5, 636.5), giữa 5x2 (0.5, -4.5), dưới 2x2 (0.5, -645.5). _top_1/2/3 = ván trước từng tầng. BG31_2 = tủ thấp (x0.8) đỡ tầng dưới, kéo lên sát kệ để ít chồng khay đồ.
@@ -90,29 +108,39 @@ public static partial class GameBuilder
             },
             underlays = { ["BG31_2"] = new Vector3(0f, -1075f, 0.8f) },
         },
-        // kevuongtreotuong 1483x1898: kệ 3 tầng nhiều ngăn, ô 175 px, đáy lưới = sàn ngăn.
-        // Lưới: 1x2 ngăn trái tầng 1, 2x2 trái + 1x2 phải tầng 2, 2x1 dưới ngăn kéo + 2x2 phải tầng 3. Các ngăn còn lại: đồ trang trí.
+        // kevuongtreotuong 2076x2097 (vẽ lại style Ch1 2026-12-16, Level 58): kệ 3 tầng ngăn gỗ caramel, ô 240 px, đáy lưới = giữa sàn ngăn.
+        // Tầng trên: Grid_1 2x2, thỏ sứ (decor), Grid_3 2x2. Giữa: Grid_5 2x2, Grid_6 1x2, Grid_8 2x2.
+        // Dưới: Grid_9 1x2, sách 01 (decor), Grid_2 2x1 trên ngăn kéo, sách 02 (decor). _top_1/2/3 = ván trước từng tầng.
         ["cozycorners-b"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.2f),
-            cellPx = 175f,
-            cellSize = 0.75f,
+            containerName = "kevuongtreotuong",
+            containerCenter = new Vector2(0f, 2.5f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.85f,
             trayCenter = new Vector2(0f, -4.9f),
             grids =
             {
-                ["Grid_6"] = new Vector2(-437.5f, 477f),
-                ["Grid_3"] = new Vector2(-330f, -17f),
-                ["Grid_9"] = new Vector2(517f, -17f),
-                ["Grid_2"] = new Vector2(-65.5f, -565.5f),
-                ["Grid_5"] = new Vector2(408f, -478f),
+                ["Grid_1"] = new Vector2(-577f, 689.5f),
+                ["Grid_3"] = new Vector2(575f, 689.5f),
+                ["Grid_5"] = new Vector2(-577f, -5.5f),
+                ["Grid_6"] = new Vector2(-1f, -5.5f),
+                ["Grid_8"] = new Vector2(575f, -5.5f),
+                ["Grid_9"] = new Vector2(-805f, -700.5f),
+                ["Grid_2"] = new Vector2(227f, -627.5f),
+            },
+            frontName = "",
+            overlays =
+            {
+                ["kevuongtreotuong_top_1"] = new Vector2(0f, 386f),
+                ["kevuongtreotuong_top_2"] = new Vector2(0f, -309f),
+                ["kevuongtreotuong_top_3"] = new Vector2(0f, -1004f),
             },
             decor =
             {
-                ["buctranhhoala_2x2"] = new Vector3(-106f, 465f, 0.7f),
-                ["chongsachdoc01_1x2"] = new Vector3(215f, 460f, 0.7f),
-                ["decorconthobangsu_1x2"] = new Vector3(517.5f, 462f, 0.7f),
-                ["chaudaylaru_2x2"] = new Vector3(147.5f, -14f, 0.72f),
-                ["chongsachdoc_02_1x2"] = new Vector3(-436.5f, -498f, 0.66f),
+                ["decorconthobangsu_1x2"] = new Vector3(-1f, 631f, 1f),
+                ["chongsachdoc01_1x2"] = new Vector3(-349f, -693.5f, 0.95f),
+                ["chongsachdoc_02_1x2"] = new Vector3(803f, -693.5f, 0.95f),
             },
         },
         // hopcatonlon 1430x1220: sàn hộp ~1143x827 -> 5x4 ô 215 px, tâm (0, 44); _top = mép trước (fastmatch).

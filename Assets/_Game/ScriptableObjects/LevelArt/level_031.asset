@@ -56,7 +56,7 @@ MonoBehaviour:
   blocks:
   - defId: keo03_1x2
     sprite: {fileID: 21300000, guid: 9bd8d67dba8ef2047bb7271f6134952e, type: 3}
-  - defId: tuihatgiongtobanggiay_1x1
+  - defId: luoibocuhoa_1x1
     sprite: {fileID: 21300000, guid: c63290a61d86b914ebf2b0abed711a94, type: 3}
   - defId: chaucaycodat_1x1
     sprite: {fileID: 21300000, guid: 6fa8fc3e3cdba5248a9647ea2b145e07, type: 3}
@@ -64,13 +64,13 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 712c00d341c2a694ea945e5451e17fd9, type: 3}
   - defId: chaucayheo_2x2
     sprite: {fileID: 21300000, guid: 7a297f9f11f24958b6d1d3467a7fe06f, type: 3}
-  - defId: baodiem_1x1
+  - defId: lotinhdau_1x1
     sprite: {fileID: 21300000, guid: 5b2d4252c502eb642991767229cd469b, type: 3}
-  - defId: nenthom_1x1
+  - defId: denxong_1x1
     sprite: {fileID: 21300000, guid: 511c1ee3793bcea43a054c1f3c7e8428, type: 3}
-  - defId: vongnguyetque_1x1
+  - defId: saobien_1x1
     sprite: {fileID: 21300000, guid: ab72c9225286aae4db7506b68f38197c, type: 3}
-  - defId: dautuongdeokinhkhongcovong_1x2
+  - defId: chuonggiovoso_1x2
     sprite: {fileID: 21300000, guid: c4f3a8a00b9977f47a3d316ebb986a42, type: 3}
   - defId: binhgomtrong_1x2
     sprite: {fileID: 21300000, guid: 99a947b8d6d349019e4942a1a553581a, type: 3}
@@ -88,19 +88,19 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 2242288d09df4ab8a3ad6634cd0422c9, type: 3}
   - defId: voso_1x1
     sprite: {fileID: 21300000, guid: 8e7200dfe2c64d179b62cba73ad7d70a, type: 3}
-  - defId: tuihatgiong_1x1
+  - defId: cuhoa_1x1
     sprite: {fileID: 21300000, guid: a260da27614a1214dbb0b1a9a9896277, type: 3}
-  - defId: votuihatgiong_1x1
+  - defId: luoirong_1x1
     sprite: {fileID: 21300000, guid: 4e69731c1813e464db563554ca7b26f5, type: 3}
-  - defId: chaucaycohatgiong_1x1
+  - defId: chaucocuhoa_1x1
     sprite: {fileID: 21300000, guid: 837ae4caae57039479d4828c1796a93e, type: 3}
-  - defId: chaucaydano_2x2
+  - defId: chauthuytien_2x2
     sprite: {fileID: 21300000, guid: c33765a6802e7a14ca4fffe37f98a0f9, type: 3}
   - defId: chaucaytuoi_2x2
     sprite: {fileID: 21300000, guid: 1cde80ea3fb5e6942826a4bac60cd0ca, type: 3}
-  - defId: nenthomdathapsang_1x1
+  - defId: denxongtoahuong_1x1
     sprite: {fileID: 21300000, guid: cf5a85f1e8dec6443b2e1f1e2106dad9, type: 3}
-  - defId: dautuongdeokinh_1x2
+  - defId: chuonggiohoanchinh_1x2
     sprite: {fileID: 21300000, guid: 5b337acd9bb62ec43aeb6d737018f185, type: 3}
   - defId: binhgomcamoliu_1x2
     sprite: {fileID: 21300000, guid: 5361626ad80b472eb55fc8966bae8695, type: 3}
