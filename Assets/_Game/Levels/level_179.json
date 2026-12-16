@@ -223,6 +223,13 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "cupcakekem_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -473,6 +480,26 @@
       ],
       "outputs": [
         "binhpunch_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatkemhong_1x1",
+        "cupcake_1x1"
+      ],
+      "outputs": [
+        "cupcakekem_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cupcakekem_1x1",
+        "khaycupcaketrong_3x1"
+      ],
+      "outputs": [
+        "khaycupcakekem_3x1"
       ],
       "isBidirectional": false
     }

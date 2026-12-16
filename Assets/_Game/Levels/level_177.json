@@ -196,6 +196,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "bontamcocho_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -386,6 +393,26 @@
       ],
       "outputs": [
         "meocondeovong_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chobanbun_2x1",
+        "bontamconuoc_3x2"
+      ],
+      "outputs": [
+        "bontamcocho_3x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daugoi_1x1",
+        "bontamcocho_3x2"
+      ],
+      "outputs": [
+        "chotamtrongbon_3x2"
       ],
       "isBidirectional": false
     }
