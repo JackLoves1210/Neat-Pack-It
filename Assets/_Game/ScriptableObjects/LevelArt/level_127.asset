@@ -19,14 +19,14 @@ MonoBehaviour:
   container: {fileID: 21300000, guid: 7a94613259033404fbdd2c5d1e016d5a, type: 3}
   containerFront: {fileID: 0}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 7.403809
+  containerWidth: 8.020833
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1.8
+  cellSize: 1.5
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 2.7314284}
+    center: {x: -0.0064166663, y: 2.58075}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -34,20 +34,38 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d1a3b2b8b22074f489143d3af6c8d940, type: 3}
   - defId: daongan_2x1
     sprite: {fileID: 21300000, guid: 43c88be1b845d3b4195825c570b2be19, type: 3}
+  - defId: khoaitay_2x1
+    sprite: {fileID: 21300000, guid: 6f70022ec6d04f87a0fd61cbd2a0d180, type: 3}
   - defId: batbotuotchien_2x2
     sprite: {fileID: 21300000, guid: 0488ca72b251a16449abc14369aca6b9, type: 3}
   - defId: noidausoibepcamping_2x2
     sprite: {fileID: 21300000, guid: ce9fbc204feb8ea4cadd1282c87f867e, type: 3}
+  - defId: khaychamtrong_2x1
+    sprite: {fileID: 21300000, guid: b509d73cb0794808b05714fdecd41cba, type: 3}
   - defId: batsottuongca_1x1
     sprite: {fileID: 21300000, guid: 12e38313ebdaeb341bc30ba5feea2c25, type: 3}
   - defId: batsotmayo_1x1
     sprite: {fileID: 21300000, guid: 4a5995ee913636442a82ccc42ea29fbf, type: 3}
+  - defId: diaxucxich_2x2
+    sprite: {fileID: 21300000, guid: 3a690f3e5a1f4c009c8aa1a6730d5387, type: 3}
+  - defId: giobanhmitoi_2x1
+    sprite: {fileID: 21300000, guid: 85c4f97f5f9a4fdbb5435c634f709c85, type: 3}
+  - defId: haicocnuoc_2x1
+    sprite: {fileID: 21300000, guid: 7ed87f90050149fb971402bcc4c0df1b, type: 3}
   - defId: nhieuhanhtaycatvong_2x2
     sprite: {fileID: 21300000, guid: acffedf9ddb8d6d45b3da3ee166a883e, type: 3}
+  - defId: khoaicatmui_2x1
+    sprite: {fileID: 21300000, guid: bf7228fa17144183be04d0cdf7422e81, type: 3}
   - defId: nhieuhanhtaycatvongtambot_2x2
     sprite: {fileID: 21300000, guid: c36acec1c09e8be42ad5b703d6e425b2, type: 3}
   - defId: roonionrings_2x2
     sprite: {fileID: 21300000, guid: 3a55edef6bf3a03468336e272bf90a82, type: 3}
+  - defId: khoaimuichien_2x1
+    sprite: {fileID: 21300000, guid: fdfdaf891a5d41f8b3e3b7670213bc98, type: 3}
+  - defId: khaychamtuongca_2x1
+    sprite: {fileID: 21300000, guid: 615000ec8f8448cbaeed64c387909978, type: 3}
+  - defId: khaychamday_2x1
+    sprite: {fileID: 21300000, guid: 96e6a5b6e34e4cfa93d861f96888d956, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 2363a7c31d1d7684f895b98cf6aa96ea, type: 3}

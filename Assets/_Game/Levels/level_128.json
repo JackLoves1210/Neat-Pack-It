@@ -3,14 +3,14 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
-      "height": 3,
+      "width": 5,
+      "height": 4,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 5,
-      "height": 3,
+      "width": 8,
+      "height": 5,
       "inactive": []
     }
   ],
@@ -46,6 +46,69 @@
     {
       "id": "diatthitbobam_2x1",
       "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaogangtrong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "botngo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quexienkeo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keodeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhquy_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "amcaphe_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goicaphe_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chongbatmen_3x1",
+      "width": 3,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -154,6 +217,41 @@
       "height": 3,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "chaobanhngo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhngophetbo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xienkeodeo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "smores_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "amcapheday_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -161,31 +259,85 @@
       "def": "noigangnuocsoi_3x3",
       "grid": "inventory",
       "x": 0,
-      "y": 0
+      "y": 2
     },
     {
       "def": "londaudomo_1x1",
       "grid": "inventory",
-      "x": 3,
-      "y": 0
+      "x": 7,
+      "y": 3
     },
     {
       "def": "loncachuamo01_1x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 0
+      "x": 7,
+      "y": 2
     },
     {
       "def": "batotchuongxanhdo_2x1",
       "grid": "inventory",
-      "x": 3,
-      "y": 2
+      "x": 5,
+      "y": 3
     },
     {
       "def": "diatthitbobam_2x1",
       "grid": "inventory",
       "x": 3,
+      "y": 2
+    },
+    {
+      "def": "chaogangtrong_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "botngo_2x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "bo_1x1",
+      "grid": "inventory",
+      "x": 4,
       "y": 1
+    },
+    {
+      "def": "quexienkeo_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "keodeo_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "banhquy_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "amcaphe_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "goicaphe_1x1",
+      "grid": "inventory",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "def": "chongbatmen_3x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
     }
   ],
   "rules": [
@@ -508,6 +660,56 @@
         "noichilli_3x3"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "botngo_2x1",
+        "chaogangtrong_2x2"
+      ],
+      "outputs": [
+        "chaobanhngo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bo_1x1",
+        "chaobanhngo_2x2"
+      ],
+      "outputs": [
+        "banhngophetbo_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keodeo_1x1",
+        "quexienkeo_2x1"
+      ],
+      "outputs": [
+        "xienkeodeo_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "banhquy_1x1",
+        "xienkeodeo_2x1"
+      ],
+      "outputs": [
+        "smores_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goicaphe_1x1",
+        "amcaphe_2x1"
+      ],
+      "outputs": [
+        "amcapheday_2x1"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
@@ -515,6 +717,15 @@
     "combine:loncachuamo01_1x1>noidau_3x3",
     "combine:batotchuongxanhdo_2x1>noidaucachua_3x3",
     "combine:diatthitbobam_2x1>noidaucachuaot_3x3",
-    "place:noichilli_3x3@Grid_1:0,0"
+    "combine:botngo_2x1>chaogangtrong_2x2",
+    "combine:bo_1x1>chaobanhngo_2x2",
+    "combine:keodeo_1x1>quexienkeo_2x1",
+    "combine:banhquy_1x1>xienkeodeo_2x1",
+    "combine:goicaphe_1x1>amcaphe_2x1",
+    "place:noichilli_3x3@Grid_1:0,1",
+    "place:banhngophetbo_2x2@Grid_1:3,2",
+    "place:smores_2x1@Grid_1:3,1",
+    "place:amcapheday_2x1@Grid_1:0,0",
+    "place:chongbatmen_3x1@Grid_1:2,0"
   ]
 }

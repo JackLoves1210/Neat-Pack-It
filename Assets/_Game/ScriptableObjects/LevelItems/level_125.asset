@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_125
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: tocanhgasong_2x2
     sprite: {fileID: 21300000, guid: 3650acf5458e7cf4baeab6d1005bfe9c, type: 3}
@@ -36,6 +36,61 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diabuffalowings_2x2
     sprite: {fileID: 21300000, guid: e9234ec7eb9ba034d8697ddc28075cbb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaitaycat_2x1
+    sprite: {fileID: 21300000, guid: 7ea8e898bea54e0fa78cac93d0455e0d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhtortilla_2x2
+    sprite: {fileID: 21300000, guid: 89b6b1fb35654e4ca92e9980c3096427, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomaibao_1x1
+    sprite: {fileID: 21300000, guid: fcf13ea2eaca4ac79213e7d3f6dae620, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coctrong_1x1
+    sprite: {fileID: 21300000, guid: 4f0f6ac335d742a0a0ed2de79e6ebad9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: goicacao_1x1
+    sprite: {fileID: 21300000, guid: c296d4feaddc43f89442c7c303535f36, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhgiunhiet_1x2
+    sprite: {fileID: 21300000, guid: 39c0126d04084a3480b13a926c6e4a6b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batsalad_2x2
+    sprite: {fileID: 21300000, guid: 2c9a321bd0ba418786f841a201e1366a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xienxucxich_3x1
+    sprite: {fileID: 21300000, guid: 7df5ed029a284d9e89c31ee662479efa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaichien_2x1
+    sprite: {fileID: 21300000, guid: 8f15a0dcff4a44f496757bd7e4a8e16f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dianachos_2x2
+    sprite: {fileID: 21300000, guid: 3f9c88744dd140d2bfad5936754de411, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coccacao_1x1
+    sprite: {fileID: 21300000, guid: 5fb4e83e4cf546fcbaf9a05337c37015, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

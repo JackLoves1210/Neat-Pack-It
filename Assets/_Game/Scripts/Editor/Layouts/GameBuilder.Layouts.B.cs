@@ -583,36 +583,46 @@ public static partial class GameBuilder
             frontPx = new Vector2(0f, 28f),
             grids = { ["Grid_1"] = new Vector2(4f, 12f) },
         },
+        // khaygo 1544x1209 (reskin Neat Pack 2026-12-16, khay gỗ mật ong nhìn từ trên): lòng 5x4 ô 240 px x 171..1371, y 127..1087.
         ["campcook-a"] = new LayoutOverride
         {
+            containerName = "khaygo",
+            frontName = "",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 180f,
-            cellSize = 1.9f,
-            grids = { ["Grid_1"] = new Vector2(5f, 22f) },
+            cellPx = 240f,
+            cellSize = 1.35f,
+            grids = { ["Grid_1"] = new Vector2(-1f, -2.5f) },
         },
+        // thotgodoan 1617x1178 (reskin Neat Pack 2026-12-16, thớt gỗ có rãnh, tay cầm phải): lòng 5x4 ô 240 px x 105..1305, y 101..1061.
         ["campcook-b"] = new LayoutOverride
         {
+            containerName = "thotgodoan",
+            frontName = "",
             containerCenter = new Vector2(0.5f, 2.6f),
-            cellPx = 235f,
-            cellSize = 1.5f,
-            grids = { ["Grid_1"] = new Vector2(-88f, 33f) },
+            cellPx = 240f,
+            cellSize = 1.3f,
+            grids = { ["Grid_1"] = new Vector2(-103.5f, 8f) },
         },
+        // khaygodoan 1250x1144 (reskin Neat Pack 2026-12-16, khay cabin gỗ anh đào): lòng 4x4 ô 240 px x 144..1104, y 95..1055.
         ["campcook-c"] = new LayoutOverride
         {
+            containerName = "khaygodoan",
+            frontName = "",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 210f,
-            cellSize = 1.8f,
-            grids = { ["Grid_1"] = new Vector2(0f, 15f) },
+            cellPx = 240f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-1f, -3f) },
         },
         ["campcook-d"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 150f,
-            cellSize = 1.4f,
+            // bepluacamping_4 1696x1512 (reskin Neat Pack 2026-12-16, bếp lửa đá chữ nhật có vỉ): lòng 5x4 ô 240 px x 238..1438, y 253..1213.
+            containerCenter = new Vector2(0f, 2.5f),
+            cellPx = 240f,
+            cellSize = 1.2f,
             containerName = "bepluacamping_4",
             frontName = "",
-            grids = { ["Grid_1"] = new Vector2(-22f, 81f) },
-            underlays = { ["bepluacamping_glow"] = new Vector3(0f, 0f, 0.62f) },
+            grids = { ["Grid_1"] = new Vector2(-10f, 23f) },
+            underlays = { ["bepluacamping_glow"] = new Vector3(0f, 0f, 1.25f) },
         },
         ["eventgift-a"] = new LayoutOverride
         {
