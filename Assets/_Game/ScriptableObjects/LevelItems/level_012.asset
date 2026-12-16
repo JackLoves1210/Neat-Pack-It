@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_012
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 195
   items:
   - defId: cahongsong_3x1
     sprite: {fileID: 21300000, guid: d63d1e59efd5e5d47879c0aeb7565c9f, type: 3}
@@ -45,12 +45,12 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: sodiepnuong_1x1
-    sprite: {fileID: 21300000, guid: df5b06d755729f444879f3ac36cb5b11, type: 3}
+    sprite: {fileID: 21300000, guid: 12815f2d5c1452d42aafcea51e5cffa9, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: khayraucunuong_2x2
-    sprite: {fileID: 21300000, guid: 74f8452df1edab6488745b579eeb1308, type: 3}
+    sprite: {fileID: 21300000, guid: 536bc8c0dadaf6d4bbfa84286a166412, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -76,6 +76,51 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: tomhumcatnuanuong_1x2
     sprite: {fileID: 21300000, guid: 7766fce97d968f443a4cd68d055e2bf6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sodiepsong_1x1
+    sprite: {fileID: 21300000, guid: 2df4c940d7104154b65ab808ed7604a7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tomsong_2x1
+    sprite: {fileID: 21300000, guid: d872419b1dd34752a32f00e52f476da1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: muoiot_1x1
+    sprite: {fileID: 21300000, guid: bb51a79109e24a53a8fcfdeaeabd87e5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khayraucusong_2x2
+    sprite: {fileID: 21300000, guid: f018a2ee53804040809b1427fac6af64, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dauoliu_1x1
+    sprite: {fileID: 21300000, guid: bfc66475343b468ebfdf8d7040c98eef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: traidua_2x2
+    sprite: {fileID: 21300000, guid: 83168287dc2b49039718f032857ad098, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: onghut_1x1
+    sprite: {fileID: 21300000, guid: 32f995d349214abea61ee95a58783fa1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tommuoiot_2x1
+    sprite: {fileID: 21300000, guid: 3c5269d7ae5b49d1a4d8eec5816ec418, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duacongonghut_2x2
+    sprite: {fileID: 21300000, guid: 80e55c28df874f92b45a7a30421105dd, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

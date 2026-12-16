@@ -265,13 +265,13 @@ public static partial class GameBuilder
                 ["nhieucatimnuong_1x2"] = new Vector2(430f, 36f),
             },
         },
-        // vinuong1_dim: cùng khung với grill-a (823x594) -> 4x3 ô 143 px, tâm (-4, 46). Cà chua nướng (2x1) nằm sẵn ô (0..1, 2).
+        // vinuong1_dim 1350x1352 (vẽ lại 2026-12-16, Hearty Skewers): lòng vỉ 4x4 ô 240 px x 194..1154, y 90..1050 -> tâm (-1, 106).
         ["grill-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 143f,
-            grids = { ["Grid_1"] = new Vector2(-4f, 46f) },
-            decor = { ["caycachuanuong_2x1"] = new Vector2(-147f, 189f) },
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 240f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 106f) },
         },
         // vinuong4_on 1257x592 (than hồng): vỉ x 126..1131, y 21..559 -> 6x3 ô ~172 px, tâm (0, 6).
         ["grill-d"] = new LayoutOverride
