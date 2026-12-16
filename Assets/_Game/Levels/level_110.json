@@ -209,6 +209,13 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "chenhanhla_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -402,6 +409,27 @@
       "outputs": [
         "boicaicucsach_1x2",
         "chaururau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hanhlacat_1x1",
+        "chentrong_1x1"
+      ],
+      "outputs": [
+        "chenhanhla_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaixidau_1x2",
+        "chenhanhla_1x1"
+      ],
+      "outputs": [
+        "batnuocchamhanh_1x1",
+        "chaixidau_1x2"
       ],
       "isBidirectional": false
     }

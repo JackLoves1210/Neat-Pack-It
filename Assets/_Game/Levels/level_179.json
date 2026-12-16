@@ -209,6 +209,27 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "diaconho_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhnuocduacam_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cupcakekem_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -419,6 +440,66 @@
       ],
       "outputs": [
         "khayxucxich_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chumnhoxanh_1x1",
+        "diatrong_2x2"
+      ],
+      "outputs": [
+        "diaconho_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "duahau_1x1",
+        "diaconho_2x2"
+      ],
+      "outputs": [
+        "diatraicay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latcam_1x1",
+        "binhnuocdua_2x2"
+      ],
+      "outputs": [
+        "binhnuocduacam_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dabien_1x1",
+        "binhnuocduacam_2x2"
+      ],
+      "outputs": [
+        "binhpunch_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuibatkemhong_1x1",
+        "cupcake_1x1"
+      ],
+      "outputs": [
+        "cupcakekem_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cupcakekem_1x1",
+        "khaycupcaketrong_3x1"
+      ],
+      "outputs": [
+        "khaycupcakekem_3x1"
       ],
       "isBidirectional": false
     }

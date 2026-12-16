@@ -86,6 +86,12 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d6b962307ef4451486fca4e61a5d9991, type: 3}
   - defId: khayxucxich_3x1
     sprite: {fileID: 21300000, guid: 6a42d02cfd9b4ef989399420865df046, type: 3}
+  - defId: diaconho_2x2
+    sprite: {fileID: 21300000, guid: ba1ccd9c7ff14cb3afc18358686c1293, type: 3}
+  - defId: binhnuocduacam_2x2
+    sprite: {fileID: 21300000, guid: 4e3562293acb4275acb33ba6f12b3f23, type: 3}
+  - defId: cupcakekem_1x1
+    sprite: {fileID: 21300000, guid: 4c047828388745b2be0f4bfa7c0afafd, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 7b14a43288cb4fd8a2af2ea7a969be3f, type: 3}

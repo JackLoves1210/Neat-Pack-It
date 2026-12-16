@@ -1,7 +1,14 @@
-level_127.json (campcook-c): THẮNG sau 6 bước, duyệt 69 trạng thái
+level_127.json (campcook-c): THẮNG sau 13 bước (7 lần ghép), bot nhanh
     ghép: kéo daongan_2x1 lên haicuhanhtay_2x1
     ghép: kéo nhieuhanhtaycatvong_2x2 lên batbotuotchien_2x2
+    ghép: kéo daongan_2x1 lên khoaitay_2x1
+    ghép: kéo khoaicatmui_2x1 lên noidausoibepcamping_2x2
     ghép: kéo nhieuhanhtaycatvongtambot_2x2 lên noidausoibepcamping_2x2
-    đặt roonionrings_2x2 vào Grid_1(0,0)
-    đặt batsottuongca_1x1 vào Grid_1(2,1)
-    đặt batsotmayo_1x1 vào Grid_1(2,0)
+    ghép: kéo batsottuongca_1x1 lên khaychamtrong_2x1
+    ghép: kéo batsotmayo_1x1 lên khaychamtuongca_2x1
+    đặt khoaimuichien_2x1 vào Grid_1(0,3)
+    đặt roonionrings_2x2 vào Grid_1(2,2)
+    đặt khaychamday_2x1 vào Grid_1(0,2)
+    đặt diaxucxich_2x2 vào Grid_1(0,0)
+    đặt giobanhmitoi_2x1 vào Grid_1(2,1)
+    đặt haicocnuoc_2x1 vào Grid_1(2,0)

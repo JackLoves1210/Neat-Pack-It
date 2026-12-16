@@ -1,6 +1,15 @@
-level_128.json (campcook-d): THẮNG sau 5 bước, duyệt 214 trạng thái
+level_128.json (campcook-d): THẮNG sau 14 bước (9 lần ghép), bot nhanh
     ghép: kéo londaudomo_1x1 lên noigangnuocsoi_3x3
     ghép: kéo loncachuamo01_1x1 lên noidau_3x3
     ghép: kéo batotchuongxanhdo_2x1 lên noidaucachua_3x3
     ghép: kéo diatthitbobam_2x1 lên noidaucachuaot_3x3
-    đặt noichilli_3x3 vào Grid_1(0,0)
+    ghép: kéo botngo_2x1 lên chaogangtrong_2x2
+    ghép: kéo bo_1x1 lên chaobanhngo_2x2
+    ghép: kéo keodeo_1x1 lên quexienkeo_2x1
+    ghép: kéo banhquy_1x1 lên xienkeodeo_2x1
+    ghép: kéo goicaphe_1x1 lên amcaphe_2x1
+    đặt noichilli_3x3 vào Grid_1(0,1)
+    đặt banhngophetbo_2x2 vào Grid_1(3,2)
+    đặt smores_2x1 vào Grid_1(3,1)
+    đặt amcapheday_2x1 vào Grid_1(0,0)
+    đặt chongbatmen_3x1 vào Grid_1(2,0)

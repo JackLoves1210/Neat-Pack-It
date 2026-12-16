@@ -1,6 +1,13 @@
-level_126.json (campcook-b): THẮNG sau 5 bước, duyệt 302 trạng thái
+level_126.json (campcook-b): THẮNG sau 12 bước (6 lần ghép), bot nhanh
     ghép: kéo sotbbqkemcayphet_1x1 lên suonheo_2x1
     ghép: kéo suonheolonphetsot_2x1 lên vinuongbepthan_2x2
     ghép: kéo mangtaysong_2x1 lên vinuongbepthan_2x2
-    đặt suonheolonphetsotnuong_2x1 vào Grid_1(0,1)
-    đặt mangtaynuong_2x1 vào Grid_1(2,1)
+    ghép: kéo bapsong_2x1 lên vinuongbepthan_2x2
+    ghép: kéo raucuthai_1x1 lên quexientrong_2x1
+    ghép: kéo latchanh_1x1 lên coctra_1x1
+    đặt xienraucu_2x1 vào Grid_1(0,3)
+    đặt coctrachanh_1x1 vào Grid_1(2,3)
+    đặt khoaitaybi_2x2 vào Grid_1(3,2)
+    đặt hopmuoitieu_1x2 vào Grid_1(2,1)
+    đặt banhmibaguette_3x1 vào Grid_1(2,0)
+    đặt diacachua_2x1 vào Grid_1(3,1)

@@ -74,6 +74,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: a73292a4ac1b4ffa917f1f6f7b51104c, type: 3}
   - defId: diaxalach_1x1
     sprite: {fileID: 21300000, guid: 37b1f6fb5b3446f6ad33deb11efa61a7, type: 3}
+  - defId: nhacothongunobien_2x3
+    sprite: {fileID: 21300000, guid: 414222536af84a04b0375dff61b82186, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 22895bb4179a4b068e61c91b0d5f06cb, type: 3}

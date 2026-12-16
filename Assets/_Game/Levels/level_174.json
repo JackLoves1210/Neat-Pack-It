@@ -164,6 +164,13 @@
       "height": 1,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "chennuocmamot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -304,6 +311,26 @@
       "inputs": [
         "othiem_1x1",
         "chennuocmamchanh_1x1"
+      ],
+      "outputs": [
+        "chennuocchamthai_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "othiem_1x1",
+        "chennuocmam_1x1"
+      ],
+      "outputs": [
+        "chennuocmamot_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "muichanh_1x1",
+        "chennuocmamot_1x1"
       ],
       "outputs": [
         "chennuocchamthai_1x1"

@@ -18,20 +18,20 @@ MonoBehaviour:
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 08a7b54cd8ac4574195302f5ec64dc62, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.6}
-  containerWidth: 8.3904
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 8.762667
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 4abba813e05064340829d05f0461e073, type: 3}
-    center: {x: 0, y: 2.6}
+    center: {x: 0, y: 2.5}
     sortingOrder: -75
-    scale: 0.62
+    scale: 1.25
     ghostAlpha: 0
-  cellSize: 1.4
+  cellSize: 1.2
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.21119998, y: 3.3776}
+    center: {x: -0.051666666, y: 2.6188333}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -45,6 +45,24 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d6d5b54b463b5c944965bfdf8e99d4b8, type: 3}
   - defId: diatthitbobam_2x1
     sprite: {fileID: 21300000, guid: 714be5284f3290c4193cd506f2f4c188, type: 3}
+  - defId: chaogangtrong_2x2
+    sprite: {fileID: 21300000, guid: 9fdb0d1e44054aa887587e2f0f15e6e7, type: 3}
+  - defId: botngo_2x1
+    sprite: {fileID: 21300000, guid: 3bd60ddcdde04b4c8aa40c91866cb04b, type: 3}
+  - defId: bo_1x1
+    sprite: {fileID: 21300000, guid: 42dc3d6649fa4b35a69673eeada65e71, type: 3}
+  - defId: quexienkeo_2x1
+    sprite: {fileID: 21300000, guid: b8ebde246538419d947b4c05469bdd51, type: 3}
+  - defId: keodeo_1x1
+    sprite: {fileID: 21300000, guid: 8dc671d4438742a8b552a08f21cf03ea, type: 3}
+  - defId: banhquy_1x1
+    sprite: {fileID: 21300000, guid: af3e04e088d54679bcfcd9d05333cea8, type: 3}
+  - defId: amcaphe_2x1
+    sprite: {fileID: 21300000, guid: 312626ae1c8f4616834115e973ad10a0, type: 3}
+  - defId: goicaphe_1x1
+    sprite: {fileID: 21300000, guid: 2498e76239bf4e8c81b6f12faf98e136, type: 3}
+  - defId: chongbatmen_3x1
+    sprite: {fileID: 21300000, guid: 36b9525f167949a584de3cb2b8f422f1, type: 3}
   - defId: noithit_3x3
     sprite: {fileID: 21300000, guid: 4f542b5ee1e18a24da4619a98dc0ed3a, type: 3}
   - defId: noidau_3x3
@@ -75,14 +93,27 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 671ab847d0458854ba4de5675a341144, type: 3}
   - defId: noithitcachuaot_3x3
     sprite: {fileID: 21300000, guid: e8c3cc6277041f24aa46e075afd1930d, type: 3}
+  - defId: chaobanhngo_2x2
+    sprite: {fileID: 21300000, guid: 79c4ab0096bc40a993831bf1ad69e096, type: 3}
+  - defId: banhngophetbo_2x2
+    sprite: {fileID: 21300000, guid: 163e7d9115b047aa833cb4dfe599004a, type: 3}
+  - defId: xienkeodeo_2x1
+    sprite: {fileID: 21300000, guid: 0c4f21a3bea84c2eade8f0fc22d91d6a, type: 3}
+  - defId: smores_2x1
+    sprite: {fileID: 21300000, guid: a377341098e14900a102077f5fcbee9c, type: 3}
+  - defId: amcapheday_2x1
+    sprite: {fileID: 21300000, guid: 6a5f22359fda4edcb2e6319c86ce2be8, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
+  - {fileID: 21300000, guid: d56e3fcc100140aca3f51ff62c553a9c, type: 3}
   - {fileID: 21300000, guid: 76021e6ce60c8064792d7923de86bccb, type: 3}
   - {fileID: 21300000, guid: 02760314978478046b3fc86f0d6c4bb6, type: 3}
   - {fileID: 21300000, guid: 9bd7f106c75dcdd4aa4f790be21355fe, type: 3}
   - {fileID: 21300000, guid: 8ac3f3d1dfe6e2f47ae1160d7d6a04c4, type: 3}
   - {fileID: 21300000, guid: 095103ffda577dd4287e422915d2005b, type: 3}
   - {fileID: 21300000, guid: 678f5cd2a5e911145afbde714fb8ada0, type: 3}
+  - {fileID: 21300000, guid: 4f0d9a76c17e45c0a050a86fcc512396, type: 3}
+  - {fileID: 21300000, guid: 3dac0347f7164759a960f6fc21b1cbde, type: 3}
   winDecorFixed: []
   winDecorScale: 1
   slotSprite: {fileID: 0}
