@@ -67,8 +67,27 @@ public class PuzzleBoardView : MonoBehaviour
         }
     }
 
+    const string FrameSpritePath = "Board/cell_frame";
+    static Sprite frameSprite;
+    static bool frameLoaded;
+
+    /// <summary>Khung ô dùng chung cho lưới bảng ở mọi chapter (Resources/Board/cell_frame, bản khung_o chuẩn).</summary>
+    static Sprite FrameSprite
+    {
+        get
+        {
+            if (!frameLoaded) { frameSprite = Resources.Load<Sprite>(FrameSpritePath); frameLoaded = true; }
+            return frameSprite;
+        }
+    }
+
+    [Tooltip("Mọi lưới dùng chung khung ô Resources/Board/cell_frame. Tắt = mỗi level dùng khung_o riêng hoặc ô bo góc mặc định")]
+    public bool useSharedCellFrame = true;
+
+    Sprite SharedFrame => useSharedCellFrame ? FrameSprite : null;
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void ResetSlotSprite() { slotSprite = null; slotLoaded = false; }
+    static void ResetSlotSprite() { slotSprite = null; slotLoaded = false; frameSprite = null; frameLoaded = false; }
     public Color validColor = new Color(0.45f, 0.9f, 0.45f, 0.55f);
     public Color invalidColor = new Color(0.95f, 0.35f, 0.35f, 0.55f);
 
@@ -346,9 +365,8 @@ public class PuzzleBoardView : MonoBehaviour
             go.transform.position = CellCenter(g.Id, new Cell(x, y));
             var sr = go.AddComponent<SpriteRenderer>();
             var slot = SlotSprite;
-            var custom = Art != null ? Art.slotSprite : null;   // level có ảnh ô riêng (khung_o)
             sr.sprite = GridCellSprite;
-            sr.color = custom != null ? Color.white : slot != null ? slotColor : cellColor;
+            sr.color = UsesFrameSprite ? Color.white : slot != null ? slotColor : cellColor;
             sr.sortingOrder = -40;
             FitSprite(sr, GridCellSize);
             if (!g.IsInventory) slotCells[(g.Id, new Cell(x, y))] = (sr, sr.color.a);
@@ -807,18 +825,22 @@ public class PuzzleBoardView : MonoBehaviour
         }
     }
 
-    /// <summary>Sprite ô của lưới bảng: ảnh ô riêng của level (khung_o) > ô bo góc mặc định > ô vuông cũ.</summary>
+    /// <summary>Sprite ô của lưới bảng: khung chung (cell_frame) > ảnh ô riêng của level (khung_o) > ô bo góc mặc định > ô vuông cũ.</summary>
     Sprite GridCellSprite
     {
         get
         {
+            if (SharedFrame != null) return SharedFrame;
             var custom = Art != null ? Art.slotSprite : null;
             return custom != null ? custom : SlotSprite != null ? SlotSprite : cellSprite;
         }
     }
 
+    /// <summary>Ô đang dùng ảnh khung (khung chung hoặc khung_o của level): vẽ màu gốc, cỡ phủ cả khe.</summary>
+    bool UsesFrameSprite => SharedFrame != null || (Art != null && Art.slotSprite != null);
+
     /// <summary>Cỡ ô của lưới bảng, khớp với sprite ở GridCellSprite.</summary>
-    float GridCellSize => Art != null && Art.slotSprite != null ? cellSize + cellGap * 0.5f
+    float GridCellSize => UsesFrameSprite ? cellSize + cellGap * 0.5f
         : SlotSprite != null ? cellSize * (1f - slotInset * 2f) : cellSize;
 
     /// <summary>Ô gợi ý chỗ thả (bóng dưới món đang kéo): cùng sprite, cùng cỡ với ô lưới của vali, chỉ khác màu.</summary>
