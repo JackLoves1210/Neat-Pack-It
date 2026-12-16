@@ -305,13 +305,16 @@ public static partial class GameBuilder
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(15f, 0f) },
         },
-        // hopquabanbe02 884x964: 2 ngăn dọc; Grid_1 3x5 ngăn trái (rộng hơn), Grid_2 2x5 ngăn phải, ô 136 px.
         ["gift-b"] = new LayoutOverride
         {
+            // hopquabanbe02 1525x1649 (vẽ lại style Ch1 2026-12-16, Level 50): ngăn trái 3x5 x 139..859, phải 2x5 x 905..1385, y 162..1362 (từ đỉnh), ô 240 px.
+            // hopquabanbe02_top 1525x287 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+            containerName = "hopquabanbe02",
             containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 136f,
-            cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-150f, 39f), ["Grid_2"] = new Vector2(233f, 39f) },
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.1f,
+            grids = { ["Grid_1"] = new Vector2(-263.5f, 62.5f), ["Grid_2"] = new Vector2(382.5f, 62.5f) },
         },
         // hopquatotinh03 829x938: ngăn trên 731x320 = Grid_1 5x2, ngăn dưới 731x477 = Grid_2 5x3, ô 146 px.
         ["gift-c"] = new LayoutOverride
@@ -321,13 +324,16 @@ public static partial class GameBuilder
             cellSize = 1.0f,
             grids = { ["Grid_1"] = new Vector2(-3.5f, 267f), ["Grid_2"] = new Vector2(-3.5f, -179f) },
         },
-        // hopquasinhnhat05 1032x909: 2 ngăn bằng nhau 3x5, ô 123 px.
         ["gift-a"] = new LayoutOverride
         {
+            // hopquasinhnhat05 1803x1767 (vẽ lại style Ch1 2026-12-16, Level 49): ngăn trái x 158..878, phải x 926..1646, y 200..1400 (từ đỉnh), ô 240 px.
+            // hopquasinhnhat05_top 1803x367 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô.
+            containerName = "hopquasinhnhat05",
             containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 123f,
+            itemScale = 1.07f,
+            cellPx = 240f,
             cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-216.5f, 22.5f), ["Grid_2"] = new Vector2(215.5f, 23f) },
+            grids = { ["Grid_1"] = new Vector2(-383.5f, 83.5f), ["Grid_2"] = new Vector2(384.5f, 83.5f) },
         },
         // thefridge-a: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).
         // thefridge-b: chuyển sang GameBuilder.Layouts.B.cs (reskin Neat Pack, 2026-12-15).

@@ -1993,16 +1993,17 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 6 món lên bảng: `cocnuoc_2x2`[4], `gaubongtotnghiep_2x3`[6], `hopdungbutdong01_2x1`[2], `lodungsao01_1x2`[2], `sotay01_2x2`[4], `tagchucmung_1x2`[2] — 20/20 ô (khít)
 
 ## L102 · gift-b — "Lavender Stationery Box" (Gift Box)
-- **Bảng:** 25 ô — Grid_1 3x5; Grid_2 2x5
-- **Khay 7x5:** `lonennho01_1x1`[1], `hopdungmo01_3x2`[6], `naphopdungmo01_3x2`[6], `cothomphong_1x2`[2], `binhgiunhiet_2x3`[6], `donghobaothuc_2x2`[4], `bangdeongu_2x1`[2], `hoakho_1x3`[3], `giayep_1x3`[3]  → tổng 33 ô
-- **Công thức (3/3 dùng được):**
-  1. `cothomphong_1x2`[2] → `hopdungmo01_3x2`[6] ⇒ `hopdungcothom02_3x2`[6]  _[hopdungcothom0203 Visual]_
-  2. `hoakho_1x3`[3] → `giayep_1x3`[3] ⇒ `hoaep_1x3`[3]  _[hoaep Visual]_
-  3. `naphopdungmo01_3x2`[6] → `hopdungcothom02_3x2`[6] ⇒ `hopdungdong01_3x2`[6]  _[hopdungdong01 Visual]_
-- **Lời giải (2 lần ghép, 6 trạng thái khả dĩ):**
-  1. #1: kéo `cothomphong_1x2` lên `hopdungmo01_3x2`
-  2. #3: kéo `naphopdungmo01_3x2` lên `hopdungcothom02_3x2`
-  → còn 7 món lên bảng: `bangdeongu_2x1`[2], `binhgiunhiet_2x3`[6], `donghobaothuc_2x2`[4], `giayep_1x3`[3], `hoakho_1x3`[3], `hopdungdong01_3x2`[6], `lonennho01_1x1`[1] — 25/25 ô (khít)
+- **Bảng:** 25 ô — Grid_1 3x5, Grid_2 2x5 (hộp quà lavender 2 ngăn)
+- **Khay 8x5:** `cothomphong_1x2`[2], `hopdungmo01_3x2`[6], `naphopdungmo01_3x2`[6], `hoakho_1x3`[3], `giayep_1x3`[3], `donghobaothuc_2x2`[4], `pin_1x1`[1], `bangdeongu_2x1`[2], `lonennho01_1x1`[1], `sotay_2x2`[4], `nhandan_1x1`[1], `hopbuttrong_1x2`[2], `butmau_1x1`[1], `giawashi_2x1`[2], `cuonwashi_1x1`[1], `cucgom_1x1`[1]  → tổng 40 ô
+- **Công thức (7, một chiều, Level 50 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `cothomphong_1x2` → `hopdungmo01_3x2` ⇒ `hopdungcothom02_3x2`; `naphopdungmo01_3x2` → ⇒ `hopdungdong01_3x2`
+  2. `hoakho_1x3` → `giayep_1x3` ⇒ `hoaep_1x3`
+  3. `pin_1x1` → `donghobaothuc_2x2` ⇒ `donghochay_2x2`
+  4. `nhandan_1x1` → `sotay_2x2` ⇒ `sotaytrangtri_2x2`
+  5. `butmau_1x1` → `hopbuttrong_1x2` ⇒ `hopbutday_1x2`
+  6. `cuonwashi_1x1` → `giawashi_2x1` ⇒ `giawashiday_2x1`
+- **Lời giải (7 lần ghép, 16 bước)**
+  → 9 món lên bảng: `hopdungdong01_3x2`, `hoaep_1x3`, `donghochay_2x2`, `bangdeongu_2x1` (ngăn trái); `sotaytrangtri_2x2`, `giawashiday_2x1`, `hopbutday_1x2`, `lonennho01_1x1`, `cucgom_1x1` (ngăn phải) — 25/25 ô (khít)
 
 ## L103 · gift-c — "Romantic Present" (Gift Box)
 - **Bảng:** 25 ô — Grid_1 5x2; Grid_2 5x3
@@ -2020,16 +2021,17 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 4 món lên bảng: `bohoa02_3x3`[9], `hopdungnen_2x2`[4], `sonmoi03_2x1`[2], `thutay_3x2`[6] — 21/25 ô (dư 4)
 
 ## L104 · gift-a — "Birthday Gift" (Gift Box)
-- **Bảng:** 30 ô — Grid_1 3x5; Grid_2 3x5
-- **Khay 7x5:** `mayanhvuonginstax_2x2`[4], `quatcamtay_1x2`[2], `casetainghemo_1x1`[1], `tainghetrai_1x1`[1], `tainghephai_1x1`[1], `dedenngumattrang_2x2`[4], `dennguhinhmattrang_2x2`[4], `thubongtraitim_2x2`[4], `thanhkeodeodai_1x3`[3], `goibanhgau_2x2`[4], `mockhoa_1x2`[2]  → tổng 30 ô
-- **Công thức (5/5 dùng được):**
-  1. `dennguhinhmattrang_2x2`[4] → `dedenngumattrang_2x2`[4] ⇒ `denngu01_2x2`[4]  _[denngu Visual]_
-  2. `tainghetrai_1x1`[1] → `casetainghemo_1x1`[1] ⇒ `casetainghemotrai_1x1`[1]
-  3. `tainghephai_1x1`[1] → `casetainghemo_1x1`[1] ⇒ `casetainghemophai_1x1`[1]
-  4. `tainghephai_1x1`[1] → `casetainghemotrai_1x1`[1] ⇒ `casetainghedong_1x1`[1]  _[casetainghedong Visual]_
-  5. `tainghetrai_1x1`[1] → `casetainghemophai_1x1`[1] ⇒ `casetainghedong_1x1`[1]  _[casetainghedong Visual]_
-- **Lời giải (0 lần ghép, 10 trạng thái khả dĩ):**
-  → còn 11 món lên bảng: `casetainghemo_1x1`[1], `dedenngumattrang_2x2`[4], `dennguhinhmattrang_2x2`[4], `goibanhgau_2x2`[4], `mayanhvuonginstax_2x2`[4], `mockhoa_1x2`[2], `quatcamtay_1x2`[2], `tainghephai_1x1`[1], `tainghetrai_1x1`[1], `thanhkeodeodai_1x3`[3], `thubongtraitim_2x2`[4] — 30/30 ô (khít)
+- **Bảng:** 30 ô — Grid_1 3x5, Grid_2 3x5 (hộp quà 2 ngăn)
+- **Khay 8x6:** `dennguhinhmattrang_2x2`[4], `dedenngumattrang_2x2`[4], `casetainghemo_1x1`[1], `tainghetrai_1x1`[1], `tainghephai_1x1`[1], `mayanhvuonginstax_2x2`[4], `phiminstax_1x1`[1], `thubongtraitim_2x2`[4], `noco_1x1`[1], `phongbi_2x1`[2], `thiepchucmung_1x1`[1], `hopbanhmo_2x2`[4], `cupcake_1x1`[1], `nensinhnhat_1x1`[1], `hubanhquy_1x2`[2], `thanhkeodeodai_1x3`[3], `quatcamtay_1x2`[2], `mockhoa_1x2`[2], `hopkeptoc_2x1`[2]  → tổng 41 ô
+- **Công thức (10, một chiều, Level 49 Chương 9, reskin Neat Pack 2026-12-16):**
+  1. `dennguhinhmattrang_2x2` → `dedenngumattrang_2x2` ⇒ `denngu01_2x2`
+  2. Tai nghe trái/phải vào `casetainghemo_1x1` theo thứ tự tuỳ ý (4 luật) ⇒ `casetainghedong_1x1`
+  3. `phiminstax_1x1` → `mayanhvuonginstax_2x2` ⇒ `mayanhcophim_2x2`
+  4. `noco_1x1` → `thubongtraitim_2x2` ⇒ `thubongcono_2x2`
+  5. `thiepchucmung_1x1` → `phongbi_2x1` ⇒ `phongbicothiep_2x1`
+  6. `cupcake_1x1` → `hopbanhmo_2x2` ⇒ `hopcupcake_2x2`; `nensinhnhat_1x1` → `hopcupcake_2x2` ⇒ `hopcupcakenen_2x2`
+- **Lời giải (8 lần ghép, 19 bước)**
+  → 11 món lên bảng: `denngu01_2x2`, `casetainghedong_1x1`, `mayanhcophim_2x2`, `thubongcono_2x2`, `phongbicothiep_2x1`, `hopcupcakenen_2x2`, `hubanhquy_1x2`, `thanhkeodeodai_1x3`, `quatcamtay_1x2`, `mockhoa_1x2`, `hopkeptoc_2x1` — 30/30 ô (khít)
 
 ## L105 · thefridge-a — "Cozy Fridge" (The Fridge)
 - **Bảng:** 20 ô — Grid_1 4x2; Grid_2 4x2; Grid_3 4x1

@@ -96,3 +96,6 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 10:38 | a409aee2 | 0 | L99=win L103=win | 0/0 | Tools/out/playtest_20261216_1038_*.png | Sau khi bỏ chapter Event Gift (GD): Picnic Seasons đầu = Level 99, Jobs Kit đầu = Level 103 |
 | 2026-12-16 12:03 | 91e93fb7 | 0 | L44=win | 0/0 | Tools/out/playtest_20261216_1203_*.png | L012 Grand Grill Party: công thức mới 9 ghép, bát sốt 3 lượt, vỉ 6x3 |
 | 2026-12-16 12:10 | 91e93fb7 | 0 | L46=win L44=win | 0/0 | Tools/out/playtest_20261216_1210_*.png | L011 Hearty Skewers: công thức mới 10 ghép, bếp 4x4; L012 kiểm lại sau khi đổi trái dừa |
+| 2026-12-16 13:45 | 7ecbc06b | 0 | L49=win | 0/0 | Tools/out/playtest_20261216_1345_*.png | L104 Birthday Gift: reskin bỏ chữ/nhãn hiệu, 8 ghép, hộp 2 ngăn 3x5 |
+| 2026-12-16 14:06 | 7ecbc06b | 0 | L50=win | 0/0 | Tools/out/playtest_20261216_1406_*.png | L102 Lavender Stationery Box: reskin lavender, 7 ghép, hộp 3x5 + 2x5 |
+| 2026-12-16 14:24 | 7ecbc06b | 0 | L49=win L50=win | 0/0 | Tools/out/playtest_20261216_1424_*.png | L104, L102 vẽ lại style Ch1 (viền cacao), hộp mới + _top + khung_o |
