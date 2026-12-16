@@ -47,18 +47,14 @@ MonoBehaviour:
     title: The Fridge
     firstIndex: 36
     count: 6
-  - id: campcook
-    title: Camp Cook
+  - id: grillcamp
+    title: Grill & Camp
     firstIndex: 42
-    count: 4
-  - id: gift
+    count: 6
+  - id: giftbox
     title: Gift Box
-    firstIndex: 46
-    count: 4
-  - id: grill
-    title: Grill
-    firstIndex: 50
-    count: 4
+    firstIndex: 48
+    count: 6
   - id: cozycorners
     title: Cozy Corners
     firstIndex: 54
@@ -71,107 +67,79 @@ MonoBehaviour:
     title: Farm Product
     firstIndex: 63
     count: 4
-  - id: journal
-    title: Journal
+  - id: studydesk
+    title: Study Desk
     firstIndex: 67
-    count: 3
+    count: 6
   - id: sushi
     title: Sushi
-    firstIndex: 70
+    firstIndex: 73
     count: 4
   - id: garden
     title: Garden
-    firstIndex: 74
+    firstIndex: 77
     count: 4
-  - id: desk
-    title: Desk Decor
-    firstIndex: 78
-    count: 4
-  - id: eventbox
-    title: Event Box
-    firstIndex: 82
-    count: 4
-  - id: afternoonbreak
-    title: Afternoon Break
-    firstIndex: 86
-    count: 4
-  - id: roomcabinet2
-    title: Family Room
-    firstIndex: 90
-    count: 4
+  - id: teatime
+    title: Tea Time
+    firstIndex: 81
+    count: 6
+  - id: homecabinets
+    title: Home Cabinets
+    firstIndex: 87
+    count: 6
   - id: westernfood
     title: Western Food
-    firstIndex: 94
+    firstIndex: 93
     count: 4
   - id: picnic2
     title: Picnic Seasons
-    firstIndex: 98
-    count: 4
+    firstIndex: 97
+    count: 6
   - id: jobskit
     title: Jobs Kit
-    firstIndex: 102
+    firstIndex: 103
     count: 4
-  - id: brunch
-    title: Brunch Meal
-    firstIndex: 106
-    count: 4
-  - id: roomcabinet1
-    title: Kitchen Cabinet
-    firstIndex: 110
-    count: 4
-  - id: fastfood2
-    title: Snack Fiesta
-    firstIndex: 114
-    count: 4
+  - id: breakfast
+    title: Breakfast & Brunch
+    firstIndex: 107
+    count: 6
+  - id: fastfood
+    title: Fast Food
+    firstIndex: 113
+    count: 6
   - id: packagedelivery
     title: Package Delivery
-    firstIndex: 118
-    count: 5
+    firstIndex: 119
+    count: 6
   - id: festival
     title: Festival
-    firstIndex: 123
-    count: 4
+    firstIndex: 125
+    count: 6
   - id: foodinthedish
     title: Food in the Dish
-    firstIndex: 127
-    count: 5
+    firstIndex: 131
+    count: 6
   - id: sweetbox
     title: Sweet Box
-    firstIndex: 132
-    count: 5
-  - id: drawingspace
-    title: Drawing Space
     firstIndex: 137
-    count: 4
-  - id: breakfastfam
-    title: Breakfast Family
-    firstIndex: 141
-    count: 4
+    count: 6
+  - id: artstudio
+    title: Art Studio
+    firstIndex: 143
+    count: 6
   - id: lunch
     title: Lunch
-    firstIndex: 145
+    firstIndex: 149
     count: 6
-  - id: painting
-    title: Painting
-    firstIndex: 151
-    count: 4
-  - id: teabreak
-    title: Tea Break
-    firstIndex: 155
-    count: 4
-  - id: fastfood1
-    title: Fast Food
-    firstIndex: 159
-    count: 4
   - id: workshopspace
     title: Workshop Space
-    firstIndex: 163
-    count: 4
+    firstIndex: 155
+    count: 6
   - id: noodle
     title: Noodle
-    firstIndex: 167
-    count: 4
-  playOrder: 00000000030000000100000015000000160000001700000004000000050000000700000006000000a9000000aa000000a1000000a2000000a3000000a4000000ab000000ac0000001400000010000000020000001100000012000000130000006c0000006d000000ad0000006f0000006e000000ae0000009d0000009f000000af0000009e000000b0000000a0000000680000006b0000006a00000069000000b1000000b20000007c0000007d0000007e0000007f00000067000000650000006600000064000000080000000b0000000a000000090000001e0000001c0000001d0000001f000000340000003500000037000000360000009300000020000000230000002100000022000000900000008f00000091000000440000004600000047000000450000005d0000005c0000005e0000005f00000059000000580000005a0000005b000000420000004100000040000000430000007b000000790000007a00000078000000290000002b0000002a000000280000004b0000004a0000004800000049000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000740000002600000027000000250000002400000084000000850000008700000086000000990000009a000000980000009c0000009b000000880000008a000000890000008b0000008e0000003e0000008d0000003d0000008c0000003f0000000e0000000c0000000d0000000f0000001a000000180000001b0000001900000053000000510000005000000052000000720000003c0000007000000073000000920000007100000054000000550000005600000057000000310000003300000032000000300000004d0000004e0000004c0000004f0000003b0000003a000000380000003900000097000000940000009500000096000000
+    firstIndex: 161
+    count: 5
+  playOrder: 00000000030000000100000015000000160000001700000004000000050000000700000006000000a9000000aa000000a1000000a2000000a3000000a4000000ab000000ac0000001400000010000000020000001100000012000000130000006c0000006d000000ad0000006f0000006e000000ae0000009d0000009f000000af0000009e000000b0000000a0000000680000006b0000006a00000069000000b1000000b20000007c0000000b0000007d0000000a0000007e0000007f0000006700000065000000420000004100000040000000640000001e0000001c0000001d0000001f000000340000003500000037000000360000009300000020000000230000002100000022000000900000008f00000059000000580000005a00000091000000440000004600000047000000450000005d0000005c0000005e0000005f000000790000007a0000007800000031000000330000003200000026000000290000002b0000002a00000028000000250000004b0000004a00000048000000490000000800000009000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000510000005000000052000000840000008500000087000000860000004d0000004e000000990000009a000000980000009c0000009b0000004c000000880000008a0000008900000066000000430000008b0000008e0000003e0000008d000000740000003d0000008c0000003f0000007b0000000e0000000c0000000d0000000f0000001a0000001800000054000000550000005600000019000000720000003c000000700000007300000092000000710000003b0000003a0000001b0000003800000057000000390000005300000097000000940000009500000096000000
   levelInfos:
   - stageId: suitcase-a
     title: Weekend Escape
@@ -1285,10 +1253,10 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 90583d5d9f39d25418a5c5954aa45148, type: 3}
   - {fileID: 4900000, guid: 54a5a71150e165147b7ff679022c9120, type: 3}
   - {fileID: 4900000, guid: 97a35a15607da3d4ea178245a34e104d, type: 3}
-  - {fileID: 4900000, guid: 9238b60cf51133f4989af026b12e2b00, type: 3}
+  - {fileID: 0}
   - {fileID: 4900000, guid: 1d1935e10f999a94fa6e50077a91b088, type: 3}
   - {fileID: 4900000, guid: 5bfdbc3dbafc3734799d0faec87feeb3, type: 3}
-  - {fileID: 4900000, guid: 6c435e4c15fd8574cb8965065ca7c61e, type: 3}
+  - {fileID: 0}
   - {fileID: 4900000, guid: 3e3be899800eedc4388705b710e9f099, type: 3}
   - {fileID: 4900000, guid: 351759bd0eee72340b54debe4f727072, type: 3}
   - {fileID: 4900000, guid: ad2f37f44a88a384baf7bdb30565aa89, type: 3}
@@ -1297,7 +1265,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 04b98bf3e4428cc4dbf22177d9c23bda, type: 3}
   - {fileID: 4900000, guid: c571bd0530bb1fc42872c1d10e3c9cc5, type: 3}
   - {fileID: 4900000, guid: 0f09ad6f06614fa4e89b8b4ca111cead, type: 3}
-  - {fileID: 4900000, guid: d810e9568b0f7694eb3ccb5d0964ea55, type: 3}
+  - {fileID: 0}
   - {fileID: 4900000, guid: 95b00bfc2ee31fc40b7daa48de56d557, type: 3}
   - {fileID: 4900000, guid: 53617a0c1ccfce942a3e353865bd1871, type: 3}
   - {fileID: 4900000, guid: 3c56aebe3252ad3498469b525e458a7a, type: 3}
@@ -1328,7 +1296,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: a1839528c9f315c438737dfbcebcd180, type: 3}
   - {fileID: 4900000, guid: 03d1ab4d5e026004c9be4166c97788b0, type: 3}
   - {fileID: 4900000, guid: fba2e4c241845e34f986b1a15c1465e0, type: 3}
-  - {fileID: 4900000, guid: 53a9308d5715efe44a3f7de1f46b3c2e, type: 3}
+  - {fileID: 0}
   - {fileID: 4900000, guid: 099c7b843d3801545a6de2737a868b14, type: 3}
   - {fileID: 4900000, guid: 179b1ce7bf87a884ab43c7b486654309, type: 3}
   - {fileID: 4900000, guid: f3c68acbf8bb08f4fbdfe26fea2eec8b, type: 3}
@@ -1340,7 +1308,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 70e087825fd7d9748b3748f4aac3c07e, type: 3}
   - {fileID: 4900000, guid: 9926e641719768b4089485145ddc0a2a, type: 3}
   - {fileID: 4900000, guid: 5c75405012a797e4fa43871162da3aa7, type: 3}
-  - {fileID: 4900000, guid: 5b747e88647896f4b885247681fb1a05, type: 3}
+  - {fileID: 0}
   - {fileID: 4900000, guid: 5fa5930a8ee777347a5f8d3daeffc98c, type: 3}
   - {fileID: 4900000, guid: 97b5febcf7633164c8c7321baa063224, type: 3}
   - {fileID: 4900000, guid: 2bdfdb71df66c7d43b9b9d784b795a9e, type: 3}
@@ -1465,10 +1433,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9330f2b0bd800914eb3ee47e3bf22e03, type: 2}
   - {fileID: 11400000, guid: 45ce080a1c729ad4ebfc98bd1e324acf, type: 2}
   - {fileID: 11400000, guid: f767ca0c85bd2424dbed23df97f704f5, type: 2}
-  - {fileID: 11400000, guid: e399062e73e30f1459084d18837dd3b5, type: 2}
+  - {fileID: 0}
   - {fileID: 11400000, guid: f1c857c9f66b1604294e24b852f4482f, type: 2}
   - {fileID: 11400000, guid: 20bfcb5ae04d80c4290a01b60fda0438, type: 2}
-  - {fileID: 11400000, guid: 09d7eaa455b2f0c4ba2e63593154b8b9, type: 2}
+  - {fileID: 0}
   - {fileID: 11400000, guid: a7257ed1c1a9e63439c7047fe4af0ba5, type: 2}
   - {fileID: 11400000, guid: 2d1a2254c414cf3498c3bb1881e85cf3, type: 2}
   - {fileID: 11400000, guid: 3b0db92ec191a854191fa0d54154078b, type: 2}
@@ -1477,7 +1445,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5f1589c2c254ee34f8e63b49bebb2f13, type: 2}
   - {fileID: 11400000, guid: e732165d8c1dc704d9fbc09999174a77, type: 2}
   - {fileID: 11400000, guid: 0b7f72bce1d67334c8f14d5a04534723, type: 2}
-  - {fileID: 11400000, guid: 1a270988021e74940b4e1d74a1861c2f, type: 2}
+  - {fileID: 0}
   - {fileID: 11400000, guid: de5f1776d9d863f4395011b361967894, type: 2}
   - {fileID: 11400000, guid: 3987603251511b341a07fe62a1a0ff23, type: 2}
   - {fileID: 11400000, guid: d6996b3085c26624bbeb82c49631c244, type: 2}
@@ -1508,7 +1476,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5c53498ff599e6c4c8e5094538b5e796, type: 2}
   - {fileID: 11400000, guid: d3f8404dddb778640a41309795665112, type: 2}
   - {fileID: 11400000, guid: 88b11634bfbe3ae4bbbe28e2b63b5a30, type: 2}
-  - {fileID: 11400000, guid: cbc907faeaf34934bbf070aa88a0c679, type: 2}
+  - {fileID: 0}
   - {fileID: 11400000, guid: 30bc7b68179272547a2260cc7da8678d, type: 2}
   - {fileID: 11400000, guid: 26ceb06c979700842afdf0621a893167, type: 2}
   - {fileID: 11400000, guid: 03aa5743a3ffb874392fe17781430165, type: 2}
@@ -1520,7 +1488,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 49ffc0c70c8659345af60b769c78416c, type: 2}
   - {fileID: 11400000, guid: 736aa32facbeef84dbe1ab5cf21c8835, type: 2}
   - {fileID: 11400000, guid: f003dd9c9beb5b64aab2cd19514afd32, type: 2}
-  - {fileID: 11400000, guid: 48d5b99b2c0824347bc19fc7314b25ec, type: 2}
+  - {fileID: 0}
   - {fileID: 11400000, guid: 7db1d848d911639418469c8129de5c45, type: 2}
   - {fileID: 11400000, guid: ac7d42dd12d13134cac2c4db86eae448, type: 2}
   - {fileID: 11400000, guid: 078cb6e60327ba546800a08532acb014, type: 2}
