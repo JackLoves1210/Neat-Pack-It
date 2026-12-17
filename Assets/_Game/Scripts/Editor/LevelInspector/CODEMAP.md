@@ -49,6 +49,7 @@ Ngày đối chiếu, repo chỉ có bản **chỉ xem** (`LevelInspectorData.cs
 | Khung cửa sổ, menu, phím tắt | `Win.cs` → `Open`, `CreateGUI`, `OnKeyDown` |
 | Danh sách level, tìm kiếm | `Win.cs` → `BuildSidebar`, `RebuildRows`; `Data.cs` → `LevelCatalog.Load` |
 | Header, nút hành động, hàng Tên/Độ khó/Thời gian | `Win.cs` → `BuildHeader`, `BuildInfoRow` |
+| Nút "Copy info" (1 dòng TSV dán Sheet: cột như `levels_info.md`, công thức mỗi cái một dòng trong ô có dấu `"`) | `Win.cs` → `CopyInfo` |
 | Ô số liệu, 4 tab, khung lỗi | `Win.cs` → `BuildStats`, `RenderBody` (giữ cuộn) → `FillBody` (dựng stats/tab/nội dung), `AddIssues` |
 | Cuộn trang (header + stats + tab + nội dung cuộn chung) | `Win.cs` → `CreateGUI` (`mainScroll` bao `headerHost` + `bodyHost`); `content` chỉ là `VisualElement`, KHÔNG tự cuộn; `.li-main-scroll` |
 | Lưu, Undo, hỏi khi rời, giữ nháp qua compile | `Win.cs` → `Save`, `DoUndo`, `ConfirmLeave`, `StashDraft`; `LevelDraft.cs` |

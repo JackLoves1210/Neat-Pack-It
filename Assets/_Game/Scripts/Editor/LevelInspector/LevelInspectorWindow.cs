@@ -841,6 +841,7 @@ public partial class LevelInspectorWindow : EditorWindow
         var scene = Btn("Mở scene", scenePath, () => OpenScene(scenePath), "li-action");
         scene.SetEnabled(File.Exists(scenePath) && !EditorApplication.isPlayingOrWillChangePlaymode);
         actions.Add(scene);
+        actions.Add(Btn("Copy info", "Chép 1 dòng thông tin level (cột như levels_info.md) để dán vào Google Sheet", CopyInfo, "li-action"));
         actions.Add(Btn("Tải lại", "Đọc lại data từ đĩa (bỏ thay đổi chưa lưu nếu có)", ReloadFromDisk, "li-action"));
         actions.Add(Btn(editMode ? "Chế độ sửa: BẬT" : "Chế độ sửa: tắt", "Bật để thêm/sửa món, ảnh, công thức, lưới, lời giải", ToggleEditMode,
             editMode ? "li-action li-action--on" : "li-action"));
@@ -863,6 +864,41 @@ public partial class LevelInspectorWindow : EditorWindow
             header.Add(BuildInfoRow());
         }
         return header;
+    }
+
+    /// <summary>
+    /// Chép 1 dòng, các cột ngăn bằng Tab, dán thẳng vào Google Sheet:
+    /// Level, Tên level, Stage ID, File, Độ khó, Kích thước khung, Số ô khung, Khay, Số món ban đầu, Số lần ghép, Công thức ghép.
+    /// Công thức mỗi cái một dòng trong cùng một ô (ô được bọc dấu ") nên Sheet không tách thành nhiều hàng.
+    /// Lấy từ bản nháp hiện tại, nên có cả thay đổi chưa lưu.
+    /// </summary>
+    void CopyInfo()
+    {
+        if (details == null) return;
+        var d = details;
+        var e = d.Entry;
+        var vi = CultureInfo.GetCultureInfo("vi-VN");
+        Func<string, string> clean = s => (s ?? "").Replace("\t", " ").Replace("\r", " ").Replace("\n", " ").Trim();
+
+        string formulas = string.Join("\n", d.Model.rules.Select(LevelOps.FormulaText).ToArray());
+        string formulaCell = formulas.Length == 0 ? "" : "\"" + formulas.Replace("\"", "\"\"") + "\"";
+
+        var cols = new List<string>
+        {
+            e.GameNumber > 0 ? e.GameNumber.ToString() : "",
+            clean(e.Name),
+            clean(d.Model.stageId),
+            e.FileName,
+            e.Difficulty > 0 ? e.Difficulty.ToString("0.##", vi) : "",
+            string.Join(" + ", d.Boards.Select(g => $"{g.width}x{g.height}").ToArray()),
+            d.BoardCells.ToString(),
+            d.Tray != null ? $"{d.Tray.width}x{d.Tray.height}" : "",
+            d.Model.blocks.Length.ToString(),
+            d.MergeCount.ToString(),
+            formulaCell,
+        };
+        GUIUtility.systemCopyBuffer = string.Join("\t", cols.ToArray());
+        Notify("Đã copy info " + e.FileName + (draft != null && draft.Dirty ? " (gồm thay đổi chưa lưu)" : ""));
     }
 
     void ToggleEditMode()

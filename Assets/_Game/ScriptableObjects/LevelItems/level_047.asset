@@ -94,3 +94,93 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: bongyte_1x1
+    sprite: {fileID: 21300000, guid: 18ef55b0447c6a844ace6d940f23ff08, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gangtayytephai_2x2
+    sprite: {fileID: 21300000, guid: 927db80fc8ee7fd46906254ff3a10c71, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: gnagtayytetrai_2x2
+    sprite: {fileID: 21300000, guid: 8e7ec730dbaff7e4cb57da69807403f0, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: hopdungmaydo2_2x3
+    sprite: {fileID: 21300000, guid: debbd3e7818e36e479fc6494317b7a6b, type: 3}
+    scale: 0.95
+    scaleY: 0.95
+    offset: {x: 0, y: 0}
+  - defId: keoyte2_2x1
+    sprite: {fileID: 21300000, guid: e03b5b76a995b004e855ac0ec2a0d1cd, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: lorong_1x2
+    sprite: {fileID: 21300000, guid: fe715f1dcc6d4254b966043f85d12ad3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maydohuyetap2_2x2
+    sprite: {fileID: 21300000, guid: 07c4e69991e61494082ab1a1ca2f1eb9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: naplothuoc_1x1
+    sprite: {fileID: 21300000, guid: e1e0014d6d5cb534aae1cf1654d78d9e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhietkedientu_1x2
+    sprite: {fileID: 21300000, guid: b69c0ad3a161ac74392aacddd0c1abaa, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: ongtiemandrenaline_2x2
+    sprite: {fileID: 21300000, guid: 10265fe634216dd4c88c639375851255, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: tuichuomlanh_3x2
+    sprite: {fileID: 21300000, guid: dda89d4efee88364893f238196512bf3, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: tuizip_2x2
+    sprite: {fileID: 21300000, guid: 5c935038d719b7d4e84147a8245be605, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vienthuoc_1x1
+    sprite: {fileID: 21300000, guid: c688aaf71a5808d4e8a462cc8856e88b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lochuathuoc_1x2
+    sprite: {fileID: 21300000, guid: c4cc63d051cc4f94894a5cf372aa378c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopdungmaydodong2_2x2
+    sprite: {fileID: 21300000, guid: fcbe96fdafff0ae40a14a77b8be6f4e7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lochuathuocdongnap_1x2
+    sprite: {fileID: 21300000, guid: 7a5702325c02dd348b1cb9b0bd06c314, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuizipchuabong_2x2
+    sprite: {fileID: 21300000, guid: f3982138aae88144199d76b3629633d6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: doigangtayyte_2x2
+    sprite: {fileID: 21300000, guid: dfa251d1927bd2644b4638fb22da7fa1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
