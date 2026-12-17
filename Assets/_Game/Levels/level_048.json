@@ -41,84 +41,63 @@
     },
     {
       "id": "inventory",
-      "width": 7,
+      "width": 6,
       "height": 6,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "naplomaunuocdo_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "lomaunuocdomo_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "lomaunuocxanh_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "hopdungmauvang_3x2",
-      "width": 3,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "covenho_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "coveto_1x3",
-      "width": 1,
-      "height": 3,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "baytronmau_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "bangphamau_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "lonuocphamau_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "sovemo_4x2",
+      "id": "albumtranhmo_4x2",
       "width": 4,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieugiayvetay_2x2",
+      "id": "bayphamau_2x1",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocphamau_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "codet_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conhon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaydungmau_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomauxanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tranhsketch_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
@@ -139,35 +118,35 @@
       "usableTimes": 0
     },
     {
-      "id": "lomaunuocdo_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "hopdungmaudovang_3x2",
-      "width": 3,
+      "id": "khaymau_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopdungmauxanhvang_3x2",
-      "width": 3,
+      "id": "albumtranhdong_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopdungmaudoxanhvang_3x1",
+      "id": "khaydungmaufull_3x1",
       "width": 3,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "sovedong_2x2",
+      "id": "khaymaucomau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tranhdatomau_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
@@ -176,158 +155,128 @@
   ],
   "blocks": [
     {
-      "def": "naplomaunuocdo_1x1",
+      "def": "albumtranhmo_4x2",
       "grid": "inventory",
-      "x": 3,
-      "y": 1
-    },
-    {
-      "def": "lomaunuocdomo_1x1",
-      "grid": "inventory",
-      "x": 1,
+      "x": 0,
       "y": 0
     },
     {
-      "def": "lomaunuocxanh_1x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
-    },
-    {
-      "def": "hopdungmauvang_3x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 4
-    },
-    {
-      "def": "covenho_1x2",
+      "def": "bayphamau_2x1",
       "grid": "inventory",
       "x": 5,
-      "y": 2
-    },
-    {
-      "def": "coveto_1x3",
-      "grid": "inventory",
-      "x": 4,
-      "y": 1
-    },
-    {
-      "def": "baytronmau_1x2",
-      "grid": "inventory",
-      "x": 6,
-      "y": 2
-    },
-    {
-      "def": "bangphamau_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 2
-    },
-    {
-      "def": "lonuocphamau_1x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "sovemo_4x2",
-      "grid": "inventory",
-      "x": 0,
       "y": 4
     },
     {
-      "def": "nhieugiayvetay_2x2",
+      "def": "cocphamau_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "codet_1x3",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "conhon_1x2",
       "grid": "inventory",
       "x": 2,
+      "y": 3
+    },
+    {
+      "def": "khaydungmau_3x1",
+      "grid": "inventory",
+      "x": 0,
       "y": 2
+    },
+    {
+      "def": "lomauxanh_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "def": "tranhsketch_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
     },
     {
       "def": "tuypmauden_2x1",
       "grid": "inventory",
       "x": 1,
-      "y": 1
+      "y": 5
     },
     {
       "def": "tuypmautrang_2x1",
       "grid": "inventory",
-      "x": 5,
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "khaymau_2x2",
+      "grid": "inventory",
+      "x": 4,
       "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "naplomaunuocdo_1x1",
-        "lomaunuocdomo_1x1"
+        "lomauxanh_1x1",
+        "khaydungmau_3x1"
       ],
       "outputs": [
-        "lomaunuocdo_1x1"
+        "khaydungmaufull_3x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "lomaunuocdo_1x1",
-        "hopdungmauvang_3x2"
+        "khaydungmaufull_3x1",
+        "khaymau_2x2"
       ],
       "outputs": [
-        "hopdungmaudovang_3x2"
+        "khaymaucomau_2x2",
+        "khaydungmaufull_3x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "lomaunuocdo_1x1",
-        "hopdungmauxanhvang_3x2"
+        "khaymaucomau_2x2",
+        "tranhsketch_2x2"
       ],
       "outputs": [
-        "hopdungmaudoxanhvang_3x1"
+        "tranhdatomau_2x2",
+        "khaymaucomau_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "lomaunuocxanh_1x1",
-        "hopdungmauvang_3x2"
+        "tranhdatomau_2x2",
+        "albumtranhmo_4x2"
       ],
       "outputs": [
-        "hopdungmauxanhvang_3x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "lomaunuocxanh_1x1",
-        "hopdungmaudovang_3x2"
-      ],
-      "outputs": [
-        "hopdungmaudoxanhvang_3x1"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "nhieugiayvetay_2x2",
-        "sovemo_4x2"
-      ],
-      "outputs": [
-        "sovedong_2x2"
+        "albumtranhdong_2x2"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:naplomaunuocdo_1x1>lomaunuocdomo_1x1",
-    "combine:lomaunuocdo_1x1>hopdungmauvang_3x2",
-    "combine:lomaunuocxanh_1x1>hopdungmaudovang_3x2",
-    "combine:nhieugiayvetay_2x2>sovemo_4x2",
-    "place:hopdungmaudoxanhvang_3x1@Grid_2:0,2",
-    "place:covenho_1x2@Grid_2:0,0",
-    "place:coveto_1x3@Grid_1:0,0",
-    "place:baytronmau_1x2@Grid_3:0,0",
-    "place:bangphamau_2x2@Grid_2:1,0",
-    "place:lonuocphamau_1x2@Grid_6:0,0",
-    "place:sovedong_2x2@Grid_4:0,0",
+    "combine:lomauxanh_1x1>khaydungmau_3x1",
+    "combine:khaydungmaufull_3x1>khaymau_2x2",
+    "combine:khaymaucomau_2x2>tranhsketch_2x2",
+    "combine:tranhdatomau_2x2>albumtranhmo_4x2",
+    "place:albumtranhdong_2x2@Grid_2:0,1",
+    "place:khaymaucomau_2x2@Grid_4:0,0",
+    "place:codet_1x3@Grid_1:0,0",
+    "place:khaydungmaufull_3x1@Grid_2:0,0",
+    "place:bayphamau_2x1@Grid_2:2,1",
+    "place:cocphamau_1x2@Grid_3:0,0",
+    "place:conhon_1x2@Grid_6:0,0",
     "place:tuypmauden_2x1@Grid_5:0,1",
     "place:tuypmautrang_2x1@Grid_5:0,0"
   ]

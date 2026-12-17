@@ -104,3 +104,68 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: albumtranhmo_4x2
+    sprite: {fileID: 21300000, guid: 27ee8807d614ad549a87d3a6b6daf40c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bayphamau_2x1
+    sprite: {fileID: 21300000, guid: 20fa52217d72415448d4d00de35f2a70, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: cocphamau_1x2
+    sprite: {fileID: 21300000, guid: 3ee836343ac27ea4397316e888295006, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: codet_1x3
+    sprite: {fileID: 21300000, guid: e3dce79bb0659894f894f0b86f3a8783, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: conhon_1x2
+    sprite: {fileID: 21300000, guid: 821da4cee5f39184b8bdaa54f0ed86f3, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: khaydungmau_3x1
+    sprite: {fileID: 21300000, guid: 8c7f08c01bdafc44fa77ffffff2cf42a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lomauxanh_1x1
+    sprite: {fileID: 21300000, guid: 02ddcf2a94acba24dac0dde34f3f1e0a, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: tranhsketch_2x2
+    sprite: {fileID: 21300000, guid: 648db12bdf5306143845e7ae4aaab292, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaymau_2x2
+    sprite: {fileID: 21300000, guid: ff13469b8ecef5a4284c46354b66744e, type: 3}
+    scale: 1
+    scaleY: 1
+    offset: {x: 0, y: 0}
+  - defId: albumtranhdong_2x2
+    sprite: {fileID: 21300000, guid: e8d2bef83b23e754e8603a14c2ffb984, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydungmaufull_3x1
+    sprite: {fileID: 21300000, guid: 53ab48e0a77d8aa4e94e35a760bbf560, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaymaucomau_2x2
+    sprite: {fileID: 21300000, guid: 6164527a721c1bb4885c16020f715423, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tranhdatomau_2x2
+    sprite: {fileID: 21300000, guid: f6e327922eac87340b278fe4da70270e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
