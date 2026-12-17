@@ -86,7 +86,40 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f56642b5f91c84e48b39c9cf68b539ab, type: 3}
   - {fileID: 21300000, guid: b5f3bd292411350419fdcb6251939fb9, type: 3}
   - {fileID: 21300000, guid: 462a26531e0141f40be1d26be60cae8c, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: b3fdcea9fc2802b43836778e093a533e, type: 3}
+    pos: {x: -0.2959, y: 0.5837}
+    width: 0.1298
+    rotation: 0
+    front: 1
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: f56642b5f91c84e48b39c9cf68b539ab, type: 3}
+    pos: {x: -0.1539, y: 0.5837}
+    width: 0.0743
+    rotation: 0
+    front: 1
+    order: 1
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: b5f3bd292411350419fdcb6251939fb9, type: 3}
+    pos: {x: 0.007, y: 0.5837}
+    width: 0.1675
+    rotation: 0
+    front: 1
+    order: 2
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 462a26531e0141f40be1d26be60cae8c, type: 3}
+    pos: {x: 0.2458, y: 0.5551}
+    width: 0.23
+    rotation: 0
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 1
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

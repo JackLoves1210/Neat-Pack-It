@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "sprite": "Ending_19_5",
+      "x": -0.402,
+      "y": 0.71,
+      "width": 0.236,
+      "rotation": -7,
+      "front": true,
+      "order": 0
+    },
+    {
+      "sprite": "Ending_19_4",
+      "x": 0.405,
+      "y": 0.72,
+      "width": 0.232,
+      "rotation": 5,
+      "front": true,
+      "order": 1
+    },
+    {
+      "sprite": "Ending_19_2",
+      "x": 0.25,
+      "y": -0.635,
+      "width": 0.186,
+      "rotation": 0,
+      "front": true,
+      "order": 2
+    }
+  ]
+}

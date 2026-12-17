@@ -265,13 +265,13 @@ public static partial class GameBuilder
                 ["nhieucatimnuong_1x2"] = new Vector2(430f, 36f),
             },
         },
-        // vinuong1_dim: cùng khung với grill-a (823x594) -> 4x3 ô 143 px, tâm (-4, 46). Cà chua nướng (2x1) nằm sẵn ô (0..1, 2).
+        // vinuong1_dim 1350x1352 (vẽ lại 2026-12-16, Hearty Skewers): lòng vỉ 4x4 ô 240 px x 194..1154, y 90..1050 -> tâm (-1, 106).
         ["grill-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 143f,
-            grids = { ["Grid_1"] = new Vector2(-4f, 46f) },
-            decor = { ["caycachuanuong_2x1"] = new Vector2(-147f, 189f) },
+            containerCenter = new Vector2(0f, 2.3f),
+            cellPx = 240f,
+            cellSize = 1.5f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 106f) },
         },
         // vinuong4_on 1257x592 (than hồng): vỉ x 126..1131, y 21..559 -> 6x3 ô ~172 px, tâm (0, 6).
         ["grill-d"] = new LayoutOverride
@@ -578,7 +578,11 @@ public static partial class GameBuilder
             foreach (var kv in ov.underlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, -75, 0f));   // dưới đồ trang trí lúc thắng (-70)
             foreach (var kv in ov.decor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0f));
             foreach (var kv in ov.ghostDecor) layers.Add(("3_trang_tri", kv.Key, kv.Value, -45, 0.5f));
-            foreach (var kv in ov.overlays) layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, 0f));
+            foreach (var kv in ov.overlays)
+            {
+                float ghost = model.stageId == "asiahotpot-a" && kv.Key == "noilau" ? 0.5f : 0f;
+                layers.Add(("2_khung_chua", kv.Key, kv.Value, 40, ghost));
+            }
             string levelDir = art.container != null
                 ? Path.GetDirectoryName(Path.GetDirectoryName(AssetDatabase.GetAssetPath(art.container))).Replace('\\', '/')
                 : null;
@@ -647,6 +651,12 @@ public static partial class GameBuilder
     /// món treo thêm "swing" (độ đung đưa) và "hookX"/"hookY" (điểm móc trong ảnh, tỉ lệ từ góc dưới-trái; mặc định 0.5/0.95),
     /// toạ độ / bề rộng theo bề ngang thân hộp, gốc = tâm hộp. Không có file thì trả rỗng (dùng winDecor tự rải).
     /// </summary>
+    internal static Sprite LoadFixedDecorSprite(string dir, string name)
+    {
+        var sprite = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{FixedDecorDir}/{name}.png");
+        return sprite != null ? sprite : AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/4_trang_tri_khi_thang/{name}.png");
+    }
+
     static LevelArtSO.FixedDecor[] LoadFixedDecor(string dir)
     {
         string path = dir != null ? $"{dir}/{FixedDecorDir}/decor_layout.json" : null;
@@ -656,7 +666,7 @@ public static partial class GameBuilder
         if (file?.items != null)
             foreach (var it in file.items)
             {
-                var s = AssetDatabase.LoadAssetAtPath<Sprite>($"{dir}/{FixedDecorDir}/{it.sprite}.png");
+                var s = LoadFixedDecorSprite(dir, it.sprite);
                 if (s == null) { Debug.LogWarning($"[{GameInfo.Name}] {path}: thiếu sprite '{it.sprite}'"); continue; }
                 list.Add(new LevelArtSO.FixedDecor
                 {

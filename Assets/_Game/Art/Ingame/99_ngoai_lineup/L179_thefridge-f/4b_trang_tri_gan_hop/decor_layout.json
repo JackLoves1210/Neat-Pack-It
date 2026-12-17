@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sprite": "E_thefridge-f_01",
+      "x": -0.3322,
+      "y": 0.563,
+      "width": 0.2009,
+      "rotation": 0,
+      "front": true,
+      "order": 0
+    },
+    {
+      "sprite": "E_thefridge-f_02",
+      "x": -0.1101,
+      "y": 0.563,
+      "width": 0.1631,
+      "rotation": 0,
+      "front": true,
+      "order": 1
+    },
+    {
+      "sprite": "E_thefridge-f_03",
+      "x": 0.1264,
+      "y": 0.5623,
+      "width": 0.23,
+      "rotation": 0,
+      "front": true,
+      "order": 2
+    },
+    {
+      "sprite": "E_thefridge-f_04",
+      "x": 0.357,
+      "y": 0.563,
+      "width": 0.1512,
+      "rotation": 0,
+      "front": true,
+      "order": 3
+    }
+  ]
+}

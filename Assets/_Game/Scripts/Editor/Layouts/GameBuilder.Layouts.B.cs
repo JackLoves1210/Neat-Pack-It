@@ -254,51 +254,57 @@ public static partial class GameBuilder
                 ["Decor_7"] = new Vector3(540f, -300f, 0.55f),
             },
         },
-        // hopquaembe 842x814: hộp quà chấm bi, lòng ~620x550 px → lưới 6x5 ô 100 px. Bảng khít 30 ô nên 3 đồ trang trí
-        // gác lên mép hộp, ngoài lưới.
         ["eventbox-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 100f,
-            cellSize = 1.1f,
-            grids = { ["Grid_1"] = new Vector2(-11f, 32f) },
+            // hopquaembe 1726x1737 (vẽ lại style Ch1 2026-12-16, Level 53): lưới 6x5 ô 240 px x 142..1582, y 177..1377 (từ đỉnh) -> tâm (-1, 91.5).
+            // hopquaembe_top 1726x360 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô. Vịt, sao, khăn cuộn đứng ở hai góc trước hộp.
+            containerName = "hopquaembe",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-1f, 91.5f) },
             decor =
             {
-                ["Bag_62_02"] = new Vector3(-340f, 365f, 0.8f),
-                ["Decor_90"] = new Vector3(340f, 360f, 0.8f),
-                ["bag_62_01"] = new Vector3(390f, -330f, 0.8f),
+                ["Bag_62_02"] = new Vector3(-870f, -800f, 2.0f),
+                ["Decor_90"] = new Vector3(-610f, -930f, 1.5f),
+                ["bag_62_01"] = new Vector3(870f, -790f, 1.8f),
             },
         },
-        // hopquachucmung 1072x1082: hộp quà hồng có nơ, lòng ~866x685 px → lưới 5x4 ô 170 px. Bảng khít 20 ô:
-        // bó hoa (bohoa_1x2, chỉ là trang trí) và 2 đồ Bag_63 đặt ngoài hộp.
         ["eventbox-b"] = new LayoutOverride
         {
+            // hopquachucmung 1560x1527 (vẽ lại style Ch1 2026-12-16, Level 52): lưới 5x4 ô 240 px x 177..1377, y 185..1145 (từ đỉnh) -> tâm (-3, 98.5).
+            // hopquachucmung_top 1560x382 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô. Bag_63_* + bohoa đứng ở hai góc trước hộp (góc trên vướng nút HUD).
+            containerName = "hopquachucmung",
             containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 170f,
-            cellSize = 1.5f,
-            grids = { ["Grid_1"] = new Vector2(-1f, 102.5f) },
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.15f,
+            grids = { ["Grid_1"] = new Vector2(-3f, 98.5f) },
             decor =
             {
-                ["Bag_63_3"] = new Vector3(-455f, 520f, 0.6f),
-                ["Bag_63_2"] = new Vector3(470f, 500f, 0.55f),
-                ["bohoa_1x2"] = new Vector3(-430f, -420f, 0.5f),
+                ["Bag_63_3"] = new Vector3(-640f, -840f, 0.9f),
+                ["Bag_63_2"] = new Vector3(830f, -620f, 0.9f),
+                ["bohoa_1x2"] = new Vector3(-830f, -640f, 0.8f),
             },
         },
-        // hopquanoel 837x1025: hộp Noel mở nắp (nắp dựng phía trên), đáy ~650x507 px → lưới 6x5 ô 100 px.
-        // Bảng khít 30 ô: 5 đồ trang trí nhỏ đặt trên nắp.
         ["eventbox-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 3.0f),
-            cellPx = 100f,
-            cellSize = 0.85f,
-            grids = { ["Grid_1"] = new Vector2(8.5f, -105f) },
+            // hopquanoel 1780x1760 (vẽ lại style Ch1 2026-12-16, Level 51): lưới 6x5 ô 240 px x 168..1608, y 197..1397 (từ đỉnh) -> tâm (-2, 83).
+            // hopquanoel_top 1780x363 căn đáy-giữa khớp sẵn. khung_o = ảnh một ô. decor_64_* xếp trên vành trên của hộp.
+            containerName = "hopquanoel",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.0f,
+            grids = { ["Grid_1"] = new Vector2(-2f, 83f) },
             decor =
             {
-                ["decor_64_1"] = new Vector3(-240f, 380f, 0.9f),
-                ["decor_64_2"] = new Vector3(-90f, 420f, 0.9f),
-                ["decor_64_3"] = new Vector3(40f, 400f, 0.9f),
-                ["decor_64_4"] = new Vector3(170f, 420f, 0.9f),
-                ["decor_64_5"] = new Vector3(290f, 380f, 0.9f),
+                ["decor_64_1"] = new Vector3(-600f, 790f, 0.6f),
+                ["decor_64_2"] = new Vector3(-300f, 790f, 0.6f),
+                ["decor_64_3"] = new Vector3(0f, 790f, 0.6f),
+                ["decor_64_4"] = new Vector3(300f, 790f, 0.6f),
+                ["decor_64_5"] = new Vector3(600f, 790f, 0.6f),
             },
         },
         // hopquahalloween 1052x1146: hộp Halloween có nơ, lòng ~873x800 px → lưới 5x5 ô 160 px. Bảng khít 25 ô:
@@ -788,13 +794,17 @@ public static partial class GameBuilder
             cellSize = 1.5f,
             grids = { ["Grid_1"] = new Vector2(-8f, -9f) },
         },
+        // hopgiunhiet 1548x1429 (vẽ lại style Ch1 2026-12-16, Level 65): hộp giữ nhiệt mint 3 ngăn nhìn từ trên, ô 240 px.
         ["lunchbox-d"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 180f,
-            cellSize = 1.9f,
-            frontPx = new Vector2(-2f, 33f),
-            grids = { ["Grid_1"] = new Vector2(0f, 45f) },
+            containerName = "hopgiunhiet",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.7f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.95f,
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(10f, 287.5f), ["Grid_2"] = new Vector2(-285f, -313.5f), ["Grid_3"] = new Vector2(306f, -313.5f) },
         },
         ["noodle-a"] = new LayoutOverride
         {
@@ -988,6 +998,43 @@ public static partial class GameBuilder
             cellSize = 1.3f,
             grids = { ["Grid_1"] = new Vector2(-61.5f, 289.5f), ["Grid_2"] = new Vector2(-61.5f, -268.5f) },
         },
+        // L180 level mới · kegocchuthap 1573x2312 (kệ chữ thập, style Ch1), ô 240 px, đáy lưới = giữa sàn hộp.
+        // Grid_1 2x2 trên (-1.5, 693), Grid_2 5x2 giữa (1.5, 49), Grid_3 3x2 dưới (0.5, -582). _top_1/2/3 = ván trước từng hộp.
+        ["cozycorners-e"] = new LayoutOverride
+        {
+            containerName = "kegocchuthap",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.75f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 693f), ["Grid_2"] = new Vector2(1.5f, 49f), ["Grid_3"] = new Vector2(0.5f, -582f) },
+            overlays = { ["kegocchuthap_top_1"] = new Vector2(-0.5f, 346.5f), ["kegocchuthap_top_2"] = new Vector2(0f, -289f), ["kegocchuthap_top_3"] = new Vector2(0f, -927f) },
+        },
+        // L181 level mới · kevuonggodia 2051x1556 (kệ vuông 2 hàng x 3 ngăn), ô 240 px. Grid_1 4x2 = mặt trên kệ (lưới nằm trên ảnh),
+        // Grid_2/3/4 2x2 = hàng ngăn trên; hàng dưới là decor đĩa xếp (3_trang_tri, sau _top_2).
+        ["cozycorners-f"] = new LayoutOverride
+        {
+            containerName = "kevuonggodia",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.0f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.85f,
+            trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1.8f, 944.6f), ["Grid_2"] = new Vector2(-604.3f, 317.3f), ["Grid_3"] = new Vector2(-0.9f, 317.3f), ["Grid_4"] = new Vector2(602.4f, 317.3f) },
+            overlays = { ["kevuonggodia_top_1"] = new Vector2(0.5f, -13.5f), ["kevuonggodia_top_2"] = new Vector2(0f, -639f) },
+            decor =
+            {
+                ["decordiaxep01_2x2"] = new Vector3(-604.5f, -339.5f, 1f),
+                ["decordiaxep02_2x2"] = new Vector3(-0.5f, -326.5f, 1f),
+                ["decordiaxep03_2x2"] = new Vector3(602.5f, -326.5f, 1f),
+            },
+        },
+        // hopcommint 1287x1209 (Level 66 Sandwich Box, 2026-12-17): hộp cơm mint 2 ngăn nhìn từ trên, mỗi ngăn 2x4 ô 240 px.
+        ["lunchbox-f"] = new LayoutOverride { containerName = "hopcommint", frontName = "", containerCenter = new Vector2(0f, 2.6f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-261.5f, -13.5f), ["Grid_2"] = new Vector2(262.5f, -13.5f) } },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

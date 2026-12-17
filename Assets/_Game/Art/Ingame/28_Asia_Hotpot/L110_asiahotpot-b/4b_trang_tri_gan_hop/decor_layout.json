@@ -1,0 +1,10 @@
+{
+  "items": [
+    {"sprite": "Decor_17_6", "x": -0.324, "y": 0.425, "width": 0.211, "rotation": -6, "front": true, "order": 0},
+    {"sprite": "Decor_17_3", "x": -0.096, "y": 0.403, "width": 0.142, "rotation": 0, "front": true, "order": 1},
+    {"sprite": "twin_hotpot_garnish", "x": 0.117, "y": 0.394, "width": 0.155, "rotation": 3, "front": true, "order": 2},
+    {"sprite": "twin_hotpot_kettle", "x": 0.353, "y": 0.439, "width": 0.2, "rotation": 0, "front": true, "order": 3},
+    {"sprite": "twin_hotpot_chopsticks", "x": -0.266, "y": -0.389, "width": 0.255, "rotation": 9.6, "front": true, "order": 4},
+    {"sprite": "twin_hotpot_bowls", "x": 0.32, "y": -0.391, "width": 0.195, "rotation": 6, "front": true, "order": 5}
+  ]
+}

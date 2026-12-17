@@ -76,6 +76,12 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 2c5f2f43db3fe6643ae2edf766fafeed, type: 3}
   - defId: ongucolot_2x1
     sprite: {fileID: 21300000, guid: a37b6d039d68405f95697bfa0d208df6, type: 3}
+  - defId: sancohamster_3x3
+    sprite: {fileID: 21300000, guid: 181b6076c18e45c5b8e0e0cb49ccc9ea, type: 3}
+  - defId: nhavasancohamster_3x3
+    sprite: {fileID: 21300000, guid: 3229301bd305453793de79ef44d7eaf1, type: 3}
+  - defId: santhangcohamster_3x3
+    sprite: {fileID: 21300000, guid: fdaf0d472ad648bb8ff0d8f735612d21, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: cc2a189b58fd9ea4c9f09160a5241a96, type: 3}

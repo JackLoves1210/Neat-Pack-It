@@ -169,3 +169,43 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: chaudacoca_3x3
+    sprite: {fileID: 21300000, guid: 5152fd8d3a2d4ca9a78028fcbc899b81, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacasen_3x3
+    sprite: {fileID: 21300000, guid: b870033525504253b1794e6b907bb22f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacacay_3x3
+    sprite: {fileID: 21300000, guid: 67d9a48b91334ffbb00f8e8c0e3410fd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacasoi_3x3
+    sprite: {fileID: 21300000, guid: fcf27c41174c440c864b131300735f94, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacasencay_3x3
+    sprite: {fileID: 21300000, guid: 58edbf0feb0544eaafee0826db5f5363, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacasensoi_3x3
+    sprite: {fileID: 21300000, guid: 01c7c07229ae40519ceacf7acf726051, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudacacaysoi_3x3
+    sprite: {fileID: 21300000, guid: f7da3dbb19584de080abc4fc7f77c3c8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khungtochimse_1x2
+    sprite: {fileID: 21300000, guid: fc6a06319d9748fabe3413ed413d0c14, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

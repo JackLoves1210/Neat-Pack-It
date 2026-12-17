@@ -34,16 +34,6 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: diabovien_2x1
-    sprite: {fileID: 21300000, guid: a751fe3ea5fa34b428c61672dbf7d50b, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
-  - defId: diathanhcua_2x1
-    sprite: {fileID: 21300000, guid: edbef76f785b5564bbe7234bc2fe9e60, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
   - defId: diabapbothailat_1x2
     sprite: {fileID: 21300000, guid: b1bc5ed10e5ab034e8142d8f18078468, type: 3}
     scale: 1

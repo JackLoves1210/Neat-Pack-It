@@ -84,6 +84,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: f8ad2e80d1324bd18a6d49d9f9a9b2dd, type: 3}
   - defId: bontamcocho_3x2
     sprite: {fileID: 21300000, guid: f478b6aabf47446f9e771021d5ec430d, type: 3}
+  - defId: bontamchokhongnuoc_3x2
+    sprite: {fileID: 21300000, guid: 5f9c0a498bfe4573adaed6e69eb3139c, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: ecdbd1684c8244b480b32ba16e43a9db, type: 3}

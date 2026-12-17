@@ -143,6 +143,8 @@ public class PopupSetting : UICanvas
         if (isClickedBtn || !LevelManager.CheatEnabled) return;
         isClickedBtn = true;
         CloseDirectly();
+        var controller = GameController.Ins;
+        if (controller != null) controller.Clock.Tick(controller.Clock.Remaining);
         if (LevelManager.Ins != null) LevelManager.Ins.Lose("out_of_time");
     }
 

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sprite": "Ending_175_05",
+      "x": 0.51,
+      "y": 0.67,
+      "width": 0.247,
+      "rotation": -8,
+      "front": true,
+      "order": 0
+    },
+    {
+      "sprite": "Ending_175_06",
+      "x": 0.51,
+      "y": 0.96,
+      "width": 0.248,
+      "rotation": 4,
+      "front": true,
+      "order": 1
+    },
+    {
+      "sprite": "Ending_175_01",
+      "x": -0.25,
+      "y": -0.675,
+      "width": 0.245,
+      "rotation": -9,
+      "front": true,
+      "order": 2
+    },
+    {
+      "sprite": "Ending_175_03",
+      "x": 0.16,
+      "y": -0.663,
+      "width": 0.215,
+      "rotation": 0,
+      "front": true,
+      "order": 3
+    },
+    {
+      "sprite": "Ending_175_04",
+      "x": 0.85,
+      "y": -0.663,
+      "width": 0.215,
+      "rotation": 0,
+      "front": true,
+      "order": 4
+    },
+    {
+      "sprite": "Ending_175_02",
+      "x": 1.25,
+      "y": -0.676,
+      "width": 0.245,
+      "rotation": 8,
+      "front": true,
+      "order": 5
+    }
+  ]
+}

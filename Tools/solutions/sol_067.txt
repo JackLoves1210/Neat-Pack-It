@@ -1,14 +1,21 @@
-level_067.json (eventbox-c): THẮNG sau 13 bước (1 lần ghép), bot nhanh
+level_067.json (eventbox-c): THẮNG sau 20 bước (9 lần ghép), bot nhanh
+    ghép: kéo nodo_1x1 lên vongnguyetquegiangsinh_3x3
     ghép: kéo thiepgiangsinh_2x2 lên thuchucmung_2x2
-    đặt thiepgiangsinhcothu_2x2 vào Grid_1(0,3)
-    đặt nenthom02_1x1 vào Grid_1(2,4)
-    đặt quatreocaythong_1x1 vào Grid_1(3,4)
-    đặt vongnguyetquegiangsinh_3x3 vào Grid_1(0,0)
-    đặt gaubongnoel_1x2 vào Grid_1(4,3)
-    đặt mugaubongnoel_1x1 vào Grid_1(5,4)
-    đặt tatgiangsinh_1x2 vào Grid_1(3,2)
-    đặt goiquanho_1x1 vào Grid_1(2,3)
-    đặt banhgung_1x1 vào Grid_1(4,2)
-    đặt gangtaytrai_1x2 vào Grid_1(5,2)
-    đặt gangtayphai_1x2 vào Grid_1(3,0)
-    đặt hopdunggangtay_2x2 vào Grid_1(4,0)
+    ghép: kéo mugaubongnoel_1x1 lên gaubongnoel_1x2
+    ghép: kéo goiquanho_1x1 lên tatgiangsinh_1x2
+    ghép: kéo gangtaytrai_1x2 lên hopdunggangtay_2x2
+    ghép: kéo gangtayphai_1x2 lên hopdunggangtayco1gangtay_2x2
+    ghép: kéo banhgung_1x1 lên hopbanhthiec_2x1
+    ghép: kéo keodeo_1x1 lên cocsu_1x1
+    ghép: kéo nentealight_1x1 lên denlong_1x2
+    đặt vongnguyetquecono_3x3 vào Grid_1(0,2)
+    đặt thiepgiangsinhcothu_2x2 vào Grid_1(3,3)
+    đặt gaubongnoeldoimu_1x2 vào Grid_1(5,3)
+    đặt tatgiangsinhcogoiquanho_1x2 vào Grid_1(3,1)
+    đặt hopdunggangtayco2gangtay_2x2 vào Grid_1(4,1)
+    đặt quatreocaythong_1x1 vào Grid_1(0,1)
+    đặt hopbanhgung_2x1 vào Grid_1(3,0)
+    đặt cocacao_1x1 vào Grid_1(0,0)
+    đặt denlongsang_1x2 vào Grid_1(1,0)
+    đặt keogay_1x2 vào Grid_1(2,0)
+    đặt chuonggiangsinh_1x1 vào Grid_1(5,0)

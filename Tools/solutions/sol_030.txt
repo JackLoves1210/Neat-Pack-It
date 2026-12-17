@@ -1,11 +1,17 @@
-level_030.json (cozycorners-d): THẮNG sau 10 bước, duyệt 12741 trạng thái
-    ghép: kéo 1caibatcon_1x1 lên 2caibatconchong_2x1
-    ghép: kéo bohoagia_2x2 lên lothuytinhrongcoden_1x2
-    đặt 3caibatconchong_2x1 vào Grid_1(0,0)
-    đặt caicoctrangtri01_1x1 vào Grid_1(2,0)
-    đặt caicoctrangtri02_1x1 vào Grid_1(3,0)
-    đặt 2caibattochong_2x2 vào Grid_2(0,0)
-    đặt lothuytinhcodenvahoa_1x2 vào Grid_2(2,0)
-    đặt caicoctrangtri03_1x1 vào Grid_2(3,1)
-    đặt caicoctrangtri04_1x1 vào Grid_2(3,0)
+level_030.json (cozycorners-d): THẮNG sau 16 bước (7 lần ghép), bot nhanh
+    ghép: kéo caphugiavi_2x1 lên kegiavitrong_2x2
+    ghép: kéo hugiavi_1x1 lên kegiavicaphu_2x2
+    ghép: kéo rodautay_2x2 lên huthuytinhrong_1x2
+    ghép: kéo tuitra_1x1 lên amtrarong_2x2
+    ghép: kéo banhmi_1x1 lên giomayrong_2x1
+    ghép: kéo latchanh_1x1 lên caicoctrangtri01_1x1
+    ghép: kéo goicacao_1x1 lên caicoctrangtri04_1x1
+    đặt kegiavidaydu_2x2 vào Grid_1(0,0)
+    đặt humutdau_1x2 vào Grid_1(2,0)
+    đặt amtradapha_2x2 vào Grid_2(0,0)
+    đặt giobanhmi_2x1 vào Grid_2(2,1)
+    đặt coctrachanh_1x1 vào Grid_1(3,1)
+    đặt coccacao_1x1 vào Grid_1(3,0)
+    đặt caicoctrangtri02_1x1 vào Grid_2(2,0)
+    đặt caicoctrangtri03_1x1 vào Grid_2(3,0)
     đặt 1caithottreo_1x2 vào Grid_3(0,-1)

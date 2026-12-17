@@ -94,3 +94,35 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 10:08 | a583bc89 | 0 | L46=win | 0/0 | Tools/out/playtest_20261216_1008_*.png | L128 Cozy Stew: reskin Neat Pack, 9 ghép, nồi chili thứ tự tuỳ ý + bánh ngô, s'mores, cà phê, bếp lửa 5x4 |
 | 2026-12-16 10:26 | a409aee2 | 0 | L43=win L44=win L45=win L46=win | 0/0 | Tools/out/playtest_20261216_1026_*.png | Ch8 sau khi gộp main (cell frame chung) |
 | 2026-12-16 10:38 | a409aee2 | 0 | L99=win L103=win | 0/0 | Tools/out/playtest_20261216_1038_*.png | Sau khi bỏ chapter Event Gift (GD): Picnic Seasons đầu = Level 99, Jobs Kit đầu = Level 103 |
+| 2026-12-16 12:03 | 91e93fb7 | 0 | L44=win | 0/0 | Tools/out/playtest_20261216_1203_*.png | L012 Grand Grill Party: công thức mới 9 ghép, bát sốt 3 lượt, vỉ 6x3 |
+| 2026-12-16 12:10 | 91e93fb7 | 0 | L46=win L44=win | 0/0 | Tools/out/playtest_20261216_1210_*.png | L011 Hearty Skewers: công thức mới 10 ghép, bếp 4x4; L012 kiểm lại sau khi đổi trái dừa |
+| 2026-12-16 13:45 | 7ecbc06b | 0 | L49=win | 0/0 | Tools/out/playtest_20261216_1345_*.png | L104 Birthday Gift: reskin bỏ chữ/nhãn hiệu, 8 ghép, hộp 2 ngăn 3x5 |
+| 2026-12-16 14:06 | 7ecbc06b | 0 | L50=win | 0/0 | Tools/out/playtest_20261216_1406_*.png | L102 Lavender Stationery Box: reskin lavender, 7 ghép, hộp 3x5 + 2x5 |
+| 2026-12-16 14:24 | 7ecbc06b | 0 | L49=win L50=win | 0/0 | Tools/out/playtest_20261216_1424_*.png | L104, L102 vẽ lại style Ch1 (viền cacao), hộp mới + _top + khung_o |
+| 2026-12-16 14:51 | 421d3e7c | 0 | L51=win | 0/0 | Tools/out/playtest_20261216_1451_*.png | L067 Christmas Present: vẽ lại style Ch1, 9 ghép, hộp 6x5 |
+| 2026-12-16 15:08 | 421d3e7c | 0 | L49=win L50=win L51=win L52=win | 0/0 | Tools/out/playtest_20261216_1508_*.png | Ch9 49-52: mặt cute trả lại, L067 nền gỗ, L066 vẽ lại style Ch1 + 8 ghép |
+| 2026-12-16 15:11 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1511_*.png | L066: decor dời xuống hai góc trước hộp |
+| 2026-12-16 15:14 | 421d3e7c | 0 | L52=win | 0/0 | Tools/out/playtest_20261216_1514_*.png | L066: nến decor dời ra dưới góc trái hộp |
+| 2026-12-16 15:42 | 7181a55d | 0 | L53=win | 0/0 | Tools/out/playtest_20261216_1542_*.png | L065 Baby box: vẽ lại style Ch1, 7 ghép, hộp 6x5 |
+| 2026-12-16 15:47 | 7181a55d | 0 | L53=win L54=win | 0/0 | Tools/out/playtest_20261216_1547_*.png | L065 decor to hơn; L101 Graduation Gift vẽ lại style Ch1, 7 ghép |
+| 2026-12-16 16:49 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1649_*.png | L031 Little Greek: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 3 tầng |
+| 2026-12-16 16:52 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1652_*.png | L031: khay đồ hạ xuống dưới tủ thấp |
+| 2026-12-16 16:55 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1655_*.png | L031: bỏ tủ thấp BG31_2 (chồng khay đồ) |
+| 2026-12-16 17:03 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1703_*.png | L031: tủ thấp trở lại, kệ thu 0.78 + tâm 2.6 |
+| 2026-12-16 17:06 | e121c6cb | 0 | L55=win | 0/0 | Tools/out/playtest_20261216_1706_*.png | L031: tủ thấp x0.8 đỡ tầng dưới |
+| 2026-12-16 17:24 | 94871610 | 0 | L56=win | 0/0 | Tools/out/playtest_20261216_1724_*.png | L029 Around World: vẽ lại style Ch1, 9 ghép, kệ 3 ngăn |
+| 2026-12-16 18:54 | 94871610 | 0 | L57=win | 0/0 | Tools/out/playtest_20261216_1854_*.png | L030 Kitchen Cozy: vẽ lại style Ch1, 7 ghép, tủ kệ 2 tầng + móc thớt |
+| 2026-12-16 19:10 | 94871610 | 0 | L58=win | 0/0 | Tools/out/playtest_20261216_1910_*.png | L032 Night Shelf: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 7 ngăn |
+| 2026-12-16 19:55 | 94871610 | 0 | L55=win L56=win L57=win L58=win | 0/0 | Tools/out/playtest_20261216_1955_*.png | Ch10: đổi món công thức giữ lại |
+| 2026-12-16 21:45 | fd85c054 | 0 | L58=win L59=win L60=win | 0/0 | Tools/out/playtest_20261216_2145_*.png | Ch10: 2 level mới Reading Nook, Vinyl Corner; Night Shelf hộp nhạc |
+| 2026-12-16 22:07 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2207_*.png | L053 Japanese Bento: vẽ lại style Ch1, 4 ghép, bento 2 ngăn |
+| 2026-12-16 22:10 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2210_*.png | L053: bỏ Bag05_top |
+| 2026-12-16 22:27 | 9db08e84 | 0 | L62=win | 0/0 | Tools/out/playtest_20261216_2227_*.png | L054 Cute Onigiri: vẽ lại style Ch1, 5 ghép, bento 5x3 |
+| 2026-12-16 22:33 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2233_*.png | L053: món không mặt (Ch11) |
+| 2026-12-16 23:09 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2309_*.png | L053 bản 2 theo ảnh mẫu: 24 ô, 5 ghép |
+| 2026-12-16 23:12 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2312_*.png | L053: dời cơm nắm trong khay khỏi mép |
+| 2026-12-16 23:34 | 9db08e84 | 0 | L63=win | 0/0 | Tools/out/playtest_20261216_2334_*.png | L056 Fried Box: vẽ lại style Ch1, 7 ghép, khay 4x4 |
+| 2026-12-16 23:47 | 9db08e84 | 0 | L64=win | 0/0 | Tools/out/playtest_20261216_2347_*.png | L055 Gyoza Feast: vẽ lại style Ch1, 8 ghép |
+| 2026-12-16 23:52 | 9db08e84 | 0 | L65=win | 0/0 | Tools/out/playtest_20261216_2351_*.png | L148 Fried Rice Box: vẽ lại style Ch1, 9 ghép |
+| 2026-12-16 23:54 | 9db08e84 | 0 | L64=win | 0/0 | Tools/out/playtest_20261216_2354_*.png | L055: nền sáng |
+| 2026-12-17 08:15 | 9db08e84 | 0 | L66=win | 0/0 | Tools/out/playtest_20261217_0815_*.png | L182 Sandwich Box: level mới, 10 ghép |

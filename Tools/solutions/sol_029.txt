@@ -1,11 +1,20 @@
-level_029.json (cozycorners-a): THẮNG sau 10 bước (lời giải viết tay, bot Sim quá nhiều trạng thái)
-    ghép: kéo canhcuacoixaygio_1x1 lên thancuacoixaygio_1x2
-    ghép: kéo thuyenmohinh_2x1 lên chaithuytinhrong_2x1
-    ghép: kéo huyhieuluuniem01_1x1 lên bangtrungbaybosuutapco2slottrong_2x2
-    ghép: kéo huyhieuluuniem02_1x1 lên bangtrungbaybosuutapco1slottrong01_2x2
-    đặt huoucaocodochoi_2x2 vào Grid_1(0,0)
-    đặt snowglobe_1x1 vào Grid_1(1,1)
-    đặt bangtrungbaybosuutapdaydu_2x2 vào Grid_2(0,0)
-    đặt coixaygiohoanthien_1x2 vào Grid_2(2,0)
-    đặt thuyenmohinhtrongchai_2x1 vào Grid_3(0,0)
-    đặt hopgodungbutmausap_2x1 vào Grid_3(2,0)
+level_029.json (cozycorners-a): THẮNG sau 19 bước (9 lần ghép), bot nhanh
+    ghép: kéo dongxuluuniem01_1x1 lên hoptrungbayxutrong_2x2
+    ghép: kéo dongxuluuniem02_1x1 lên hoptrungbayxu01_2x2
+    ghép: kéo bongkhinhkhicau_1x1 lên giokhinhkhicau_1x2
+    ghép: kéo toataumohinh_2x1 lên duongraymohinh_2x1
+    ghép: kéo khanquanghuoucao_1x1 lên huoucaocodochoi_2x2
+    ghép: kéo temthu_1x1 lên buuthiep_2x1
+    ghép: kéo cuonphim_1x1 lên mayanhcu_1x1
+    ghép: kéo quadiacau_1x1 lên dequadiacau_1x2
+    ghép: kéo buptebenho_1x1 lên buptebelon_1x1
+    đặt hoptrungbayxudaydu_2x2 vào Grid_1(0,0)
+    đặt khinhkhicaumohinh_1x2 vào Grid_2(0,0)
+    đặt tauhoamohinh_2x1 vào Grid_2(1,1)
+    đặt huoucaodeokhan_2x2 vào Grid_3(0,0)
+    đặt buuthiepdantem_2x1 vào Grid_2(1,0)
+    đặt mayanhcophim_1x1 vào Grid_3(2,1)
+    đặt quadiacau_1x2 vào Grid_3(3,0)
+    đặt bupbenga_1x1 vào Grid_3(4,1)
+    đặt snowglobe_1x1 vào Grid_3(2,0)
+    đặt meomayman_1x1 vào Grid_3(4,0)

@@ -16,13 +16,13 @@ MonoBehaviour:
   items:
   - defId: ocungssddidong_1x2
     sprite: {fileID: 21300000, guid: e80dfff9c49aae54e854cc89ffcd0202, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.05
+    scaleY: 1.15
     offset: {x: 0, y: 0}
   - defId: cucsacduphong_2x2
     sprite: {fileID: 21300000, guid: 41639f3bb4142b34088cc744df8ee8ad, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: khaydungthenhomo_3x1
     sprite: {fileID: 21300000, guid: ae45da27057fdaa4ebd2cf0a935fc761, type: 3}
@@ -31,19 +31,19 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: thenho_1x1
     sprite: {fileID: 21300000, guid: ea2100e638073a645a71ae7855291638, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 0.564
+    scaleY: 0.564
     offset: {x: 0, y: 0}
   - defId: camhanhtrinhgopro_1x1
     sprite: {fileID: 21300000, guid: 06f11baedf31c844dbb72529fb2933e5, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: casetainghemo01_1x1
     sprite: {fileID: 21300000, guid: 9ae36bf37e6062942b0b2aaada5d9415, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: haitainghe_1x1
     sprite: {fileID: 21300000, guid: 9bdfe23859124f64aa6154292c1e8e18, type: 3}
     scale: 1
@@ -51,18 +51,18 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: cuondaysac_1x1
     sprite: {fileID: 21300000, guid: 9304121d5769cca49baf981e27ce5b83, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: casetainghedong01_1x1
     sprite: {fileID: 21300000, guid: b67fb1744a858a041aee774d8bd09e7a, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.21
+    scaleY: 1.21
+    offset: {x: 0, y: 0.05}
   - defId: khaydungthenhodong_3x1
     sprite: {fileID: 21300000, guid: ee75edbe20392f5469126e2b46cfde15, type: 3}
     scale: 1
-    scaleY: 0
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: khaydungthenho1_3x1
     sprite: {fileID: 21300000, guid: 60c64cdffb31005439865795928d79fe, type: 3}

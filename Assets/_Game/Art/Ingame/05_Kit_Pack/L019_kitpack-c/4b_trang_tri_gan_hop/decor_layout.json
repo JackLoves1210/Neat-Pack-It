@@ -1,16 +1,14 @@
 {
   "_note": "Decor ChatGPT (cozy tech desk). Xếp lại 2026-12-15 cho hộp cứng 4x3 (1200x896, cao = 0.747 bề ngang): đồ nhỏ lại, nằm trong khung ảnh 1.4 x 1.33 bề ngang hộp. Hàng trên nấp sau mép trên hộp, hai bên nấp sau cạnh, hàng dưới đè lên mép dưới.",
   "items": [
-    {"sprite": "decor_desk_lamp", "x": -0.55, "y": 0.47, "width": 0.26, "rotation": 0, "front": false, "order": 0},
-    {"sprite": "decor_headphones", "x": -0.24, "y": 0.45, "width": 0.24, "rotation": -8, "front": false, "order": 1},
-    {"sprite": "decor_pen_cup", "x": 0.29, "y": 0.44, "width": 0.15, "rotation": 0, "front": false, "order": 2},
-    {"sprite": "decor_speaker", "x": 0.54, "y": 0.45, "width": 0.22, "rotation": 0, "front": false, "order": 3},
-    {"sprite": "decor_succulent", "x": -0.6, "y": 0.02, "width": 0.18, "rotation": 0, "front": false, "order": 4},
-    {"sprite": "decor_keyboard", "x": 0.6, "y": -0.04, "width": 0.36, "rotation": 90, "front": false, "order": 5},
-    {"sprite": "decor_books", "x": -0.52, "y": -0.45, "width": 0.3, "rotation": 4, "front": true, "order": 0},
-    {"sprite": "decor_controller", "x": -0.19, "y": -0.43, "width": 0.28, "rotation": -6, "front": true, "order": 1},
-    {"sprite": "decor_sticky_notes", "x": 0.08, "y": -0.42, "width": 0.2, "rotation": 5, "front": true, "order": 2},
-    {"sprite": "decor_cocoa_mug", "x": 0.33, "y": -0.43, "width": 0.2, "rotation": 0, "front": true, "order": 3},
-    {"sprite": "decor_camera", "x": 0.57, "y": -0.44, "width": 0.22, "rotation": -5, "front": true, "order": 4}
+    {"sprite": "decor_desk_lamp", "x": -0.559, "y": 0.023, "width": 0.304, "rotation": 0, "front": false, "order": 2},
+    {"sprite": "decor_headphones", "x": -0.327, "y": 0.398, "width": 0.278, "rotation": -8, "front": false, "order": -9},
+    {"sprite": "decor_pen_cup", "x": 0.216, "y": 0.44, "width": 0.177, "rotation": 0, "front": false, "order": -7},
+    {"sprite": "decor_speaker", "x": 0.46, "y": 0.356, "width": 0.278, "rotation": 0, "front": false, "order": 3},
+    {"sprite": "decor_keyboard", "x": 0.537, "y": 0.012, "width": 0.398, "rotation": 90, "front": false, "order": 5},
+    {"sprite": "decor_books", "x": -0.509, "y": -0.355, "width": 0.3, "rotation": 4, "front": true, "order": 0},
+    {"sprite": "decor_controller", "x": -0.122, "y": -0.418, "width": 0.28, "rotation": -6, "front": true, "order": 1},
+    {"sprite": "decor_sticky_notes", "x": 0.299, "y": -0.423, "width": 0.2, "rotation": 5, "front": true, "order": 2},
+    {"sprite": "decor_camera", "x": 0.534, "y": -0.306, "width": 0.22, "rotation": -5, "front": true, "order": 4}
   ]
 }

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: c74eef4cf7982a749baaeac7f56a9eea, type: 2}
   stageId: asiahotpot-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 129e858189aa1e343823ea559a0ef695, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 4c82a7747efa4f2f89969ad2b598c410, type: 3}
@@ -23,10 +24,12 @@ MonoBehaviour:
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: cd9a9aac71513c843b4649fdc4407522, type: 3}
-    center: {x: 0, y: 1.5159322}
+    center: {x: 0, y: 1.66}
     sortingOrder: -45
-    scale: 0.55
-    ghostAlpha: 0
+    scale: 0.5786539
+    scaleY: 0
+    ghostAlpha: 0.5
+    revealOnWin: 1
   cellSize: 1
   cellGap: 0.04
   grids:
@@ -90,7 +93,48 @@ MonoBehaviour:
   - {fileID: 21300000, guid: fd26b3fc9a54dd4418511709999bc9e7, type: 3}
   - {fileID: 21300000, guid: de7a025391531ba47b1c509a3dc9e99d, type: 3}
   - {fileID: 21300000, guid: e6b3fb38505e5824fb3bdde75b60a1cf, type: 3}
-  winDecorFixed: []
+  winDecorFixed:
+  - sprite: {fileID: 21300000, guid: 6414e5dadf02c4d41a84a4eecd0b5af7, type: 3}
+    pos: {x: -0.301, y: 0.446}
+    width: 0.2
+    rotation: -4
+    front: 0
+    order: -18
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: c12951784b6f83e44826e17a037275d8, type: 3}
+    pos: {x: -0.005, y: 0.421}
+    width: 0.172
+    rotation: 0
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e6b3fb38505e5824fb3bdde75b60a1cf, type: 3}
+    pos: {x: 0.31, y: 0.433}
+    width: 0.232
+    rotation: 5
+    front: 0
+    order: 0
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: e53116e94b76e0c4983b78214af35b3e, type: 3}
+    pos: {x: -0.285, y: -0.407}
+    width: 0.222
+    rotation: -7
+    front: 1
+    order: 3
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  - sprite: {fileID: 21300000, guid: 51c4ee47177f8ed48b0e8b4cce8edc26, type: 3}
+    pos: {x: 0.268, y: -0.396}
+    width: 0.211
+    rotation: 5
+    front: 1
+    order: 4
+    swing: 0
+    hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

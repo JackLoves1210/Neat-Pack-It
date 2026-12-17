@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_067
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 225
   items:
   - defId: thiepgiangsinh_2x2
     sprite: {fileID: 21300000, guid: aa919c7ea6d5b62409448b2d6294393e, type: 3}
@@ -106,6 +106,66 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopdunggangtayco2gangtay_2x2
     sprite: {fileID: 21300000, guid: 94b078e9bc2fc9a478dfc1efa0e348dc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nodo_1x1
+    sprite: {fileID: 21300000, guid: 6c226b1c802e46caa4a86f2b81080ad6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbanhthiec_2x1
+    sprite: {fileID: 21300000, guid: de567a2293174047879e4a4d4731dd08, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocsu_1x1
+    sprite: {fileID: 21300000, guid: 1f3840dbf5ab4b0485de1d9711a8d44a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keodeo_1x1
+    sprite: {fileID: 21300000, guid: b29fc28aaff2478ca6771c757863d045, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: denlong_1x2
+    sprite: {fileID: 21300000, guid: 2c4d4f6c6e9045c9870625a486e19c05, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nentealight_1x1
+    sprite: {fileID: 21300000, guid: e4bf3d565da345819bf97fe217897bd2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keogay_1x2
+    sprite: {fileID: 21300000, guid: 80cd7d42578946a89851c13a5081d8c5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chuonggiangsinh_1x1
+    sprite: {fileID: 21300000, guid: 99bcd1111b2546d5af1d367c17cb0e50, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vongnguyetquecono_3x3
+    sprite: {fileID: 21300000, guid: 572e22a220d2453983f307b1f534229e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbanhgung_2x1
+    sprite: {fileID: 21300000, guid: 5be0fab02b554e7bb4172d66dc9e5b8d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocacao_1x1
+    sprite: {fileID: 21300000, guid: 0b1ec4a316ac499ba90e55336608c63d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: denlongsang_1x2
+    sprite: {fileID: 21300000, guid: 517c6a68e99f4ffdb113351fc66cf540, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

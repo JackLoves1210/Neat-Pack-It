@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_181
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 14f4363d06726884499bfc47ccbab786, type: 2}
+  stageId: cozycorners-f
+  gameplayLift: 0
+  background: {fileID: 21300000, guid: 2de6ebd34ca5407db741c9ebffa49ebd, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: b62b46758c344313bf16eb5f999ee250, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2}
+  containerWidth: 7.594667
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: d6a08f03e4564afdb056d9983e4e83cc, type: 3}
+    center: {x: -2.2416875, y: 0.7410208}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 7afed9c073e946ac81b248d42641a9b7, type: 3}
+    center: {x: -0.0018541667, y: 0.78922915}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: e210dc07735541b1a5b846e453b400df, type: 3}
+    center: {x: 2.2342708, y: 0.78922915}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: d86691f4a3b747c59f275e100a822735, type: 3}
+    center: {x: 0.0018541667, y: 1.9499375}
+    sortingOrder: 40
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 6095bd04861f4b67a8b05dab3b8fd680, type: 3}
+    center: {x: 0, y: -0.3696251}
+    sortingOrder: 40
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 0.85
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.0066750003, y: 5.5028915}
+  - gridId: Grid_2
+    center: {x: -2.2409458, y: 3.1766543}
+  - gridId: Grid_3
+    center: {x: -0.0033375002, y: 3.1766543}
+  - gridId: Grid_4
+    center: {x: 2.2339, y: 3.1766543}
+  - gridId: inventory
+    center: {x: 0, y: -4.8}
+  blocks:
+  - defId: diathanxanh_1x1
+    sprite: {fileID: 21300000, guid: 7b66102ac0da484799509d0bc1cc7a81, type: 3}
+  - defId: vodiaxanh_1x2
+    sprite: {fileID: 21300000, guid: 24f8c14cc1464a0db07f1812df271038, type: 3}
+  - defId: diathanvang_1x1
+    sprite: {fileID: 21300000, guid: ac50ffc28d4042738a344fdab659a86e, type: 3}
+  - defId: vodiavang_1x2
+    sprite: {fileID: 21300000, guid: 4082148e43244ba5bc4bd9fc36e8fbaa, type: 3}
+  - defId: hopdungdiatrong_2x2
+    sprite: {fileID: 21300000, guid: d0c78664eb014f73af01f94dd212af02, type: 3}
+  - defId: diathanhong_1x1
+    sprite: {fileID: 21300000, guid: c93a6fcd713a4df0b5f1535c83426b04, type: 3}
+  - defId: mayquaydia_2x2
+    sprite: {fileID: 21300000, guid: 966d62d5f64b4c8fae201217e57b6d83, type: 3}
+  - defId: daydenled_1x1
+    sprite: {fileID: 21300000, guid: 5fbf9e04c49a449db5f6fd9b01c34ff5, type: 3}
+  - defId: khungtranhphongcanh_2x2
+    sprite: {fileID: 21300000, guid: 0c0aa893af824e4a83a23b2f2475a122, type: 3}
+  - defId: tainghe_1x1
+    sprite: {fileID: 21300000, guid: 77f6ff8d95b943c887544eaf2f8f0bb8, type: 3}
+  - defId: giatreotainghe_1x2
+    sprite: {fileID: 21300000, guid: 6a200168d65e4c5ba7ad0133cc3e683d, type: 3}
+  - defId: sapmau_1x1
+    sprite: {fileID: 21300000, guid: 087a564199fc45b2b4f0461bd5a2e985, type: 3}
+  - defId: binhdenlava_1x2
+    sprite: {fileID: 21300000, guid: 124e9709c11946b8a276c5b572e2a73b, type: 3}
+  - defId: loanho_1x2
+    sprite: {fileID: 21300000, guid: 29b4674a9de04014b2401fb8e6463934, type: 3}
+  - defId: chaucaytrauba_1x2
+    sprite: {fileID: 21300000, guid: 9197bba98c2b49e9bd224327b1af3930, type: 3}
+  - defId: albumxanh_1x2
+    sprite: {fileID: 21300000, guid: ab22f1d99f44497baf9750bae18b815c, type: 3}
+  - defId: albumvang_1x2
+    sprite: {fileID: 21300000, guid: f6bf03bc2e8640c2b20d56d32d35bf1f, type: 3}
+  - defId: hopdungdiaxanh_2x2
+    sprite: {fileID: 21300000, guid: aff38776842347169279dc44792dbc14, type: 3}
+  - defId: hopdungdiavang_2x2
+    sprite: {fileID: 21300000, guid: a9b9362806e34bd8b73ef9fb607193bb, type: 3}
+  - defId: hopdungdiadaydu_2x2
+    sprite: {fileID: 21300000, guid: 2c46cf7c79df4c558cde531c39aaef33, type: 3}
+  - defId: mayquaydiadangphat_2x2
+    sprite: {fileID: 21300000, guid: d2304144dc9a45669e768b5005f9f2e8, type: 3}
+  - defId: khungtranhdensang_2x2
+    sprite: {fileID: 21300000, guid: f2b3513f9b4e479cb586d19f825e5008, type: 3}
+  - defId: giatainghe_1x2
+    sprite: {fileID: 21300000, guid: 6c612165bb5c4cfaacc1c77443a2aa08, type: 3}
+  - defId: denlava_1x2
+    sprite: {fileID: 21300000, guid: 8bada73a4c4f42239af796be452022f0, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 7dd3786f649f47e1b782a27be41fe8af, type: 3}
+  - {fileID: 21300000, guid: 374f973253bb4f99bac98d9199951909, type: 3}
+  - {fileID: 21300000, guid: 63ace6db8ce043babaa2cdb883a08d08, type: 3}
+  - {fileID: 21300000, guid: 8adbf7cd0b714e55b054ee425ed52fb7, type: 3}
+  winDecorFixed: []
+  frameWinDecor: 0
+  winDecorScale: 1
+  slotSprite: {fileID: 0}
+  tagBadge: {fileID: 0}
+  blockScale: 1.07

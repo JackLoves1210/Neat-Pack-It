@@ -13,7 +13,7 @@ public class LevelClock
     public float Remaining { get; private set; }
     public float[] Milestones { get; private set; } = new float[0];
 
-    public float RemainingRatio => Duration > 0f ? Remaining / Duration : 0f;
+    public float RemainingRatio => Duration > 0f ? Math.Min(1f, Remaining / Duration) : 0f;
     public bool IsTimeUp => Remaining <= 0f;
 
     public int Stars
@@ -43,5 +43,12 @@ public class LevelClock
         if (IsTimeUp) return false;
         Remaining = Math.Max(0f, Remaining - deltaSeconds);
         return IsTimeUp;
+    }
+
+    public bool TryResumeAfterTimeout(float seconds)
+    {
+        if (!IsTimeUp || Duration <= 0f || seconds <= 0f) return false;
+        Remaining = seconds;
+        return true;
     }
 }

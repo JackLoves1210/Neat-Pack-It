@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_011
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   items:
   - defId: khaybac1_2x2
     sprite: {fileID: 21300000, guid: 0a325ce11312a424c9be20b4f760a026, type: 3}
@@ -76,6 +76,71 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: khaynuiphomaihoanthien_2x2
     sprite: {fileID: 21300000, guid: 271b9227c00ef394390237f775b5f181, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quexientrong_2x1
+    sprite: {fileID: 21300000, guid: 7e969e502bb4429fae79663471b4ab8d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitbokhoi_1x1
+    sprite: {fileID: 21300000, guid: 927128c9db884923afd622126837956b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: otchuong_1x1
+    sprite: {fileID: 21300000, guid: 9b549ed0a14b45f295ded5ef86d8049f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gakhoi_1x1
+    sprite: {fileID: 21300000, guid: 34f85b1bd8bb4cf88e7f5675dfc3f2af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sotteriyaki_1x1
+    sprite: {fileID: 21300000, guid: 1be71df94b594e39b9a63dbaa04b4a04, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latchanh_1x1
+    sprite: {fileID: 21300000, guid: 8e5e9466ef984744b556de6918b629e8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhburgermo_2x2
+    sprite: {fileID: 21300000, guid: ffce8678a9654c2e9caaf05a6bd311b4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xienbo_2x1
+    sprite: {fileID: 21300000, guid: 041fd1807fa442cc9a30738a4569c846, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xienborau_2x1
+    sprite: {fileID: 21300000, guid: 981da7b2184e421fb126cf531fe3bc23, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xienga_2x1
+    sprite: {fileID: 21300000, guid: 3a07f7bbcc0645adb54059cd370abfcf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xiengateriyaki_2x1
+    sprite: {fileID: 21300000, guid: ca0154683f114413be8da64a83448203, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: filletcahoichanh_2x1
+    sprite: {fileID: 21300000, guid: da3ff2a8216f4c2f891963aa2cab3d68, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: burger_2x2
+    sprite: {fileID: 21300000, guid: 9e678cc741c347af898966f84775a970, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_102
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: lonennho01_1x1
     sprite: {fileID: 21300000, guid: e7c99cf712cc76245b30a11a5f5641db, type: 3}
@@ -71,6 +71,66 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopdungdong01_3x2
     sprite: {fileID: 21300000, guid: 2b679a76e4fb4294a8cd76b8042678a7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pin_1x1
+    sprite: {fileID: 21300000, guid: 1c51d5f2cb174acdbda02652d5cda904, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sotay_2x2
+    sprite: {fileID: 21300000, guid: c3c65ac4defb4d44bb3d7caadf57d855, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhandan_1x1
+    sprite: {fileID: 21300000, guid: e7f80c82ade548d7ac98b033ad51b175, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbuttrong_1x2
+    sprite: {fileID: 21300000, guid: 6b3b32214ce7404285a01720b2a4f8f5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butmau_1x1
+    sprite: {fileID: 21300000, guid: 510b19a4a518407ca9aabc933b20fbed, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giawashi_2x1
+    sprite: {fileID: 21300000, guid: 69dae697754147a59f41fa643b04ec50, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cuonwashi_1x1
+    sprite: {fileID: 21300000, guid: ee73a873fd98418ab42917f2e5ab6b95, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cucgom_1x1
+    sprite: {fileID: 21300000, guid: 24215a397b4f4f679ad3d277c05318d8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: donghochay_2x2
+    sprite: {fileID: 21300000, guid: 914009fccbc24f6bbde1a896c6d98583, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sotaytrangtri_2x2
+    sprite: {fileID: 21300000, guid: 0f7a4b9e0559490cafd4f154498602a8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbutday_1x2
+    sprite: {fileID: 21300000, guid: 41457acea1954cd691858bcdfcb672e5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giawashiday_2x1
+    sprite: {fileID: 21300000, guid: 77ad7f8e012b4926a499b62fd6a3c99c, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

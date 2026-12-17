@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_148
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 195
   items:
   - defId: chaorangtokembep_2x2
     sprite: {fileID: 21300000, guid: cdef045e704fbc341a0a9374431022aa, type: 3}
@@ -121,6 +121,66 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: batcomrautrung_2x2
     sprite: {fileID: 21300000, guid: 1c212693324d51648b5ea51f091212c8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapcai_2x2
+    sprite: {fileID: 21300000, guid: 1eb44858b4e84a69837c2734b125bfc6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongbienkho_1x1
+    sprite: {fileID: 21300000, guid: 09c35c668c264fc391b3c12f72b52b36, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batcanh_1x2
+    sprite: {fileID: 21300000, guid: 46b44e099ee34c1890b6bbac79b9febe, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latra_1x1
+    sprite: {fileID: 21300000, guid: 977e6273cba44f30aca911f3c5c9bceb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: amnuocnong_1x2
+    sprite: {fileID: 21300000, guid: a2b619c820424741b596dd42d91e7a87, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dualeomuoi_1x1
+    sprite: {fileID: 21300000, guid: b54e668bc95c4bc099b2140a196db0da, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kimchi_2x1
+    sprite: {fileID: 21300000, guid: 56eb085de4ed4cc1ab9830d4fb0d1530, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitchienxucat_3x1
+    sprite: {fileID: 21300000, guid: 14683bab496f4adfb0beff84f1aba1bc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tonkatsusot_3x1
+    sprite: {fileID: 21300000, guid: 90b724dda3c74cd6a3e3b0e134267276, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapcaithaisoi_1x2
+    sprite: {fileID: 21300000, guid: 05e0d36a5b03454e8de049c003fdc3c2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: canhrongbien_1x2
+    sprite: {fileID: 21300000, guid: c7fcb353ed484f3286f0bd2c59c5b30d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tralua_1x2
+    sprite: {fileID: 21300000, guid: b7033d4363f944858b3bba527871bc0a, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
