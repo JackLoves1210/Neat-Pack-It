@@ -11,6 +11,8 @@ public partial class LevelInspectorWindow
 {
     readonly HashSet<string> openItems = new HashSet<string>();   // món đang mở khung "Sửa món"
     bool newItemOpen;
+    string selectedItemId;          // món đang chọn trong lưới ô nhỏ (hiện panel chi tiết)
+    VisualElement itemPickerLayer;  // popup chọn món (nằm trên rootVisualElement)
     string newName = "";
     int newW = 1, newH = 1, newFolder;
     string newPng;
@@ -25,7 +27,7 @@ public partial class LevelInspectorWindow
         void Add(string label, int value)
         {
             int n = value < 0 ? details.Items.Count : details.Items.Count(i => (int)i.Role == value);
-            var b = Btn($"{label}  {n}", null, () => { roleFilter = value; RenderBody(false); }, "li-seg-btn");
+            var b = Btn($"{label}  {n}", null, () => { roleFilter = value; RenderBody(); }, "li-seg-btn");
             b.EnableInClassList("li-seg-btn--on", roleFilter == value);
             filters.Add(b);
         }
@@ -37,15 +39,26 @@ public partial class LevelInspectorWindow
 
         if (editMode && draft != null)
         {
+            var bar = Div("li-wrap");
             if (!newItemOpen)
-                content.Add(Btn("+ Món mới", "Khai báo món mới (và chọn ảnh PNG cho nó)", () => { newItemOpen = true; RenderBody(); }, "li-action li-action--primary"));
-            else content.Add(NewItemForm());
+                bar.Add(Btn("+ Món mới", "Khai báo món mới (và chọn ảnh PNG cho nó)", () => { newItemOpen = true; RenderBody(); }, "li-action li-action--primary"));
+            var clear = Btn("Xoá hết món", "Xoá mọi món của level này, kèm món đặt sẵn, công thức, lời giải", DeleteAllItems, "li-action li-action--danger");
+            clear.SetEnabled(draft.Model.defs.Length > 0);
+            bar.Add(clear);
+            content.Add(bar);
+            if (newItemOpen) content.Add(NewItemForm());
         }
 
-        var wrap = Div("li-wrap");
+        ItemInfo sel = null;
+        if (selectedItemId != null && !details.ItemById.TryGetValue(selectedItemId, out sel)) selectedItemId = null;
+        if (sel != null) content.Add(ItemDetail(sel));
+
+        var wrap = Div("li-wrap li-tiles");
         foreach (var it in details.Items)
-            if (roleFilter < 0 || (int)it.Role == roleFilter) wrap.Add(ItemCard(it));
+            if (roleFilter < 0 || (int)it.Role == roleFilter) wrap.Add(ItemTile(it));
         content.Add(wrap);
+        if (sel == null && details.Items.Count > 0)
+            content.Add(Text("Bấm một ô món để xem chi tiết" + (editMode && draft != null ? " và sửa." : "."), "li-muted"));
     }
 
     // ------------------------------------------------------------------ Món mới
@@ -177,9 +190,76 @@ public partial class LevelInspectorWindow
 
     // ------------------------------------------------------------------ Thẻ món
 
-    VisualElement ItemCard(ItemInfo it)
+    static string RoleLabel(ItemRole r)
     {
-        var card = Div("li-card li-item");
+        return r == ItemRole.Initial ? "Ban đầu" : r == ItemRole.Intermediate ? "Trung gian" : "Hoàn thành";
+    }
+
+    static string RoleClass(ItemRole r)
+    {
+        return r == ItemRole.Initial ? "initial" : r == ItemRole.Intermediate ? "mid" : "final";
+    }
+
+    /// <summary>Kéo file PNG từ Explorer hoặc Project vào phần tử để thay ảnh món (chỉ khi đang ở chế độ sửa).</summary>
+    void HookArtDrop(VisualElement target, ItemInfo it)
+    {
+        if (!(editMode && draft != null)) return;
+        target.RegisterCallback<DragUpdatedEvent>(ev =>
+        {
+            if (DragAndDrop.paths != null && DragAndDrop.paths.Length > 0) DragAndDrop.visualMode = DragAndDropVisualMode.Copy;
+        });
+        target.RegisterCallback<DragPerformEvent>(ev =>
+        {
+            DragAndDrop.AcceptDrag();
+            string png = DroppedPng();
+            if (png == null) { Notify("Chỉ nhận file PNG"); return; }
+            ReplaceArt(it, png);
+        });
+    }
+
+    /// <summary>Ô món nhỏ: chỉ hình, tên, cỡ. Mọi thông tin khác nằm ở tooltip và panel chi tiết khi bấm vào.</summary>
+    VisualElement ItemTile(ItemInfo it)
+    {
+        string id = it.Def.id;
+        var tile = Div("li-tile");
+        tile.EnableInClassList("li-tile--sel", id == selectedItemId);
+        tile.Add(Div("li-tile-role li-tile-role--" + RoleClass(it.Role)));
+
+        var stage = Div("li-tile-stage");
+        if (it.Sprite != null)
+        {
+            var img = new Image { sprite = it.Sprite, scaleMode = ScaleMode.ScaleToFit };
+            img.AddToClassList("li-tile-img");
+            img.pickingMode = PickingMode.Ignore;
+            stage.Add(img);
+        }
+        else stage.Add(Text("Thiếu ảnh", "li-missing"));
+        if (it.Count > 1) stage.Add(Text("×" + it.Count, "li-tile-badge"));
+        if (it.Locked) stage.Add(Text("Khoá", "li-tile-flag"));
+        else if (it.Def.trash) stage.Add(Text("Rác", "li-tile-flag"));
+        tile.Add(stage);
+
+        tile.Add(Text(LevelDetails.ShortName(id), "li-tile-name"));
+        int cells = it.Cells != null ? it.Cells.Length : it.Def.width * it.Def.height;
+        tile.Add(Text(cells != it.Def.width * it.Def.height ? $"{it.Def.width}x{it.Def.height} · {cells} ô" : $"{it.Def.width}x{it.Def.height}", "li-tile-sub"));
+
+        tile.tooltip = $"{id}\n{RoleLabel(it.Role)} · {it.Def.width}x{it.Def.height} · chiếm {cells} ô"
+            + $"\nNguyên liệu trong {it.RulesAsInput} công thức · ra từ {it.RulesAsOutput} công thức"
+            + (it.Count > 0 ? $"\nCó sẵn lúc vào màn: {it.Count}" : "");
+        tile.RegisterCallback<ClickEvent>(_ =>
+        {
+            selectedItemId = selectedItemId == id ? null : id;
+            RenderBody();
+        });
+        HookArtDrop(tile, it);
+        return tile;
+    }
+
+    /// <summary>Panel chi tiết của món đang chọn: ảnh lớn, id, vai trò, số liệu, nút thay ảnh và khung sửa.</summary>
+    VisualElement ItemDetail(ItemInfo it)
+    {
+        var card = Div("li-card li-item-detail");
+        var top = Div("li-item-detail-top");
 
         var stage = Div("li-item-stage");
         if (it.Sprite != null)
@@ -190,42 +270,28 @@ public partial class LevelInspectorWindow
             stage.Add(img);
         }
         else stage.Add(Text("Thiếu ảnh", "li-missing"));
-        if (editMode && draft != null)
-        {
-            // Kéo file PNG từ Explorer hoặc Project vào khung ảnh để thay
-            stage.tooltip = "Kéo file PNG vào đây để thay ảnh";
-            stage.RegisterCallback<DragUpdatedEvent>(ev =>
-            {
-                if (DragAndDrop.paths != null && DragAndDrop.paths.Length > 0) DragAndDrop.visualMode = DragAndDropVisualMode.Copy;
-            });
-            stage.RegisterCallback<DragPerformEvent>(ev =>
-            {
-                DragAndDrop.AcceptDrag();
-                string png = DroppedPng();
-                if (png == null) { Notify("Chỉ nhận file PNG"); return; }
-                ReplaceArt(it, png);
-            });
-        }
-        card.Add(stage);
+        if (editMode && draft != null) stage.tooltip = "Kéo file PNG vào đây để thay ảnh";
+        HookArtDrop(stage, it);
+        top.Add(stage);
 
-        card.Add(Text(LevelDetails.ShortName(it.Def.id), "li-item-name"));
+        var info = Div("li-item-detail-info");
+        var head = Div("li-item-detail-head");
+        head.Add(Text(LevelDetails.ShortName(it.Def.id), "li-item-name"));
+        head.Add(Div("li-spacer"));
+        head.Add(Btn("Đóng", "Bỏ chọn món", () => { selectedItemId = null; RenderBody(); }, "li-action"));
+        info.Add(head);
         var id = Text(it.Def.id, "li-muted");
         id.selection.isSelectable = true;
-        card.Add(id);
+        info.Add(id);
 
         var chips = Div("li-wrap");
-        switch (it.Role)
-        {
-            case ItemRole.Initial: chips.Add(Chip("Ban đầu", "li-chip--initial")); break;
-            case ItemRole.Intermediate: chips.Add(Chip("Trung gian", "li-chip--mid")); break;
-            default: chips.Add(Chip("Hoàn thành", "li-chip--final")); break;
-        }
+        chips.Add(Chip(RoleLabel(it.Role), "li-chip--" + RoleClass(it.Role)));
         if (it.Count > 1) chips.Add(Chip($"×{it.Count}", null));
         foreach (var u in it.Uses.Distinct()) chips.Add(Chip($"Dùng {u} lần", null));
         if (it.Locked) chips.Add(Chip("Khoá", "li-chip--danger"));
         if (it.Def.trash) chips.Add(Chip("Rác", "li-chip--danger"));
         if (!string.IsNullOrEmpty(it.Def.tag)) chips.Add(Chip($"tag: {it.Def.tag}", null));
-        card.Add(chips);
+        info.Add(chips);
 
         var spec = Div("li-item-spec");
         spec.Add(Shape(it));
@@ -239,14 +305,16 @@ public partial class LevelInspectorWindow
         if (it.Tweak != null && !it.Tweak.IsDefault)
             lines.Add(Text($"Scale {it.Tweak.scale:0.###} / {it.Tweak.ScaleY:0.###}   Offset {it.Tweak.offset.x:0.###}, {it.Tweak.offset.y:0.###}", "li-line"));
         spec.Add(lines);
-        card.Add(spec);
+        info.Add(spec);
 
         if (it.SpritePath != null)
         {
             string where = it.AllSpritePaths.Count > 1 ? $"{it.SpriteFolder} (+{it.AllSpritePaths.Count - 1} bản)" : it.SpriteFolder;
-            card.Add(Text(where, "li-muted"));
-            card.Add(Btn("Chọn ảnh trong Project", it.SpritePath, () => Ping(it.SpritePath), "li-action"));
+            info.Add(Text(where, "li-muted"));
+            info.Add(Btn("Chọn ảnh trong Project", it.SpritePath, () => Ping(it.SpritePath), "li-action"));
         }
+        top.Add(info);
+        card.Add(top);
 
         if (editMode && draft != null)
         {
@@ -257,6 +325,118 @@ public partial class LevelInspectorWindow
             card.Add(ItemEditor(it));
         }
         return card;
+    }
+
+    // ------------------------------------------------------------------ Chọn món bằng danh sách có icon
+
+    /// <summary>
+    /// Ô chọn món thay cho dropdown: bấm mở danh sách món có icon + ô tìm. Tự cập nhật hình/tên khi chọn,
+    /// rồi gọi onPick. icon = false thì chỉ hiện tên (dùng khi bên cạnh đã có hình lớn).
+    /// </summary>
+    VisualElement ItemPick(string current, Action<string> onPick, float width = 140f, bool icon = true)
+    {
+        var btn = Div("li-itempick");
+        btn.style.width = width;
+        var img = new Image { scaleMode = ScaleMode.ScaleToFit };
+        img.AddToClassList("li-itempick-img");
+        img.pickingMode = PickingMode.Ignore;
+        var name = Text("", "li-itempick-name");
+        if (icon) btn.Add(img);
+        btn.Add(name);
+        btn.Add(Text("▾", "li-itempick-caret"));
+
+        string cur = current;
+        Action show = () =>
+        {
+            ItemInfo it;
+            details.ItemById.TryGetValue(cur ?? "", out it);
+            img.sprite = it != null ? it.Sprite : null;
+            name.text = string.IsNullOrEmpty(cur) ? "(chọn món)" : LevelDetails.ShortName(cur);
+            btn.tooltip = cur;
+        };
+        show();
+        btn.RegisterCallback<ClickEvent>(_ => OpenItemPicker(btn, cur, v => { cur = v; show(); onPick(v); }));
+        return btn;
+    }
+
+    void OpenItemPicker(VisualElement anchor, string current, Action<string> onPick)
+    {
+        CloseItemPicker();
+        var root = rootVisualElement;
+        var ids = DefIds();
+
+        var layer = Div("li-popup-layer");
+        layer.RegisterCallback<PointerDownEvent>(e =>
+        {
+            if (e.target != layer) return;
+            e.StopPropagation();
+            CloseItemPicker();
+        });
+
+        var panel = Div("li-popup");
+        panel.Add(Text("Chọn món", "li-card-title"));
+        var search = new TextField { value = "" };
+        search.AddToClassList("li-popup-search");
+        panel.Add(search);
+
+        var scroll = new ScrollView(ScrollViewMode.Vertical);
+        scroll.AddToClassList("li-popup-list");
+        scroll.contentContainer.style.flexDirection = FlexDirection.Row;
+        scroll.contentContainer.style.flexWrap = Wrap.Wrap;
+        var cells = new List<KeyValuePair<string, VisualElement>>();
+        foreach (var defId in ids)
+        {
+            string pick = defId;
+            var cell = Div("li-pal");
+            cell.EnableInClassList("li-pal--on", pick == current);
+            ItemInfo it;
+            details.ItemById.TryGetValue(pick, out it);
+            if (it != null && it.Sprite != null)
+            {
+                var img = new Image { sprite = it.Sprite, scaleMode = ScaleMode.ScaleToFit };
+                img.AddToClassList("li-pal-img");
+                img.pickingMode = PickingMode.Ignore;
+                cell.Add(img);
+            }
+            else cell.Add(Text("?", "li-pal-img li-missing"));
+            cell.Add(Text(LevelDetails.ShortName(pick), "li-pal-name"));
+            cell.tooltip = pick;
+            cell.RegisterCallback<ClickEvent>(_ =>
+            {
+                CloseItemPicker();
+                onPick(pick);
+            });
+            scroll.Add(cell);
+            cells.Add(new KeyValuePair<string, VisualElement>(pick, cell));
+        }
+        if (ids.Count == 0) scroll.Add(Text("Chưa có món nào, thêm món ở tab Món trước", "li-muted"));
+        search.RegisterValueChangedCallback(ev =>
+        {
+            string q = (ev.newValue ?? "").Trim().ToLowerInvariant();
+            foreach (var kv in cells)
+                kv.Value.style.display = q.Length == 0 || kv.Key.ToLowerInvariant().Contains(q) ? DisplayStyle.Flex : DisplayStyle.None;
+        });
+        panel.Add(scroll);
+
+        const float pw = 340f, ph = 330f;
+        Vector2 a = root.WorldToLocal(anchor.worldBound.position);
+        float left = Mathf.Clamp(a.x, 8f, Mathf.Max(8f, root.layout.width - pw - 8f));
+        float top = a.y + anchor.worldBound.height + 4f;
+        if (top + ph > root.layout.height) top = Mathf.Max(8f, a.y - ph - 4f);
+        panel.style.left = left;
+        panel.style.top = top;
+
+        layer.Add(panel);
+        root.Add(layer);
+        itemPickerLayer = layer;
+        search.schedule.Execute(() => search.Focus()).ExecuteLater(30);
+    }
+
+    void CloseItemPicker()
+    {
+        if (itemPickerLayer == null) return;
+        itemPickerLayer.RemoveFromHierarchy();
+        itemPickerLayer = null;
     }
 
     VisualElement Shape(ItemInfo it)
@@ -434,6 +614,7 @@ public partial class LevelInspectorWindow
         }
         ArtOps.RenameConfigItem(details.Config, oldId, newId);
         if (openItems.Remove(oldId)) openItems.Add(newId);
+        if (selectedItemId == oldId) selectedItemId = newId;
         EditField(() => LevelOps.RenameDef(draft.Model, oldId, newId));
     }
 
@@ -446,8 +627,22 @@ public partial class LevelInspectorWindow
               + "\n\nXoá món sẽ xoá luôn các chỗ đó. Tiếp tục?";
         if (!EditorUtility.DisplayDialog("Xoá món", msg + "\n(File ảnh giữ nguyên.)", "Xoá", "Huỷ")) return;
         openItems.Remove(id);
+        if (selectedItemId == id) selectedItemId = null;
         selectedBlock = -1;
         Edit(() => LevelOps.RemoveDefCascade(draft.Model, id));
+    }
+
+    void DeleteAllItems()
+    {
+        var m = draft.Model;
+        string msg = $"Xoá hết {m.defs.Length} món của {selectedFile}?\nXoá theo: {m.blocks.Length} món đặt sẵn, {m.rules.Length} công thức, {m.solution.Length} bước lời giải."
+            + "\n(File ảnh giữ nguyên. Undo được khi chưa rời level.)";
+        if (!EditorUtility.DisplayDialog("Xoá hết món", msg, "Xoá hết", "Huỷ")) return;
+        openItems.Clear();
+        selectedItemId = null;
+        selectedBlock = -1;
+        paletteDef = null;
+        Edit(() => LevelOps.ClearDefs(draft.Model));
     }
 
     // ------------------------------------------------------------------ Thay ảnh

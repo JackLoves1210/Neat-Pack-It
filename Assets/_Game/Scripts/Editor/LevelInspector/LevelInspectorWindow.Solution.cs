@@ -25,6 +25,7 @@ public partial class LevelInspectorWindow
     void BuildSolution()
     {
         bool edit = editMode && draft != null;
+        content.Add(AutoSolveCard());
         content.Add(SimCard());
         if (edit) content.Add(AddStepForm());
 
@@ -199,8 +200,8 @@ public partial class LevelInspectorWindow
         kind.RegisterValueChangedCallback(_ => { addKind = kind.index; RenderBody(); });
         row.Add(Labeled("Loại", kind));
 
-        row.Add(Labeled(addKind == 0 ? "A (kéo)" : "Món", Dd(ids, addA, v => addA = v, 150f)));
-        if (addKind == 0) row.Add(Labeled("B (đứng yên)", Dd(ids, addB, v => addB = v, 150f)));
+        row.Add(Labeled(addKind == 0 ? "A (kéo)" : "Món", ItemPick(addA, v => addA = v, 150f)));
+        if (addKind == 0) row.Add(Labeled("B (đứng yên)", ItemPick(addB, v => addB = v, 150f)));
         if (addKind == 1)
         {
             row.Add(Labeled("Lưới", Dd(gridIds, addGrid, v => addGrid = v, 100f)));

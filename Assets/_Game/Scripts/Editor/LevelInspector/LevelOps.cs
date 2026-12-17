@@ -141,6 +141,22 @@ public static class LevelOps
         RemoveDef(m, id);
     }
 
+    /// <summary>Xoá mọi món, kéo theo món đặt sẵn, công thức và lời giải. Lưới giữ nguyên.</summary>
+    public static void ClearDefs(LevelModel m)
+    {
+        m.defs = new BlockDefModel[0];
+        m.blocks = new BlockModel[0];
+        m.rules = new CombineRuleModel[0];
+        m.solution = new string[0];
+    }
+
+    /// <summary>Xoá mọi công thức. Lời giải dựa trên công thức nên xoá theo; món giữ nguyên.</summary>
+    public static void ClearRules(LevelModel m)
+    {
+        m.rules = new CombineRuleModel[0];
+        m.solution = new string[0];
+    }
+
     /// <summary>Đổi id món ở mọi nơi: defs, blocks, rules, solution (so khớp nguyên token, không thay chuỗi con).</summary>
     public static void RenameDef(LevelModel m, string oldId, string newId)
     {

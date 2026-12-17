@@ -19,18 +19,51 @@ public partial class LevelInspectorWindow
     string paletteDef;           // món đang cầm để đặt
     bool toggleCellsMode;        // true = click ô để bật/tắt; false = đặt / dời món
 
-    bool GridsEditable { get { return editMode && !showSolved && draft != null; } }
+    bool GridsEditable { get { return editMode && !showSolved && !showCompare && draft != null; } }
+
+    /// <summary>Chế độ xem của tab Lưới: 0 = lúc vào màn, 1 = đã xếp theo lời giải, 2 = so sánh đầu và cuối.</summary>
+    void SetGridView(int view)
+    {
+        showSolved = view == 1;
+        showCompare = view == 2;
+        if (view != 0) { paletteDef = null; selectedBlock = -1; }
+        RenderBody();
+    }
+
+    /// <summary>Món có sẵn lúc vào màn trên lưới này (lấy từ model.blocks, sửa được qua Index).</summary>
+    List<PlacedPiece> PlacedAtStart(string gridId)
+    {
+        var placed = new List<PlacedPiece>();
+        for (int i = 0; i < details.Model.blocks.Length; i++)
+        {
+            var b = details.Model.blocks[i];
+            if (b.grid == gridId) placed.Add(new PlacedPiece { Id = b.def, X = b.x, Y = b.y, Index = i });
+        }
+        return placed;
+    }
+
+    /// <summary>Món nằm trên lưới này sau khi chạy hết lời giải (các bước place).</summary>
+    List<PlacedPiece> PlacedSolved(string gridId)
+    {
+        return details.Steps.Where(s => s.Kind == "place" && s.Grid == gridId && s.A != null)
+            .Select(s => new PlacedPiece { Id = s.A, X = s.X, Y = s.Y }).ToList();
+    }
 
     void BuildGrids()
     {
+        int view = showCompare ? 2 : showSolved ? 1 : 0;
         var toggle = Div("li-seg li-seg--inline");
-        var empty = Btn("Lúc vào màn", null, () => { showSolved = false; RenderBody(false); }, "li-seg-btn");
-        var solved = Btn("Đã xếp theo lời giải", null, () => { showSolved = true; RenderBody(false); }, "li-seg-btn");
-        empty.EnableInClassList("li-seg-btn--on", !showSolved);
-        solved.EnableInClassList("li-seg-btn--on", showSolved);
-        toggle.Add(empty);
-        toggle.Add(solved);
+        string[] labels = { "Lúc vào màn", "Đã xếp theo lời giải", "So sánh đầu và cuối" };
+        for (int i = 0; i < labels.Length; i++)
+        {
+            int v = i;
+            var b = Btn(labels[i], null, () => SetGridView(v), "li-seg-btn");
+            b.EnableInClassList("li-seg-btn--on", view == i);
+            toggle.Add(b);
+        }
         content.Add(toggle);
+
+        if (view == 2) { BuildCompare(); return; }
 
         bool edit = GridsEditable;
         if (selectedBlock >= details.Model.blocks.Length) selectedBlock = -1;
@@ -38,30 +71,9 @@ public partial class LevelInspectorWindow
 
         var wrap = Div("li-wrap");
         foreach (var g in details.Boards)
-        {
-            var placed = new List<PlacedPiece>();
-            if (showSolved)
-                placed.AddRange(details.Steps.Where(s => s.Kind == "place" && s.Grid == g.id && s.A != null)
-                    .Select(s => new PlacedPiece { Id = s.A, X = s.X, Y = s.Y }));
-            else
-                for (int i = 0; i < details.Model.blocks.Length; i++)
-                {
-                    var b = details.Model.blocks[i];
-                    if (b.grid == g.id) placed.Add(new PlacedPiece { Id = b.def, X = b.x, Y = b.y, Index = i });
-                }
-            wrap.Add(GridCard(g, g.id, placed, edit, false));
-        }
+            wrap.Add(GridCard(g, g.id, showSolved ? PlacedSolved(g.id) : PlacedAtStart(g.id), edit, false));
         if (details.Tray != null)
-        {
-            var placed = new List<PlacedPiece>();
-            if (!showSolved)
-                for (int i = 0; i < details.Model.blocks.Length; i++)
-                {
-                    var b = details.Model.blocks[i];
-                    if (b.grid == details.Tray.id) placed.Add(new PlacedPiece { Id = b.def, X = b.x, Y = b.y, Index = i });
-                }
-            wrap.Add(GridCard(details.Tray, "Khay", placed, edit, true));
-        }
+            wrap.Add(GridCard(details.Tray, "Khay", showSolved ? new List<PlacedPiece>() : PlacedAtStart(details.Tray.id), edit, true));
         content.Add(wrap);
 
         if (edit) AddSelectedBlockPanel();
@@ -74,6 +86,41 @@ public partial class LevelInspectorWindow
             foreach (var s in details.Containers) art.Add(ArtCard(s, "Khung"));
             content.Add(art);
         }
+    }
+
+    /// <summary>
+    /// So sánh đầu và cuối: trái = khay (và lưới có món đặt sẵn) lúc vào màn, giữa là mũi tên,
+    /// phải = các lưới đã giải với món xếp như tab "Đã xếp theo lời giải". Chỉ xem, không sửa.
+    /// </summary>
+    void BuildCompare()
+    {
+        const float span = 230f, minCell = 24f;
+        var row = Div("li-compare");
+
+        var left = Div("li-compare-col");
+        left.Add(Text("Lúc vào màn", "li-section"));
+        var lw = Div("li-wrap");
+        if (details.Tray != null)
+            lw.Add(GridCard(details.Tray, "Khay", PlacedAtStart(details.Tray.id), false, true, span, minCell));
+        foreach (var g in details.Boards)
+        {
+            var start = PlacedAtStart(g.id);
+            if (start.Count > 0) lw.Add(GridCard(g, g.id, start, false, false, span, minCell));
+        }
+        left.Add(lw);
+        row.Add(left);
+
+        row.Add(Text("→", "li-compare-arrow"));
+
+        var right = Div("li-compare-col");
+        right.Add(Text("Đã xếp theo lời giải", "li-section"));
+        var rw = Div("li-wrap");
+        foreach (var g in details.Boards) rw.Add(GridCard(g, g.id, PlacedSolved(g.id), false, false, span, minCell));
+        right.Add(rw);
+        if (details.Steps.Count == 0) right.Add(Text("Level này chưa có lời giải trong JSON nên các lưới còn trống.", "li-muted"));
+        row.Add(right);
+
+        content.Add(row);
     }
 
     void AddGridToolbar()
@@ -165,14 +212,14 @@ public partial class LevelInspectorWindow
         EditField(() => { var bb = draft.Model.blocks[idx]; bb.grid = gridId; bb.x = x; bb.y = y; });
     }
 
-    VisualElement GridCard(GridModel g, string title, List<PlacedPiece> placed, bool interactive, bool isTray)
+    VisualElement GridCard(GridModel g, string title, List<PlacedPiece> placed, bool interactive, bool isTray, float span = 340f, float minCell = 30f)
     {
         var card = Div("li-card li-grid-card");
         string tag = string.IsNullOrEmpty(g.tag) ? "" : $"  ·  tag: {g.tag}";
         card.Add(Text($"{title}  ·  {g.width}x{g.height}{tag}", "li-card-title"));
         if (interactive) card.Add(GridControls(g, isTray));
 
-        float cell = Mathf.Clamp(340f / Mathf.Max(1, Mathf.Max(g.width, g.height)), 30f, 62f);
+        float cell = Mathf.Clamp(span / Mathf.Max(1, Mathf.Max(g.width, g.height)), minCell, 62f);
         var board = Div("li-board");
         board.style.width = g.width * cell;
         board.style.height = g.height * cell;

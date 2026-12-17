@@ -28,6 +28,7 @@ public partial class LevelInspectorWindow : EditorWindow
     [SerializeField] bool byFile;
     [SerializeField] int tab;
     [SerializeField] bool showSolved;
+    [SerializeField] bool showCompare;   // tab Lưới: xem "So sánh đầu và cuối" (loại trừ với showSolved)
     [SerializeField] int roleFilter = -1;
     [SerializeField] bool editMode;
 
@@ -47,7 +48,8 @@ public partial class LevelInspectorWindow : EditorWindow
     ToolbarSearchField search;
     Button gameModeBtn, fileModeBtn;
     VisualElement main, headerHost, bodyHost;
-    ScrollView content;
+    ScrollView mainScroll;         // cuộn cả header + stats + tab + nội dung
+    VisualElement content;         // vùng nội dung của tab (không tự cuộn, đã nằm trong mainScroll)
 
     // Phần header cố định (không dựng lại khi sửa) để bấm Lưu không bị mất click
     Button saveBtn, revertBtn, undoBtn, redoBtn;
@@ -62,8 +64,54 @@ public partial class LevelInspectorWindow : EditorWindow
         w.minSize = new Vector2(860, 520);
     }
 
+    // ------------------------------------------------------------------ Settings (EditorPrefs)
+
+    [Serializable]
+    class Settings
+    {
+        public string selectedFile;
+        public bool byFile, showSolved, showCompare, editMode, toggleCellsMode;
+        public int tab, roleFilter = -1;
+        public string lastPngDir;
+        public float solveSeconds = 10f;
+    }
+
+    // EditorPrefs dùng chung cho cả máy, nên gắn đường dẫn project để các bản clone không đè nhau.
+    static string SettingsKey { get { return "NeatPack.LevelInspector:" + Application.dataPath; } }
+
+    void LoadSettings()
+    {
+        string json = EditorPrefs.GetString(SettingsKey, "");
+        if (json.Length == 0) return;
+        var s = new Settings();
+        try { JsonUtility.FromJsonOverwrite(json, s); }
+        catch (Exception ex) { Debug.LogException(ex); return; }
+        selectedFile = s.selectedFile;
+        byFile = s.byFile;
+        showSolved = s.showSolved;
+        showCompare = s.showCompare && !s.showSolved;
+        editMode = s.editMode;
+        toggleCellsMode = s.toggleCellsMode;
+        tab = Mathf.Clamp(s.tab, 0, TabNames.Length - 1);
+        roleFilter = Mathf.Clamp(s.roleFilter, -1, 2);
+        lastPngDir = s.lastPngDir ?? "";
+        solveSeconds = Mathf.Clamp(s.solveSeconds, 1f, 600f);
+    }
+
+    void SaveSettings()
+    {
+        var s = new Settings
+        {
+            selectedFile = selectedFile, byFile = byFile, showSolved = showSolved, showCompare = showCompare, editMode = editMode,
+            toggleCellsMode = toggleCellsMode, tab = tab, roleFilter = roleFilter, lastPngDir = lastPngDir,
+            solveSeconds = solveSeconds,
+        };
+        EditorPrefs.SetString(SettingsKey, JsonUtility.ToJson(s));
+    }
+
     void OnEnable()
     {
+        LoadSettings();
         EditorApplication.projectChanged += Reload;
         AssemblyReloadEvents.beforeAssemblyReload += StashDraft;
         saveChangesMessage = "Level đang sửa có thay đổi chưa lưu. Lưu lại?";
@@ -71,17 +119,21 @@ public partial class LevelInspectorWindow : EditorWindow
 
     void OnDisable()
     {
+        SaveSettings();
         EditorApplication.projectChanged -= Reload;
         AssemblyReloadEvents.beforeAssemblyReload -= StashDraft;
         foreach (var t in demoCache.Values) if (t != null) DestroyImmediate(t);
         demoCache.Clear();
         if (renderItem != null) renderItem.Pause();
         if (simPoll != null) simPoll.Pause();
+        CancelAutoSolve();
+        if (autoPoll != null) autoPoll.Pause();
     }
 
     /// <summary>Compile / domain reload sắp xoá bản nháp trong RAM: cất lại để nạp tiếp.</summary>
     void StashDraft()
     {
+        CancelAutoSolve();
         if (draft != null && draft.Dirty)
         {
             SessionState.SetString(SessionFileKey, selectedFile ?? "");
@@ -122,15 +174,21 @@ public partial class LevelInspectorWindow : EditorWindow
         headerHost = Div("li-header-host");
         bodyHost = Div("li-body-host");
         bodyHost.style.flexGrow = 1;
-        main.Add(headerHost);
-        main.Add(bodyHost);
+        // Một ScrollView bao cả header, ô số liệu, tab và nội dung: cuộn là cuộn hết.
+        mainScroll = new ScrollView(ScrollViewMode.Vertical);
+        mainScroll.AddToClassList("li-main-scroll");
+        mainScroll.Add(headerHost);
+        mainScroll.Add(bodyHost);
+        main.Add(mainScroll);
         split.Add(main);
+        itemPickerLayer = null;   // root.Clear() ở trên đã bỏ popup chọn món (nếu có)
 
         Reload();
     }
 
     void OnKeyDown(KeyDownEvent e)
     {
+        if (e.keyCode == KeyCode.Escape && itemPickerLayer != null) { e.StopPropagation(); CloseItemPicker(); return; }
         if (draft == null || !(e.ctrlKey || e.commandKey)) return;
         if (e.keyCode == KeyCode.S)
         {
@@ -335,6 +393,7 @@ public partial class LevelInspectorWindow : EditorWindow
 
     void LoadDetails(LevelEntry e)
     {
+        if (e == null || e.FileName != selectedFile) CancelAutoSolve();
         details = null;
         draft = null;
         planned = null;
@@ -342,6 +401,8 @@ public partial class LevelInspectorWindow : EditorWindow
         externalChange = false;
         selectedBlock = -1;
         paletteDef = null;
+        selectedItemId = null;
+        CloseItemPicker();
         newItemOpen = false;
         if (e == null) return;
         selectedFile = e.FileName;
@@ -522,6 +583,7 @@ public partial class LevelInspectorWindow : EditorWindow
     void RenderAll(bool keepScroll = false)
     {
         if (headerHost == null) return;
+        if (!keepScroll && mainScroll != null) mainScroll.scrollOffset = Vector2.zero;
         RenderHeader();
         RenderBody(keepScroll);
     }
@@ -552,12 +614,35 @@ public partial class LevelInspectorWindow : EditorWindow
         UpdateChrome();
     }
 
+    /// <summary>
+    /// Dựng lại phần thân (stats + tab + nội dung). keepScroll = giữ vị trí cuộn của cả trang (mainScroll).
+    /// Dựng lại làm thân ngắn đi một nhịp nên giữ tạm chiều cao cũ, nếu không offset bị kẹp rồi nhảy lên đầu.
+    /// </summary>
     void RenderBody(bool keepScroll = true)
     {
         if (bodyHost == null) return;
-        Vector2 off = keepScroll && content != null ? content.scrollOffset : Vector2.zero;
+        SaveSettings();   // mọi lần đổi level / tab / bộ lọc / chế độ đều đi qua đây
+        Vector2 off = keepScroll && mainScroll != null ? mainScroll.scrollOffset : Vector2.zero;
+        float oldH = bodyHost.layout.height;
         bodyHost.Clear();
         content = null;
+        if (keepScroll && off != Vector2.zero && oldH > 0f && !float.IsNaN(oldH)) bodyHost.style.minHeight = oldH;
+        else bodyHost.style.minHeight = StyleKeyword.Null;
+
+        FillBody();
+
+        if (mainScroll == null) return;
+        var sv = mainScroll;
+        var host = bodyHost;
+        if (keepScroll && off != Vector2.zero)
+        {
+            sv.schedule.Execute(() => sv.scrollOffset = off).ExecuteLater(10);
+            host.schedule.Execute(() => host.style.minHeight = StyleKeyword.Null).ExecuteLater(90);
+        }
+    }
+
+    void FillBody()
+    {
         if (!string.IsNullOrEmpty(catalogWarning)) bodyHost.Add(new HelpBox(catalogWarning, HelpBoxMessageType.Warning));
         if (planned != null)
         {
@@ -579,15 +664,14 @@ public partial class LevelInspectorWindow : EditorWindow
         for (int i = 0; i < TabNames.Length; i++)
         {
             int t = i;
-            var b = new Button(() => { tab = t; RenderBody(false); }) { text = $"{TabNames[i]}  {counts[i]}" };
+            var b = new Button(() => { tab = t; RenderBody(); }) { text = $"{TabNames[i]}  {counts[i]}" };
             b.AddToClassList("li-tab");
             b.EnableInClassList("li-tab--on", tab == i);
             tabs.Add(b);
         }
         bodyHost.Add(tabs);
 
-        content = new ScrollView(ScrollViewMode.Vertical);
-        content.AddToClassList("li-content");
+        content = Div("li-content");
         bodyHost.Add(content);
 
         AddIssues();
@@ -597,12 +681,6 @@ public partial class LevelInspectorWindow : EditorWindow
             case 2: BuildRules(); break;
             case 3: BuildSolution(); break;
             default: BuildGrids(); break;
-        }
-
-        if (off != Vector2.zero)
-        {
-            var sv = content;
-            sv.schedule.Execute(() => sv.scrollOffset = off).ExecuteLater(10);
         }
     }
 
@@ -646,8 +724,7 @@ public partial class LevelInspectorWindow : EditorWindow
         stats.Add(Stat("Vị trí trong chương", e.Chapter > 0 ? $"{e.IndexInChapter}/{e.ChapterSize}" : "–"));
         bodyHost.Add(stats);
 
-        content = new ScrollView(ScrollViewMode.Vertical);
-        content.AddToClassList("li-content");
+        content = Div("li-content");
         bodyHost.Add(content);
         content.Add(new HelpBox("Level chưa có file JSON. Đây là ý tưởng trong plan; món và công thức sẽ chốt khi làm level.", HelpBoxMessageType.Info));
 
@@ -895,7 +972,7 @@ public partial class LevelInspectorWindow : EditorWindow
             var msg = Text(it.Message, "li-issue-text");
             r.Add(msg);
             int t = it.Tab;
-            r.Add(Btn("Tới tab", null, () => { tab = t; RenderBody(false); }, "li-action"));
+            r.Add(Btn("Tới tab", null, () => { tab = t; RenderBody(); }, "li-action"));
             fold.Add(r);
         }
         if (all.Count > shown) fold.Add(Text($"… và {all.Count - shown} mục nữa", "li-muted"));

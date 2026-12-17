@@ -110,6 +110,15 @@ Sau Lưu có khung nhắc việc. Tuỳ bạn đã sửa gì:
 
 **Đừng chạy `Tools/mbparse.py` lên level đã sửa bằng tool**: nó sinh lại JSON từ merge_book và ghi đè.
 
+### K. Xoá hết, và nhớ settings
+
+- Chế độ sửa: tab **Món** có **Xoá hết món** (xoá theo món đặt sẵn, công thức, lời giải; giữ lưới và file ảnh). Tab **Công thức** có **Xoá hết công thức** (xoá theo lời giải; giữ món). Cả hai Undo được, chỉ ghi file khi bấm Lưu.
+- Tool nhớ qua EditorPrefs (riêng từng project): level đang chọn, tab, bộ lọc món, kiểu số, chế độ sửa, chế độ lưới, thư mục chọn ảnh.
+
+### L. Tự giải
+
+Tab **Lời giải** > **Tự giải**: tự ghép theo công thức rồi xếp bảng, dừng ở cách thắng đầu tiên. Chạy trên bản đang sửa (không cần Lưu). Ô **Giới hạn (giây)** mặc định 10. Kết quả: thắng được / **nguy cơ stuck** (hết giờ) / không thắng được. Muốn ghi vào level: bật chế độ sửa, **Dùng làm lời giải của level**, rồi Lưu. Tool chỉ kiểm level có cách thắng, không kiểm người chơi đi sai thì có bị kẹt không.
+
 ## 3. Khung "lỗi / cảnh báo"
 
 Tool kiểm liên tục. Lỗi (đỏ) nên sửa trước khi lưu, bấm **Tới tab** để nhảy đến chỗ sai. Lưu khi còn lỗi thì tool hỏi lại.

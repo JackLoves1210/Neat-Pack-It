@@ -21,6 +21,9 @@ public partial class LevelInspectorWindow
                 GUIUtility.systemCopyBuffer = string.Join("\n", draft.Model.rules.Select(LevelOps.FormulaText).ToArray());
                 Notify("Đã copy " + draft.Model.rules.Length + " công thức");
             }, "li-action"));
+            var clear = Btn("Xoá hết công thức", "Xoá mọi công thức và lời giải của level này (món giữ nguyên)", DeleteAllRules, "li-action li-action--danger");
+            clear.SetEnabled(rules.Length > 0);
+            bar.Add(clear);
             content.Add(bar);
             content.Add(Text("Thứ tự công thức có nghĩa khi nhiều công thức cùng cặp nguyên liệu (công cụ dùng N lần): chỉ đổi thứ tự khi có chủ đích.", "li-muted"));
         }
@@ -53,6 +56,14 @@ public partial class LevelInspectorWindow
         }
     }
 
+    void DeleteAllRules()
+    {
+        var m = draft.Model;
+        string msg = $"Xoá hết {m.rules.Length} công thức của {selectedFile}?\nXoá theo {m.solution.Length} bước lời giải. Món giữ nguyên.";
+        if (!UnityEditor.EditorUtility.DisplayDialog("Xoá hết công thức", msg, "Xoá hết", "Huỷ")) return;
+        Edit(() => LevelOps.ClearRules(draft.Model));
+    }
+
     List<string> DefIds()
     {
         return draft.Model.defs.Where(d => !string.IsNullOrEmpty(d.id)).Select(d => d.id).ToList();
@@ -66,12 +77,12 @@ public partial class LevelInspectorWindow
         Edit(() => draft.Model.rules = LevelOps.Append(draft.Model.rules, LevelOps.NewRule(a, b)));
     }
 
-    /// <summary>Một ô chọn món: hình + dropdown.</summary>
+    /// <summary>Một ô chọn món: hình + nút mở danh sách món có icon.</summary>
     VisualElement PickerCell(string current, Action<string> onPick)
     {
         var col = Div("li-picker");
         col.Add(Thumb(current));
-        col.Add(Dd(DefIds(), current, onPick, 112f));
+        col.Add(ItemPick(current, onPick, 112f, false));
         return col;
     }
 
