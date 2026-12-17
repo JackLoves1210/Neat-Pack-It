@@ -16,7 +16,7 @@
     {
       "id": "inventory",
       "width": 6,
-      "height": 6,
+      "height": 5,
       "inactive": []
     }
   ],
@@ -220,25 +220,25 @@
       "def": "tangthitbolon_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 4
+      "y": 3
     },
     {
       "def": "diahacao_2x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 3
+      "x": 0,
+      "y": 0
     },
     {
       "def": "goicavien_1x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 2
+      "x": 0,
+      "y": 1
     },
     {
       "def": "daocanngan_1x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 2,
+      "x": 1,
+      "y": 1,
       "usableTimes": 6
     },
     {
@@ -251,7 +251,7 @@
       "def": "tuinamhuong_2x2",
       "grid": "inventory",
       "x": 2,
-      "y": 4
+      "y": 3
     },
     {
       "def": "boicaicuc_1x2",
@@ -262,39 +262,39 @@
     {
       "def": "khoaimonnguyen_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 2,
+      "y": 0
     },
     {
       "def": "hanhlacat_1x1",
       "grid": "inventory",
       "x": 5,
-      "y": 1
+      "y": 2
     },
     {
       "def": "diachaca_2x1",
       "grid": "inventory",
-      "x": 0,
+      "x": 4,
       "y": 0
     },
     {
       "def": "chentrong_1x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 0
+      "x": 5,
+      "y": 1
     },
     {
       "def": "chaixidau_1x2",
       "grid": "inventory",
       "x": 4,
-      "y": 0,
+      "y": 1,
       "usableTimes": 1
     },
     {
       "def": "chaururau_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 2,
+      "x": 4,
+      "y": 3,
       "usableTimes": 1,
       "locked": true
     }
