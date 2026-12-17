@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_183
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 195
+  items:
+  - defId: mayepgo_2x3
+    sprite: {fileID: 21300000, guid: 9f9fbd973e1d4c459f8d7d90470da343, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuitaodo_2x1
+    sprite: {fileID: 21300000, guid: 7a333a2f0a1e4f259ef6cca6ec7d5382, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quale_1x1
+    sprite: {fileID: 21300000, guid: 68ac72cc963b4e8397721a177d9a917a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaithuytinhrong_1x2
+    sprite: {fileID: 21300000, guid: ea8f08cde917490ca85319d17b436e85, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giomayrong_2x2
+    sprite: {fileID: 21300000, guid: 2999bc07b9a84db9a48594a07069ead0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhieutao_1x1
+    sprite: {fileID: 21300000, guid: d360d5c566184ef297cea8358f14cc3d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: canuoctao_1x2
+    sprite: {fileID: 21300000, guid: af63f67e3cec4a8eb346bfacff2ae852, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: canuocle_1x2
+    sprite: {fileID: 21300000, guid: fd570c5e72d346f8a72fb632439449a2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: loitao_1x1
+    sprite: {fileID: 21300000, guid: 69c55424713443289c6e83980e49e1b0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chainuoctao_1x2
+    sprite: {fileID: 21300000, guid: cf75fffc724c46ed8056b96f74c4c928, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chainuocle_1x2
+    sprite: {fileID: 21300000, guid: dce1d9824acb4f43aabec0ecf583a8c1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giotao_2x2
+    sprite: {fileID: 21300000, guid: 26911a3cdb6b46899cbed3f433e0aac3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

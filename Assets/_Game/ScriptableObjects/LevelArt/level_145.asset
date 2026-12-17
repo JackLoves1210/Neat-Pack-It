@@ -14,23 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 1ea9d70daa4b56c4dab745a551396ddd, type: 2}
   stageId: journal-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 56c40ec8840033c45b4f0844eca9c39d, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 022d1b925bfeac24f94e6147bc8baf97, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.6}
-  containerWidth: 10.042889
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 9.775333
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1.25
+  cellSize: 1.2
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -2.6373332, y: 2.6286666}
+    center: {x: -2.6711667, y: 2.4413335}
   - gridId: Grid_2
-    center: {x: 2.2646666, y: 2.6286666}
+    center: {x: 2.0046666, y: 2.4413335}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
   - defId: stickercogai_2x3
     sprite: {fileID: 21300000, guid: 51020e22ac95e5b4ba9809bc2e25e291, type: 3}
@@ -40,8 +41,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 8810e6995ef8e3e4db588efe9743f2b2, type: 3}
   - defId: stickerbutterfly_2x2
     sprite: {fileID: 21300000, guid: 57287842056bc3e4b8674507c3b9b9bf, type: 3}
-  - defId: stickerbonghoa_1x2
-    sprite: {fileID: 21300000, guid: 4451f8e7382ed494aa3bb605a943a667, type: 3}
+  - defId: stickerbonghoatrang_1x2
+    sprite: {fileID: 21300000, guid: 43a654704f424aa0b5fe29de4102190a, type: 3}
+  - defId: butmau_1x1
+    sprite: {fileID: 21300000, guid: bd0bc758b4004c2eba26c170550c63b0, type: 3}
   - defId: stickerquyensach_1x1
     sprite: {fileID: 21300000, guid: 1854191861eeb794698e84392a0bede5, type: 3}
   - defId: stickerlycafe_1x1
@@ -52,6 +55,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 4331fa9ee224609489d211b84f71ee2b, type: 3}
   - defId: stickertraitim_1x1
     sprite: {fileID: 21300000, guid: d78ff0086456c4d4083289125d01a60e, type: 3}
+  - defId: stickerngoisao_1x1
+    sprite: {fileID: 21300000, guid: 067602ab6db44f3d9658fb4f1356e878, type: 3}
+  - defId: stickercauvong_2x2
+    sprite: {fileID: 21300000, guid: 49526227df0a489aae0c7cb20f686a58, type: 3}
   - defId: stickercogaimacvay_2x3
     sprite: {fileID: 21300000, guid: 9a745fe04b83c4d4a9e3ce7219bda0cc, type: 3}
   - defId: stickercogaidoimu_2x3
@@ -60,6 +67,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 7324de225c22a0f4ab00e3456c25f7fe, type: 3}
   - defId: stickergaubongtraitim_2x2
     sprite: {fileID: 21300000, guid: ae0e411deb71ae745926b39e1dea5787, type: 3}
+  - defId: stickerbonghoa_1x2
+    sprite: {fileID: 21300000, guid: 0411b364896a6274b9c3c88329250adc, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 68cb61686f0896c4e910035dd5692d69, type: 3}
@@ -67,7 +76,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 9b9e13eeebe33054e855ad822dd0ffc8, type: 3}
   - {fileID: 21300000, guid: e46180e62fb6e4b4d869114a7462f518, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

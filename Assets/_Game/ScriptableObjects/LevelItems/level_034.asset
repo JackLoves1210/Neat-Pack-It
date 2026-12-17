@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_034
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 165
   items:
   - defId: oromgamai_2x2
     sprite: {fileID: 21300000, guid: 3b9ed0b69baf29844bdfaff4bc8de848, type: 3}
@@ -81,6 +81,21 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: tangphomaiparmesanlondongdau_2x2
     sprite: {fileID: 21300000, guid: f6bab1c48d402e143ab299570a75ffe0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xosuatuoi_2x2
+    sprite: {fileID: 21300000, guid: 2ecbbe69f62f4251a5530fd3d09c8486, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chairong_1x1
+    sprite: {fileID: 21300000, guid: c35ea7ebee864a96bf892b9c6d8a0aa4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cucphomaixanh_1x1
+    sprite: {fileID: 21300000, guid: 35c2a99729014d4dbbe0a04c58021ed2, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

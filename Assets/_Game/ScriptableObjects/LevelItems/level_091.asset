@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_091
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: laptopdong_2x2
     sprite: {fileID: 21300000, guid: 0f75c51480241894388b829767a9accf, type: 3}
@@ -86,6 +86,36 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hoptainghedong_1x1
     sprite: {fileID: 21300000, guid: 905fbba4e596d5543bca6a58dc328abb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phichcam_1x1
+    sprite: {fileID: 21300000, guid: 8fbe8d064ed04ce19d829d5b88b99ba8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: canuoc_1x1
+    sprite: {fileID: 21300000, guid: 87c2ba99c3e548afb8352f03a097bd79, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banditchuot_1x2
+    sprite: {fileID: 21300000, guid: 1def82a426ca4355803cf0c0e9e9a72c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chuotmaytinh_1x1
+    sprite: {fileID: 21300000, guid: 334fe40c54ed40a8a66baa6b1e81dd1f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: loaphatnhac_2x1
+    sprite: {fileID: 21300000, guid: e79181dd7c1743698903eadcf80474f7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lonuoc_1x1
+    sprite: {fileID: 21300000, guid: 195cc72c590547bc97b46a6ebffbe5e0, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

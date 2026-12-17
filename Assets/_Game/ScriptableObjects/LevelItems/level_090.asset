@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_090
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: balokhoa_4x3
     sprite: {fileID: 21300000, guid: aedb8012265860643ac271c45a80918e, type: 3}
@@ -25,7 +25,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: donghodientu_2x1
-    sprite: {fileID: 21300000, guid: 25b2bfdc0556c9845889b5a0602654c6, type: 3}
+    sprite: {fileID: 21300000, guid: aa20742ed2fa6904ba3981b6809c00f2, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -96,6 +96,26 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: vogoibanh_1x1
     sprite: {fileID: 21300000, guid: 50c6533bf926f1e4d99c9b18b0958fb4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: donghohetpin_2x1
+    sprite: {fileID: 21300000, guid: 25b2bfdc0556c9845889b5a0602654c6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pin_1x1
+    sprite: {fileID: 21300000, guid: 2dd3ee6a551045c4ad974a876a31d802, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quyenvotrong_3x2
+    sprite: {fileID: 21300000, guid: 5d710cefcba143f0bf43f29f72c46e4a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: stickergau_1x1
+    sprite: {fileID: 21300000, guid: 5f1dbdf4ecdd41a6880b6e73b5a1acc6, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

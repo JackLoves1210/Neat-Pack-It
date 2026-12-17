@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_089
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: quyensachmo_3x2
     sprite: {fileID: 21300000, guid: d3f94ed978a057a409ca8599a5ce74dd, type: 3}
@@ -81,6 +81,41 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: quuyenlichdanhdaudo_2x2
     sprite: {fileID: 21300000, guid: 5dd57009e2797c241972dfec281873a3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bongden_1x1
+    sprite: {fileID: 21300000, guid: 6004343751fc4ebb9e2875a933b99adc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: denbantat_1x2
+    sprite: {fileID: 21300000, guid: dd360b6683004187a4e0ee5180e0ad93, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhtuoinho_1x1
+    sprite: {fileID: 21300000, guid: a7acf1ffe1a74d22920ffbf3ce3fe288, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chausendakho_1x1
+    sprite: {fileID: 21300000, guid: 0a3f335db072492288e5bc06e54c204b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cuctaymeo_1x1
+    sprite: {fileID: 21300000, guid: 0ffd27925f914f0a8917e05ed83a299d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: denbansang_1x2
+    sprite: {fileID: 21300000, guid: 65aeb5c890124f18bcc6032b05997ae3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chausendatuoi_1x1
+    sprite: {fileID: 21300000, guid: a0e1f5fc61b2446d96ee44c0a66ab028, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

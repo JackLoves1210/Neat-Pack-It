@@ -66,80 +66,80 @@ MonoBehaviour:
   - id: farmproduct
     title: Farm Product
     firstIndex: 66
-    count: 4
+    count: 6
   - id: studydesk
     title: Study Desk
-    firstIndex: 70
+    firstIndex: 72
     count: 6
   - id: sushi
     title: Sushi
-    firstIndex: 76
+    firstIndex: 78
     count: 4
   - id: garden
     title: Garden
-    firstIndex: 80
+    firstIndex: 82
     count: 4
   - id: teatime
     title: Tea Time
-    firstIndex: 84
+    firstIndex: 86
     count: 6
   - id: homecabinets
     title: Home Cabinets
-    firstIndex: 90
+    firstIndex: 92
     count: 6
   - id: westernfood
     title: Western Food
-    firstIndex: 96
+    firstIndex: 98
     count: 4
   - id: picnic2
     title: Picnic Seasons
-    firstIndex: 100
+    firstIndex: 102
     count: 6
   - id: jobskit
     title: Jobs Kit
-    firstIndex: 106
+    firstIndex: 108
     count: 4
   - id: breakfast
     title: Breakfast & Brunch
-    firstIndex: 110
+    firstIndex: 112
     count: 6
   - id: fastfood
     title: Fast Food
-    firstIndex: 116
+    firstIndex: 118
     count: 6
   - id: packagedelivery
     title: Package Delivery
-    firstIndex: 122
+    firstIndex: 124
     count: 6
   - id: festival
     title: Festival
-    firstIndex: 128
+    firstIndex: 130
     count: 6
   - id: foodinthedish
     title: Food in the Dish
-    firstIndex: 134
+    firstIndex: 136
     count: 6
   - id: sweetbox
     title: Sweet Box
-    firstIndex: 140
+    firstIndex: 142
     count: 6
   - id: artstudio
     title: Art Studio
-    firstIndex: 146
+    firstIndex: 148
     count: 6
   - id: lunch
     title: Lunch
-    firstIndex: 152
+    firstIndex: 154
     count: 6
   - id: workshopspace
     title: Workshop Space
-    firstIndex: 158
+    firstIndex: 160
     count: 6
   - id: noodle
     title: Noodle
-    firstIndex: 164
+    firstIndex: 166
     count: 5
-  playOrder: 00000000030000000100000015000000160000001700000004000000050000000700000006000000a9000000aa000000a1000000a2000000a3000000a4000000ab000000ac0000001400000010000000020000001100000012000000130000006c0000006d000000ad0000006f0000006e000000ae0000009d0000009f000000af0000009e000000b0000000a0000000680000006b0000006a00000069000000b1000000b20000007c0000000b0000007d0000000a0000007e0000007f0000006700000065000000420000004100000040000000640000001e0000001c0000001d000000b30000001f000000b40000003400000035000000370000003600000093000000b500000020000000230000002100000022000000900000008f00000059000000580000005a00000091000000440000004600000047000000450000005d0000005c0000005e0000005f000000790000007a0000007800000031000000330000003200000026000000290000002b0000002a00000028000000250000004b0000004a00000048000000490000000800000009000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000510000005000000052000000840000008500000087000000860000004d0000004e000000990000009a000000980000009c0000009b0000004c000000880000008a0000008900000066000000430000008b0000008e0000003e0000008d000000740000003d0000008c0000003f0000007b0000000e0000000c0000000d0000000f0000001a0000001800000054000000550000005600000019000000720000003c000000700000007300000092000000710000003b0000003a0000001b0000003800000057000000390000005300000097000000940000009500000096000000
+  playOrder: 00000000030000000100000015000000160000001700000004000000050000000700000006000000a9000000aa000000a1000000a2000000a3000000a4000000ab000000ac0000001400000010000000020000001100000012000000130000006c0000006d000000ad0000006f0000006e000000ae0000009d0000009f000000af0000009e000000b0000000a0000000680000006b0000006a00000069000000b1000000b20000007c0000000b0000007d0000000a0000007e0000007f0000006700000065000000420000004100000040000000640000001e0000001c0000001d000000b30000001f000000b40000003400000035000000370000003600000093000000b500000020000000230000002100000022000000b6000000b7000000900000008f00000059000000580000005a00000091000000440000004600000047000000450000005d0000005c0000005e0000005f000000790000007a0000007800000031000000330000003200000026000000290000002b0000002a00000028000000250000004b0000004a00000048000000490000000800000009000000620000006000000063000000610000002d0000002e0000002f0000002c000000760000007700000075000000510000005000000052000000840000008500000087000000860000004d0000004e000000990000009a000000980000009c0000009b0000004c000000880000008a0000008900000066000000430000008b0000008e0000003e0000008d000000740000003d0000008c0000003f0000007b0000000e0000000c0000000d0000000f0000001a0000001800000054000000550000005600000019000000720000003c000000700000007300000092000000710000003b0000003a0000001b0000003800000057000000390000005300000097000000940000009500000096000000
   levelInfos:
   - stageId: suitcase-a
     title: Weekend Escape
@@ -336,25 +336,25 @@ MonoBehaviour:
     winHashtags: '#NightShelf #NeatPack'
   - stageId: farmproduct-a
     title: Garden Harvest Box
-    theme: Farm's Product
+    theme: Farm Product
     description: Fit everything neatly into the farm's product!
     winCaption: Packed with love and little dreams!
     winHashtags: '#GardenHarvestBox #NeatPack'
   - stageId: farmproduct-b
     title: Fresh Dairy Crate
-    theme: Farm's Product
+    theme: Farm Product
     description: Fit everything neatly into the farm's product!
     winCaption: Packed with love and little dreams!
     winHashtags: '#FreshDairyCrate #NeatPack'
   - stageId: farmproduct-c
     title: Sweet Fruit Basket
-    theme: Farm's Product
+    theme: Farm Product
     description: Fit everything neatly into the farm's product!
     winCaption: Packed with love and little dreams!
     winHashtags: '#SweetFruitBasket #NeatPack'
   - stageId: farmproduct-d
     title: Honey & Pantry
-    theme: Farm's Product
+    theme: Farm Product
     description: Fit everything neatly into the farm's product!
     winCaption: Packed with love and little dreams!
     winHashtags: '#HoneyPantry #NeatPack'
@@ -678,7 +678,7 @@ MonoBehaviour:
     winHashtags: '#CozyStudy #NeatPack'
   - stageId: desk-b
     title: Sweet Corner
-    theme: Desk Decor
+    theme: Study Desk
     description: Fit everything neatly into the desk decor!
     winCaption: Packed with love and little dreams!
     winHashtags: '#SweetCorner #NeatPack'
@@ -1002,13 +1002,13 @@ MonoBehaviour:
     winHashtags: '#HeartySteakDinner #NeatPack'
   - stageId: journal-a
     title: Nature Specimen Journal
-    theme: Journal
+    theme: Study Desk
     description: Fit everything neatly into the journal!
     winCaption: Packed with love and little dreams!
     winHashtags: '#NatureSpecimenJournal #NeatPack'
   - stageId: journal-b
     title: Sticker Book
-    theme: Journal
+    theme: Study Desk
     description: Fit everything neatly into the journal!
     winCaption: Packed with love and little dreams!
     winHashtags: '#StickerBook #NeatPack'
@@ -1234,6 +1234,18 @@ MonoBehaviour:
     description: Fit everything neatly into the lunchbox!
     winCaption: Packed with love and little dreams!
     winHashtags: '#SandwichBox #NeatPack'
+  - stageId: farmproduct-e
+    title: Orchard Juice Crate
+    theme: Farm Product
+    description: Fit everything neatly into the farm product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#OrchardJuiceCrate #NeatPack'
+  - stageId: farmproduct-f
+    title: Mill & Bakery
+    theme: Farm Product
+    description: Fit everything neatly into the farm product!
+    winCaption: Packed with love and little dreams!
+    winHashtags: '#MillBakery #NeatPack'
   levels:
   - {fileID: 4900000, guid: b7301284af3f8ac4e8507b218ae43fd0, type: 3}
   - {fileID: 4900000, guid: ab3e6b68d09ee044f89048ea91f97b7e, type: 3}
@@ -1417,6 +1429,8 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 1da17908fefabb04cbce1927d3ae7b14, type: 3}
   - {fileID: 4900000, guid: 2968937c719818b499282dd07cc53d62, type: 3}
   - {fileID: 4900000, guid: 6d7c5d0bc5ac295429903ba6cc6c8d11, type: 3}
+  - {fileID: 4900000, guid: 0d2869f850d11b44e949c62ad4daaed1, type: 3}
+  - {fileID: 4900000, guid: 7576bca8d9df27c4dba9a62d9562b61f, type: 3}
   levelArts:
   - {fileID: 11400000, guid: 2276b4febb5efcc4c80809bf8ca44ffd, type: 2}
   - {fileID: 11400000, guid: 484a7f689149a3e4e8728f8ec68cf238, type: 2}
@@ -1600,6 +1614,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 72590d2068fcbc5499f51f87a0f60022, type: 2}
   - {fileID: 11400000, guid: e1001817271fa9d4d89f37f6033588c4, type: 2}
   - {fileID: 11400000, guid: 4e877e3d97b8d354d93f38c58ee61a63, type: 2}
+  - {fileID: 11400000, guid: 1efeb402006667f4892bb4a34712b24d, type: 2}
+  - {fileID: 11400000, guid: 18ff2d8c262528d4a9e7944a9907f941, type: 2}
   levelThumbs:
   - {fileID: 21300000, guid: 7c9400e6df3cd4a43b1dfb6633170375, type: 3}
   - {fileID: 21300000, guid: 6d5c913d3ada0e84db5248bf3744c8fd, type: 3}
@@ -1770,6 +1786,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f3bc0f46fdcc9d048918009dc37214e7, type: 3}
   - {fileID: 21300000, guid: 807d6478f18409440bd6c581173c5723, type: 3}
   - {fileID: 21300000, guid: d4f288cdc0eb3fb4c966ed037d80654d, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_033
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: bocarotconla_2x1
-    sprite: {fileID: 21300000, guid: 1b6708115cd2ba8428d44fd806a9cdc4, type: 3}
+    sprite: {fileID: 21300000, guid: b383b0511e9a9c64b93bde7a3a2aba94, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -66,6 +66,26 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: huduachuotmuoi_1x2
     sprite: {fileID: 21300000, guid: f20daaf93c478e34792036a9df032aed, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: luongcarot_2x2
+    sprite: {fileID: 21300000, guid: 368a480480114eb08e07d83ce998e020, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bingo_2x2
+    sprite: {fileID: 21300000, guid: 32dd9aaa01464cfe9570ac08148d2d04, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanhtoi_1x1
+    sprite: {fileID: 21300000, guid: b72c85b0503147b8aedebd912b60e67a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapngo_2x1
+    sprite: {fileID: 21300000, guid: f18d05aa3ef546eb9d67a510d3249392, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

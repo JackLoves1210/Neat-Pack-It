@@ -134,6 +134,34 @@
       "cells": [],
       "usableTimes": 0,
       "trash": true
+    },
+    {
+      "id": "donghohetpin_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "pin_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quyenvotrong_3x2",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickergau_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -150,7 +178,7 @@
       "y": 1
     },
     {
-      "def": "donghodientu_2x1",
+      "def": "donghohetpin_2x1",
       "grid": "inventory",
       "x": 2,
       "y": 1
@@ -184,6 +212,18 @@
       "grid": "inventory",
       "x": 0,
       "y": 0
+    },
+    {
+      "def": "pin_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "stickergau_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 1
     }
   ],
   "rules": [
@@ -193,7 +233,7 @@
         "balokhoa_4x3"
       ],
       "outputs": [
-        "quyenvomo_3x2",
+        "quyenvotrong_3x2",
         "hopbutvai_1x2",
         "quyensonhap_1x2",
         "chongsach_2x2",
@@ -231,12 +271,34 @@
         "vogoibanh_1x1"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "pin_1x1",
+        "donghohetpin_2x1"
+      ],
+      "outputs": [
+        "donghodientu_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "stickergau_1x1",
+        "quyenvotrong_3x2"
+      ],
+      "outputs": [
+        "quyenvomo_3x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
     "combine:chiakhoa_2x1>balokhoa_4x3",
     "combine:binhcapheden_2x2>cocsukemde_1x1",
     "combine:goibanhquymo_2x2>diasu_2x1",
+    "combine:pin_1x1>donghohetpin_2x1",
+    "combine:stickergau_1x1>quyenvotrong_3x2",
     "combine:nambutthuocke_1x2>lodungbuttrong_1x1",
     "discard:vogoibanh_1x1",
     "place:quyenvomo_3x2@Grid_1:0,2",

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_145
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: stickercogai_2x3
     sprite: {fileID: 21300000, guid: 51020e22ac95e5b4ba9809bc2e25e291, type: 3}
@@ -35,7 +35,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: stickerbonghoa_1x2
-    sprite: {fileID: 21300000, guid: 4451f8e7382ed494aa3bb605a943a667, type: 3}
+    sprite: {fileID: 21300000, guid: 0411b364896a6274b9c3c88329250adc, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -81,6 +81,26 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: stickergaubongtraitim_2x2
     sprite: {fileID: 21300000, guid: ae0e411deb71ae745926b39e1dea5787, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: stickerbonghoatrang_1x2
+    sprite: {fileID: 21300000, guid: 43a654704f424aa0b5fe29de4102190a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butmau_1x1
+    sprite: {fileID: 21300000, guid: bd0bc758b4004c2eba26c170550c63b0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: stickerngoisao_1x1
+    sprite: {fileID: 21300000, guid: 067602ab6db44f3d9658fb4f1356e878, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: stickercauvong_2x2
+    sprite: {fileID: 21300000, guid: 49526227df0a489aae0c7cb20f686a58, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
