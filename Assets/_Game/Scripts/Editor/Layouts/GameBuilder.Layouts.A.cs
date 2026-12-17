@@ -143,44 +143,53 @@ public static partial class GameBuilder
                 ["chongsachdoc_02_1x2"] = new Vector3(803f, -693.5f, 0.95f),
             },
         },
-        // hopcatonlon 1430x1220: sàn hộp ~1143x827 -> 5x4 ô 215 px, tâm (0, 44); _top = mép trước (fastmatch).
+        // hopcatonlon 1454x1318 (vẽ lại style Ch1 2026-12-17, Level 67): thùng gỗ nhìn từ trên, lòng 5x4 ô 240 px, Grid_1 (-1, 0).
         ["farmproduct-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 215f,
+            containerName = "hopcatonlon",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.5f),
+            itemScale = 1.07f,
+            cellPx = 240f,
             cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(0f, 44f) },
-            frontPx = new Vector2(-2f, 103f),
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-1f, 0f) },
         },
-        // hopcatonnho 1580x1380 (thùng nhựa): sàn ~1240x900 -> 5x4 ô 220 px, tâm (-14, 40).
+        // hopcatonnho 1469x1275 (vẽ lại style Ch1 2026-12-17, Level 69): thùng gỗ đồ sữa nhìn từ trên, lòng 5x4 ô 240 px, Grid_1 (-1.5, -8.5).
         ["farmproduct-b"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.3f),
-            cellPx = 220f,
+            containerName = "hopcatonnho",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.5f),
+            itemScale = 1.07f,
+            cellPx = 240f,
             cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-14f, 40f) },
-            frontPx = new Vector2(0f, 105f),
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-1.5f, -8.5f) },
         },
-        // hopgodungtraicay 1366x1429 (hộp gỗ lót khăn caro): lòng ~890x880 -> 4x4 ô 220 px, tâm (0, 60).
+        // hopgodungtraicay 1239x1257 (vẽ lại style Ch1 2026-12-17, Level 70): hộp gỗ lót khăn caro đỏ nhìn từ trên, lòng 4x4 ô 240 px, Grid_1 (-0.9, -1.1).
         ["farmproduct-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 220f,
-            cellSize = 1.0f,
-            trayCenter = new Vector2(0f, -4.6f),
-            grids = { ["Grid_1"] = new Vector2(0f, 60f) },
-            frontPx = new Vector2(-4.5f, 100f),
+            containerName = "hopgodungtraicay",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.5f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.1f,
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-0.9f, -1.1f) },
         },
-        // hopgocaocap 1310x1650 (hộp gỗ cao lót khăn caro): lòng ~920x1150 -> 4x5 ô 225 px, tâm (0, 95).
+        // hopgocaocap 1242x1534 (vẽ lại style Ch1 2026-12-17, Level 68): khay gỗ lót khăn caro nhìn từ trên, lòng 4x5 ô 240 px, Grid_1 (-0.7, -16.4).
         ["farmproduct-d"] = new LayoutOverride
         {
             containerName = "hopgocaocap",
+            frontName = "",
             containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 225f,
-            cellSize = 0.85f,
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.92f,
             trayCenter = new Vector2(0f, -4.8f),
-            grids = { ["Grid_1"] = new Vector2(0f, 95f) },
-            frontPx = new Vector2(4f, 109f),
+            grids = { ["Grid_1"] = new Vector2(-0.7f, -16.4f) },
         },
         // ===== Đợt 2: L49–60 (Tea Break, Lunchbox, Workshop Space). Lòng hộp đo bằng mask màu; cần duyệt khi chưa có ảnh thắng vẽ sẵn. =====
         // hopgodangoai 1224x1267: hộp 2 ngăn, lòng 1096x754 tâm y -78; lưới 2x3 ở ngăn trái (x64-600) ô 245 px.

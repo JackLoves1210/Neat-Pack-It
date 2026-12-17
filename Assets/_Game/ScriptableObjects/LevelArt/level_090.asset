@@ -14,28 +14,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: f78551ea68315764c8fe94891952a6ef, type: 2}
   stageId: desk-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: f43d8f6f8ae4ed748a8a1d398113fc7e, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 1b7e4400de21884419c659ad4721b2c0, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.4}
-  containerWidth: 9.666438
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 5.9149995
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 1.05
+  cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.12760974, y: 3.495317}
+    center: {x: 0.0021666666, y: 2.5021667}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
   - defId: balokhoa_4x3
     sprite: {fileID: 21300000, guid: aedb8012265860643ac271c45a80918e, type: 3}
   - defId: chiakhoa_2x1
     sprite: {fileID: 21300000, guid: 6303cac5441c4d341873dabd35f0200b, type: 3}
   - defId: donghodientu_2x1
-    sprite: {fileID: 21300000, guid: 25b2bfdc0556c9845889b5a0602654c6, type: 3}
+    sprite: {fileID: 21300000, guid: aa20742ed2fa6904ba3981b6809c00f2, type: 3}
   - defId: binhcapheden_2x2
     sprite: {fileID: 21300000, guid: 249be15c800f6a445b4d179ffce6142a, type: 3}
   - defId: cocsukemde_1x1
@@ -64,6 +65,14 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 324c27b1f54c17b4e82fb7a5a052b546, type: 3}
   - defId: vogoibanh_1x1
     sprite: {fileID: 21300000, guid: 50c6533bf926f1e4d99c9b18b0958fb4, type: 3}
+  - defId: donghohetpin_2x1
+    sprite: {fileID: 21300000, guid: 25b2bfdc0556c9845889b5a0602654c6, type: 3}
+  - defId: pin_1x1
+    sprite: {fileID: 21300000, guid: 2dd3ee6a551045c4ad974a876a31d802, type: 3}
+  - defId: quyenvotrong_3x2
+    sprite: {fileID: 21300000, guid: 5d710cefcba143f0bf43f29f72c46e4a, type: 3}
+  - defId: stickergau_1x1
+    sprite: {fileID: 21300000, guid: 5f1dbdf4ecdd41a6880b6e73b5a1acc6, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: c9593b34039272f448192c5653fd35d0, type: 3}
@@ -77,7 +86,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: ff9132375145b3a4cad078d781b86b5e, type: 3}
   - {fileID: 21300000, guid: 2c81a340941c7cf41b253f3d3da522b6, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: dd4c103062584b6190b871d6b7eeeaa4, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

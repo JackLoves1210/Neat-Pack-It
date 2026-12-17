@@ -163,9 +163,11 @@
     { "stageId": "farmproduct-a", "file": "level_033", "name": "Garden Harvest Box", "difficulty": 4.5 },
     { "stageId": "farmproduct-d", "file": "level_036", "name": "Honey & Pantry", "difficulty": 9.6 },
     { "stageId": "farmproduct-b", "file": "level_034", "name": "Fresh Dairy Crate", "difficulty": 11.6 },
-    { "stageId": "farmproduct-c", "file": "level_035", "name": "Sweet Fruit Basket", "difficulty": 14.5 }
+    { "stageId": "farmproduct-c", "file": "level_035", "name": "Sweet Fruit Basket", "difficulty": 14.5 },
+    { "stageId": "farmproduct-e", "file": "level_183", "name": "Orchard Juice Crate", "difficulty": 17 },
+    { "stageId": "farmproduct-f", "file": "level_184", "name": "Mill & Bakery", "difficulty": 20 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 13,

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_144
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 165
   items:
   - defId: hoababykho_1x2
     sprite: {fileID: 21300000, guid: c1cdddd8be28a4e44a072f595e8d00be, type: 3}
@@ -81,6 +81,31 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: phongbithunhocoanh_2x2
     sprite: {fileID: 21300000, guid: c4cab938bde38c84da10256fc5090619, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangwashi_1x1
+    sprite: {fileID: 21300000, guid: 40dc8d274d76495481a80cfaa1d6b2dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: temthu_1x1
+    sprite: {fileID: 21300000, guid: 34e69f4eb0a64cb9bbe44b1001c61b8a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giayvun_1x1
+    sprite: {fileID: 21300000, guid: 1fddb308f3f64e7381485b14889f531c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: laphongdandan_2x2
+    sprite: {fileID: 21300000, guid: 2e3a5176fb2245459907ed015c44b061, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hoababynono_1x2
+    sprite: {fileID: 21300000, guid: 1aead544992a4731b4db7112cb62ce02, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

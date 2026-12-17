@@ -14,48 +14,53 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 60047eb7cf263d0478e970d155b80716, type: 2}
   stageId: farmproduct-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 9ff974442fbfd30488f5cce5db956956, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 466944c84a029104bbe0bf33bdffb084, type: 3}
-  containerFront: {fileID: 21300000, guid: 5f63b9c27ac28104493a1de02c5c9f4d, type: 3}
-  containerCenter: {x: 0, y: 2.3}
-  containerWidth: 7.469091
-  containerFrontOffset: {x: 0, y: 0.49636364}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.3656664
+  containerFrontOffset: {x: 0, y: 0}
   overlays: []
   cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.066181816, y: 2.489091}
+    center: {x: -0.0064999997, y: 2.4631667}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
-  - defId: oromgamai_2x2
-    sprite: {fileID: 21300000, guid: 3b9ed0b69baf29844bdfaff4bc8de848, type: 3}
-  - defId: batdungthoc_1x1
-    sprite: {fileID: 21300000, guid: 1e6b50c1e472e114e937282fa8122fc4, type: 3}
-  - defId: khayxopdungtrungtrong_2x2
-    sprite: {fileID: 21300000, guid: af38034171bbdba4a8e5329d95b3264f, type: 3}
-  - defId: goibodongvat_1x2
-    sprite: {fileID: 21300000, guid: 8fc9fc3eb31cc064b81294617ae4689c, type: 3}
-  - defId: tangphomaiparmesanlontron_2x2
-    sprite: {fileID: 21300000, guid: b955584564314884a9759f5ffcc429f5, type: 3}
-  - defId: cucdongdauphomai_1x2
-    sprite: {fileID: 21300000, guid: 6fe92b264f8bcdf4f80fba74e99bcfd2, type: 3}
-  - defId: chaisuabo_1x1
-    sprite: {fileID: 21300000, guid: 791ceffcd40a0b5488fde4ab22953743, type: 3}
+  - defId: xosuatuoi_2x2
+    sprite: {fileID: 21300000, guid: 2ecbbe69f62f4251a5530fd3d09c8486, type: 3}
+  - defId: chairong_1x1
+    sprite: {fileID: 21300000, guid: c35ea7ebee864a96bf892b9c6d8a0aa4, type: 3}
   - defId: khaydungsuathieumot_2x2
     sprite: {fileID: 21300000, guid: aec568f91db927143aed2e1ce4a49d55, type: 3}
+  - defId: batdungthoc_1x1
+    sprite: {fileID: 21300000, guid: 1e6b50c1e472e114e937282fa8122fc4, type: 3}
+  - defId: oromgamai_2x2
+    sprite: {fileID: 21300000, guid: 3b9ed0b69baf29844bdfaff4bc8de848, type: 3}
+  - defId: khayxopdungtrungtrong_2x2
+    sprite: {fileID: 21300000, guid: af38034171bbdba4a8e5329d95b3264f, type: 3}
+  - defId: cucdongdauphomai_1x2
+    sprite: {fileID: 21300000, guid: 6fe92b264f8bcdf4f80fba74e99bcfd2, type: 3}
+  - defId: tangphomaiparmesanlontron_2x2
+    sprite: {fileID: 21300000, guid: b955584564314884a9759f5ffcc429f5, type: 3}
   - defId: husuachuatulam_2x2
     sprite: {fileID: 21300000, guid: df7eb8043ad04cb4f9d458b7bcc88324, type: 3}
-  - defId: hopgiavinamtruffle_1x1
-    sprite: {fileID: 21300000, guid: 4a8ac01ba706c274cb49a76fd8717536, type: 3}
+  - defId: goibodongvat_1x2
+    sprite: {fileID: 21300000, guid: 8fc9fc3eb31cc064b81294617ae4689c, type: 3}
+  - defId: cucphomaixanh_1x1
+    sprite: {fileID: 21300000, guid: 35c2a99729014d4dbbe0a04c58021ed2, type: 3}
+  - defId: chaisuabo_1x1
+    sprite: {fileID: 21300000, guid: 791ceffcd40a0b5488fde4ab22953743, type: 3}
+  - defId: khaydungsua_2x2
+    sprite: {fileID: 21300000, guid: ec8ecbcf40bc29e41b71d3387af5d1b4, type: 3}
   - defId: oromtrungga_2x2
     sprite: {fileID: 21300000, guid: 2646d48e35d121c469de3aba296c7a8f, type: 3}
   - defId: khaydungtrung_2x2
     sprite: {fileID: 21300000, guid: c074ba8ba0dba3b48bbc49c900af559e, type: 3}
-  - defId: khaydungsua_2x2
-    sprite: {fileID: 21300000, guid: ec8ecbcf40bc29e41b71d3387af5d1b4, type: 3}
   - defId: tangphomaiparmesanlondongdau_2x2
     sprite: {fileID: 21300000, guid: f6bab1c48d402e143ab299570a75ffe0, type: 3}
   winPhoto: {fileID: 0}
@@ -66,7 +71,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 88c588e0f49cb0042bb3ffbc00726c59, type: 3}
   - {fileID: 21300000, guid: e9822ab53b288674aa0ee37dc9eb6928, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

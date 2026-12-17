@@ -1,11 +1,16 @@
-level_089.json (desk-a): THẮNG sau 10 bước (2 lần ghép), bot nhanh
+level_089.json (desk-a): THẮNG sau 15 bước (6 lần ghép), bot nhanh
     ghép: kéo tagdanhdau_1x2 lên quyensachmo_3x2
+    ghép: kéo butdanhdaudo_1x2 lên quyenlichdeban_2x2
+    ghép: kéo hopdiem_1x1 lên nenthom04_1x1
     ghép: kéo kinhdocsachchuagap_2x2 lên hopkinhkhongnapmo_2x1
+    ghép: kéo bongden_1x1 lên denbantat_1x2
+    ghép: kéo binhtuoinho_1x1 lên chausendakho_1x1
     đặt quyensachdong_2x2 vào Grid_1(0,1)
-    đặt quyenlichdeban_2x2 vào Grid_1(2,1)
-    đặt hopdiem_1x1 vào Grid_1(4,2)
-    đặt nenthom04_1x1 vào Grid_1(5,2)
+    đặt quuyenlichdanhdaudo_2x2 vào Grid_1(2,1)
+    đặt nenthom04thap_1x1 vào Grid_1(4,2)
     đặt hopkinhdocsachmo_2x1 vào Grid_1(0,0)
-    đặt butdanhdaudo_1x2 vào Grid_1(4,0)
     đặt hopdungdungcuhoctap_2x1 vào Grid_1(2,0)
-    đặt tuongdeban_1x1 vào Grid_1(5,1)
+    đặt tuongdeban_1x1 vào Grid_1(5,2)
+    đặt denbansang_1x2 vào Grid_1(4,0)
+    đặt chausendatuoi_1x1 vào Grid_1(5,1)
+    đặt cuctaymeo_1x1 vào Grid_1(5,0)

@@ -480,31 +480,16 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(6f, 115f) },
             frontPx = new Vector2(0f, 1076f),
         },
-        // banhoc 1647x1211: bàn học, mặt bàn ~1620x829 px (tâm lệch -1, +179) → lưới 6x3 ô 250 px; chậu sen đặt cạnh ngăn kéo.
-        ["desk-a"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 250f,
-            cellSize = 1.4f,
-            grids = { ["Grid_1"] = new Vector2(-1f, 179f) },
-            decor = { ["chausendatrangtri_1x1"] = new Vector3(-330f, -380f, 1f) },
-        },
-        // bandocsach 1818x1722: bàn tròn trên thảm, mặt bàn ~1447x1311 px (tâm lệch -24, +206) → lưới 5x4 ô 205 px nằm trong mặt tròn.
-        ["desk-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 205f,
-            cellSize = 1.05f,
-            grids = { ["Grid_1"] = new Vector2(-24f, 206f) },
-        },
-        // bannho 1010x1162: tủ đầu giường, mặt ~995x768 px (tâm lệch -2, +188) → lưới 4x3 ô 230 px.
-        ["desk-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 230f,
-            cellSize = 1.6f,
-            grids = { ["Grid_1"] = new Vector2(-2f, 188f) },
-        },
+        // banhoc 1547x827 (vẽ lại Ch1 2026-12-17, Level 76): bàn học gỗ mật ong viền vàng bơ nhìn từ trên, lòng 6x3 ô 240 px, Grid_1 (-1.5, 0.5). Chậu xương rồng trang trí đặt ngoài mép trên phải.
+        ["desk-a"] = new LayoutOverride { containerName = "banhoc", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.95f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-1.5f, 0.5f) },
+            decor = { ["chausendatrangtri_1x1"] = new Vector3(640f, 540f, 1f) } },
+        // bandocsach 1365x1135 (vẽ lại Ch1 2026-12-17, Level 75): bàn học thấp mint nhìn từ trên, lòng 5x4 ô 240 px, Grid_1 (0.5, 0.5).
+        ["desk-b"] = new LayoutOverride { containerName = "bandocsach", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(0.5f, 0.5f) } },
+        // bannho 1274x1034 (vẽ lại Ch1 2026-12-17, Level 77): bàn nhỏ viền đào lượn sóng nhìn từ trên, lòng 4x3 ô 240 px, Grid_1 (0, 4).
+        ["desk-c"] = new LayoutOverride { containerName = "bannho", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.2f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(0f, 4f) } },
         // bankempadvakego 965x756: bàn có kệ trên + tấm lót xanh. Lót: Grid_1 2x2 + Grid_2 1x2; kệ: Grid_3, Grid_4 2x1. Ô 140 px.
         ["desk-d"] = new LayoutOverride
         {
@@ -755,22 +740,36 @@ public static partial class GameBuilder
             cellSize = 1.2f,
             grids = { ["Grid_1"] = new Vector2(0f, 0f) },
         },
+        // trangsojournal01 1676x1105 (vẽ lại style Ch1 2026-12-17, Level 74): sổ nhật ký bìa vải xanh rêu, 2 trang 3x4, ô 240 px.
         ["journal-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 120f,
-            cellSize = 1.15f,
-            grids = { ["Grid_1"] = new Vector2(-21f, 14f) },
-        },
-        ["journal-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 135f,
-            cellSize = 1.25f,
+            containerName = "trangsojournal01",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.1f,
+            trayCenter = new Vector2(0f, -5.0f),
             grids =
             {
-                ["Grid_1"] = new Vector2(-276f, 3f),
-                ["Grid_2"] = new Vector2(237f, 3f),
+                ["Grid_1"] = new Vector2(-382f, 10.5f),
+                ["Grid_2"] = new Vector2(381f, 10.5f),
+            },
+        },
+        // trangsosticker01 1892x1102 (vẽ lại style Ch1 2026-12-17, Level 73): sổ sticker 2 trang, trái 3x4 + phải 4x4, ô 240 px.
+        ["journal-b"] = new LayoutOverride
+        {
+            containerName = "trangsosticker01",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.4f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.2f,
+            trayCenter = new Vector2(0f, -4.7f),
+            grids =
+            {
+                ["Grid_1"] = new Vector2(-517f, 8f),
+                ["Grid_2"] = new Vector2(388f, 8f),
             },
         },
         ["journal-c"] = new LayoutOverride
@@ -1035,6 +1034,12 @@ public static partial class GameBuilder
         // hopcommint 1287x1209 (Level 66 Sandwich Box, 2026-12-17): hộp cơm mint 2 ngăn nhìn từ trên, mỗi ngăn 2x4 ô 240 px.
         ["lunchbox-f"] = new LayoutOverride { containerName = "hopcommint", frontName = "", containerCenter = new Vector2(0f, 2.6f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.7f),
             grids = { ["Grid_1"] = new Vector2(-261.5f, -13.5f), ["Grid_2"] = new Vector2(262.5f, -13.5f) } },
+        // thungtaogo 1373x1413 (level mới 2026-12-17, Level 71 Orchard Juice Crate): thùng gỗ đỏ nâu nhìn từ trên, lòng 4x4 ô 240 px, Grid_1 (-0.5, 0.5).
+        ["farmproduct-e"] = new LayoutOverride { containerName = "thungtaogo", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.1f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-0.5f, 0.5f) } },
+        // thungquaida 1461x1548 (level mới 2026-12-17, Level 72 Mill & Bakery): thùng gỗ quai da góc đồng nhìn từ trên, lòng 4x5 ô 240 px, Grid_1 (-1.5, -2).
+        ["farmproduct-f"] = new LayoutOverride { containerName = "thungquaida", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.95f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1.5f, -2f) } },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

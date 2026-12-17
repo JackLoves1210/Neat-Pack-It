@@ -4,18 +4,18 @@
     {
       "id": "Grid_1",
       "width": 3,
-      "height": 5,
+      "height": 4,
       "inactive": []
     },
     {
       "id": "Grid_2",
-      "width": 3,
-      "height": 5,
+      "width": 4,
+      "height": 4,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 6,
+      "width": 7,
       "height": 5,
       "inactive": []
     }
@@ -50,9 +50,16 @@
       "usableTimes": 0
     },
     {
-      "id": "stickerbonghoa_1x2",
+      "id": "stickerbonghoatrang_1x2",
       "width": 1,
       "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "butmau_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -92,6 +99,20 @@
       "usableTimes": 0
     },
     {
+      "id": "stickerngoisao_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "stickercauvong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
       "id": "stickercogaimacvay_2x3",
       "width": 2,
       "height": 3,
@@ -118,6 +139,13 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "stickerbonghoa_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -130,8 +158,8 @@
     {
       "def": "stickervay_1x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 1
+      "x": 6,
+      "y": 3
     },
     {
       "def": "stickermu_1x1",
@@ -146,21 +174,27 @@
       "y": 3
     },
     {
-      "def": "stickerbonghoa_1x2",
+      "def": "stickerbonghoatrang_1x2",
       "grid": "inventory",
-      "x": 5,
+      "x": 6,
       "y": 1
     },
     {
-      "def": "stickerquyensach_1x1",
+      "def": "butmau_1x1",
       "grid": "inventory",
       "x": 1,
       "y": 1
     },
     {
-      "def": "stickerlycafe_1x1",
+      "def": "stickerquyensach_1x1",
       "grid": "inventory",
       "x": 0,
+      "y": 0
+    },
+    {
+      "def": "stickerlycafe_1x1",
+      "grid": "inventory",
+      "x": 1,
       "y": 0
     },
     {
@@ -178,8 +212,26 @@
     {
       "def": "stickertraitim_1x1",
       "grid": "inventory",
-      "x": 1,
+      "x": 2,
       "y": 0
+    },
+    {
+      "def": "stickerngoisao_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "stickerngoisao_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "stickercauvong_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
     }
   ],
   "rules": [
@@ -232,18 +284,32 @@
         "stickergaubongtraitim_2x2"
       ],
       "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "butmau_1x1",
+        "stickerbonghoatrang_1x2"
+      ],
+      "outputs": [
+        "stickerbonghoa_1x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "place:stickercogai_2x3@Grid_1:0,2",
-    "place:stickervay_1x2@Grid_1:2,3",
-    "place:stickermu_1x1@Grid_1:2,2",
-    "place:stickerbutterfly_2x2@Grid_1:0,0",
-    "place:stickerbonghoa_1x2@Grid_1:2,0",
-    "place:stickerquyensach_1x1@Grid_2:0,4",
-    "place:stickerlycafe_1x1@Grid_2:1,4",
-    "place:stickerlacay_2x2@Grid_2:0,2",
-    "place:stickergaubong_2x2@Grid_2:0,0",
-    "place:stickertraitim_1x1@Grid_2:2,4"
+    "combine:stickervay_1x2>stickercogai_2x3",
+    "combine:stickermu_1x1>stickercogaimacvay_2x3",
+    "combine:butmau_1x1>stickerbonghoatrang_1x2",
+    "combine:stickergaubong_2x2>stickertraitim_1x1",
+    "place:stickercogaimacvaydoimu_2x3@Grid_1:0,1",
+    "place:stickerbutterfly_2x2@Grid_2:0,2",
+    "place:stickerbonghoa_1x2@Grid_1:2,2",
+    "place:stickerquyensach_1x1@Grid_1:2,1",
+    "place:stickerlycafe_1x1@Grid_1:0,0",
+    "place:stickerlacay_2x2@Grid_2:2,2",
+    "place:stickergaubongtraitim_2x2@Grid_2:0,0",
+    "place:stickerngoisao_1x1@Grid_1:1,0",
+    "place:stickerngoisao_1x1@Grid_1:2,0",
+    "place:stickercauvong_2x2@Grid_2:2,0"
   ]
 }

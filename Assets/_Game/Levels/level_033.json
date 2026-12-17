@@ -9,21 +9,28 @@
     },
     {
       "id": "inventory",
-      "width": 6,
-      "height": 4,
+      "width": 7,
+      "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "bocarotconla_2x1",
-      "width": 2,
-      "height": 1,
+      "id": "xengdao_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 2
+    },
+    {
+      "id": "chaukhoaitay_3x2",
+      "width": 3,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "bongcaixanhlon_2x2",
+      "id": "luongcarot_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
@@ -58,22 +65,29 @@
       "usableTimes": 0
     },
     {
-      "id": "chaukhoaitay_3x2",
-      "width": 3,
+      "id": "bongcaixanhlon_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "xengdao_1x2",
-      "width": 1,
+      "id": "bingo_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopcachuabi_1x1",
+      "id": "hanhtoi_1x1",
       "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bapngo_2x1",
+      "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
@@ -82,6 +96,20 @@
       "id": "giokhoaitay_2x2",
       "width": 2,
       "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bocarotconla_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopcachuabi_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -95,55 +123,96 @@
   ],
   "blocks": [
     {
-      "def": "bocarotconla_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
-      "def": "bongcaixanhlon_2x2",
-      "grid": "inventory",
-      "x": 3,
-      "y": 2
-    },
-    {
-      "def": "nhieucachuabi_1x1",
-      "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "hopnhuamo_1x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "duachuotcatlatdoc_2x1",
+      "def": "xengdao_1x2",
       "grid": "inventory",
       "x": 2,
-      "y": 1
-    },
-    {
-      "def": "lothuytinhnuocngam_1x2",
-      "grid": "inventory",
-      "x": 5,
-      "y": 2
+      "y": 1,
+      "usableTimes": 2
     },
     {
       "def": "chaukhoaitay_3x2",
       "grid": "inventory",
       "x": 0,
+      "y": 3
+    },
+    {
+      "def": "luongcarot_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "nhieucachuabi_1x1",
+      "grid": "inventory",
+      "x": 6,
       "y": 2
     },
     {
-      "def": "xengdao_1x2",
+      "def": "hopnhuamo_1x1",
       "grid": "inventory",
-      "x": 4,
+      "x": 6,
+      "y": 1
+    },
+    {
+      "def": "duachuotcatlatdoc_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "lothuytinhnuocngam_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "bongcaixanhlon_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "bingo_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "hanhtoi_1x1",
+      "grid": "inventory",
+      "x": 0,
       "y": 0
+    },
+    {
+      "def": "bapngo_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
     }
   ],
   "rules": [
+    {
+      "inputs": [
+        "xengdao_1x2",
+        "chaukhoaitay_3x2"
+      ],
+      "outputs": [
+        "xengdao_1x2",
+        "giokhoaitay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xengdao_1x2",
+        "luongcarot_2x2"
+      ],
+      "outputs": [
+        "xengdao_1x2",
+        "bocarotconla_2x1"
+      ],
+      "isBidirectional": false
+    },
     {
       "inputs": [
         "nhieucachuabi_1x1",
@@ -151,16 +220,6 @@
       ],
       "outputs": [
         "hopcachuabi_1x1"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "xengdao_1x2",
-        "chaukhoaitay_3x2"
-      ],
-      "outputs": [
-        "giokhoaitay_2x2"
       ],
       "isBidirectional": false
     },
@@ -176,13 +235,17 @@
     }
   ],
   "solution": [
+    "combine:xengdao_1x2>chaukhoaitay_3x2",
+    "combine:xengdao_1x2>luongcarot_2x2",
     "combine:nhieucachuabi_1x1>hopnhuamo_1x1",
     "combine:duachuotcatlatdoc_2x1>lothuytinhnuocngam_1x2",
-    "combine:xengdao_1x2>chaukhoaitay_3x2",
-    "place:bocarotconla_2x1@Grid_1:0,3",
-    "place:bongcaixanhlon_2x2@Grid_1:2,2",
+    "place:giokhoaitay_2x2@Grid_1:0,2",
+    "place:bocarotconla_2x1@Grid_1:2,3",
     "place:hopcachuabi_1x1@Grid_1:4,3",
-    "place:giokhoaitay_2x2@Grid_1:0,1",
-    "place:huduachuotmuoi_1x2@Grid_1:4,1"
+    "place:huduachuotmuoi_1x2@Grid_1:2,1",
+    "place:bongcaixanhlon_2x2@Grid_1:3,1",
+    "place:bingo_2x2@Grid_1:0,0",
+    "place:hanhtoi_1x1@Grid_1:2,0",
+    "place:bapngo_2x1@Grid_1:3,0"
   ]
 }

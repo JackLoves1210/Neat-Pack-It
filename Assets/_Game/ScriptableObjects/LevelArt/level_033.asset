@@ -14,26 +14,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: c3d8f7710a94b5547827b75b5607088f, type: 2}
   stageId: farmproduct-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 803891e3cdc9bda42bf2a523068beec0, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 06e436c26541827428efbe64ce28857a, type: 3}
-  containerFront: {fileID: 21300000, guid: 5d1a961b8c764b241b02ae241becc13f, type: 3}
-  containerCenter: {x: 0, y: 2.4}
-  containerWidth: 6.9172087
-  containerFrontOffset: {x: -0.009674418, y: 0.4982325}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.3006663
+  containerFrontOffset: {x: 0, y: 0}
   overlays: []
   cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 2.6128373}
+    center: {x: -0.004333333, y: 2.5}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
-  - defId: bocarotconla_2x1
-    sprite: {fileID: 21300000, guid: 1b6708115cd2ba8428d44fd806a9cdc4, type: 3}
-  - defId: bongcaixanhlon_2x2
-    sprite: {fileID: 21300000, guid: a7d6e056ebe349c4eb1c0c683b42343a, type: 3}
+  - defId: xengdao_1x2
+    sprite: {fileID: 21300000, guid: ded7bf89a62db0f4eaea42fb05d8006c, type: 3}
+  - defId: chaukhoaitay_3x2
+    sprite: {fileID: 21300000, guid: a50007abb53803c4d910c71c85e390c0, type: 3}
+  - defId: luongcarot_2x2
+    sprite: {fileID: 21300000, guid: 368a480480114eb08e07d83ce998e020, type: 3}
   - defId: nhieucachuabi_1x1
     sprite: {fileID: 21300000, guid: da4020188885dde43961047d51a16bad, type: 3}
   - defId: hopnhuamo_1x1
@@ -42,14 +45,20 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: b2757336b953b074ab39a0e2641c1974, type: 3}
   - defId: lothuytinhnuocngam_1x2
     sprite: {fileID: 21300000, guid: bc294fe1dabc3a346a8b920b5f887c2e, type: 3}
-  - defId: chaukhoaitay_3x2
-    sprite: {fileID: 21300000, guid: a50007abb53803c4d910c71c85e390c0, type: 3}
-  - defId: xengdao_1x2
-    sprite: {fileID: 21300000, guid: ded7bf89a62db0f4eaea42fb05d8006c, type: 3}
-  - defId: hopcachuabi_1x1
-    sprite: {fileID: 21300000, guid: a491927f24aa40f41bbfa8e41afaf835, type: 3}
+  - defId: bongcaixanhlon_2x2
+    sprite: {fileID: 21300000, guid: a7d6e056ebe349c4eb1c0c683b42343a, type: 3}
+  - defId: bingo_2x2
+    sprite: {fileID: 21300000, guid: 32dd9aaa01464cfe9570ac08148d2d04, type: 3}
+  - defId: hanhtoi_1x1
+    sprite: {fileID: 21300000, guid: b72c85b0503147b8aedebd912b60e67a, type: 3}
+  - defId: bapngo_2x1
+    sprite: {fileID: 21300000, guid: f18d05aa3ef546eb9d67a510d3249392, type: 3}
   - defId: giokhoaitay_2x2
     sprite: {fileID: 21300000, guid: 85ba7de1db726624f9465175d51e3ce1, type: 3}
+  - defId: bocarotconla_2x1
+    sprite: {fileID: 21300000, guid: b383b0511e9a9c64b93bde7a3a2aba94, type: 3}
+  - defId: hopcachuabi_1x1
+    sprite: {fileID: 21300000, guid: a491927f24aa40f41bbfa8e41afaf835, type: 3}
   - defId: huduachuotmuoi_1x2
     sprite: {fileID: 21300000, guid: f20daaf93c478e34792036a9df032aed, type: 3}
   winPhoto: {fileID: 0}
@@ -65,7 +74,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 82f2dcc51c73ae64b807c8056d10d93a, type: 3}
   - {fileID: 21300000, guid: 4758729911ae83042ac63cfc2c324e38, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

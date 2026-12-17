@@ -14,19 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 58296fc0a1153204280b4845b8b84f60, type: 2}
   stageId: farmproduct-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 776b4d1e6ed7b6e4aa96ed995e41be69, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: b2ab69fe691c07b4390abcb9709cf910, type: 3}
-  containerFront: {fileID: 21300000, guid: 9fc0a9aa82d2d984e9678516ef9307a3, type: 3}
+  containerFront: {fileID: 0}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 5.181778
-  containerFrontOffset: {x: 0.015822222, y: 0.43115556}
+  containerWidth: 4.9680004
+  containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 0.85
+  cellSize: 0.92
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 2.9757776}
+    center: {x: -0.0028000001, y: 2.5344}
   - gridId: inventory
     center: {x: 0, y: -4.8}
   blocks:
@@ -34,22 +35,30 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: c65ca695f7384c64f9b86997f3a2d0b5, type: 3}
   - defId: lothuytinhtronkhong_1x1
     sprite: {fileID: 21300000, guid: aab808f67e7f7594797c78fa2ef33ac2, type: 3}
+  - defId: hunhokhong_1x1
+    sprite: {fileID: 21300000, guid: 76550cd9585a4f678aa106c80f99cdff, type: 3}
   - defId: vaibocnap_2x1
     sprite: {fileID: 21300000, guid: c1a9456264d769c4e961b86ca1142361, type: 3}
-  - defId: tuigiaykhonggap_2x2
-    sprite: {fileID: 21300000, guid: a9c8f51bed65a684093a88e5da4ce8d4, type: 3}
-  - defId: nhieuhatocchonguyenvo_2x1
-    sprite: {fileID: 21300000, guid: bba0a126908a35342849cd460c43b084, type: 3}
   - defId: buadap_1x2
     sprite: {fileID: 21300000, guid: b8615b957a9306c4391260e251b5b9f7, type: 3}
+  - defId: nhieuhatocchonguyenvo_2x1
+    sprite: {fileID: 21300000, guid: bba0a126908a35342849cd460c43b084, type: 3}
+  - defId: tuigiaykhonggap_2x2
+    sprite: {fileID: 21300000, guid: a9c8f51bed65a684093a88e5da4ce8d4, type: 3}
   - defId: hopdungmiengtoongnguyenchat_2x2
     sprite: {fileID: 21300000, guid: 5f79cb43c5a11d04c954a9770ca1f18f, type: 3}
   - defId: lothuytinhdunghatdieu_1x1
     sprite: {fileID: 21300000, guid: 0a2c29a25b0ffde4a97c1aa170992a5b, type: 3}
   - defId: lothuytinhdunghatmacca_1x1
     sprite: {fileID: 21300000, guid: f65475a55fb20f440808f6c05784a532, type: 3}
+  - defId: baoyenmach_1x2
+    sprite: {fileID: 21300000, guid: 170643cc3fac44de9dd4ce395ded608f, type: 3}
+  - defId: nensapong_1x1
+    sprite: {fileID: 21300000, guid: 8016126f67194516a8b3a4b0b6bd0322, type: 3}
   - defId: lothuytinhdungmatong_2x2
     sprite: {fileID: 21300000, guid: 295cec24fc286e34fbd11b05e50ee0ed, type: 3}
+  - defId: humatongnho_1x2
+    sprite: {fileID: 21300000, guid: cc22bf34d9bf46c8abc6e099dec4505b, type: 3}
   - defId: lomatongdongboc_2x2
     sprite: {fileID: 21300000, guid: 2e0cf267cceefdf4ba94e1fd1d81006a, type: 3}
   - defId: hatochodap_2x1
@@ -80,7 +89,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: cee6c2201fd1dfb4b98a87cd705a58e4, type: 3}
   - {fileID: 21300000, guid: 555ca9c8cec6e5447816a6dca7426ae3, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

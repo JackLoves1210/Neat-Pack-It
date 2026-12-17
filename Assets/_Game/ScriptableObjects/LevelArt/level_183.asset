@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_183
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: fd2e77095b691a54ba2391eb02f55cdb, type: 2}
+  stageId: farmproduct-e
+  gameplayLift: 0
+  background: {fileID: 21300000, guid: 79cec2db22dc4b20bf97eee80dcdb795, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: d55f8f31224e492a95714c78644694eb, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.52175
+  containerFrontOffset: {x: 0, y: 0}
+  overlays: []
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.002375, y: 2.502375}
+  - gridId: inventory
+    center: {x: 0, y: -4.7}
+  blocks:
+  - defId: mayepgo_2x3
+    sprite: {fileID: 21300000, guid: 9f9fbd973e1d4c459f8d7d90470da343, type: 3}
+  - defId: tuitaodo_2x1
+    sprite: {fileID: 21300000, guid: 7a333a2f0a1e4f259ef6cca6ec7d5382, type: 3}
+  - defId: quale_1x1
+    sprite: {fileID: 21300000, guid: 68ac72cc963b4e8397721a177d9a917a, type: 3}
+  - defId: chaithuytinhrong_1x2
+    sprite: {fileID: 21300000, guid: ea8f08cde917490ca85319d17b436e85, type: 3}
+  - defId: giomayrong_2x2
+    sprite: {fileID: 21300000, guid: 2999bc07b9a84db9a48594a07069ead0, type: 3}
+  - defId: nhieutao_1x1
+    sprite: {fileID: 21300000, guid: d360d5c566184ef297cea8358f14cc3d, type: 3}
+  - defId: canuoctao_1x2
+    sprite: {fileID: 21300000, guid: af63f67e3cec4a8eb346bfacff2ae852, type: 3}
+  - defId: canuocle_1x2
+    sprite: {fileID: 21300000, guid: fd570c5e72d346f8a72fb632439449a2, type: 3}
+  - defId: loitao_1x1
+    sprite: {fileID: 21300000, guid: 69c55424713443289c6e83980e49e1b0, type: 3}
+  - defId: chainuoctao_1x2
+    sprite: {fileID: 21300000, guid: cf75fffc724c46ed8056b96f74c4c928, type: 3}
+  - defId: chainuocle_1x2
+    sprite: {fileID: 21300000, guid: dce1d9824acb4f43aabec0ecf583a8c1, type: 3}
+  - defId: giotao_2x2
+    sprite: {fileID: 21300000, guid: 26911a3cdb6b46899cbed3f433e0aac3, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 4462c2958daa49219dd866c6d3f5dc0b, type: 3}
+  - {fileID: 21300000, guid: eedcde8811644d13ae495fcff2ae43a7, type: 3}
+  - {fileID: 21300000, guid: e6ace07c11344c76bfb94cb2e8bc0b34, type: 3}
+  - {fileID: 21300000, guid: 85cfd951408c4cec939a7c8acc61f7a3, type: 3}
+  - {fileID: 21300000, guid: 8f393f13d0364a4e974854852104841d, type: 3}
+  - {fileID: 21300000, guid: 87af4f4c027e4faabbf5bd58dd5fa57b, type: 3}
+  - {fileID: 21300000, guid: 20cf3ead1b184fe7984e2098209ad9ed, type: 3}
+  - {fileID: 21300000, guid: c0a21b588ed043cbb950e134a913e5e6, type: 3}
+  - {fileID: 21300000, guid: 73b7263e70554aae9844553425ac61ae, type: 3}
+  winDecorFixed: []
+  frameWinDecor: 0
+  winDecorScale: 1
+  slotSprite: {fileID: 0}
+  tagBadge: {fileID: 0}
+  blockScale: 1.07

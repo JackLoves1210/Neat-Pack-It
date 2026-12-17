@@ -9,7 +9,7 @@
     },
     {
       "id": "inventory",
-      "width": 5,
+      "width": 6,
       "height": 5,
       "inactive": []
     }
@@ -37,7 +37,21 @@
       "usableTimes": 0
     },
     {
+      "id": "phichcam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
       "id": "lothuytinh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "canuoc_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
@@ -72,9 +86,16 @@
       "usableTimes": 0
     },
     {
-      "id": "chuotkempad_1x2",
+      "id": "banditchuot_1x2",
       "width": 1,
       "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuotmaytinh_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -100,6 +121,20 @@
       "usableTimes": 0
     },
     {
+      "id": "loaphatnhac_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lonuoc_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
       "id": "lohoatulip_1x1",
       "width": 1,
       "height": 1,
@@ -110,6 +145,13 @@
       "id": "khungtranhdeban_1x1",
       "width": 1,
       "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chuotkempad_1x2",
+      "width": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
@@ -137,25 +179,37 @@
     {
       "def": "loamarshall_2x1",
       "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "phichcam_1x1",
+      "grid": "inventory",
       "x": 0,
       "y": 2
     },
     {
       "def": "lothuytinh_1x1",
       "grid": "inventory",
-      "x": 3,
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "canuoc_1x1",
+      "grid": "inventory",
+      "x": 2,
       "y": 2
     },
     {
       "def": "bohoatulipvang_1x2",
       "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 2
     },
     {
       "def": "khungtranhtrongdeban_1x1",
       "grid": "inventory",
-      "x": 4,
+      "x": 3,
       "y": 2
     },
     {
@@ -171,7 +225,13 @@
       "y": 1
     },
     {
-      "def": "chuotkempad_1x2",
+      "def": "banditchuot_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "chuotmaytinh_1x1",
       "grid": "inventory",
       "x": 2,
       "y": 1
@@ -202,8 +262,28 @@
     },
     {
       "inputs": [
-        "bohoatulipvang_1x2",
+        "phichcam_1x1",
+        "loamarshall_2x1"
+      ],
+      "outputs": [
+        "loaphatnhac_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "canuoc_1x1",
         "lothuytinh_1x1"
+      ],
+      "outputs": [
+        "lonuoc_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "bohoatulipvang_1x2",
+        "lonuoc_1x1"
       ],
       "outputs": [
         "lohoatulip_1x1"
@@ -222,6 +302,16 @@
     },
     {
       "inputs": [
+        "chuotmaytinh_1x1",
+        "banditchuot_1x2"
+      ],
+      "outputs": [
+        "chuotkempad_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
         "haibentainghe_1x1",
         "hoptainghemo_1x1"
       ],
@@ -233,11 +323,14 @@
   ],
   "solution": [
     "combine:laptopdong_2x2>giadelaptop_2x2",
-    "combine:bohoatulipvang_1x2>lothuytinh_1x1",
+    "combine:phichcam_1x1>loamarshall_2x1",
+    "combine:canuoc_1x1>lothuytinh_1x1",
+    "combine:bohoatulipvang_1x2>lonuoc_1x1",
     "combine:bucanhgiadinh_1x1>khungtranhtrongdeban_1x1",
+    "combine:chuotmaytinh_1x1>banditchuot_1x2",
     "combine:haibentainghe_1x1>hoptainghemo_1x1",
     "place:laptopdentrengia_2x2@Grid_1:0,1",
-    "place:loamarshall_2x1@Grid_1:2,2",
+    "place:loaphatnhac_2x1@Grid_1:2,2",
     "place:lohoatulip_1x1@Grid_1:2,1",
     "place:khungtranhdeban_1x1@Grid_1:0,0",
     "place:sogiaynote_1x1@Grid_1:1,0",

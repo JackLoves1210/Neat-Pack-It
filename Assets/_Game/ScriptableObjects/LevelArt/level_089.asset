@@ -14,26 +14,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: d983fc574ecee534dbbe20786a7ddbe2, type: 2}
   stageId: desk-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 4adf6488384341b4d96e9554b392c2a4, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 989896b8b3c0f6c418732f5881a5414e, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.6}
-  containerWidth: 9.486719
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.381375
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 6f447f8f8b912aa4b86037cc0a76c608, type: 3}
-    center: {x: -1.9007999, y: 0.41120005}
+    center: {x: 2.6399999, y: 4.7275}
     sortingOrder: -45
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
-  cellSize: 1.4
+    revealOnWin: 0
+  cellSize: 0.95
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.0057599996, y: 3.6310399}
+    center: {x: -0.0061875, y: 2.5020626}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
   - defId: quyensachmo_3x2
     sprite: {fileID: 21300000, guid: d3f94ed978a057a409ca8599a5ce74dd, type: 3}
@@ -41,6 +44,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 86e9ce2727572b243a9eefe818ae9058, type: 3}
   - defId: quyenlichdeban_2x2
     sprite: {fileID: 21300000, guid: 04ecf1a02474c0e479d2e2b4b95d9835, type: 3}
+  - defId: butdanhdaudo_1x2
+    sprite: {fileID: 21300000, guid: c3deb03714651b44da3669ee00514c68, type: 3}
   - defId: hopdiem_1x1
     sprite: {fileID: 21300000, guid: 41cfca9b17b10504196b09c72475f4af, type: 3}
   - defId: nenthom04_1x1
@@ -49,26 +54,39 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: aa62525c4cad31a489e113c4bd5b43ae, type: 3}
   - defId: kinhdocsachchuagap_2x2
     sprite: {fileID: 21300000, guid: edc6950ef6ebc4541a7c2d33f67e70d5, type: 3}
-  - defId: butdanhdaudo_1x2
-    sprite: {fileID: 21300000, guid: c3deb03714651b44da3669ee00514c68, type: 3}
   - defId: hopdungdungcuhoctap_2x1
     sprite: {fileID: 21300000, guid: 03864a524a7c37d4488cc569a9fd1f54, type: 3}
   - defId: tuongdeban_1x1
     sprite: {fileID: 21300000, guid: a7ee92e53e24b6043888de976cbea81c, type: 3}
+  - defId: bongden_1x1
+    sprite: {fileID: 21300000, guid: 6004343751fc4ebb9e2875a933b99adc, type: 3}
+  - defId: denbantat_1x2
+    sprite: {fileID: 21300000, guid: dd360b6683004187a4e0ee5180e0ad93, type: 3}
+  - defId: binhtuoinho_1x1
+    sprite: {fileID: 21300000, guid: a7acf1ffe1a74d22920ffbf3ce3fe288, type: 3}
+  - defId: chausendakho_1x1
+    sprite: {fileID: 21300000, guid: 0a3f335db072492288e5bc06e54c204b, type: 3}
+  - defId: cuctaymeo_1x1
+    sprite: {fileID: 21300000, guid: 0ffd27925f914f0a8917e05ed83a299d, type: 3}
   - defId: quyensachdong_2x2
     sprite: {fileID: 21300000, guid: b118c2df029435e498d8430039880b67, type: 3}
+  - defId: quuyenlichdanhdaudo_2x2
+    sprite: {fileID: 21300000, guid: 5dd57009e2797c241972dfec281873a3, type: 3}
   - defId: nenthom04thap_1x1
     sprite: {fileID: 21300000, guid: e2c29ee244da9f94484ca2fac3fec114, type: 3}
   - defId: hopkinhdocsachmo_2x1
     sprite: {fileID: 21300000, guid: b3ebda8429363d34e9e059162b3a327c, type: 3}
-  - defId: quuyenlichdanhdaudo_2x2
-    sprite: {fileID: 21300000, guid: 5dd57009e2797c241972dfec281873a3, type: 3}
+  - defId: denbansang_1x2
+    sprite: {fileID: 21300000, guid: 65aeb5c890124f18bcc6032b05997ae3, type: 3}
+  - defId: chausendatuoi_1x1
+    sprite: {fileID: 21300000, guid: a0e1f5fc61b2446d96ee44c0a66ab028, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: b6b98f45dba2ca948b27c3561dd8bec9, type: 3}
   - {fileID: 21300000, guid: c82a0980866dc7f4d88ab60cc23a8bed, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: f6364b2208654f9cb7ad90df84819eba, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07
