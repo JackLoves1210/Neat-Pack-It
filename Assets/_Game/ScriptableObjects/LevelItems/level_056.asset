@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_056
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: khayhaicaiduigasong_2x2
     sprite: {fileID: 21300000, guid: bc7784291bf739a498117eed0497b335, type: 3}
@@ -56,6 +56,76 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: goihaiduigachien_2x2
     sprite: {fileID: 21300000, guid: 49b918ecf843fea4a857d4b6b49ff321, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaitay_1x1
+    sprite: {fileID: 21300000, guid: d3d88354e5fb4139a56fe858cb6b6c10, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gaphile_2x1
+    sprite: {fileID: 21300000, guid: 4cb8a32334bc4a0695240406f0231641, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanhtay_1x1
+    sprite: {fileID: 21300000, guid: 7fd75c677d624030ae3093ae8f9e9094, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nuocngot_1x2
+    sprite: {fileID: 21300000, guid: 032ce794e2d14f22bf59d3001287025c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sotcachua_1x1
+    sprite: {fileID: 21300000, guid: 5ac1567731874a4390d0f468f090a102, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coleslaw_1x1
+    sprite: {fileID: 21300000, guid: b7fabe90aadc4fbea0a5675a412499b2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapnuong_2x1
+    sprite: {fileID: 21300000, guid: 45583a34af8c414b827ef691d1fcc091, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaitaycatque_2x2
+    sprite: {fileID: 21300000, guid: 6546c4981c384a63841a6b4be199dd8a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaitaychien_1x2
+    sprite: {fileID: 21300000, guid: 51f5067bc0c04e828831cc815b1d5b83, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gatambot_2x1
+    sprite: {fileID: 21300000, guid: a73f7aa231e94786a6ab10ab58021517, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopgavien_2x2
+    sprite: {fileID: 21300000, guid: 73faba56a2054da3be6227361ee73196, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanhcatvong_2x1
+    sprite: {fileID: 21300000, guid: 5c44854a8dbf4b48b44ecab698bda3b3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanhtambot_2x1
+    sprite: {fileID: 21300000, guid: 94bcdd7686974443b485445f6fffe6ae, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giohanhvongchien_2x2
+    sprite: {fileID: 21300000, guid: 7da634d7e7d241b4861978ae21227d80, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

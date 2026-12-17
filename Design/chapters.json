@@ -150,9 +150,10 @@
     { "stageId": "lunchbox-b", "file": "level_054", "name": "Cute Onigiri", "difficulty": 8.8 },
     { "stageId": "lunchbox-e", "file": "level_056", "name": "Fried Box", "difficulty": 11.1 },
     { "stageId": "lunchbox-c", "file": "level_055", "name": "Gyoza Feast", "difficulty": 13.5 },
-    { "stageId": "lunchbox-d", "file": "level_148", "name": "Fried Rice Box", "difficulty": 19.8 }
+    { "stageId": "lunchbox-d", "file": "level_148", "name": "Fried Rice Box", "difficulty": 19.8 },
+    { "stageId": "lunchbox-f", "file": "level_182", "name": "Sandwich Box", "difficulty": 21 }
    ],
-   "missing": 1
+   "missing": 0
   },
   {
    "chapter": 12,

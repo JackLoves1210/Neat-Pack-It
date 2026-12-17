@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_055
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: larongbiencom_3x3
     sprite: {fileID: 21300000, guid: c7666ce44e3f03a46a7d3ea9b9e76866, type: 3}
@@ -76,6 +76,116 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: nhieumiengcomcuonca_1x3
     sprite: {fileID: 21300000, guid: 8f64e1112f01c804ab2a74219adc0ca4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaogang_2x2
+    sprite: {fileID: 21300000, guid: 6e4fa10bfc7e48bba09ec74e99fa13b0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xunghap_2x2
+    sprite: {fileID: 21300000, guid: 76e4efdcfa8940e09635b74d3fad914c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daobep_1x2
+    sprite: {fileID: 21300000, guid: e126aed273d944b5ae0db8ca5599013c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapcai_2x2
+    sprite: {fileID: 21300000, guid: c242390792544b53aa4cdc22f8540582, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitbam_1x2
+    sprite: {fileID: 21300000, guid: 5fc2de7c5ef6497e944a66749c019529, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vobanh_2x1
+    sprite: {fileID: 21300000, guid: d322f234ae0c4235907ed9c3dc805fed, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tom_1x1
+    sprite: {fileID: 21300000, guid: eac41e704a9d4175954e50aaca5f0969, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vohacao_2x1
+    sprite: {fileID: 21300000, guid: 1bf0348d270b41d885622ecfab496fe6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duachuot_2x1
+    sprite: {fileID: 21300000, guid: 167ab4e56bf9454cb771b7829914bfd8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xidau_1x1
+    sprite: {fileID: 21300000, guid: 00424cc858f648378787a9a9b489154a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dauot_1x1
+    sprite: {fileID: 21300000, guid: 633ab0f1daa94931a13aa5b2dfca7624, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: supmiso_1x2
+    sprite: {fileID: 21300000, guid: cebeaddd1f1d4b53adcec6b918e0f5a0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: combat_2x1
+    sprite: {fileID: 21300000, guid: 1a2e7287399449fb9ad89c09c210ca60, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trabanh_1x2
+    sprite: {fileID: 21300000, guid: 49637a35033c4e799d2aef78f703a227, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bapcaibam_1x1
+    sprite: {fileID: 21300000, guid: 06ba6ea73d8f4731951724d420354b20, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nhangyoza_1x2
+    sprite: {fileID: 21300000, guid: 809f33450df64577bc97967b9950f542, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gyozasong_2x2
+    sprite: {fileID: 21300000, guid: 8ef6b286ef16415d8c62db5f3547caaa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gyozaapchao_3x1
+    sprite: {fileID: 21300000, guid: 2f5b33f54bdf4aba9a411945b240a418, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hacaosong_2x1
+    sprite: {fileID: 21300000, guid: 17ab261fa0624789869630c81d770a66, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hacaohap_2x2
+    sprite: {fileID: 21300000, guid: c7f8437e4c6449d5aa9ba9b4be09ece9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duachuotdap_1x1
+    sprite: {fileID: 21300000, guid: 627b16d70877454ab054641eed9bbe0d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chennuoccham_1x1
+    sprite: {fileID: 21300000, guid: 44b2b419794444c9ab5366b58c83fe5a, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

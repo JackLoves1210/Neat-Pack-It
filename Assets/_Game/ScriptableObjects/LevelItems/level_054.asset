@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_054
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: comnamdau_2x2
     sprite: {fileID: 21300000, guid: 5152ca11a99ba0942803bac0015242e4, type: 3}
@@ -66,6 +66,81 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: comnamgantai_2x2
     sprite: {fileID: 21300000, guid: 56df7a6c9bd06244cbae4de7115fc905, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnamtrang_2x2
+    sprite: {fileID: 21300000, guid: 7ba67863b9af436da6d76282049f16af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taigau_1x1
+    sprite: {fileID: 21300000, guid: bbdfc0f7de1944cbb959a9d9a154b83a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: matrongbiengau_2x1
+    sprite: {fileID: 21300000, guid: fd00a8eb5af64536880a9e0f751cf5b7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giatambot_2x2
+    sprite: {fileID: 21300000, guid: d7ffaeab890d48b19a37eadb7b7cc841, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: korokkesong_1x1
+    sprite: {fileID: 21300000, guid: 02bc889ba7b84bdcb9fb7955b4f6ee92, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: edamame_1x1
+    sprite: {fileID: 21300000, guid: 84d72da064ef4777a043825f0aea13c7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trungcutluoc_1x1
+    sprite: {fileID: 21300000, guid: 14fbe7a6a656419694f5b71f6d2ac50d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quexien_1x1
+    sprite: {fileID: 21300000, guid: ea70dc21d0f64f31bc109d4d81dad251, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cachuabi_1x1
+    sprite: {fileID: 21300000, guid: 4938adfac37646a78efe67bff7fb3fdb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duachuotcuon_2x1
+    sprite: {fileID: 21300000, guid: fd8faa1ce71b49a38307e5e99fa95411, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnamcomat_2x2
+    sprite: {fileID: 21300000, guid: 8a55d8dc3eb34ee6b28a75ccbfd96ed7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnamgau_2x2
+    sprite: {fileID: 21300000, guid: 622c994d04a64d4b8b683f261b6e1933, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duigachien_1x2
+    sprite: {fileID: 21300000, guid: a837a3e1838f4375a73be06107c97bd1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: korokkechien_2x1
+    sprite: {fileID: 21300000, guid: a04253e241164a6fa08702bd78bd5397, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xiencachua_1x1
+    sprite: {fileID: 21300000, guid: 097f39ae8e2d47f796d3478979f69a02, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

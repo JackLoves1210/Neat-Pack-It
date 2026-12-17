@@ -794,13 +794,17 @@ public static partial class GameBuilder
             cellSize = 1.5f,
             grids = { ["Grid_1"] = new Vector2(-8f, -9f) },
         },
+        // hopgiunhiet 1548x1429 (vẽ lại style Ch1 2026-12-16, Level 65): hộp giữ nhiệt mint 3 ngăn nhìn từ trên, ô 240 px.
         ["lunchbox-d"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 180f,
-            cellSize = 1.9f,
-            frontPx = new Vector2(-2f, 33f),
-            grids = { ["Grid_1"] = new Vector2(0f, 45f) },
+            containerName = "hopgiunhiet",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.7f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 0.95f,
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(10f, 287.5f), ["Grid_2"] = new Vector2(-285f, -313.5f), ["Grid_3"] = new Vector2(306f, -313.5f) },
         },
         ["noodle-a"] = new LayoutOverride
         {
@@ -1028,6 +1032,9 @@ public static partial class GameBuilder
                 ["decordiaxep03_2x2"] = new Vector3(602.5f, -326.5f, 1f),
             },
         },
+        // hopcommint 1287x1209 (Level 66 Sandwich Box, 2026-12-17): hộp cơm mint 2 ngăn nhìn từ trên, mỗi ngăn 2x4 ô 240 px.
+        ["lunchbox-f"] = new LayoutOverride { containerName = "hopcommint", frontName = "", containerCenter = new Vector2(0f, 2.6f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-261.5f, -13.5f), ["Grid_2"] = new Vector2(262.5f, -13.5f) } },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

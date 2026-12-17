@@ -1,9 +1,16 @@
-level_055.json (lunchbox-c): THẮNG sau 8 bước (4 lần ghép), bot nhanh
-    ghép: kéo nhieuduachuotcarotsoi_1x2 lên larongbiencom_3x3
-    ghép: kéo nhieuduachuotcarotsoi_1x2 lên larongbiencom_3x3
-    ghép: kéo nhieubothaisoi_1x2 lên larongbiencomduachuotcarot_3x3
-    ghép: kéo nhieucalatnho_1x2 lên larongbiencomduachuotcarot_3x3
-    đặt comcuonchay_1x3 vào Grid_1(0,0)
-    đặt comcuonca_1x3 vào Grid_1(1,0)
-    đặt nhieubongcailuoc_1x1 vào Grid_1(2,2)
-    đặt daodai02_1x3 vào Grid_1(3,0)
+level_055.json (lunchbox-c): THẮNG sau 15 bước (8 lần ghép), bot nhanh
+    ghép: kéo daobep_1x2 lên bapcai_2x2
+    ghép: kéo daobep_1x2 lên duachuot_2x1
+    ghép: kéo bapcaibam_1x1 lên thitbam_1x2
+    ghép: kéo nhangyoza_1x2 lên vobanh_2x1
+    ghép: kéo gyozasong_2x2 lên chaogang_2x2
+    ghép: kéo tom_1x1 lên vohacao_2x1
+    ghép: kéo hacaosong_2x1 lên xunghap_2x2
+    ghép: kéo dauot_1x1 lên xidau_1x1
+    đặt gyozaapchao_3x1 vào Grid_1(0,2)
+    đặt hacaohap_2x2 vào Grid_1(0,0)
+    đặt duachuotdap_1x1 vào Grid_1(2,1)
+    đặt chennuoccham_1x1 vào Grid_1(2,0)
+    đặt supmiso_1x2 vào Grid_2(0,1)
+    đặt combat_2x1 vào Grid_2(0,0)
+    đặt trabanh_1x2 vào Grid_2(1,1)

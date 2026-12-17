@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_053
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: cahoisong_2x1
     sprite: {fileID: 21300000, guid: 41c6038538a125641be6d9bd289cf420, type: 3}
@@ -46,6 +46,116 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: miengtrungcuon_1x1
     sprite: {fileID: 21300000, guid: 748d9895f05c2064cadfb7ce3ed403a2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xucxich_1x1
+    sprite: {fileID: 21300000, guid: 3902ea58e52048f68a2d346828573fca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comtrang_2x2
+    sprite: {fileID: 21300000, guid: b3e33318627f4f55a05ffe47658a24a2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: momuoi_1x1
+    sprite: {fileID: 21300000, guid: 89372a7fc5af40ffaf215db3ba02898e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bongcaixanh_1x1
+    sprite: {fileID: 21300000, guid: 5c2309a7c14a487abd665dfc015b326d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xucxichbachtuoc_1x1
+    sprite: {fileID: 21300000, guid: d6326b4dbe374a9f847f92dd92a3bbc6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnammomuoi_2x2
+    sprite: {fileID: 21300000, guid: 6d19b1c0dd614abe8e4bc8aa53cea724, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnamtrang_2x1
+    sprite: {fileID: 21300000, guid: c9f7f31e8aff4bd4b3d2fa5b7588c912, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongbien_1x1
+    sprite: {fileID: 21300000, guid: b9b5894cc9a44e6c88cdbb76918788b6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comvien_2x2
+    sprite: {fileID: 21300000, guid: 9f14278e32164503a0faad565716fd17, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botanhdao_1x1
+    sprite: {fileID: 21300000, guid: 368be47375ba4100a678e1db7daf9188, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rauchanvit_1x1
+    sprite: {fileID: 21300000, guid: 6cbc17e8b3984f8b8dc1328abe35fc4e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: carosoi_1x1
+    sprite: {fileID: 21300000, guid: b7202a2e2f69458eb4770df3378c93d6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: karaage_2x2
+    sprite: {fileID: 21300000, guid: a2d93323cca8493fa3aff0343fd14944, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cachuabi_1x1
+    sprite: {fileID: 21300000, guid: e13845cf85f6449db44c999c98fe1266, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: carohoa_1x1
+    sprite: {fileID: 21300000, guid: 027d1fb29bda4b3d8bbc4d13c09bd6ef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cahoinuong_3x1
+    sprite: {fileID: 21300000, guid: 289adbc98e554097b6d7246864f21ba2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chacahoa_1x1
+    sprite: {fileID: 21300000, guid: 3527478dfd724af787e164dc02bc7e2a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: edamame_1x2
+    sprite: {fileID: 21300000, guid: 40f4dddd38d04c93a2e8f14128834221, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trungcuon_1x2
+    sprite: {fileID: 21300000, guid: 83df03065a2640c5a2bf673a1407d16e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comnamrongbien_2x1
+    sprite: {fileID: 21300000, guid: d54ba37bff504d1c872bdd1871f69d10, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comvienhoaanhdao_2x2
+    sprite: {fileID: 21300000, guid: 3b099822dd5440f7b6abc0f18a7cdcd8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rauchanvittron_1x1
+    sprite: {fileID: 21300000, guid: 88b82df1658446d4b2e6091e0ff87d46, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

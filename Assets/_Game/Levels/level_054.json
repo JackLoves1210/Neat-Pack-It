@@ -3,43 +3,36 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 4,
+      "width": 5,
       "height": 3,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 5,
+      "width": 6,
       "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "comnamdau_2x2",
+      "id": "comnamtrang_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "comnamtai_1x1",
+      "id": "taigau_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "rongbientrangtri_2x1",
+      "id": "matrongbiengau_2x1",
       "width": 2,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "nhieutomtambot_2x2",
-      "width": 2,
-      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
@@ -48,40 +41,54 @@
       "width": 2,
       "height": 2,
       "cells": [],
-      "usableTimes": 0
+      "usableTimes": 2
     },
     {
-      "id": "nhieudaubap_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "nuaquatrungluoclongdao_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "comnamrongbienmeo_2x2",
+      "id": "giatambot_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "comnamhinhmeo_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "korokkesong_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieutomchientempura_1x2",
+      "id": "edamame_1x1",
       "width": 1,
-      "height": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "trungcutluoc_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "quexien_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cachuabi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duachuotcuon_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -91,121 +98,201 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "comnamcomat_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "comnamgau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duigachien_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "korokkechien_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xiencachua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "comnamdau_2x2",
+      "def": "comnamtrang_2x2",
       "grid": "inventory",
       "x": 0,
       "y": 3
     },
     {
-      "def": "comnamtai_1x1",
+      "def": "taigau_1x1",
       "grid": "inventory",
       "x": 4,
-      "y": 4
-    },
-    {
-      "def": "rongbientrangtri_2x1",
-      "grid": "inventory",
-      "x": 2,
       "y": 2
     },
     {
-      "def": "nhieutomtambot_2x2",
+      "def": "matrongbiengau_2x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 3
+      "x": 0,
+      "y": 2
     },
     {
       "def": "noidauchien_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 1,
+      "x": 2,
+      "y": 3,
+      "usableTimes": 2,
       "locked": true
     },
     {
-      "def": "nhieudaubap_1x1",
+      "def": "giatambot_2x2",
       "grid": "inventory",
       "x": 4,
       "y": 3
     },
     {
-      "def": "nuaquatrungluoclongdao_1x1",
+      "def": "korokkesong_1x1",
       "grid": "inventory",
-      "x": 4,
+      "x": 5,
       "y": 2
     },
     {
-      "def": "nuaquatrungluoclongdao_1x1",
+      "def": "edamame_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "trungcutluoc_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "quexien_1x1",
       "grid": "inventory",
       "x": 2,
       "y": 1
+    },
+    {
+      "def": "cachuabi_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "duachuotcuon_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
     }
   ],
   "rules": [
     {
       "inputs": [
-        "comnamtai_1x1",
-        "comnamrongbienmeo_2x2"
+        "taigau_1x1",
+        "comnamtrang_2x2"
       ],
       "outputs": [
-        "comnamhinhmeo_2x2"
+        "comnamgantai_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "rongbientrangtri_2x1",
-        "comnamdau_2x2"
+        "matrongbiengau_2x1",
+        "comnamtrang_2x2"
       ],
       "outputs": [
-        "comnamrongbienmeo_2x2"
+        "comnamcomat_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "nhieutomtambot_2x2",
+        "matrongbiengau_2x1",
+        "comnamgantai_2x2"
+      ],
+      "outputs": [
+        "comnamgau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "taigau_1x1",
+        "comnamcomat_2x2"
+      ],
+      "outputs": [
+        "comnamgau_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "giatambot_2x2",
         "noidauchien_2x2"
       ],
       "outputs": [
-        "nhieutomchientempura_1x2",
-        "nhieutomchientempura_1x2"
+        "noidauchien_2x2",
+        "duigachien_1x2",
+        "duigachien_1x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "comnamtai_1x1",
-        "comnamdau_2x2"
+        "korokkesong_1x1",
+        "noidauchien_2x2"
       ],
       "outputs": [
-        "comnamgantai_2x2"
+        "noidauchien_2x2",
+        "korokkechien_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "rongbientrangtri_2x1",
-        "comnamgantai_2x2"
+        "cachuabi_1x1",
+        "quexien_1x1"
       ],
       "outputs": [
-        "comnamhinhmeo_2x2"
+        "xiencachua_1x1"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:rongbientrangtri_2x1>comnamdau_2x2",
-    "combine:nhieutomtambot_2x2>noidauchien_2x2",
-    "place:comnamrongbienmeo_2x2@Grid_1:0,1",
-    "place:comnamtai_1x1@Grid_1:2,2",
-    "place:nhieutomchientempura_1x2@Grid_1:3,1",
-    "place:nhieutomchientempura_1x2@Grid_1:2,0",
-    "place:nhieudaubap_1x1@Grid_1:0,0",
-    "place:nuaquatrungluoclongdao_1x1@Grid_1:1,0",
-    "place:nuaquatrungluoclongdao_1x1@Grid_1:3,0"
+    "combine:taigau_1x1>comnamtrang_2x2",
+    "combine:matrongbiengau_2x1>comnamgantai_2x2",
+    "combine:giatambot_2x2>noidauchien_2x2",
+    "combine:korokkesong_1x1>noidauchien_2x2",
+    "combine:cachuabi_1x1>quexien_1x1",
+    "place:comnamgau_2x2@Grid_1:0,1",
+    "place:korokkechien_2x1@Grid_1:2,2",
+    "place:duigachien_1x2@Grid_1:4,1",
+    "place:edamame_1x1@Grid_1:2,1",
+    "place:trungcutluoc_1x1@Grid_1:0,0",
+    "place:xiencachua_1x1@Grid_1:4,0",
+    "place:duachuotcuon_2x1@Grid_1:1,0",
+    "place:duigachien_1x2@Grid_1:3,0"
   ]
 }

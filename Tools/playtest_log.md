@@ -115,3 +115,14 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-16 19:10 | 94871610 | 0 | L58=win | 0/0 | Tools/out/playtest_20261216_1910_*.png | L032 Night Shelf: vẽ lại style Ch1, 8 ghép + 1 rác, kệ 7 ngăn |
 | 2026-12-16 19:55 | 94871610 | 0 | L55=win L56=win L57=win L58=win | 0/0 | Tools/out/playtest_20261216_1955_*.png | Ch10: đổi món công thức giữ lại |
 | 2026-12-16 21:45 | fd85c054 | 0 | L58=win L59=win L60=win | 0/0 | Tools/out/playtest_20261216_2145_*.png | Ch10: 2 level mới Reading Nook, Vinyl Corner; Night Shelf hộp nhạc |
+| 2026-12-16 22:07 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2207_*.png | L053 Japanese Bento: vẽ lại style Ch1, 4 ghép, bento 2 ngăn |
+| 2026-12-16 22:10 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2210_*.png | L053: bỏ Bag05_top |
+| 2026-12-16 22:27 | 9db08e84 | 0 | L62=win | 0/0 | Tools/out/playtest_20261216_2227_*.png | L054 Cute Onigiri: vẽ lại style Ch1, 5 ghép, bento 5x3 |
+| 2026-12-16 22:33 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2233_*.png | L053: món không mặt (Ch11) |
+| 2026-12-16 23:09 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2309_*.png | L053 bản 2 theo ảnh mẫu: 24 ô, 5 ghép |
+| 2026-12-16 23:12 | 9db08e84 | 0 | L61=win | 0/0 | Tools/out/playtest_20261216_2312_*.png | L053: dời cơm nắm trong khay khỏi mép |
+| 2026-12-16 23:34 | 9db08e84 | 0 | L63=win | 0/0 | Tools/out/playtest_20261216_2334_*.png | L056 Fried Box: vẽ lại style Ch1, 7 ghép, khay 4x4 |
+| 2026-12-16 23:47 | 9db08e84 | 0 | L64=win | 0/0 | Tools/out/playtest_20261216_2347_*.png | L055 Gyoza Feast: vẽ lại style Ch1, 8 ghép |
+| 2026-12-16 23:52 | 9db08e84 | 0 | L65=win | 0/0 | Tools/out/playtest_20261216_2351_*.png | L148 Fried Rice Box: vẽ lại style Ch1, 9 ghép |
+| 2026-12-16 23:54 | 9db08e84 | 0 | L64=win | 0/0 | Tools/out/playtest_20261216_2354_*.png | L055: nền sáng |
+| 2026-12-17 08:15 | 9db08e84 | 0 | L66=win | 0/0 | Tools/out/playtest_20261217_0815_*.png | L182 Sandwich Box: level mới, 10 ghép |

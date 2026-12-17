@@ -1,7 +1,15 @@
-level_056.json (lunchbox-e): THẮNG sau 6 bước (4 lần ghép), bot nhanh
-    ghép: kéo khayhaicaiduigasong_2x2 lên batbotuotchien_2x2
-    ghép: kéo daongan_1x2 lên nhieukhoaitaygotvo_1x1
-    ghép: kéo nhieukhoaitaycatlat_2x1 lên chaodaukembep_2x2
-    ghép: kéo khayduigatambot_2x2 lên chaodaukembep_2x2
-    đặt goikhoaitaychien_1x2 vào Grid_1(0,0)
-    đặt goihaiduigachien_2x2 vào Grid_1(1,0)
+level_056.json (lunchbox-e): THẮNG sau 14 bước (7 lần ghép), bot nhanh
+    ghép: kéo daongan_1x2 lên khoaitay_1x1
+    ghép: kéo daongan_1x2 lên hanhtay_1x1
+    ghép: kéo khoaitaycatque_2x2 lên chaodaukembep_2x2
+    ghép: kéo gaphile_2x1 lên batbotuotchien_2x2
+    ghép: kéo gatambot_2x1 lên chaodaukembep_2x2
+    ghép: kéo hanhcatvong_2x1 lên batbotuotchien_2x2
+    ghép: kéo hanhtambot_2x1 lên chaodaukembep_2x2
+    đặt giohanhvongchien_2x2 vào Grid_1(0,2)
+    đặt khoaitaychien_1x2 vào Grid_1(2,2)
+    đặt hopgavien_2x2 vào Grid_1(0,0)
+    đặt nuocngot_1x2 vào Grid_1(3,2)
+    đặt sotcachua_1x1 vào Grid_1(2,1)
+    đặt coleslaw_1x1 vào Grid_1(3,1)
+    đặt bapnuong_2x1 vào Grid_1(2,0)

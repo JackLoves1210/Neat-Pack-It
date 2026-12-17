@@ -229,41 +229,57 @@ public static partial class GameBuilder
             },
             frontName = "",
         },
-        // Bag05 1155x925 (khay đỏ trên khăn): lòng 780x543 -> 4x3 ô 180 px.
+        // Bag05 1662x1167 (bản 2 theo ảnh mẫu, 2026-12-16, Level 61): hộp bento đỏ 2 ngăn lót xà lách, mỗi ngăn 3x4 ô 240 px.
+        // Grid_1 (-384, 18.5), Grid_2 (384, 18.5). Không có _top.
         ["lunchbox-a"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 180f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(-40f, -10.5f) },
-            frontPx = new Vector2(-0.5f, 8f),
+            containerName = "Bag05",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.5f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.05f,
+            trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-384f, 18.5f), ["Grid_2"] = new Vector2(384f, 18.5f) },
         },
-        // Bag06 910x810: lòng 733x508 -> 4x3 ô 170 px.
+        // Bag06 1392x953 (vẽ lại style Ch1 2026-12-16, Level 62): hộp bento mint 1 ngăn, lòng 5x3 ô 240 px.
+        // Grid_1 (0, 14.5). Bag06_top không dùng (mép trước nằm dưới lưới, không che món).
         ["lunchbox-b"] = new LayoutOverride
         {
+            containerName = "Bag06",
+            frontName = "",
             containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 170f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(10f, 13.5f) },
-            frontPx = new Vector2(0f, 55f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.25f,
+            trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(0f, 14.5f) },
         },
-        // hopnhua2 872x875: lòng 715x518 -> 4x3 ô 172 px.
+        // hopnhua2 1507x1016 (vẽ lại style Ch1 2026-12-16, Level 64): hộp gỗ 2 ngăn nhìn từ trên, ô 240 px.
+        // Grid_1 3x3 (-284.5, 7), Grid_2 2x3 (404.5, 7). Không có _top.
         ["lunchbox-c"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 172f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(1f, 22f) },
-            frontPx = new Vector2(0f, 36f),
+            containerName = "hopnhua2",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.05f,
+            trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-284.5f, 7f), ["Grid_2"] = new Vector2(404.5f, 7f) },
         },
-        // khaygiaydoan 848x663: lòng 696x429 -> 3x2 ô 214 px.
+        // khaygiaydoan 1306x1346 (vẽ lại style Ch1 2026-12-16, Level 63): khay giấy caro đỏ trắng nhìn từ trên, lòng 4x4 ô 240 px.
+        // Grid_1 (0, 1). Không có _top.
         ["lunchbox-e"] = new LayoutOverride
         {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 214f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(-1.5f, 10.5f) },
-            frontPx = new Vector2(0.5f, 40f),
+            containerName = "khaygiaydoan",
+            frontName = "",
+            containerCenter = new Vector2(0f, 2.6f),
+            itemScale = 1.07f,
+            cellPx = 240f,
+            cellSize = 1.05f,
+            trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(0f, 1f) },
         },
         // bangodetrungbay 911x1044: tấm lót viền lượn ~877x805 tâm y 114 -> 3x3 ô 220 px (vuông nội tiếp).
         ["workshopspace-a"] = new LayoutOverride
