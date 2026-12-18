@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: e375a1afef1ea8343bd0eb2348ebed97, type: 2}
   stageId: thefridge-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 289b996884c007c46976ded8445ac3cc, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 9ec52c513d12f524db5ce0719bdfe4db, type: 3}

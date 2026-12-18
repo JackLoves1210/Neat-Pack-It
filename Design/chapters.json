@@ -205,9 +205,11 @@
     { "stageId": "garden-b", "file": "level_094", "name": "Blooming Corner", "difficulty": 5.6 },
     { "stageId": "garden-a", "file": "level_093", "name": "Little Garden", "difficulty": 10.9 },
     { "stageId": "garden-c", "file": "level_095", "name": "Garden Time", "difficulty": 11.6 },
-    { "stageId": "garden-d", "file": "level_096", "name": "Flower Stand", "difficulty": 18.8 }
+    { "stageId": "garden-d", "file": "level_096", "name": "Flower Stand", "difficulty": 18.8 },
+    { "stageId": "garden-e", "file": "level_187", "name": "Herb Planter", "difficulty": 14 },
+    { "stageId": "garden-f", "file": "level_188", "name": "Greenhouse Shelf", "difficulty": 22 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 16,

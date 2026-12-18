@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: d9d129c2ff89a254f831c8287ad31d89, type: 2}
   stageId: picnic-f
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 1f84f0f0bb17b2148a7079fc93b016ae, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 7f0d119c8982fb0469b89bc9f39ea269, type: 3}
@@ -79,6 +80,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6f5cb6dbde37a564c8fb8202f6f150c4, type: 3}
   - {fileID: 21300000, guid: 8294e7fa54043324c81758e5cad53151, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

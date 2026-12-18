@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 0b99eeb5571f58f4db1b8083234c36dc, type: 2}
   stageId: afternoonbreak-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 02a83dbdbc4419149b61478be2b86730, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: c08eea65d5bb9814ba43cad3fd8eb907, type: 3}
@@ -55,6 +56,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 77169572e32e7f24d96ae6831f8e70c1, type: 3}
   - {fileID: 21300000, guid: 98d7392a3aad1154ba5072b4a17b2382, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

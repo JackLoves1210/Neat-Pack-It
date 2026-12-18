@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: a71e7dbea9242e94990d890fea0a288f, type: 2}
   stageId: campcook-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: e7a68d26e601f7f45982935984a8ff97, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 7a94613259033404fbdd2c5d1e016d5a, type: 3}
@@ -143,7 +144,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 88821200d48b1d94ab9cd8d64ae3a323, type: 3}
-    pos: {x: 0.0, y: 0.8426}
+    pos: {x: 0, y: 0.8426}
     width: 0.1043
     rotation: 0
     front: 1

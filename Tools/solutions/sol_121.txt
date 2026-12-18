@@ -1,9 +1,17 @@
-level_121.json (afternoonbreak-a): THẮNG sau 8 bước, duyệt 4814 trạng thái
-    ghép: kéo daongan_1x2 lên vaiquatao_2x2
-    ghép: kéo battaodacatlat_2x2 lên batbothonhop_1x1
-    ghép: kéo batnhanbanhtao_2x2 lên khuonbanhtaodacolopbotduoi_2x2
-    ghép: kéo banhapplepiesong_2x2 lên lonuongvuong03_2x2
-    đặt diacinnamonroll_1x2 vào Grid_1(0,1)
-    đặt diacinnamonscone_2x1 vào Grid_1(1,2)
-    đặt batcaramelmuoi_1x1 vào Grid_1(3,2)
-    đặt banhapplepiedanuong_2x2 vào Grid_1(1,0)
+level_121.json (afternoonbreak-a): THẮNG sau 16 bước (9 lần ghép), bot nhanh
+    ghép: kéo khaybotcuonque_2x2 lên lonuong_2x2
+    ghép: kéo dao_1x2 lên rotaodo_2x2
+    ghép: kéo dao_1x2 lên quataoxanh_1x1
+    ghép: kéo lobotque_1x1 lên battaothai_1x1
+    ghép: kéo nhantaoque_1x1 lên khuondebanh_2x2
+    ghép: kéo banhtaosong_2x2 lên lonuong_2x2
+    ghép: kéo tuitraden_1x1 lên amtranong_1x2
+    ghép: kéo lattao_1x1 lên amtraden_1x2
+    ghép: kéo batcaramelmuoi_1x1 lên banhtaonuong_2x2
+    đặt banhtaocaramel_2x2 vào Grid_1(0,1)
+    đặt diabanhcuonque_2x1 vào Grid_1(2,2)
+    đặt amtratao_1x2 vào Grid_1(2,0)
+    đặt tachtrasu_1x1 vào Grid_1(3,1)
+    đặt tachtrasu_1x1 vào Grid_1(0,0)
+    đặt binhsuanho_1x1 vào Grid_1(1,0)
+    đặt khananggap_1x1 vào Grid_1(3,0)

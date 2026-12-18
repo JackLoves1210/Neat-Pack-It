@@ -3,240 +3,286 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 5,
+      "width": 4,
       "height": 4,
       "inactive": []
     },
     {
       "id": "inventory",
       "width": 6,
-      "height": 4,
+      "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "ghegodai_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "bangonhococonmeongu_2x2",
+      "id": "buicayram_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "ghegonho_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "khaytradaydu_2x1",
+      "id": "bangotron_2x2",
       "width": 2,
-      "height": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cayvonmeo_1x2",
+      "id": "chauhoaheo_1x2",
       "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "chauhoalonhinhchuLramrap_2x2",
+      "id": "bonhoaheo_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaytra_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ghebang_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhtuoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keotia_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goinem_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "denlongvuon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "conmeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ghedaugo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauhoatuoi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bonhoano_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "buicaytiagon_2x2",
       "width": 2,
       "height": 2,
       "cells": [
         "0,0",
         "1,0",
-        "1,1"
+        "0,1"
       ],
       "usableTimes": 0
     },
     {
-      "id": "keotiacay_2x1",
+      "id": "bantra_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ghebangcogoi_2x1",
       "width": 2,
       "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "chaucaycanhnhoheo_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "binhtuoicay_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "bangonho_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "conmeonho_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "bangonhotra_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "chauhoalonhinhchuL_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [
-        "0,0",
-        "1,0",
-        "1,1"
-      ],
-      "usableTimes": 0
-    },
-    {
-      "id": "chaucaycanhnho_1x2",
-      "width": 1,
-      "height": 2,
       "cells": [],
       "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "ghegodai_2x1",
+      "def": "buicayram_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "bangotron_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "chauhoaheo_1x2",
       "grid": "inventory",
       "x": 4,
       "y": 3
     },
     {
-      "def": "bangonhococonmeongu_2x2",
+      "def": "bonhoaheo_2x1",
       "grid": "inventory",
       "x": 0,
       "y": 2
     },
     {
-      "def": "ghegonho_1x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 1
-    },
-    {
-      "def": "ghegonho_1x1",
-      "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "khaytradaydu_2x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 2
-    },
-    {
-      "def": "cayvonmeo_1x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "chauhoalonhinhchuLramrap_2x2",
+      "def": "khaytra_2x1",
       "grid": "inventory",
       "x": 2,
       "y": 2
     },
     {
-      "def": "keotiacay_2x1",
+      "def": "ghebang_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "binhtuoi_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4,
+      "usableTimes": 2
+    },
+    {
+      "def": "keotia_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3,
+      "usableTimes": 1
+    },
+    {
+      "def": "goinem_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "denlongvuon_1x1",
       "grid": "inventory",
       "x": 1,
       "y": 1
     },
     {
-      "def": "chaucaycanhnhoheo_1x2",
+      "def": "conmeo_1x1",
       "grid": "inventory",
-      "x": 3,
-      "y": 0
+      "x": 2,
+      "y": 1
     },
     {
-      "def": "binhtuoicay_1x1",
+      "def": "ghedaugo_1x1",
       "grid": "inventory",
-      "x": 1,
-      "y": 0
+      "x": 3,
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "cayvonmeo_1x2",
-        "bangonhococonmeongu_2x2"
+        "binhtuoi_1x1",
+        "chauhoaheo_1x2"
       ],
       "outputs": [
-        "bangonho_2x2",
-        "conmeonho_1x1"
+        "chauhoatuoi_1x2",
+        "binhtuoi_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaytradaydu_2x1",
-        "bangonho_2x2"
+        "binhtuoi_1x1",
+        "bonhoaheo_2x1"
       ],
       "outputs": [
-        "bangonhotra_2x2"
+        "bonhoano_2x1",
+        "binhtuoi_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "keotiacay_2x1",
-        "chauhoalonhinhchuLramrap_2x2"
+        "keotia_1x1",
+        "buicayram_2x2"
       ],
       "outputs": [
-        "chauhoalonhinhchuL_2x2"
+        "buicaytiagon_2x2",
+        "keotia_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "binhtuoicay_1x1",
-        "chaucaycanhnhoheo_1x2"
+        "khaytra_2x1",
+        "bangotron_2x2"
       ],
       "outputs": [
-        "chaucaycanhnho_1x2"
+        "bantra_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goinem_1x1",
+        "ghebang_2x1"
+      ],
+      "outputs": [
+        "ghebangcogoi_2x1"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "place:ghegodai_2x1@Grid_1:0,3",
-    "place:bangonhococonmeongu_2x2@Grid_1:2,2",
-    "place:ghegonho_1x1@Grid_1:4,3",
-    "place:ghegonho_1x1@Grid_1:0,2",
-    "place:khaytradaydu_2x1@Grid_1:1,0",
-    "place:cayvonmeo_1x2@Grid_1:1,1",
-    "place:chauhoalonhinhchuLramrap_2x2@Grid_1:3,1",
-    "place:keotiacay_2x1@Grid_1:3,0",
-    "place:chaucaycanhnhoheo_1x2@Grid_1:0,0",
-    "place:binhtuoicay_1x1@Grid_1:2,1"
+    "combine:khaytra_2x1>bangotron_2x2",
+    "combine:binhtuoi_1x1>chauhoaheo_1x2",
+    "combine:binhtuoi_1x1>bonhoaheo_2x1",
+    "combine:keotia_1x1>buicayram_2x2",
+    "combine:goinem_1x1>ghebang_2x1",
+    "place:buicaytiagon_2x2@Grid_1:0,2",
+    "place:bantra_2x2@Grid_1:0,0",
+    "place:chauhoatuoi_1x2@Grid_1:3,2",
+    "place:bonhoano_2x1@Grid_1:1,3",
+    "place:ghebangcogoi_2x1@Grid_1:2,1",
+    "place:denlongvuon_1x1@Grid_1:2,2",
+    "place:conmeo_1x1@Grid_1:2,0",
+    "place:ghedaugo_1x1@Grid_1:3,0"
   ]
 }

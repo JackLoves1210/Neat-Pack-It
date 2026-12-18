@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 96dc73be504f42f448a221bc54912107, type: 2}
   stageId: campcook-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 0a845f1427526d943b834593dda28c6f, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 08a7b54cd8ac4574195302f5ec64dc62, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: 0, y: 2.5}
     sortingOrder: -75
     scale: 1.25
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.2
   cellGap: 0.04
   grids:
@@ -180,7 +183,7 @@ MonoBehaviour:
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 3dac0347f7164759a960f6fc21b1cbde, type: 3}
-    pos: {x: 0.0, y: 0.8019}
+    pos: {x: 0, y: 0.8019}
     width: 0.23
     rotation: 0
     front: 1

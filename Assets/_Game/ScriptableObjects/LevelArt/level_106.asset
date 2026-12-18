@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: e96f4876dd98d6a4994538a8dc4112b9, type: 2}
   stageId: thefridge-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 339449609499181468b7ed0a80fed5b4, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: c00d132b12cdf424f8245c097f17da66, type: 3}
@@ -26,17 +27,23 @@ MonoBehaviour:
     center: {x: 2.3998, y: 3.7075999}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: c8ce6f3dbf2f9a943be398fd6ba43a19, type: 3}
     center: {x: 2.3998, y: 1.1101999}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: c8ce6f3dbf2f9a943be398fd6ba43a19, type: 3}
     center: {x: 2.3998, y: -0.46020007}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1
   cellGap: 0.04
   grids:

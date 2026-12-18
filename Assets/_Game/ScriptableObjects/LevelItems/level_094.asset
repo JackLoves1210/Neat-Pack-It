@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_094
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 150
   items:
   - defId: ghegodai_2x1
     sprite: {fileID: 21300000, guid: 5620cfc5335989a448c0537c2cc6ee8c, type: 3}
@@ -81,6 +81,91 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: chaucaycanhnho_1x2
     sprite: {fileID: 21300000, guid: d4d8a3ef4e3eef249b33b5264d66b6df, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: buicayram_2x2
+    sprite: {fileID: 21300000, guid: 32bec65979944c0fac1455ca945a3c28, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangotron_2x2
+    sprite: {fileID: 21300000, guid: d634ca08907944939434b9e346a43299, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauhoaheo_1x2
+    sprite: {fileID: 21300000, guid: f5833694e734420a9594d204af92fa4f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bonhoaheo_2x1
+    sprite: {fileID: 21300000, guid: af4e7a41669e488e943a885516a7e28e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaytra_2x1
+    sprite: {fileID: 21300000, guid: f7fa3c681d154377aeb4c1ac53030417, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ghebang_2x1
+    sprite: {fileID: 21300000, guid: eaec257aeb76440999cf32bfbbbf0b4d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhtuoi_1x1
+    sprite: {fileID: 21300000, guid: 38b2f653670943e49e49f9b97916da38, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keotia_1x1
+    sprite: {fileID: 21300000, guid: d375658cdc2749888a54759ee4c685d7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: goinem_1x1
+    sprite: {fileID: 21300000, guid: 7fc9e7cb92fc466a9851fe1fcf2216b9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: denlongvuon_1x1
+    sprite: {fileID: 21300000, guid: c8f76f129f584282a977fecebfa3cb6b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: conmeo_1x1
+    sprite: {fileID: 21300000, guid: 4b9e1b3fecff455da7df399d6e75c2c8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ghedaugo_1x1
+    sprite: {fileID: 21300000, guid: c8b5de3a5f784dd7bb8369e67fe01b5a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauhoatuoi_1x2
+    sprite: {fileID: 21300000, guid: 89f1b96539e346e1b1cd6b8c1aa03862, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bonhoano_2x1
+    sprite: {fileID: 21300000, guid: 1e00e9a145fa43aba415853448ff8578, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: buicaytiagon_2x2
+    sprite: {fileID: 21300000, guid: d530b127fbf744519448acc1ef071092, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bantra_2x2
+    sprite: {fileID: 21300000, guid: b532a1cbf23945119b7abb2132d363c6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ghebangcogoi_2x1
+    sprite: {fileID: 21300000, guid: 92f81b454a214316976d050352b91c10, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

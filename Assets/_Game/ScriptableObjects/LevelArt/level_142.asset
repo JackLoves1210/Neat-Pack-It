@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 36649346942469641a4c85419df93581, type: 2}
   stageId: foodinthedish-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 15b5413cce44abd43b44676a94a6d926, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 445b789a2ec2e8e45b5f67c28dd5b84c, type: 3}
@@ -69,6 +70,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 0a76a2d7a28b0ec4598729277e8e9430, type: 3}
   - {fileID: 21300000, guid: c158f405924025c4489b63a309d7e7b8, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

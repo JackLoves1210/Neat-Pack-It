@@ -468,68 +468,36 @@ public static partial class GameBuilder
                 ["Grid_4"] = new Vector2(190f, 295f),
             },
         },
-        // thunggiaycaytrong 1389x1153: thùng giấy, đáy ~1110x768 px (tâm lệch -2, +38) → lưới 5x4 ô 185 px; _top là mép trước.
-        // BG_garden-a_1 (bàn đá) lót dưới thùng.
-        ["garden-a"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 185f,
-            cellSize = 1.25f,
-            containerName = "thunggiaycaytrong",
-            grids = { ["Grid_1"] = new Vector2(-2f, 38f) },
-            underlays = { ["BG_garden-a_1"] = new Vector3(0f, -180f, 1.05f) },
-        },
-        // vuonco 1411x1007: mảng cỏ, ~1266x954 px (tâm lệch -10, +10) → lưới 5x4 ô 225 px; bồn cây anh đào ở góc trên phải.
-        ["garden-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 225f,
-            cellSize = 1.5f,
-            grids = { ["Grid_1"] = new Vector2(-10f, 10f) },
-            decor = { ["boncayanhdaolon_2x3"] = new Vector3(560f, 560f, 0.55f) },
-        },
-        // gionan 1263x1200: giỏ mây lót khăn, khăn ~963x808 px (tâm lệch +11, -52) → lưới 5x4 ô 185 px; _top là vành trước.
-        ["garden-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 185f,
-            cellSize = 1.35f,
-            grids = { ["Grid_1"] = new Vector2(11f, -52f) },
-        },
-        // Dùng bồn gỗ bangohaitangtrongvuon_top 1422x1123 làm khung (lòng ~1224x840 px): Grid_1 5x2 ở trên, Grid_2 5x3 ở dưới, ô 160 px.
-        // Chân kệ bangohaitangtrongvuon và Grid_white không dùng.
-        ["garden-d"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 160f,
-            cellSize = 1.07f,
-            containerName = "bangohaitangtrongvuon_top",
-            frontName = "",
-            grids = { ["Grid_1"] = new Vector2(-12f, 304f), ["Grid_2"] = new Vector2(-12f, -115f) },
-        },
+        // sancovienda 1263x951 (vẽ lại Ch1 2026-12-18, Level 86): mảng cỏ viền đá nhìn từ trên, lòng 4x3 ô 240 px, Grid_1 (-10.5, 23.5). Cuộn ống nước + máng chim ăn trang trí.
+        ["garden-a"] = new LayoutOverride { containerName = "sancovienda", frontName = "", containerCenter = new Vector2(0f, 2.4f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.1f, trayCenter = new Vector2(0f, -4.7f),
+            grids = { ["Grid_1"] = new Vector2(-10.5f, 23.5f) },
+            decor = { ["cuonongnuoc"] = new Vector3(-380f, 610f, 1f), ["maychimmoi"] = new Vector3(380f, 630f, 1f) } },
+        // sangohien 1163x1180 (vẽ lại Ch1 2026-12-18, Level 85): sàn gỗ hiên vuông nhìn từ trên, lòng 4x4 ô 240 px, Grid_1 (0.5, 4). Nhà chim + chồng chậu đất trang trí.
+        ["garden-b"] = new LayoutOverride { containerName = "sangohien", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.95f, trayCenter = new Vector2(0f, -4.9f),
+            grids = { ["Grid_1"] = new Vector2(0.5f, 4f) },
+            decor = { ["chimchuong"] = new Vector3(-400f, 700f, 1f), ["chongchauda"] = new Vector3(400f, 690f, 1f) } },
+        // giomaythuhoach 1672x986 (vẽ lại Ch1 2026-12-18, Level 87): giỏ mây thu hoạch lót khăn caro nhìn từ trên, lòng 5x3 ô 240 px, Grid_1 (-5, 17). Thùng táo + ủng vườn trang trí.
+        ["garden-c"] = new LayoutOverride { containerName = "giomaythuhoach", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.1f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-5f, 17f) },
+            decor = { ["thungtao"] = new Vector3(-380f, 640f, 1f), ["ungvuon"] = new Vector3(380f, 640f, 1f) } },
+        // xehoago 1544x1577 (vẽ lại Ch1 2026-12-18, Level 88): xe hoa gỗ hai tầng nhìn thẳng, kệ trên 5x1 Grid_1 (-7, 316.5), tủ dưới 5x2 Grid_2 (-7, -116.5), ô 240 px. Xô hoa + bảng phấn trang trí bên bánh xe.
+        ["garden-d"] = new LayoutOverride { containerName = "xehoago", frontName = "", containerCenter = new Vector2(0f, 2.1f), itemScale = 1.07f, cellPx = 240f, cellSize = 1f, trayCenter = new Vector2(0f, -4.9f),
+            grids = { ["Grid_1"] = new Vector2(-7f, 316.5f), ["Grid_2"] = new Vector2(-7f, -116.5f) },
+            decor = { ["xohoatron"] = new Vector3(-830f, -690f, 0.9f), ["bangphanve"] = new Vector3(830f, -700f, 0.9f) } },
 
         // ---- Đợt 4: ngoài lineup ----
-        ["afternoonbreak-a"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 140f,
-            cellSize = 1.4f,
-            grids = { ["Grid_1"] = new Vector2(8f, 27f) },
-        },
-        ["afternoonbreak-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 210f,
-            cellSize = 1.4f,
-            grids = { ["Grid_1"] = new Vector2(0f, 20f) },
-        },
-        ["afternoonbreak-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 200f,
-            cellSize = 1.6f,
-            grids = { ["Grid_1"] = new Vector2(8f, 27f) },
-        },
+        // matbanmoc 1030x803 (vẽ lại Ch1 2026-12-18, Level 93): mặt bàn gỗ thông có khăn trải giữa, lòng 4x3 ô 240 px, Grid_1 (3, 7.5). Bình sữa bò + thùng táo xanh trang trí.
+        ["afternoonbreak-a"] = new LayoutOverride { containerName = "matbanmoc", frontName = "", containerCenter = new Vector2(0f, 2.2f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.2f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(3f, 7.5f) },
+            decor = { ["binhsuabo"] = new Vector3(-330f, 590f, 1f), ["thungtaoxanh"] = new Vector3(330f, 590f, 1f) } },
+        // thotgophucvu 1348x870 (vẽ lại Ch1 2026-12-18, Level 91): thớt gỗ sồi có tay cầm bên phải, lòng 4x3 ô 240 px, Grid_1 (-121, 2). Dời khung sang phải 0.53 để lưới vào giữa. Bình nước ép + lọ hoa đậu thơm trang trí.
+        ["afternoonbreak-b"] = new LayoutOverride { containerName = "thotgophucvu", frontName = "", containerCenter = new Vector2(0.53f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-121f, 2f) },
+            decor = { ["binhnuocep"] = new Vector3(-500f, 620f, 1f), ["lohoadauthom"] = new Vector3(260f, 620f, 1f) } },
+        // khaygoquay 1227x596 (vẽ lại Ch1 2026-12-18, Level 92): khay gỗ óc chó có quai hai bên, lòng 4x2 ô 240 px, Grid_1 (-0.5, -5). Bao cà phê + bánh kem chuông kính trang trí.
+        ["afternoonbreak-c"] = new LayoutOverride { containerName = "khaygoquay", frontName = "", containerCenter = new Vector2(0f, 2.2f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.25f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-0.5f, -5f) },
+            decor = { ["baocafe"] = new Vector3(-330f, 500f, 1f), ["banhkemchuong"] = new Vector3(330f, 510f, 1f) } },
         ["afternoonbreak-d"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.6f),
@@ -1001,6 +969,14 @@ public static partial class GameBuilder
         ["sushi-f"] = new LayoutOverride { containerName = "khaysonmai", frontName = "", containerCenter = new Vector2(0f, 2.6f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.8f),
             grids = { ["Grid_1"] = new Vector2(-153f, -8.5f), ["Grid_2"] = new Vector2(400f, -8.5f) },
             decor = { ["khangapsong"] = new Vector3(-330f, 590f, 0.9f), ["duagacdua"] = new Vector3(330f, 580f, 0.9f) } },
+        // bongobaucua 1511x1534 (vẽ mới Ch1 2026-12-18, Level 89 level mới): cửa sổ bếp, thùng gỗ trên bậu cửa, lòng 4x2 ô 240 px, Grid_1 (-11.5, -298). Cối giã rau thơm + bó thảo mộc khô trang trí.
+        ["garden-e"] = new LayoutOverride { containerName = "bongobaucua", frontName = "", containerCenter = new Vector2(0f, 2.1f), itemScale = 1.07f, cellPx = 240f, cellSize = 1f, trayCenter = new Vector2(0f, -4.9f),
+            grids = { ["Grid_1"] = new Vector2(-11.5f, -298f) },
+            decor = { ["coigiathaomoc"] = new Vector3(-760f, -700f, 0.8f), ["bothaomockho"] = new Vector3(780f, 150f, 0.75f) } },
+        // kenhakinh 1277x1741 (vẽ mới Ch1 2026-12-18, Level 90 level mới): kệ gỗ trắng nhà kính 2 tầng nhìn thẳng, tầng trên 3x2 Grid_1 (-32.5, 422.5), tầng dưới 4x3 Grid_2 (-27.5, -278.5), ô 240 px. Nhiệt kế treo + chồng chậu đất trang trí.
+        ["garden-f"] = new LayoutOverride { containerName = "kenhakinh", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.88f, trayCenter = new Vector2(0f, -5.1f),
+            grids = { ["Grid_1"] = new Vector2(-32.5f, 422.5f), ["Grid_2"] = new Vector2(-27.5f, -278.5f) },
+            decor = { ["nhietketreo"] = new Vector3(-820f, 300f, 1f), ["chongchaubay"] = new Vector3(840f, -760f, 0.8f) } },
         // tudong01 1720x1613 (reskin Neat Pack, tủ đông xanh baby): lòng 6x4 ô 240 px x 140..1580, y 374..1334
         // -> tâm lưới (0, -47.5). _top 1720x289 cắt ở y 1324, căn đáy.
         ["thefridge-c"] = new LayoutOverride

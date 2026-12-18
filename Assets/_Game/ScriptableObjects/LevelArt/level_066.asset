@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 70a5fca07af754a4bb57608e956714c9, type: 2}
   stageId: eventbox-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 1a302697c1da8904c9dcda91264023f7, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 24ef8f766dc2fd34b81fba2bf8321fb9, type: 3}
@@ -26,17 +27,23 @@ MonoBehaviour:
     center: {x: -3.1733332, y: -1.7649994}
     sortingOrder: -45
     scale: 0.9
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 602edd56c3c933c45a90fe191aed040d, type: 3}
     center: {x: 4.1154165, y: -0.67416644}
     sortingOrder: -45
     scale: 0.9
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 58fdb04a1ba36e94da9cb49ffeeb274c, type: 3}
     center: {x: -4.1154165, y: -0.7733331}
     sortingOrder: -45
     scale: 0.8
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.15
   cellGap: 0.04
   grids:
@@ -103,6 +110,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f6d18f85689622148879d3e09400ab50, type: 3}
   - {fileID: 21300000, guid: c0a70d04177993e4ca8ea81b03269620, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 54b96090b0824b8ca145a46c6d2f8bee, type: 3}
   tagBadge: {fileID: 0}

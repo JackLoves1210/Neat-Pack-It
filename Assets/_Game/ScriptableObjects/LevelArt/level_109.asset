@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 4b31de719dbb4524b84ae73f37d2dcf5, type: 2}
   stageId: asiahotpot-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 8f83fbef5e6310847b15f22bdc26ab33, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 68fb1104444dc284aaaecbcac24dca7f, type: 3}
@@ -23,16 +24,17 @@ MonoBehaviour:
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: c1e3e100b28742c68d419d6369e203d8, type: 3}
-    center: {x: 0.005779817, y: 3.54}
+    center: {x: 0.0057798163, y: 3.2666512}
     sortingOrder: 40
-    scale: 0.76126987
+    scale: 0.55
     scaleY: 0
     ghostAlpha: 0.5
+    revealOnWin: 0
   cellSize: 1.22
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.005779817, y: 2.0066514}
+    center: {x: 0.0057798163, y: 2.0066514}
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
@@ -69,7 +71,7 @@ MonoBehaviour:
   - defId: chenotgia_1x1
     sprite: {fileID: 21300000, guid: 020b9c192f85439a867021e9b201006d, type: 3}
   - defId: dianamhuong_1x1
-    sprite: {fileID: 21300000, guid: e6fa0b352ae738048a8fea4270cf1a7d, type: 3}
+    sprite: {fileID: 0}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 3dcc21a336ea3354e8f0212cec43037b, type: 3}

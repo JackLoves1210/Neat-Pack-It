@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 3a42d063c17db1143a520e889fe1f2d1, type: 2}
   stageId: grill-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 5634777919cfc83488b0016a22c0911c, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: f575505dab66f87408a32b527134a278, type: 3}
@@ -59,6 +60,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d3ea170fd4f6b77429c7776929e81bbc, type: 3}
   - {fileID: 21300000, guid: a252853838685e54c95fa1616c8515bf, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
