@@ -258,21 +258,21 @@
   "rules": [
     {
       "inputs": [
-        "debi_1x1",
-        "khung3chan_1x3"
-      ],
-      "outputs": [
-        "khung3chandalapde_1x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
         "napongfilter_1x1",
         "ongfilter_2x1"
       ],
       "outputs": [
         "ongfilterdadaynap_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "debi_1x1",
+        "khung3chan_1x3"
+      ],
+      "outputs": [
+        "khung3chandalapde_1x3"
       ],
       "isBidirectional": false
     },

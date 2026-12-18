@@ -192,16 +192,6 @@
   "rules": [
     {
       "inputs": [
-        "cole_2x2",
-        "colenho_1x2"
-      ],
-      "outputs": [
-        "coledoi_2x2"
-      ],
-      "isBidirectional": true
-    },
-    {
-      "inputs": [
         "pinkkhoandien_2x1",
         "khoandien_2x2"
       ],
@@ -209,6 +199,16 @@
         "khoandiendalappin_2x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "cole_2x2",
+        "colenho_1x2"
+      ],
+      "outputs": [
+        "coledoi_2x2"
+      ],
+      "isBidirectional": true
     },
     {
       "inputs": [
