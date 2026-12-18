@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_185
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 0c2bcbfe9e61e7641a324c2cdf283153, type: 2}
+  stageId: sushi-e
+  gameplayLift: 0
+  background: {fileID: 21300000, guid: e9f22cb8ec864299817f0a49d7b72f64, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: bb21b09fbb294cf19500dd0bb0aacaee, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 7.106
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 4659b09f598945dd938911df3b367925, type: 3}
+    center: {x: -1.5675, y: 5.06}
+    sortingOrder: -45
+    scale: 0.9
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: f1460b7ba2f74eee8373200d89d951f2, type: 3}
+    center: {x: 1.5675, y: 5.1549997}
+    sortingOrder: -45
+    scale: 0.9
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1.1
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.76, y: 2.5638752}
+  - gridId: Grid_2
+    center: {x: 2.4794998, y: 2.5638752}
+  - gridId: inventory
+    center: {x: 0, y: -4.7}
+  blocks:
+  - defId: noinuocsoi_2x2
+    sprite: {fileID: 21300000, guid: c44c89b4147447d8a69334c8abafb69c, type: 3}
+  - defId: daonhat_1x2
+    sprite: {fileID: 21300000, guid: 3e918a8a5f164718ab96fe7b195135dc, type: 3}
+  - defId: khoicangu_2x1
+    sprite: {fileID: 21300000, guid: 9ae8941ae6c34521b80c2fc09077c13b, type: 3}
+  - defId: khoicahoi_2x1
+    sprite: {fileID: 21300000, guid: de1f71a832db440f8053fa9d1076f6d7, type: 3}
+  - defId: khoicatrap_2x1
+    sprite: {fileID: 21300000, guid: b0c08db9276a4183abbeab4f2e7485ea, type: 3}
+  - defId: namcom_1x1
+    sprite: {fileID: 21300000, guid: db2c2bde14e74fde81de1b32319a1d66, type: 3}
+  - defId: rotomsong_1x1
+    sprite: {fileID: 21300000, guid: ccedcc9fc3c3407d80e1cb08b7bf5994, type: 3}
+  - defId: diawasabi_1x1
+    sprite: {fileID: 21300000, guid: 9ca01c7da54e49e6a073303cb37e7e20, type: 3}
+  - defId: diagunghong_1x1
+    sprite: {fileID: 21300000, guid: fdce3d3d491a43588aad1e38e2a8234e, type: 3}
+  - defId: latcangu_1x1
+    sprite: {fileID: 21300000, guid: f8f297e8ee8a480f80caaa3a6875ec58, type: 3}
+  - defId: latcahoi_1x1
+    sprite: {fileID: 21300000, guid: 06ef430b7a5b4154a4975d5bd536a305, type: 3}
+  - defId: latcatrap_1x1
+    sprite: {fileID: 21300000, guid: b0eb6adb358d4379ab26f08b7ded98b7, type: 3}
+  - defId: tomluoc_1x1
+    sprite: {fileID: 21300000, guid: 9776b1875af041b9ad901667c97724c8, type: 3}
+  - defId: nigiricangu_1x1
+    sprite: {fileID: 21300000, guid: e1e1eb04aef941a995eef7aba6a4a576, type: 3}
+  - defId: nigiricahoi_1x1
+    sprite: {fileID: 21300000, guid: a30be813c9e84498b7fc6db3ce6acba1, type: 3}
+  - defId: nigiricatrap_1x1
+    sprite: {fileID: 21300000, guid: 45cbeed1d3ab48da9c11b00f7ef2c4e9, type: 3}
+  - defId: nigiritom_1x1
+    sprite: {fileID: 21300000, guid: 96e4a16f272c4f12955b16021e8d2752, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 8b2f19e10abc4ea58f1c6f1bad8214de, type: 3}
+  - {fileID: 21300000, guid: 5672e3f6addd4c458859d68339862e0e, type: 3}
+  - {fileID: 21300000, guid: 7fdd81d55a534855a3667c21ec94e2f5, type: 3}
+  - {fileID: 21300000, guid: 141e91002baa43af89e012c46ec482f2, type: 3}
+  - {fileID: 21300000, guid: d1653e9d7f56424eaa9981e252b894c4, type: 3}
+  - {fileID: 21300000, guid: e6214b95e4ce4ac2824ada79f5a6b5bf, type: 3}
+  - {fileID: 21300000, guid: a193eff6b768490c8a667f7fc3a50a30, type: 3}
+  - {fileID: 21300000, guid: 9d409cbfc08c4451a70ce973f9f56bbd, type: 3}
+  winDecorFixed: []
+  frameWinDecor: 0
+  winDecorScale: 1
+  slotSprite: {fileID: 21300000, guid: 97110c366de744cdbb9fd4f7cc8b4f4f, type: 3}
+  tagBadge: {fileID: 0}
+  blockScale: 1.07

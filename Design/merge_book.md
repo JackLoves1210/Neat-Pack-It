@@ -1172,73 +1172,63 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 9 món lên bảng: `2caykeomuteyeball_1x2`[2], `bongmanhoibong_2x2`[4], `figurebase_1x1`[1], `figurebodyboxuongcodaulau_1x2`[2], `khanhalloweenmauvangcamdagap_2x2`[4], `mottuikeocandycorn_1x1`[1], `nenthom_1x1`[1], `quabingokhachinhmaconap_3x3`[9], `vongtayphatsang_1x1`[1] — 25/25 ô (khít)
 
 ## L69 · sushi-a — "Sushi Craft" (Sushi)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 5x4:** `caywasabi_1x2`[2], `thotbaowasabi_1x2`[2], `noicommo_2x2`[4] (KHÓA), `batgao_1x1`[1], `batnuoc_1x1`[1], `batgiamtrang_1x1`[1], `batvungden_1x1`[1], `hoptrungcahoi_1x1`[1]  → tổng 13 ô
-- **Công thức (5/5 dùng được):**
-  1. `caywasabi_1x2`[2] → `thotbaowasabi_1x2`[2] ⇒ `diawasabi_1x1`[1]
-  2. `batgao_1x1`[1] → `noicommo_2x2`[4] ⇒ `noicomcogao_2x2`[4] (KHÓA)
-  3. `batnuoc_1x1`[1] → `noicomcogao_2x2`[4] ⇒ `khaygodungcom_2x2`[4]
-  4. `batgiamtrang_1x1`[1] → `khaygodungcom_2x2`[4] ⇒ `khaygodungcomgiam_2x2`[4]
-  5. `batvungden_1x1`[1] → `khaygodungcomgiam_2x2`[4] ⇒ `khaygodungcomvung_2x2`[4]
-- **Lời giải (2 lần ghép, 10 trạng thái khả dĩ):**
-  1. #2: kéo `batgao_1x1` lên `noicommo_2x2`
-  2. #3: kéo `batnuoc_1x1` lên `noicomcogao_2x2`
-  → còn 6 món lên bảng: `batgiamtrang_1x1`[1], `batvungden_1x1`[1], `caywasabi_1x2`[2], `hoptrungcahoi_1x1`[1], `khaygodungcom_2x2`[4], `thotbaowasabi_1x2`[2] — 11/12 ô (dư 1)
+- **Bảng:** 12 ô — Grid_1 4x3 (khay gỗ)
+- **Khay 6x4:** `caywasabi_1x2`, `thotbaowasabi_1x2`, `noicommo_2x2` (KHÓA), `batgao_1x1`, `batnuoc_1x1`, `batgiamtrang_1x1`, `batvungden_1x1`, `hoptrungcahoi_1x1`, `hunuoctuong_1x1`, `diachamtrong_1x1`, `doiduagacdua_2x1`, `mancuonsushi_2x1`, `diagunghong_1x1`
+- **Công thức (6 ghép, Level 79 Chương 14, 2026-12-17):**
+  1. `caywasabi_1x2` → `thotbaowasabi_1x2` ⇒ `diawasabi_1x1`
+  2. `batgao_1x1` → `noicommo_2x2` (KHÓA) ⇒ `noicomcogao_2x2`
+  3. `batnuoc_1x1` → `noicomcogao_2x2` ⇒ `khaygodungcom_2x2`
+  4. `batgiamtrang_1x1` → `khaygodungcom_2x2` ⇒ `khaygodungcomgiam_2x2`
+  5. `batvungden_1x1` → `khaygodungcomgiam_2x2` ⇒ `khaygodungcomvung_2x2`
+  6. `hunuoctuong_1x1` → `diachamtrong_1x1` ⇒ `diachamnuoctuong_1x1` (mới)
+- **Lời giải (6 lần ghép, 13 bước)**
+  → 7 món lên bảng: `khaygodungcomvung_2x2`, `diawasabi_1x1`, `hoptrungcahoi_1x1`, `diachamnuoctuong_1x1`, `doiduagacdua_2x1`, `mancuonsushi_2x1`, `diagunghong_1x1` — 12/12 ô (khít)
 
 ## L70 · sushi-b — "Leaf Wrap Sushi" (Sushi)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 6x4:** `khaygodungcomvung_2x2`[4], `cuontrecuoncom_2x2`[4], `saplarongbien_2x2`[4], `miengcahoicatdoc_1x2`[2], `diabocat_2x1`[2], `hoptrungcahoi_1x1`[1], `daonhatngan_1x2`[2] (dùng 2 lần), `sushiuramakicahoi_1x1`[1], `cuoncomlacacarot_2x1`[2]  → tổng 22 ô
-- **Công thức (9/10 dùng được):**
-  1. `khaygodungcomvung_2x2`[4] ⇄ `cuontrelarongbien_2x2`[4] ⇒ `cuonlacom_2x2`[4]
-  2. `saplarongbien_2x2`[4] ⇄ `cuontrecuoncom_2x2`[4] ⇒ `cuontrelarongbien_2x2`[4]
-  3. `miengcahoicatdoc_1x2`[2] → `cuonlacom_2x2`[4] ⇒ `cuonlacomcahoi_2x2`[4]
-  4. `diabocat_2x1`[2] → `cuonlacomcahoi_2x2`[4] ⇒ `cuonlacomcahoibo_2x1`[2]
-  5. `daonhatngan_1x2`[2] → `cuonlacomcahoibo_2x1`[2] ⇒ `sushimakibocahoicat_1x1`[1] + `daonhatngan_1x2`[2] giữ lại
-  6. `hoptrungcahoi_1x1`[1] → `sushiuramakicahoi_1x1`[1] ⇒ `sushiurumakicahoitrungcahoi_1x1`[1]
-  7. `diabocat_2x1`[2] → `cuonlacom_2x2`[4] ⇒ `cuonlacombo_2x2`[4]
-  8. `miengcahoicatdoc_1x2`[2] → `cuonlacombo_2x2`[4] ⇒ `cuonlacomcahoibo_2x1`[2]
-  9. ✗ `miengcangucatdoc_1x2`[2] → `cuoncomlacarot_2x2`[4] ⇒ `cuoncomlacacarot_2x1`[2] + `cuontrecuoncom_2x2`[4]
-  10. `daonhatngan_1x2`[2] → `cuoncomlacacarot_2x1`[2] ⇒ `sushiuramakicangucarotcat_1x1`[1] + `daonhatngan_1x2`[2] giữ lại
-- **Lời giải (6 lần ghép, 36 trạng thái khả dĩ):**
-  1. #2: kéo `saplarongbien_2x2` lên `cuontrecuoncom_2x2`
-  2. #1: kéo `khaygodungcomvung_2x2` lên `cuontrelarongbien_2x2`
-  3. #3: kéo `miengcahoicatdoc_1x2` lên `cuonlacom_2x2`
-  4. #4: kéo `diabocat_2x1` lên `cuonlacomcahoi_2x2`
-  5. #5: kéo `daonhatngan_1x2` lên `cuonlacomcahoibo_2x1`
-  6. #6: kéo `hoptrungcahoi_1x1` lên `sushiuramakicahoi_1x1`
-  → còn 4 món lên bảng: `cuoncomlacacarot_2x1`[2], `daonhatngan_1x2`[2], `sushimakibocahoicat_1x1`[1], `sushiurumakicahoitrungcahoi_1x1`[1] — 6/6 ô (khít)
+- _Level 82, thiết kế lại 2026-12-17_
+- **Bảng:** 8 ô — Grid_1 4x2 (hộp gỗ lót lá trúc)
+- **Khay 6x4:** `ongtre_1x2` x2, `viencomnho_1x1` x2, `latcahoi_1x1`, `contomluoc_1x1`, `lahong_1x1`, `latruc_1x1`, `rongvuong_1x1` x2, `batcom_1x1` x2, `batbo_1x1`, `batdualeo_1x1`, `diagunghong_1x1`, `diawasabi_1x1`  → tổng 18 ô
+- **Công thức (9/9 dùng được, 10 lần ghép):**
+  1. `latcahoi_1x1` → `viencomnho_1x1` ⇒ `comcahoi_1x1`
+  2. `lahong_1x1` → `comcahoi_1x1` ⇒ `sushilahong_1x1`
+  3. `contomluoc_1x1` → `viencomnho_1x1` ⇒ `comtom_1x1`
+  4. `latruc_1x1` → `comtom_1x1` ⇒ `sushilatruc_1x1`
+  5. `batcom_1x1` → `rongvuong_1x1` ⇒ `rongcom_1x1` (2 lần)
+  6. `batbo_1x1` → `rongcom_1x1` ⇒ `rongcombo_1x1`
+  7. `batdualeo_1x1` → `rongcom_1x1` ⇒ `rongcomdualeo_1x1`
+  8. `rongcombo_1x1` → `ongtre_1x2` ⇒ `ongtretemakibo_1x2`
+  9. `rongcomdualeo_1x1` → `ongtre_1x2` ⇒ `ongtretemakidualeo_1x2`
+- **Lời giải (simfast, 16 bước, 10 lần ghép)**
+  → còn 6 món lên bảng: `ongtretemakibo_1x2`, `ongtretemakidualeo_1x2`, `sushilahong_1x1`, `sushilatruc_1x1`, `diagunghong_1x1`, `diawasabi_1x1` — 8/8 ô (khít)
 
 ## L71 · sushi-c — "Mise en place" (Sushi)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 6x4:** `nhieunhimbienconnap_2x1`[2], `hopgodungdalanh_2x2`[4], `miengluonsong_2x2`[4], `beplothan_2x2`[4], `bachtuoclon_2x2`[4], `daonhatngan_1x2`[2] (dùng 2 lần), `hoptrungcaalmascaviarvang_1x1`[1]  → tổng 21 ô
-- **Công thức (4/4 dùng được):**
-  1. `nhieunhimbiencontrung_2x1`[2] → `hopgodungdalanh_2x2`[4] ⇒ `hopdungtrungnhimbien_2x2`[4]
-  2. `daonhatngan_1x2`[2] → `nhieunhimbienconnap_2x1`[2] ⇒ `nhieunhimbiencontrung_2x1`[2] + `daonhatngan_1x2`[2] giữ lại
-  3. `miengluonsong_2x2`[4] → `beplothan_2x2`[4] ⇒ `miengluonnuong_2x2`[4]
-  4. `daonhatngan_1x2`[2] → `bachtuoclon_2x2`[4] ⇒ `duoibachtuoclon_2x1`[2] + `daonhatngan_1x2`[2] giữ lại
-- **Lời giải (4 lần ghép, 12 trạng thái khả dĩ):**
-  1. #2: kéo `daonhatngan_1x2` lên `nhieunhimbienconnap_2x1`
-  2. #1: kéo `nhieunhimbiencontrung_2x1` lên `hopgodungdalanh_2x2`
-  3. #3: kéo `miengluonsong_2x2` lên `beplothan_2x2`
-  4. #4: kéo `daonhatngan_1x2` lên `bachtuoclon_2x2` — daonhatngan_1x2 hết lượt
-  → còn 4 món lên bảng: `duoibachtuoclon_2x1`[2], `hopdungtrungnhimbien_2x2`[4], `hoptrungcaalmascaviarvang_1x1`[1], `miengluonnuong_2x2`[4] — 11/12 ô (dư 1)
+- _Level 80, thiết kế lại 2026-12-17_
+- **Bảng:** 10 ô — Grid_1 5x2 (thớt gỗ dài)
+- **Khay 6x4:** `khucacahoi_2x2`[4], `chaotamago_2x2`[4] (khóa), `thungcomnong_2x2`[4], `daobep_1x2`[2] (dùng 3 lần), `quabo_1x2`[2], `quadualeo_2x1`[2], `diadaitrong_2x1`[2], `battrungdanh_1x1`[1], `quatgiay_1x1`[1] (dùng 1 lần)  → tổng 22 ô
+- **Công thức (6/6 dùng được):**
+  1. `daobep_1x2` → `quadualeo_2x1` ⇒ `batdualeothai_1x1` + dao giữ lại
+  2. `daobep_1x2` → `khucacahoi_2x2` ⇒ `dialatcahoi_2x1` + dao giữ lại
+  3. `daobep_1x2` → `quabo_1x2` ⇒ `batbothai_1x1` + dao giữ lại
+  4. `battrungdanh_1x1` → `chaotamago_2x2` ⇒ `chaotrungcuon_2x2`
+  5. `chaotrungcuon_2x2` → `diadaitrong_2x1` ⇒ `diatrungcuon_2x1`
+  6. `quatgiay_1x1` → `thungcomnong_2x2` ⇒ `thungcomnguoi_2x2` + quạt (hết lượt)
+- **Lời giải (simfast, 11 bước, 6 lần ghép):** dao → cá hồi, bơ, dưa leo (dao hết lượt); trứng → chảo; chảo trứng cuộn → đĩa; quạt → thùng cơm
+  → còn 5 món lên bảng: `thungcomnguoi_2x2`[4], `dialatcahoi_2x1`[2], `diatrungcuon_2x1`[2], `batdualeothai_1x1`[1], `batbothai_1x1`[1] — 10/10 ô (khít)
 
 ## L72 · sushi-d — "Sushi Platter" (Sushi)
-- **Bảng:** 6 ô — Grid_1 1x2; Grid_2 1x2; Grid_3 1x2
-- **Khay 6x4:** `phancomlamsushi_1x2`[2], `phancomlamsushi_1x2`[2], `phancomlamsushi_1x2`[2], `miengluonnuong_2x2`[4], `miengtrungnhimbien_2x1`[2], `duoibachtuoclon_2x1`[2], `daonhatngan_1x2`[2] (dùng 2 lần)  → tổng 16 ô
-- **Công thức (5/5 dùng được):**
-  1. `daonhatngan_1x2`[2] → `miengluonnuong_2x2`[4] ⇒ `miengluoncat_1x2`[2] + `daonhatngan_1x2`[2] giữ lại
-  2. `miengluoncat_1x2`[2] → `phancomlamsushi_1x2`[2] ⇒ `sushiluon_1x2`[2]
-  3. `miengtrungnhimbien_2x1`[2] → `phancomlamsushi_1x2`[2] ⇒ `sushitrungnhimbien_1x2`[2]
-  4. `daonhatngan_1x2`[2] → `duoibachtuoclon_2x1`[2] ⇒ `bachtuocrach_1x2`[2] + `daonhatngan_1x2`[2] giữ lại
-  5. `bachtuocrach_1x2`[2] → `phancomlamsushi_1x2`[2] ⇒ `sushibachtuoc_1x2`[2]
-- **Lời giải (5 lần ghép, 18 trạng thái khả dĩ):**
-  1. #1: kéo `daonhatngan_1x2` lên `miengluonnuong_2x2`
-  2. #2: kéo `miengluoncat_1x2` lên `phancomlamsushi_1x2`
-  3. #3: kéo `miengtrungnhimbien_2x1` lên `phancomlamsushi_1x2`
-  4. #4: kéo `daonhatngan_1x2` lên `duoibachtuoclon_2x1` — daonhatngan_1x2 hết lượt
-  5. #5: kéo `bachtuocrach_1x2` lên `phancomlamsushi_1x2`
-  → còn 3 món lên bảng: `sushibachtuoc_1x2`[2], `sushiluon_1x2`[2], `sushitrungnhimbien_1x2`[2] — 6/6 ô (khít)
+- _Level 81, thiết kế lại 2026-12-17_
+- **Bảng:** 10 ô — Grid_1 3x2 (thớt geta); Grid_2 2x2 (đĩa gốm tròn)
+- **Khay 6x4:** `viencom_1x2`[2] x3, `daobep_1x2`[2] (dùng 1 lần), `tamrongbien_2x1`[2], `manhtre_2x1`[2] (dùng 1 lần), `latcahoi_1x1` x2, `lattrungcuon_1x1`, `dairongbien_1x1`, `batcom_1x1`, `batdualeo_1x1`, `diagunghong_1x1`, `diawasabi_1x1`  → tổng 20 ô
+- **Công thức (7/7 dùng được, 8 lần ghép):**
+  1. `latcahoi_1x1` → `viencom_1x2` ⇒ `nigiricahoi_1x2` (2 lần)
+  2. `lattrungcuon_1x1` → `viencom_1x2` ⇒ `nigiritrung_1x2`
+  3. `dairongbien_1x1` → `nigiritrung_1x2` ⇒ `nigiritrungrong_1x2`
+  4. `batcom_1x1` → `tamrongbien_2x1` ⇒ `rongphucom_2x1`
+  5. `batdualeo_1x1` → `rongphucom_2x1` ⇒ `cuondualeo_2x1`
+  6. `manhtre_2x1` → `cuondualeo_2x1` ⇒ `caymaki_2x1` + mành (hết lượt)
+  7. `daobep_1x2` → `caymaki_2x1` ⇒ `diamakikhoanh_2x1` + dao (hết lượt)
+- **Lời giải (simfast, 14 bước, 8 lần ghép)**
+  → còn 6 món lên bảng: `nigiricahoi_1x2` x2, `nigiritrungrong_1x2` (Grid_1); `diamakikhoanh_2x1`, `diagunghong_1x1`, `diawasabi_1x1` (Grid_2) — 10/10 ô (khít)
 
 ## L73 · westernfood-a — "Sizzling Steak" (Western Food)
 - **Bảng:** 15 ô — Grid_1 5x3
@@ -2787,18 +2777,17 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
 
 ## L146 · journal-c — "Handmade Kit" (Journal)
 - **Bảng:** 28 ô — Grid_1 2x4; Grid_2 2x1; Grid_3 3x3; Grid_4 3x2; Grid_5 1x3
-- **Khay 7x6:** `cuonbangdinh_1x1`[1], `cuonruybang_2x2`[4], `lokeo_1x2`[2], `sungbankeonen_3x3`[5], `dungcubangdinh2mat_2x2`[4], `lokeokho_1x2`[2], `lokeokho_1x2`[2], `caykeonen_1x3`[3], `caykeonen_1x3`[3], `caykeonen_1x3`[3], `bonghoakho_2x1`[2], `nhieucanhcaykho_2x1`[2], `hopdungkeonen_1x3`[3]  → tổng 36 ô
-- **Công thức (5/5 dùng được):**
-  1. `cuonbangdinh_1x1`[1] → `cuonruybang_2x2`[4] ⇒ `cuonruybangcobangdinh_2x2`[4]
-  2. `caykeonen_1x3`[3] → `hopdungkeonen_1x3`[3] ⇒ `hopdung1caykeonen_1x3`[3]
-  3. `caykeonen_1x3`[3] → `hopdung1caykeonen_1x3`[3] ⇒ `hopdung2caykeonen_1x3`[3]
-  4. `caykeonen_1x3`[3] → `hopdung2caykeonen_1x3`[3] ⇒ `hopdung3caykeonen_1x3`[3]
-  5. `bonghoakho_2x1`[2] → `nhieucanhcaykho_2x1`[2] ⇒ `nhieucanhcaybonghoakho_2x1`[2]
-- **Lời giải (3 lần ghép, 16 trạng thái khả dĩ):**
-  1. #2: kéo `caykeonen_1x3` lên `hopdungkeonen_1x3`
-  2. #3: kéo `caykeonen_1x3` lên `hopdung1caykeonen_1x3`
-  3. #5: kéo `bonghoakho_2x1` lên `nhieucanhcaykho_2x1`
-  → còn 10 món lên bảng: `caykeonen_1x3`[3], `cuonbangdinh_1x1`[1], `cuonruybang_2x2`[4], `dungcubangdinh2mat_2x2`[4], `hopdung2caykeonen_1x3`[3], `lokeo_1x2`[2], `lokeokho_1x2`[2], `lokeokho_1x2`[2], `nhieucanhcaybonghoakho_2x1`[2], `sungbankeonen_3x3`[5] — 28/28 ô (khít)
+- **Khay 8x7:** `cuonbangdinh_1x1`, `cuonruybang_2x2`, `lokeo_1x2`, `sungbankeonen_3x3` (hình Γ 5 ô), `dungcubangdinh2mat_2x2`, `lokeokho_1x2`, `caykeonen_1x3` ×4, `bonghoakho_2x1`, `nhieucanhcaykho_2x1`, `hopdungkeonen_1x3`, `keocatgiay_1x2`, `giaymautrong_3x2`
+- **Công thức (7 ghép + rác, Level 78 Chương 13, 2026-12-17):**
+  1. `cuonbangdinh_1x1` → `cuonruybang_2x2` ⇒ `cuonruybangcobangdinh_2x2`
+  2. `caykeonen_1x3` → `hopdungkeonen_1x3` ⇒ `hopdung1caykeonen_1x3`
+  3. `caykeonen_1x3` → `hopdung1caykeonen_1x3` ⇒ `hopdung2caykeonen_1x3`
+  4. `caykeonen_1x3` → `hopdung2caykeonen_1x3` ⇒ `hopdung3caykeonen_1x3`
+  5. `caykeonen_1x3` → `sungbankeonen_3x3` ⇒ `sungbankeonennapkeo_3x3` (mới, cùng hình Γ)
+  6. `bonghoakho_2x1` → `nhieucanhcaykho_2x1` ⇒ `nhieucanhcaybonghoakho_2x1`
+  7. `keocatgiay_1x2` → `giaymautrong_3x2` ⇒ `keocatgiay_1x2` + `giaycathoa_2x2` + `vungiay_1x1` (rác) (mới)
+- **Lời giải (7 lần ghép + 1 rác, 17 bước)**
+  → 9 món lên bảng: `cuonruybangcobangdinh_2x2`, `lokeo_1x2`, `lokeokho_1x2`, `nhieucanhcaybonghoakho_2x1`, `sungbankeonennapkeo_3x3`, `dungcubangdinh2mat_2x2`, `keocatgiay_1x2`, `giaycathoa_2x2`, `hopdung3caykeonen_1x3` — 28/28 ô (khít)
 
 ## L147 · lunch-a — "Fast-Food Combo" (Lunch)
 - **Bảng:** 12 ô — Grid_1 4x3
@@ -3309,6 +3298,42 @@ Level mới 2026-12-15 (Level 35, Chapter 6), người dùng duyệt. `Assets/_G
   8. `nhieutrung_1x1` → `giorom_2x2` ⇒ `giotrung_2x2`
 - **Lời giải (9 lần ghép + 1 rác, 17 bước)**
   → 7 món lên bảng: `khaybanhchin_2x3`, `baobotbuoc_2x2`, `giotrung_2x2`, `bolua_1x2`, `thanhbo_1x1`, `binhsua_1x2`, `humuoi_1x1` — 20/20 ô (khít)
+
+## L185 · sushi-e — "Nigiri Counter" (Sushi)
+- _Level 83, level mới 2026-12-17_
+- **Bảng:** 10 ô — Grid_1 4x2 (8 nigiri); Grid_2 1x2 (đĩa gia vị), chung một quầy gỗ hinoki
+- **Khay 6x4:** `noinuocsoi_2x2` (khóa), `daonhat_1x2` (dùng 3 lần), `khoicangu_2x1`, `khoicahoi_2x1`, `khoicatrap_2x1`, `namcom_1x1` x8, `rotomsong_1x1`, `diawasabi_1x1`, `diagunghong_1x1`  → tổng 23 ô
+- **Công thức (8/8 dùng được, 12 lần ghép):**
+  1. `daonhat_1x2` → `khoicangu_2x1` ⇒ `latcangu_1x1` x2 + dao giữ lại
+  2. `daonhat_1x2` → `khoicahoi_2x1` ⇒ `latcahoi_1x1` x2 + dao giữ lại
+  3. `daonhat_1x2` → `khoicatrap_2x1` ⇒ `latcatrap_1x1` x2 + dao (hết lượt)
+  4. `rotomsong_1x1` → `noinuocsoi_2x2` ⇒ `tomluoc_1x1` x2
+  5. `latcangu_1x1` → `namcom_1x1` ⇒ `nigiricangu_1x1`
+  6. `latcahoi_1x1` → `namcom_1x1` ⇒ `nigiricahoi_1x1`
+  7. `latcatrap_1x1` → `namcom_1x1` ⇒ `nigiricatrap_1x1`
+  8. `tomluoc_1x1` → `namcom_1x1` ⇒ `nigiritom_1x1`
+- **Lời giải (12 lần ghép, 22 bước):** xem `Tools/solutions/sol_185.txt`
+  → 8 nigiri (Grid_1) + `diawasabi_1x1`, `diagunghong_1x1` (Grid_2) — 10/10 ô (khít)
+
+## L186 · sushi-f — "Chirashi Bowl" (Sushi)
+- _Level 84, level mới 2026-12-18, cuối Chương 14_
+- **Bảng:** 12 ô — Grid_1 3x3 (tô chirashi); Grid_2 1x3 (món phụ), chung một khay sơn mài đỏ
+- **Khay 7x6:** `togomlon_3x3`, `thungcomnong_2x2`, `daobep_1x2` (dùng 2 lần), `khoicangu_2x1`, `cuontrung_2x1`, `chaigiam_1x1`, `diacahoithai_1x1`, `batdualeolat_1x1`, `latiato_1x1`, `hoptrungca_1x1`, `goimiso_1x1`, `batnuocdung_1x1`, `goitraxanh_1x1`, `channuocnong_1x1`, `diagungwasabi_1x1`  → tổng 31 ô
+- **Công thức (12/12 dùng được, 12 lần ghép):**
+  1. `chaigiam_1x1` → `thungcomnong_2x2` ⇒ `thungcomgiam_2x2`
+  2. `daobep_1x2` → `khoicangu_2x1` ⇒ `canguthai_1x1` + dao giữ lại
+  3. `daobep_1x2` → `cuontrung_2x1` ⇒ `trungcuonthai_1x1` + dao (hết lượt)
+  4. `thungcomgiam_2x2` → `togomlon_3x3` ⇒ `tocom_3x3`
+  5. `canguthai_1x1` → `tocom_3x3` ⇒ `tocomcangu_3x3`
+  6. `diacahoithai_1x1` → `tocomcangu_3x3` ⇒ `tocomcahoi_3x3`
+  7. `trungcuonthai_1x1` → `tocomcahoi_3x3` ⇒ `tocomtrung_3x3`
+  8. `batdualeolat_1x1` → `tocomtrung_3x3` ⇒ `tocomdualeo_3x3`
+  9. `latiato_1x1` → `tocomdualeo_3x3` ⇒ `tocomtiato_3x3`
+  10. `hoptrungca_1x1` → `tocomtiato_3x3` ⇒ `tochirashi_3x3`
+  11. `goimiso_1x1` → `batnuocdung_1x1` ⇒ `batsupmiso_1x1`
+  12. `goitraxanh_1x1` → `channuocnong_1x1` ⇒ `chentraxanh_1x1`
+- **Lời giải (12 lần ghép, 16 bước):** xem `Tools/solutions/sol_186.txt`
+  → `tochirashi_3x3` (Grid_1) + `batsupmiso_1x1`, `chentraxanh_1x1`, `diagungwasabi_1x1` (Grid_2) — 12/12 ô (khít)
 
 ## L162 · picnic-a — "Picnic Basket" (Picnic)
 - **Bảng:** 15 ô — Grid_1 5x3

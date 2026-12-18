@@ -14,31 +14,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 3f936134c7f051a438d04795c98e37eb, type: 2}
   stageId: sushi-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 36bf06f542e32984187062b3772d744a, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 70b4a0166717b7d458dcbb229a05d281, type: 3}
-  containerFront: {fileID: 21300000, guid: 8a4849971f9d95746ae30af26ff0fd20, type: 3}
-  containerCenter: {x: 0, y: 2.8}
-  containerWidth: 8.365677
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.1099997
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: 067b5a196049ef349933262a9b104aea, type: 3}
-    center: {x: 2.3497417, y: 4.4741287}
-    sortingOrder: -45
-    scale: 0.3
-    ghostAlpha: 0
-  - sprite: {fileID: 21300000, guid: 3ec42b4e25802e644939e7d41b8128c8, type: 3}
-    center: {x: 1.9870967, y: -1.1741934}
+    center: {x: 2.0366666, y: 5.273333}
     sortingOrder: -45
     scale: 0.45
+    scaleY: 0
     ghostAlpha: 0
-  cellSize: 1.5
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 3ec42b4e25802e644939e7d41b8128c8, type: 3}
+    center: {x: -1.9066665, y: 5.1}
+    sortingOrder: -45
+    scale: 0.5
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.039741933, y: 2.934129}
+    center: {x: -0.004333333, y: 2.4458334}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.7}
   blocks:
   - defId: caywasabi_1x2
     sprite: {fileID: 21300000, guid: ae33cefbc8bc8fa4ab04d23f227386c4, type: 3}
@@ -56,6 +61,16 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 0d8bc1043f728f945bc1d7accf06c9ff, type: 3}
   - defId: hoptrungcahoi_1x1
     sprite: {fileID: 21300000, guid: c3e8f519324bcab44b48fe1453ed3bba, type: 3}
+  - defId: hunuoctuong_1x1
+    sprite: {fileID: 21300000, guid: 91ee675787f14b2f910c1abd10693129, type: 3}
+  - defId: diachamtrong_1x1
+    sprite: {fileID: 21300000, guid: f4c9fd7d7966445bb6063506b1e9ac67, type: 3}
+  - defId: doiduagacdua_2x1
+    sprite: {fileID: 21300000, guid: 7c6d9b7ebca34fe0a1fdce7ea7a9ecd4, type: 3}
+  - defId: mancuonsushi_2x1
+    sprite: {fileID: 21300000, guid: 87a6a3e5c88f4b12b78d688b803d4bc0, type: 3}
+  - defId: diagunghong_1x1
+    sprite: {fileID: 21300000, guid: 9623e1acdec047b787d28db60c032af0, type: 3}
   - defId: diawasabi_1x1
     sprite: {fileID: 21300000, guid: 91bb78ebe9b323b43a1e4ee92f1e1791, type: 3}
   - defId: noicomcogao_2x2
@@ -66,6 +81,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: bd28ac538e48ec34ba0c04e0202c816d, type: 3}
   - defId: khaygodungcomvung_2x2
     sprite: {fileID: 21300000, guid: 01bcdf25818f2ea499cc9d63c8a7ea45, type: 3}
+  - defId: diachamnuoctuong_1x1
+    sprite: {fileID: 21300000, guid: d532afc97d8d42da95ffc63609e0f022, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: bd1f4582bd56fc14794779dc17c39823, type: 3}
@@ -83,7 +100,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4cb03baef216608409a40ab773effe47, type: 3}
   - {fileID: 21300000, guid: 508be92ecce79774e975c15913b468d8, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: 92baf5625ddd4d4c8778fa0ba8134d8b, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

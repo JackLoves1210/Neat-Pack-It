@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_185
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 255
+  items:
+  - defId: noinuocsoi_2x2
+    sprite: {fileID: 21300000, guid: c44c89b4147447d8a69334c8abafb69c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daonhat_1x2
+    sprite: {fileID: 21300000, guid: 3e918a8a5f164718ab96fe7b195135dc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoicangu_2x1
+    sprite: {fileID: 21300000, guid: 9ae8941ae6c34521b80c2fc09077c13b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoicahoi_2x1
+    sprite: {fileID: 21300000, guid: de1f71a832db440f8053fa9d1076f6d7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoicatrap_2x1
+    sprite: {fileID: 21300000, guid: b0c08db9276a4183abbeab4f2e7485ea, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: namcom_1x1
+    sprite: {fileID: 21300000, guid: db2c2bde14e74fde81de1b32319a1d66, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rotomsong_1x1
+    sprite: {fileID: 21300000, guid: ccedcc9fc3c3407d80e1cb08b7bf5994, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diawasabi_1x1
+    sprite: {fileID: 21300000, guid: 9ca01c7da54e49e6a073303cb37e7e20, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diagunghong_1x1
+    sprite: {fileID: 21300000, guid: fdce3d3d491a43588aad1e38e2a8234e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latcangu_1x1
+    sprite: {fileID: 21300000, guid: f8f297e8ee8a480f80caaa3a6875ec58, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latcahoi_1x1
+    sprite: {fileID: 21300000, guid: 06ef430b7a5b4154a4975d5bd536a305, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latcatrap_1x1
+    sprite: {fileID: 21300000, guid: b0eb6adb358d4379ab26f08b7ded98b7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tomluoc_1x1
+    sprite: {fileID: 21300000, guid: 9776b1875af041b9ad901667c97724c8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nigiricangu_1x1
+    sprite: {fileID: 21300000, guid: e1e1eb04aef941a995eef7aba6a4a576, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nigiricahoi_1x1
+    sprite: {fileID: 21300000, guid: a30be813c9e84498b7fc6db3ce6acba1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nigiricatrap_1x1
+    sprite: {fileID: 21300000, guid: 45cbeed1d3ab48da9c11b00f7ef2c4e9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nigiritom_1x1
+    sprite: {fileID: 21300000, guid: 96e4a16f272c4f12955b16021e8d2752, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

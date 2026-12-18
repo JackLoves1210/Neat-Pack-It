@@ -153,3 +153,14 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-17 14:58 | a076a7ae | 0 | L2=win | 0/0 | Tools/out/playtest_20261217_1458_*.png | L004 Airport Ready: ve lai mon goc con sot + nen |
 | 2026-12-17 15:03 | a076a7ae | 0 | L1=win L3=win L9=win | 0/0 | Tools/out/playtest_20261217_1503_*.png | L001 L002 L008: ve lai may anh + 3 nen |
 | 2026-12-17 15:05 | a076a7ae | 0 | L77=win | 0/0 | Tools/out/playtest_20261217_1505_*.png | L091: lo hoa tulip cung lo tron |
+| 2026-12-17 17:16 | 3bbfef2b | 0 | L78=win | 0/0 | Tools/out/playtest_20261217_1716_*.png | L146 Handmade Kit: ve lai toan bo Ch1, 7 ghep + rac |
+| 2026-12-17 17:21 | 3bbfef2b | 0 | L78=win | 0/0 | Tools/out/playtest_20261217_1721_*.png | L146: sung ban keo gon hinh ¬ |
+| 2026-12-17 17:44 | 3bbfef2b | 0 | L79=win | 0/0 | Tools/out/playtest_20261217_1744_*.png | L069 Sushi Craft: ve lai Ch1 (tru nen), 6 ghep |
+| 2026-12-17 21:01 | 3bbfef2b | 0 | L79=win | 0/0 | Tools/out/playtest_20261217_2101_*.png | L069 nen BG41 ve lai |
+| 2026-12-17 21:25 | 3bbfef2b | 0 | L80=win | 0/0 | Tools/out/playtest_20261217_2125_*.png | L071 Mise en place: thiet ke moi, ve lai Ch1, 6 ghep |
+| 2026-12-17 22:39 | 3bbfef2b | 0 | L81=win | 0/0 | Tools/out/playtest_20261217_2239_*.png | L072 Sushi Platter: thiet ke moi, ve lai Ch1, 8 ghep |
+| 2026-12-17 23:01 | 3bbfef2b | 0 | L82=win | 0/0 | Tools/out/playtest_20261217_2301_*.png | L070 Leaf Wrap Sushi: thiet ke moi, ve lai Ch1, 10 ghep |
+| 2026-12-17 23:04 | 3bbfef2b | 0 | L82=win | 0/0 | Tools/out/playtest_20261217_2304_*.png | L070 doi trang tri vao trong |
+| 2026-12-17 23:19 | 3bbfef2b | 0 | L83=win | 0/0 | Tools/out/playtest_20261217_2319_*.png | L185 Nigiri Counter: level moi, 12 ghep |
+| 2026-12-17 23:25 | 3bbfef2b | 0 | L80=win L81=win L82=win L83=win | 0/0 | Tools/out/playtest_20261217_2325_*.png | Ch14: sua tieu de merge_book |
+| 2026-12-18 08:13 | 3bbfef2b | 0 | L84=win | 0/0 | Tools/out/playtest_20261218_0813_*.png | L186 Chirashi Bowl: level moi cuoi Ch14, 12 ghep |

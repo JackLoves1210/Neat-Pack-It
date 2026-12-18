@@ -1,0 +1,449 @@
+{
+  "stageId": "sushi-f",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 1,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "togomlon_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thungcomnong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daobep_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoicangu_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cuontrung_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaigiam_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diacahoithai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batdualeolat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "latiato_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hoptrungca_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goimiso_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batnuocdung_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "goitraxanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "channuocnong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diagungwasabi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thungcomgiam_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "canguthai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "trungcuonthai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocom_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocomcangu_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocomcahoi_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocomtrung_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocomdualeo_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tocomtiato_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tochirashi_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batsupmiso_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chentraxanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "togomlon_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "thungcomnong_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "daobep_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4,
+      "usableTimes": 2
+    },
+    {
+      "def": "khoicangu_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "cuontrung_2x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "chaigiam_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 5
+    },
+    {
+      "def": "diacahoithai_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 4
+    },
+    {
+      "def": "batdualeolat_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "latiato_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "hoptrungca_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "goimiso_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "batnuocdung_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "goitraxanh_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "channuocnong_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "diagungwasabi_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "chaigiam_1x1",
+        "thungcomnong_2x2"
+      ],
+      "outputs": [
+        "thungcomgiam_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daobep_1x2",
+        "khoicangu_2x1"
+      ],
+      "outputs": [
+        "canguthai_1x1",
+        "daobep_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daobep_1x2",
+        "cuontrung_2x1"
+      ],
+      "outputs": [
+        "trungcuonthai_1x1",
+        "daobep_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thungcomgiam_2x2",
+        "togomlon_3x3"
+      ],
+      "outputs": [
+        "tocom_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "canguthai_1x1",
+        "tocom_3x3"
+      ],
+      "outputs": [
+        "tocomcangu_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "diacahoithai_1x1",
+        "tocomcangu_3x3"
+      ],
+      "outputs": [
+        "tocomcahoi_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "trungcuonthai_1x1",
+        "tocomcahoi_3x3"
+      ],
+      "outputs": [
+        "tocomtrung_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "batdualeolat_1x1",
+        "tocomtrung_3x3"
+      ],
+      "outputs": [
+        "tocomdualeo_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "latiato_1x1",
+        "tocomdualeo_3x3"
+      ],
+      "outputs": [
+        "tocomtiato_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hoptrungca_1x1",
+        "tocomtiato_3x3"
+      ],
+      "outputs": [
+        "tochirashi_3x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goimiso_1x1",
+        "batnuocdung_1x1"
+      ],
+      "outputs": [
+        "batsupmiso_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "goitraxanh_1x1",
+        "channuocnong_1x1"
+      ],
+      "outputs": [
+        "chentraxanh_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:daobep_1x2>khoicangu_2x1",
+    "combine:daobep_1x2>cuontrung_2x1",
+    "combine:chaigiam_1x1>thungcomnong_2x2",
+    "combine:thungcomgiam_2x2>togomlon_3x3",
+    "combine:canguthai_1x1>tocom_3x3",
+    "combine:diacahoithai_1x1>tocomcangu_3x3",
+    "combine:trungcuonthai_1x1>tocomcahoi_3x3",
+    "combine:batdualeolat_1x1>tocomtrung_3x3",
+    "combine:latiato_1x1>tocomdualeo_3x3",
+    "combine:hoptrungca_1x1>tocomtiato_3x3",
+    "combine:goimiso_1x1>batnuocdung_1x1",
+    "combine:goitraxanh_1x1>channuocnong_1x1",
+    "place:tochirashi_3x3@Grid_1:0,0",
+    "place:batsupmiso_1x1@Grid_2:0,2",
+    "place:chentraxanh_1x1@Grid_2:0,1",
+    "place:diagungwasabi_1x1@Grid_2:0,0"
+  ]
+}

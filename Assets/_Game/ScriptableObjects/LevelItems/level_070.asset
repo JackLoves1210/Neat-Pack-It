@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_070
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   items:
   - defId: khaygodungcomvung_2x2
     sprite: {fileID: 21300000, guid: 58cd65476b2351a4e886d21af10666c8, type: 3}
@@ -106,6 +106,111 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: sushiuramakicangucarotcat_1x1
     sprite: {fileID: 21300000, guid: 447c87ad46fd63743bde5a63cef67701, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongtre_1x2
+    sprite: {fileID: 21300000, guid: d75f0d0e3b994e65b88fc076903c6f67, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: viencomnho_1x1
+    sprite: {fileID: 21300000, guid: 51067d4cec304bf288699d3c642263d0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latcahoi_1x1
+    sprite: {fileID: 21300000, guid: 29f99bdd05584d8e84e0dba30df1903e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: contomluoc_1x1
+    sprite: {fileID: 21300000, guid: 6b50f5d8627e494aae0a1b587d301e64, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lahong_1x1
+    sprite: {fileID: 21300000, guid: 8bf9fc3cd71847d1ac62cd7d4274d517, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latruc_1x1
+    sprite: {fileID: 21300000, guid: 3752016723ed42618906ed1f4237c589, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongvuong_1x1
+    sprite: {fileID: 21300000, guid: 42c078476ebb4044a5c3521ced8ccfda, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batcom_1x1
+    sprite: {fileID: 21300000, guid: 8e10c3eaff194ff4ba50c105ff7c1fad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batbo_1x1
+    sprite: {fileID: 21300000, guid: c88e8ba8992a4f3f8995525425094df0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batdualeo_1x1
+    sprite: {fileID: 21300000, guid: 7edac81aa41a49ff95889aacf46745b4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diagunghong_1x1
+    sprite: {fileID: 21300000, guid: d043f8f196eb45d889c092d1752805ff, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diawasabi_1x1
+    sprite: {fileID: 21300000, guid: d4fc93600b2648afb99ce61d2a5c8bc3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comcahoi_1x1
+    sprite: {fileID: 21300000, guid: c148cb27ad464058b8e9bf3ca7fa99ce, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: comtom_1x1
+    sprite: {fileID: 21300000, guid: 34ffd901054c4bc5a484f31787430a81, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongcom_1x1
+    sprite: {fileID: 21300000, guid: be562b116dc9478bbb623abe5e77fd9b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongcombo_1x1
+    sprite: {fileID: 21300000, guid: 1550d78afa4d476a8ceecb6d5b4c5612, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rongcomdualeo_1x1
+    sprite: {fileID: 21300000, guid: 006da2cf902446b48050dbad94409892, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sushilahong_1x1
+    sprite: {fileID: 21300000, guid: ba0d3a0130874f258f3818ea383e3407, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sushilatruc_1x1
+    sprite: {fileID: 21300000, guid: 7a789a68f6cb4d1686b2ec743c26c812, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongtretemakibo_1x2
+    sprite: {fileID: 21300000, guid: c43efa24207d4f5c94539c9225064060, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongtretemakidualeo_1x2
+    sprite: {fileID: 21300000, guid: 8fc1c8d9282c44d2b24ebfaf88e2a5b5, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

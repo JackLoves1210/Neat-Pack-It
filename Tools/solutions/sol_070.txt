@@ -1,11 +1,17 @@
-level_070.json (sushi-b): THẮNG sau 10 bước (6 lần ghép), bot nhanh
-    ghép: kéo cuontrecuoncom_2x2 lên saplarongbien_2x2
-    ghép: kéo khaygodungcomvung_2x2 lên cuontrelarongbien_2x2
-    ghép: kéo miengcahoicatdoc_1x2 lên cuonlacom_2x2
-    ghép: kéo diabocat_2x1 lên cuonlacomcahoi_2x2
-    ghép: kéo hoptrungcahoi_1x1 lên sushiuramakicahoi_1x1
-    ghép: kéo daonhatngan_1x2 lên cuonlacomcahoibo_2x1
-    đặt sushimakibocahoicat_1x1 vào Grid_1(0,1)
-    đặt daonhatngan_1x2 vào Grid_1(2,0)
-    đặt sushiurumakicahoitrungcahoi_1x1 vào Grid_1(1,1)
-    đặt cuoncomlacacarot_2x1 vào Grid_1(0,0)
+level_070.json (sushi-b): THẮNG sau 16 bước (10 lần ghép), bot nhanh
+    ghép: kéo latcahoi_1x1 lên viencomnho_1x1
+    ghép: kéo contomluoc_1x1 lên viencomnho_1x1
+    ghép: kéo lahong_1x1 lên comcahoi_1x1
+    ghép: kéo latruc_1x1 lên comtom_1x1
+    ghép: kéo batcom_1x1 lên rongvuong_1x1
+    ghép: kéo batcom_1x1 lên rongvuong_1x1
+    ghép: kéo batbo_1x1 lên rongcom_1x1
+    ghép: kéo rongcombo_1x1 lên ongtre_1x2
+    ghép: kéo batdualeo_1x1 lên rongcom_1x1
+    ghép: kéo rongcomdualeo_1x1 lên ongtre_1x2
+    đặt ongtretemakibo_1x2 vào Grid_1(0,0)
+    đặt ongtretemakidualeo_1x2 vào Grid_1(1,0)
+    đặt sushilahong_1x1 vào Grid_1(2,1)
+    đặt sushilatruc_1x1 vào Grid_1(3,1)
+    đặt diagunghong_1x1 vào Grid_1(2,0)
+    đặt diawasabi_1x1 vào Grid_1(3,0)

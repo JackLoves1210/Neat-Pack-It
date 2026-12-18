@@ -15,7 +15,7 @@
     {
       "id": "inventory",
       "width": 6,
-      "height": 4,
+      "height": 3,
       "inactive": []
     }
   ],
@@ -146,44 +146,44 @@
       "def": "miengnambo_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 2
-    },
-    {
-      "def": "cusen_2x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 2
-    },
-    {
-      "def": "bapngonguyenla_1x2",
-      "grid": "inventory",
-      "x": 5,
-      "y": 2
-    },
-    {
-      "def": "daongan_1x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 2,
-      "usableTimes": 4
-    },
-    {
-      "def": "dianamhuong_1x1",
-      "grid": "inventory",
-      "x": 2,
       "y": 1
     },
     {
-      "def": "conmucnguyen_1x2",
+      "def": "cusen_2x1",
       "grid": "inventory",
       "x": 0,
       "y": 0
     },
     {
-      "def": "ottuoi_1x1",
+      "def": "bapngonguyenla_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "daongan_1x2",
       "grid": "inventory",
       "x": 3,
-      "y": 3
+      "y": 1,
+      "usableTimes": 4
+    },
+    {
+      "def": "dianamhuong_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "conmucnguyen_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "ottuoi_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
     },
     {
       "def": "batdaume_1x1",
@@ -200,8 +200,8 @@
     {
       "def": "coida_1x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 3,
+      "x": 4,
+      "y": 0,
       "usableTimes": 1,
       "locked": true
     }

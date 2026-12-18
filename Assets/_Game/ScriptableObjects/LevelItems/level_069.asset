@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_069
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 165
   items:
   - defId: caywasabi_1x2
     sprite: {fileID: 21300000, guid: ae33cefbc8bc8fa4ab04d23f227386c4, type: 3}
@@ -76,6 +76,36 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: khaygodungcomvung_2x2
     sprite: {fileID: 21300000, guid: 01bcdf25818f2ea499cc9d63c8a7ea45, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hunuoctuong_1x1
+    sprite: {fileID: 21300000, guid: 91ee675787f14b2f910c1abd10693129, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diachamtrong_1x1
+    sprite: {fileID: 21300000, guid: f4c9fd7d7966445bb6063506b1e9ac67, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: doiduagacdua_2x1
+    sprite: {fileID: 21300000, guid: 7c6d9b7ebca34fe0a1fdce7ea7a9ecd4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: mancuonsushi_2x1
+    sprite: {fileID: 21300000, guid: 87a6a3e5c88f4b12b78d688b803d4bc0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diagunghong_1x1
+    sprite: {fileID: 21300000, guid: 9623e1acdec047b787d28db60c032af0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diachamnuoctuong_1x1
+    sprite: {fileID: 21300000, guid: d532afc97d8d42da95ffc63609e0f022, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
