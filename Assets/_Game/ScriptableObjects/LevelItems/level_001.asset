@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_001
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 90
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: chongao_2x2
     sprite: {fileID: 21300000, guid: 5d6c2a8160bba7b4884b46d528bc76d1, type: 3}

@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_088
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: butcove_1x2
     sprite: {fileID: 21300000, guid: e8940b6443c14494981e8a0be52ccd5d, type: 3}

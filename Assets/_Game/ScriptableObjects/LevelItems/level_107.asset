@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_107
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 165
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: hopkem03_2x2
     sprite: {fileID: 21300000, guid: eb1be27d5cf6b6d4c9d2153e1b6c3fc3, type: 3}

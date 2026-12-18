@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_148
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 195
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: chaorangtokembep_2x2
     sprite: {fileID: 21300000, guid: cdef045e704fbc341a0a9374431022aa, type: 3}

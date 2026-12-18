@@ -17,6 +17,7 @@ MonoBehaviour:
   backgroundBottom: {fileID: 0}
   backgroundScale: 1.254
   backgroundOffset: {x: 0, y: -0.77}
+  backgroundFollowCamera: 0
   itemScale: 1
   items:
   - defId: conmeongu_2x1

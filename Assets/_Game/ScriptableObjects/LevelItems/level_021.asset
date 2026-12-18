@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_021
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 150
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: bangdoskincare_2x1
     sprite: {fileID: 21300000, guid: f8bdbd52c0dd0114182e993e8e4650dd, type: 3}

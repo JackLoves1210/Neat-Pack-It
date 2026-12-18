@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_061
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: mayepbanhwaffle_2x3
     sprite: {fileID: 21300000, guid: a66a5ebd29e965f4f8df27cf6373a2fb, type: 3}

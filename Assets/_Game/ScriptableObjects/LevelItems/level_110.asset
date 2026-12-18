@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_110
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: tangthitbolon_2x2
     sprite: {fileID: 21300000, guid: 74abeb6b55324374bbf12eafeaba96a6, type: 3}

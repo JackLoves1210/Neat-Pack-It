@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_100
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: binhmokalaphinhchuL_2x1
     sprite: {fileID: 21300000, guid: 79025f5d370820b4ab6a37c3e5e9d8da, type: 3}

@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_156
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: sandwich_2x2
     sprite: {fileID: 21300000, guid: 21f4ee1746a3bbf44ae403b388943ba1, type: 3}

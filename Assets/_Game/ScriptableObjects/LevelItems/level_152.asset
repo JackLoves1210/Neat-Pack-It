@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_152
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: chaoganggkembep_3x3
     sprite: {fileID: 21300000, guid: 26e68f5050935894a83f8f5c587b8674, type: 3}

@@ -23,8 +23,8 @@ MonoBehaviour:
   - defId: chaudalonnuoica_3x3
     sprite: {fileID: 21300000, guid: fc7998a506c9b9c4eb10baed383f0a90, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 0.25}
   - defId: tuicakoi_2x2
     sprite: {fileID: 21300000, guid: bb260efaa7cae6248bb15e8493d8e0d0, type: 3}
     scale: 1
