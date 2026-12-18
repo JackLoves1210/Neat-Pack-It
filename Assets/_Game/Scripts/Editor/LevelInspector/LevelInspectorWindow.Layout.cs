@@ -7,7 +7,7 @@ using UnityEngine.UIElements;
 
 /// <summary>
 /// Tab Lưới > "Bố cục": xếp các lưới (và khay) lên khung / màn chơi. Vẽ nền + khung của level theo toạ độ world (như trong game),
-/// kéo chuột để dời lưới, kéo khung (kèm lưới), kéo khay theo chiều ngang, hoặc gõ số. Lưu ra
+/// kéo chuột để dời lưới, kéo khung (kèm lưới), kéo khay (x + lệch y), hoặc gõ số. Lưu ra
 /// Assets/_Game/LevelLayouts/&lt;stageId&gt;.json (xem LevelLayoutStore), GameBuilder.LayoutLevel đọc file đó khi dựng level.
 /// Bố cục tách khỏi bản nháp level: có nút Lưu riêng, không nằm trong Undo của level.
 /// </summary>
@@ -17,6 +17,7 @@ public partial class LevelInspectorWindow
     const float LayHalfW = 5.4f, LayHalfH = 9.6f;       // khung thiết kế 10.8 x 19.2, gốc giữa màn
     const float LayGap = 0.4f;                          // khoảng cách khi xếp tự động
     const float LayTrayGap = 0.3f;                      // = PuzzleBoardView.trayGap mặc định
+    const float LayScreenMargin = 0.3f;                 // chừa mép khi "Đưa khay vào màn"
 
     class LayoutEdit
     {
@@ -29,6 +30,7 @@ public partial class LevelInspectorWindow
         public Vector2 ContainerCenter;
         public float CellSize = 1.25f;
         public float TrayX;
+        public float TrayOffsetY;                       // lệch y so với y tự tính (TightenTray)
         public Dictionary<string, Vector2> Grids = new Dictionary<string, Vector2>();
         public bool Dirty;
         public bool HasSaved;                           // đã có file Assets/_Game/LevelLayouts/<stageId>.json
@@ -38,6 +40,7 @@ public partial class LevelInspectorWindow
     string laySel = "";
     bool laySnap = true;
     bool layFollow = true;       // kéo khung thì các lưới đi theo
+    float layArrangeGap = LayGap; // khoảng cách giữa các lưới khi xếp tự động (gõ được ở thanh công cụ)
 
     bool LayoutDirty { get { return layoutEdit != null && layoutEdit.Dirty; } }
 
@@ -73,6 +76,7 @@ public partial class LevelInspectorWindow
             Vector2 tc = default(Vector2);
             if (saved != null && saved.hasTrayX) e.TrayX = saved.trayX;
             else if (art != null && art.TryGetGridCenter(details.Tray.id, out tc)) e.TrayX = tc.x;
+            if (saved != null) e.TrayOffsetY = saved.trayOffsetY;
         }
         return e;
     }
@@ -111,8 +115,14 @@ public partial class LevelInspectorWindow
         return (Vector2)cs.bounds.size * LayContainerK(e);
     }
 
-    /// <summary>Tâm khay theo y: y tự kéo lên sát dưới đáy thấp nhất của lưới / khung (PuzzleBoardView.TightenTray).</summary>
+    /// <summary>Tâm khay theo y thật = y tự tính (TightenTray) + lệch y người dùng chỉnh.</summary>
     float LayTrayCenterY(LayoutEdit e)
+    {
+        return LayTrayAutoY(e) + e.TrayOffsetY;
+    }
+
+    /// <summary>Tâm khay theo y khi chưa lệch: kéo lên sát dưới đáy thấp nhất của lưới / khung (PuzzleBoardView.TightenTray).</summary>
+    float LayTrayAutoY(LayoutEdit e)
     {
         float pitch = e.CellSize + e.CellGap;
         float bottom = float.MaxValue;
@@ -127,6 +137,23 @@ public partial class LevelInspectorWindow
         if (bottom == float.MaxValue) bottom = -3f;
         float h = details.Tray != null ? LayGridSize(details.Tray, pitch, e.CellGap).y : 0f;
         return bottom - LayTrayGap - h * 0.5f;
+    }
+
+    /// <summary>Mép dưới của khay (world). Dưới -LayHalfH là khay tràn ra khỏi màn.</summary>
+    float LayTrayBottom(LayoutEdit e)
+    {
+        if (details.Tray == null) return float.MaxValue;
+        float pitch = e.CellSize + e.CellGap;
+        return LayTrayCenterY(e) - LayGridSize(details.Tray, pitch, e.CellGap).y * 0.5f;
+    }
+
+    /// <summary>Đặt lệch y để khay nằm gọn trong màn (chỉ dời khi đang tràn, dời đúng đủ + chừa mép).</summary>
+    void LayTrayIntoScreen(LayoutEdit e)
+    {
+        if (details.Tray == null) return;
+        float over = (-LayHalfH + LayScreenMargin) - LayTrayBottom(e);
+        if (over <= 0f) return;
+        e.TrayOffsetY = Mathf.Round((e.TrayOffsetY + over) * 1000f) / 1000f;
     }
 
     static void PlaceWorld(VisualElement el, Vector2 center, Vector2 size)
@@ -184,6 +211,8 @@ public partial class LevelInspectorWindow
         opts.Add(Tog("Kéo khung thì lưới đi theo", layFollow, v => layFollow = v));
         opts.Add(Btn("Xếp ngang", "Các lưới đứng cạnh nhau, căn giữa theo khung", () => ArrangeLayout(0), "li-action"));
         opts.Add(Btn("Xếp dọc", "Các lưới chồng lên nhau, căn giữa theo khung", () => ArrangeLayout(1), "li-action"));
+        opts.Add(Btn("Tự xếp (xuống dòng)", "Xếp các lưới từ trái sang phải, hết bề ngang khung thì xuống dòng; mỗi dòng và cả cụm căn giữa khung", () => ArrangeLayout(3), "li-action"));
+        opts.Add(Labeled("Khoảng cách", FloatF(layArrangeGap, v => layArrangeGap = Mathf.Clamp(v, 0f, 3f), 50f)));
         opts.Add(Btn("Đưa về giữa khung", "Dời cả cụm lưới sao cho tâm cụm trùng tâm khung", () => ArrangeLayout(2), "li-action"));
         bar.Add(opts);
         return bar;
@@ -307,12 +336,17 @@ public partial class LevelInspectorWindow
                 Place(c, x * pitch * LayScale, (t.height - 1 - y) * pitch * LayScale, (pitch - e.CellGap) * LayScale, (pitch - e.CellGap) * LayScale);
                 tel.Add(c);
             }
-            var tn = Text("Khay (chỉ kéo ngang)", "li-lay-name");
+            var tn = Text("Khay (kéo tự do: x + lệch y)", "li-lay-name");
             tn.pickingMode = PickingMode.Ignore;
             tel.Add(tn);
             canvas.Add(tel);
-            relayout.Add(() => PlaceWorld(tel, new Vector2(e.TrayX, LayTrayCenterY(e)), tsize));
-            AttachLayoutDrag(tel, "khay", () => new Vector2(e.TrayX, LayTrayCenterY(e)), w => e.TrayX = w.x, refresh);
+            relayout.Add(() =>
+            {
+                PlaceWorld(tel, new Vector2(e.TrayX, LayTrayCenterY(e)), tsize);
+                tel.EnableInClassList("li-lay-tray--out", LayTrayBottom(e) < -LayHalfH);
+            });
+            AttachLayoutDrag(tel, "khay", () => new Vector2(e.TrayX, LayTrayCenterY(e)),
+                w => { e.TrayX = w.x; e.TrayOffsetY = Mathf.Round((w.y - LayTrayAutoY(e)) * 1000f) / 1000f; }, refresh);
         }
 
         refresh();
@@ -421,7 +455,21 @@ public partial class LevelInspectorWindow
                 e.TrayX = v.x;
                 LayoutTouched();
             }));
-            panel.Add(Text("Khay: y tự kéo lên sát dưới khung lúc chơi nên chỉ chỉnh x.", "li-muted"));
+            panel.Add(Labeled("Khay lệch y", FloatF(e.TrayOffsetY, v =>
+            {
+                e.TrayOffsetY = v;
+                LayoutTouched();
+            }, 60f)));
+            panel.Add(Text("Khay vẫn tự kéo lên sát dưới khung lúc chơi (y ở trên là y thật), rồi cộng thêm \"lệch y\": + lên, - xuống. Cỡ ô to lên làm khay trôi xuống thì gõ lệch y dương, hoặc kéo khay trên canvas.", "li-muted"));
+            var trayRow = Div("li-wrap");
+            trayRow.Add(Btn("Đưa khay vào màn", "Tự đặt lệch y để đáy khay nằm trong màn (chỉ dời khi đang tràn)", () => { LayTrayIntoScreen(e); LayoutTouched(); }, "li-action"));
+            var resetOff = Btn("Lệch y = 0", "Bỏ lệch, khay về y tự tính", () => { e.TrayOffsetY = 0f; LayoutTouched(); }, "li-action");
+            resetOff.SetEnabled(Mathf.Abs(e.TrayOffsetY) > 0.0001f);
+            trayRow.Add(resetOff);
+            panel.Add(trayRow);
+            float trayBottom = LayTrayBottom(e);
+            if (trayBottom < -LayHalfH)
+                panel.Add(new HelpBox("Khay đang tràn xuống dưới màn " + (-LayHalfH - trayBottom).ToString("0.##") + " đơn vị. Bấm \"Đưa khay vào màn\" hoặc tăng lệch y.", HelpBoxMessageType.Warning));
         }
 
         panel.Add(Labeled("Cỡ ô (world)", FloatF(e.CellSize, v =>
@@ -455,7 +503,7 @@ public partial class LevelInspectorWindow
 
     // ------------------------------------------------------------------ Xếp tự động
 
-    /// <summary>mode 0 = ngang, 1 = dọc, 2 = đưa cả cụm về giữa khung. Giữ thứ tự lưới trong level.</summary>
+    /// <summary>mode 0 = ngang, 1 = dọc, 2 = đưa cả cụm về giữa khung, 3 = xuống dòng theo bề ngang khung. Giữ thứ tự lưới trong level.</summary>
     void ArrangeLayout(int mode)
     {
         var e = layoutEdit;
@@ -475,24 +523,54 @@ public partial class LevelInspectorWindow
             Vector2 d = e.ContainerCenter - new Vector2((minX + maxX) * 0.5f, (minY + maxY) * 0.5f);
             foreach (var g in details.Boards) e.Grids[g.id] = LaySnap(e.Grids[g.id] + d);
         }
+        else if (mode == 3)
+        {
+            // Xếp xuống dòng: bề ngang tối đa = 92% bề ngang khung (không có khung thì màn trừ lề).
+            float maxW = e.Art != null && e.Art.container != null ? LayContainerSize(e).x * 0.92f : 2f * LayHalfW - 0.8f;
+            var rows = new List<List<int>>();
+            var cur = new List<int>();
+            float curW = 0f;
+            for (int i = 0; i < sizes.Count; i++)
+            {
+                float add = sizes[i].x + (cur.Count > 0 ? layArrangeGap : 0f);
+                if (cur.Count > 0 && curW + add > maxW) { rows.Add(cur); cur = new List<int>(); curW = 0f; add = sizes[i].x; }
+                cur.Add(i); curW += add;
+            }
+            if (cur.Count > 0) rows.Add(cur);
+
+            var rowH = rows.Select(r => r.Max(i => sizes[i].y)).ToList();
+            float totalH = rowH.Sum() + layArrangeGap * (rows.Count - 1);
+            float y = e.ContainerCenter.y + totalH * 0.5f;
+            for (int r = 0; r < rows.Count; r++)
+            {
+                float rowW = rows[r].Sum(i => sizes[i].x) + layArrangeGap * (rows[r].Count - 1);
+                float x = e.ContainerCenter.x - rowW * 0.5f;
+                foreach (int i in rows[r])
+                {
+                    e.Grids[details.Boards[i].id] = LaySnap(new Vector2(x + sizes[i].x * 0.5f, y - rowH[r] * 0.5f));
+                    x += sizes[i].x + layArrangeGap;
+                }
+                y -= rowH[r] + layArrangeGap;
+            }
+        }
         else if (mode == 0)
         {
-            float total = sizes.Sum(s => s.x) + LayGap * (sizes.Count - 1);
+            float total = sizes.Sum(s => s.x) + layArrangeGap * (sizes.Count - 1);
             float x = e.ContainerCenter.x - total * 0.5f;
             for (int i = 0; i < sizes.Count; i++)
             {
                 e.Grids[details.Boards[i].id] = LaySnap(new Vector2(x + sizes[i].x * 0.5f, e.ContainerCenter.y));
-                x += sizes[i].x + LayGap;
+                x += sizes[i].x + layArrangeGap;
             }
         }
         else
         {
-            float total = sizes.Sum(s => s.y) + LayGap * (sizes.Count - 1);
+            float total = sizes.Sum(s => s.y) + layArrangeGap * (sizes.Count - 1);
             float y = e.ContainerCenter.y + total * 0.5f;
             for (int i = 0; i < sizes.Count; i++)
             {
                 e.Grids[details.Boards[i].id] = LaySnap(new Vector2(e.ContainerCenter.x, y - sizes[i].y * 0.5f));
-                y -= sizes[i].y + LayGap;
+                y -= sizes[i].y + layArrangeGap;
             }
         }
         LayoutTouched();
@@ -511,6 +589,7 @@ public partial class LevelInspectorWindow
             cellSize = e.CellSize,
             hasTrayX = details.Tray != null,
             trayX = e.TrayX,
+            trayOffsetY = e.TrayOffsetY,
         };
         foreach (var g in details.Boards) d.SetGrid(g.id, e.Grids[g.id]);
         try { LevelLayoutStore.Save(e.StageId, d); }

@@ -6,7 +6,7 @@ using UnityEditor;
 using UnityEngine;
 
 /// <summary>
-/// Bố cục world do Level Inspector lưu (tab Lưới > Bố cục): vị trí từng lưới trên khung, tâm khung, cỡ ô, x của khay.
+/// Bố cục world do Level Inspector lưu (tab Lưới > Bố cục): vị trí từng lưới trên khung, tâm khung, cỡ ô, x của khay, lệch y của khay.
 /// Mỗi level một file Assets/_Game/LevelLayouts/&lt;stageId&gt;.json (CỐ Ý nằm ngoài Assets/_Game/Levels để GameBuilder không coi là level).
 /// GameBuilder.LayoutLevel đọc file này và ĐÈ lên LayoutOverrides trong code. Xoá file = quay về bố cục trong code / ước lượng.
 /// Toạ độ là WORLD (đơn vị Unity, gốc giữa màn, y lên, khung thiết kế 10.8 x 19.2).
@@ -18,9 +18,11 @@ public class LevelLayoutData
     public Vector2 containerCenter;
     [Tooltip("0 = giữ cỡ ô mặc định / theo LayoutOverrides")]
     public float cellSize;
-    [Tooltip("Chỉ x của khay: y do PuzzleBoardView.TightenTray tự kéo lên sát dưới khung")]
+    [Tooltip("x của khay (world). y do PuzzleBoardView.TightenTray tự kéo lên sát dưới khung, rồi cộng thêm trayOffsetY")]
     public bool hasTrayX;
     public float trayX;
+    [Tooltip("Lệch y của khay so với vị trí TightenTray tự tính (world, + = lên, - = xuống). 0 = như cũ. File cũ không có field này thì đọc ra 0")]
+    public float trayOffsetY;
     public List<LayoutGridPos> grids = new List<LayoutGridPos>();
 
     public bool TryGetGrid(string id, out Vector2 center)

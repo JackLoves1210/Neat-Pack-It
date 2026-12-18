@@ -1120,3 +1120,9 @@
     font-size: 11px;
     color: rgb(226, 229, 235);
 }
+
+/* Bố cục: khay tràn khỏi màn */
+.li-lay-tray--out {
+    border-color: rgb(230, 80, 80);
+    background-color: rgba(230, 80, 80, 0.25);
+}
