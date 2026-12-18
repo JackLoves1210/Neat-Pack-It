@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93c34e2fb1a505f4695e744fa98c8bc1, type: 3}
+  m_Name: level_188
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
+  itemConfig: {fileID: 11400000, guid: 7a0f69bffab7cfa48bf4625c47d0fe04, type: 2}
+  stageId: garden-f
+  gameplayLift: 0
+  background: {fileID: 21300000, guid: 8c6e73cfa99f41238e23df35e4487045, type: 3}
+  backgroundBottom: {fileID: 0}
+  container: {fileID: 21300000, guid: 1f4922aa1edc4b0c9c9bfad4d1b8fc63, type: 3}
+  containerFront: {fileID: 0}
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 4.895167
+  containerFrontOffset: {x: 0, y: 0}
+  overlays:
+  - sprite: {fileID: 21300000, guid: 11ed1cf634424729b359e05a60aaa8f2, type: 3}
+    center: {x: -3.1433334, y: 3.45}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 49f3939beef0462ea4aa4908a137fd61, type: 3}
+    center: {x: 3.22, y: -0.61333346}
+    sortingOrder: -45
+    scale: 0.8
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 0.88
+  cellGap: 0.04
+  grids:
+  - gridId: Grid_1
+    center: {x: -0.12458334, y: 3.9195833}
+  - gridId: Grid_2
+    center: {x: -0.10541667, y: 1.2324166}
+  - gridId: inventory
+    center: {x: 0, y: -5.1}
+  blocks:
+  - defId: dentrongcay_2x2
+    sprite: {fileID: 21300000, guid: 33d4f59e6cf44f36a06e0b30a7172581, type: 3}
+  - defId: buihongram_2x2
+    sprite: {fileID: 21300000, guid: 84af70b3e0d144d7a6fc1f540548a04c, type: 3}
+  - defId: giotraubaram_2x2
+    sprite: {fileID: 21300000, guid: 65510d959fb542b4a2ad371dc285b76b, type: 3}
+  - defId: chaulondat_1x2
+    sprite: {fileID: 21300000, guid: 948fc2eec9884c41b8dc54d5bec4f317, type: 3}
+  - defId: gianleo_1x2
+    sprite: {fileID: 21300000, guid: 4811908278ef44ff8994c03632fd22e6, type: 3}
+  - defId: khaycaycon_2x1
+    sprite: {fileID: 21300000, guid: c31333faa4ef45b8b4a11c1c241a7ee0, type: 3}
+  - defId: chauluoiho_1x2
+    sprite: {fileID: 21300000, guid: 729c69cbae2c4a15961abbfbb1a29dcf, type: 3}
+  - defId: keocattia_1x1
+    sprite: {fileID: 21300000, guid: d1b812a3bdda48b7a1f8c920c365290d, type: 3}
+  - defId: caynoncachua_1x1
+    sprite: {fileID: 21300000, guid: e657f19b438f4f81b17b6b9be6d18566, type: 3}
+  - defId: caynondualeo_1x1
+    sprite: {fileID: 21300000, guid: bfa821de1dff45378e8368ad35f72f92, type: 3}
+  - defId: caynonot_1x1
+    sprite: {fileID: 21300000, guid: 82e3cf1d3c074272bd2c87f86e778462, type: 3}
+  - defId: chaunho_1x1
+    sprite: {fileID: 21300000, guid: 90c78393f6294c489da97afaae1f31b7, type: 3}
+  - defId: phanbonvien_1x1
+    sprite: {fileID: 21300000, guid: fa2edc9a29c44ff7bdaf2108673de7c3, type: 3}
+  - defId: chauviolet_1x1
+    sprite: {fileID: 21300000, guid: 66500ecd69b54f9e82672b72e5e6c128, type: 3}
+  - defId: chaucomeo_1x1
+    sprite: {fileID: 21300000, guid: 6f2589c533704fc7b498bee647faeecf, type: 3}
+  - defId: binhphunsuong_1x1
+    sprite: {fileID: 21300000, guid: 5de098244d614c8ba980df8f65f46418, type: 3}
+  - defId: chaucachuanon_1x2
+    sprite: {fileID: 21300000, guid: 4f6eec8ac2224ccfb532ac0ded3c6041, type: 3}
+  - defId: chaudualeonon_1x2
+    sprite: {fileID: 21300000, guid: f7b9264dbaab472cb22b1decb34cbba4, type: 3}
+  - defId: caycachuaum_2x3
+    sprite: {fileID: 21300000, guid: f0d7488c99c04d82a68d08397a9cd792, type: 3}
+  - defId: caydualeoum_2x3
+    sprite: {fileID: 21300000, guid: b03c4af2a2074c389a3f705423021e91, type: 3}
+  - defId: cachuagian_1x3
+    sprite: {fileID: 21300000, guid: 45dc98d5fefd440f93bdb8b18b836371, type: 3}
+  - defId: dualeogian_1x3
+    sprite: {fileID: 21300000, guid: 7a51b88034ec4e689186027b01a64d85, type: 3}
+  - defId: hongtiagon_1x2
+    sprite: {fileID: 21300000, guid: fe02160ed68d4b68a9130e1be5d94832, type: 3}
+  - defId: traubagon_2x1
+    sprite: {fileID: 21300000, guid: 9355c8303c564ce39be2e423644e8ed2, type: 3}
+  - defId: canhtia_1x1
+    sprite: {fileID: 21300000, guid: 5c3e87726de44597afb0404bb6973738, type: 3}
+  - defId: chauotnon_1x1
+    sprite: {fileID: 21300000, guid: 5c35b2d3ebfd4190b4f004b03d8be516, type: 3}
+  - defId: chauotraqua_1x1
+    sprite: {fileID: 21300000, guid: bd78d71959c1417a90ba7dd33eeae596, type: 3}
+  winPhoto: {fileID: 0}
+  winDecor:
+  - {fileID: 21300000, guid: 86f0c5b0c5da4ea6a26b7d4d7c935196, type: 3}
+  - {fileID: 21300000, guid: ff1a5c25da4242578ed345724522b69b, type: 3}
+  - {fileID: 21300000, guid: 30a4b4f62f71433291cccaed73388241, type: 3}
+  - {fileID: 21300000, guid: 200e042ef3c6410988658a7f532c0940, type: 3}
+  - {fileID: 21300000, guid: ce8cb07b091b431b8c6ff37a91a925f6, type: 3}
+  - {fileID: 21300000, guid: 7b7b70de8ac8461c8b5a35c32035a526, type: 3}
+  - {fileID: 21300000, guid: a10e29ac875a4457815a726a3199d59f, type: 3}
+  - {fileID: 21300000, guid: 2557b34ce56441b498922db9ced4ad4a, type: 3}
+  winDecorFixed: []
+  frameWinDecor: 0
+  winDecorScale: 1
+  slotSprite: {fileID: 21300000, guid: 007a9024ee8a4d81a56c3ededc458518, type: 3}
+  tagBadge: {fileID: 0}
+  blockScale: 1.07

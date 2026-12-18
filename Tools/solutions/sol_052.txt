@@ -1,9 +1,16 @@
-level_052.json (teabreak-d): THẮNG sau 8 bước (6 lần ghép), bot nhanh
-    ghép: kéo canbot01_3x1 lên cucbotbanh_2x2
-    ghép: kéo nhanbanhtrungthudaudo_1x1 lên botcan_3x3
-    ghép: kéo cucbotbanhtrungthu_2x2 lên khuonbanhtrungthu_2x2
-    ghép: kéo banhtrungthukhuon_2x2 lên khaynuongbanh_2x2
-    ghép: kéo batlongdotrungdanhkemcayphet_1x1 lên khaybanhtrungthu_2x2
-    ghép: kéo khaybanhtrungthuphet_2x2 lên lonuongvuong02_3x3
-    đặt banhtrungthunuong_2x2 vào Grid_1(0,0)
-    đặt banhtrungthuxanh_2x2 vào Grid_4(0,0)
+level_052.json (teabreak-d): THẮNG sau 15 bước (12 lần ghép), bot nhanh
+    ghép: kéo hunuocduong_1x1 lên botmi_1x2
+    ghép: kéo batnhansen_1x1 lên vobotnuong_1x1
+    ghép: kéo lonuochoabuoi_1x1 lên botnep_1x1
+    ghép: kéo batnhandauxanh_1x1 lên vobotdeo_1x1
+    ghép: kéo khuongo_1x2 lên vienbanhnuong_1x1
+    ghép: kéo khuongo_1x2 lên vienbanhdeo_1x1
+    ghép: kéo batlongdotrung_1x1 lên banhnuongsong_1x1
+    ghép: kéo banhnuongphet_1x1 lên lonuong_2x2
+    ghép: kéo banhnuong_1x1 lên hopqua_2x2
+    ghép: kéo banhdeo_1x1 lên hopquamotbanh_2x2
+    ghép: kéo goitrasen_1x1 lên amnuocnong_1x2
+    ghép: kéo nensap_1x1 lên denongsao_1x2
+    đặt hopquaday_2x2 vào Grid_1(0,0)
+    đặt amtrasen_1x2 vào Grid_2(0,0)
+    đặt denongsaosang_1x2 vào Grid_2(1,0)

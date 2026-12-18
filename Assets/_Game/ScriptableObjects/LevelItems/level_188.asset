@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_188
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 240
+  items:
+  - defId: dentrongcay_2x2
+    sprite: {fileID: 21300000, guid: 33d4f59e6cf44f36a06e0b30a7172581, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: buihongram_2x2
+    sprite: {fileID: 21300000, guid: 84af70b3e0d144d7a6fc1f540548a04c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giotraubaram_2x2
+    sprite: {fileID: 21300000, guid: 65510d959fb542b4a2ad371dc285b76b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaulondat_1x2
+    sprite: {fileID: 21300000, guid: 948fc2eec9884c41b8dc54d5bec4f317, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: gianleo_1x2
+    sprite: {fileID: 21300000, guid: 4811908278ef44ff8994c03632fd22e6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycaycon_2x1
+    sprite: {fileID: 21300000, guid: c31333faa4ef45b8b4a11c1c241a7ee0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauluoiho_1x2
+    sprite: {fileID: 21300000, guid: 729c69cbae2c4a15961abbfbb1a29dcf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keocattia_1x1
+    sprite: {fileID: 21300000, guid: d1b812a3bdda48b7a1f8c920c365290d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caynoncachua_1x1
+    sprite: {fileID: 21300000, guid: e657f19b438f4f81b17b6b9be6d18566, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caynondualeo_1x1
+    sprite: {fileID: 21300000, guid: bfa821de1dff45378e8368ad35f72f92, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caynonot_1x1
+    sprite: {fileID: 21300000, guid: 82e3cf1d3c074272bd2c87f86e778462, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaunho_1x1
+    sprite: {fileID: 21300000, guid: 90c78393f6294c489da97afaae1f31b7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phanbonvien_1x1
+    sprite: {fileID: 21300000, guid: fa2edc9a29c44ff7bdaf2108673de7c3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauviolet_1x1
+    sprite: {fileID: 21300000, guid: 66500ecd69b54f9e82672b72e5e6c128, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaucomeo_1x1
+    sprite: {fileID: 21300000, guid: 6f2589c533704fc7b498bee647faeecf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhphunsuong_1x1
+    sprite: {fileID: 21300000, guid: 5de098244d614c8ba980df8f65f46418, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaucachuanon_1x2
+    sprite: {fileID: 21300000, guid: 4f6eec8ac2224ccfb532ac0ded3c6041, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaudualeonon_1x2
+    sprite: {fileID: 21300000, guid: f7b9264dbaab472cb22b1decb34cbba4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caycachuaum_2x3
+    sprite: {fileID: 21300000, guid: f0d7488c99c04d82a68d08397a9cd792, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caydualeoum_2x3
+    sprite: {fileID: 21300000, guid: b03c4af2a2074c389a3f705423021e91, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cachuagian_1x3
+    sprite: {fileID: 21300000, guid: 45dc98d5fefd440f93bdb8b18b836371, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dualeogian_1x3
+    sprite: {fileID: 21300000, guid: 7a51b88034ec4e689186027b01a64d85, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hongtiagon_1x2
+    sprite: {fileID: 21300000, guid: fe02160ed68d4b68a9130e1be5d94832, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: traubagon_2x1
+    sprite: {fileID: 21300000, guid: 9355c8303c564ce39be2e423644e8ed2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: canhtia_1x1
+    sprite: {fileID: 21300000, guid: 5c3e87726de44597afb0404bb6973738, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauotnon_1x1
+    sprite: {fileID: 21300000, guid: 5c35b2d3ebfd4190b4f004b03d8be516, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chauotraqua_1x1
+    sprite: {fileID: 21300000, guid: bd78d71959c1417a90ba7dd33eeae596, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

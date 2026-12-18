@@ -1,0 +1,460 @@
+{
+  "stageId": "garden-f",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 4,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 6,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "dentrongcay_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "buihongram_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "giotraubaram_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaulondat_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gianleo_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaycaycon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauluoiho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keocattia_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caynoncachua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caynondualeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caynonot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaunho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "phanbonvien_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauviolet_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucomeo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "binhphunsuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaucachuanon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaudualeonon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caycachuaum_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "caydualeoum_2x3",
+      "width": 2,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cachuagian_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dualeogian_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hongtiagon_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "traubagon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "canhtia_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0,
+      "trash": true
+    },
+    {
+      "id": "chauotnon_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chauotraqua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    }
+  ],
+  "blocks": [
+    {
+      "def": "dentrongcay_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4,
+      "usableTimes": 2,
+      "locked": true
+    },
+    {
+      "def": "buihongram_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "giotraubaram_2x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 4
+    },
+    {
+      "def": "chaulondat_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 4
+    },
+    {
+      "def": "chaulondat_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "gianleo_1x2",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "gianleo_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "khaycaycon_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "chauluoiho_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "keocattia_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 3,
+      "usableTimes": 2
+    },
+    {
+      "def": "caynoncachua_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "caynondualeo_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "caynonot_1x1",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "chaunho_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "phanbonvien_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "chauviolet_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "chaucomeo_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "binhphunsuong_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "caynoncachua_1x1",
+        "chaulondat_1x2"
+      ],
+      "outputs": [
+        "chaucachuanon_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "caynondualeo_1x1",
+        "chaulondat_1x2"
+      ],
+      "outputs": [
+        "chaudualeonon_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaucachuanon_1x2",
+        "dentrongcay_2x2"
+      ],
+      "outputs": [
+        "caycachuaum_2x3",
+        "dentrongcay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chaudualeonon_1x2",
+        "dentrongcay_2x2"
+      ],
+      "outputs": [
+        "caydualeoum_2x3",
+        "dentrongcay_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "gianleo_1x2",
+        "caycachuaum_2x3"
+      ],
+      "outputs": [
+        "cachuagian_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "gianleo_1x2",
+        "caydualeoum_2x3"
+      ],
+      "outputs": [
+        "dualeogian_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keocattia_1x1",
+        "buihongram_2x2"
+      ],
+      "outputs": [
+        "hongtiagon_1x2",
+        "keocattia_1x1",
+        "canhtia_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "keocattia_1x1",
+        "giotraubaram_2x2"
+      ],
+      "outputs": [
+        "traubagon_2x1",
+        "keocattia_1x1",
+        "canhtia_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "caynonot_1x1",
+        "chaunho_1x1"
+      ],
+      "outputs": [
+        "chauotnon_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "phanbonvien_1x1",
+        "chauotnon_1x1"
+      ],
+      "outputs": [
+        "chauotraqua_1x1"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:keocattia_1x1>buihongram_2x2",
+    "combine:keocattia_1x1>giotraubaram_2x2",
+    "combine:caynoncachua_1x1>chaulondat_1x2",
+    "combine:chaucachuanon_1x2>dentrongcay_2x2",
+    "combine:gianleo_1x2>caycachuaum_2x3",
+    "combine:caynondualeo_1x1>chaulondat_1x2",
+    "combine:chaudualeonon_1x2>dentrongcay_2x2",
+    "combine:gianleo_1x2>caydualeoum_2x3",
+    "combine:caynonot_1x1>chaunho_1x1",
+    "combine:phanbonvien_1x1>chauotnon_1x1",
+    "discard:canhtia_1x1",
+    "discard:canhtia_1x1",
+    "place:dualeogian_1x3@Grid_2:0,0",
+    "place:hongtiagon_1x2@Grid_1:0,0",
+    "place:traubagon_2x1@Grid_1:1,1",
+    "place:cachuagian_1x3@Grid_2:1,0",
+    "place:khaycaycon_2x1@Grid_1:1,0",
+    "place:chauluoiho_1x2@Grid_2:2,1",
+    "place:chauotraqua_1x1@Grid_2:3,2",
+    "place:chauviolet_1x1@Grid_2:3,1",
+    "place:chaucomeo_1x1@Grid_2:2,0",
+    "place:binhphunsuong_1x1@Grid_2:3,0"
+  ]
+}

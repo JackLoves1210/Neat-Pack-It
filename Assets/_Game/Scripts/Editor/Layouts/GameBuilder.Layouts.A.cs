@@ -201,20 +201,10 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(-280f, -78f) },
             frontPx = new Vector2(-1f, 63f),
         },
-        // BG50_1 2048x1545: xe đẩy trà, mặt bàn x193-1626 y41-896 (tâm -114, 304). 2x2 | 2x2 | 1x1/1x1 xếp 5 cột, ô 260 px.
-        ["teabreak-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.2f),
-            cellPx = 260f,
-            cellSize = 1.1f,
-            grids =
-            {
-                ["Grid_1"] = new Vector2(-543f, 304f),
-                ["Grid_2"] = new Vector2(16f, 304f),
-                ["Grid_3"] = new Vector2(445f, 434f),
-                ["Grid_4"] = new Vector2(445f, 174f),
-            },
-        },
+        // bantrakhanren 1222x1014 (vẽ lại Ch1 2026-12-18, Level 94): bàn trà phủ khăn ren viền vàng, lòng 4x3 ô 240 px, Grid_1 (1, 36). Chân nến bạc + hộp mũ trang trí.
+        ["teabreak-b"] = new LayoutOverride { containerName = "bantrakhanren", frontName = "", containerCenter = new Vector2(0f, 2.1f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.15f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(1f, 36f) },
+            decor = { ["chandenbac"] = new Vector3(-390f, 640f, 1f), ["hopmu"] = new Vector3(390f, 630f, 1f) } },
         // khaygochaua 843x616: lòng ~692x480 (vân gỗ cắt mask, đo theo tường) -> 3x2 ô 228 px.
         ["teabreak-c"] = new LayoutOverride
         {
@@ -224,20 +214,10 @@ public static partial class GameBuilder
             grids = { ["Grid_1"] = new Vector2(0f, 18f) },
             frontPx = new Vector2(0f, 60f),
         },
-        // bangotrunghoa 1775x1336: khay 5 ngăn (1 dọc trái + 4 vuông). Grid_1 ngăn trên-giữa, Grid_4 ngăn dưới-phải (đoán theo thứ tự đọc), ô 215 px.
-        ["teabreak-d"] = new LayoutOverride
-        {
-            containerName = "bangotrunghoa",
-            containerCenter = new Vector2(0f, 2.3f),
-            cellPx = 215f,
-            cellSize = 1.05f,
-            grids =
-            {
-                ["Grid_1"] = new Vector2(-15.5f, 329f),
-                ["Grid_4"] = new Vector2(493f, -184f),
-            },
-            frontName = "",
-        },
+        // khaysonmai 1059x617 (vẽ lại Ch1 2026-12-18, Level 95): khay sơn mài đỏ hai ngăn 2x2 | 2x2, ô 240 px, Grid_1 (-251.5, 6.5), Grid_2 (251.5, 6.5). Đèn kéo quân + đĩa bưởi trang trí.
+        ["teabreak-d"] = new LayoutOverride { containerName = "khaysonmai", frontName = "", containerCenter = new Vector2(0f, 2.2f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.2f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-251.5f, 6.5f), ["Grid_2"] = new Vector2(251.5f, 6.5f) },
+            decor = { ["denkeoquan"] = new Vector3(-400f, 600f, 1f), ["diabuoi"] = new Vector3(400f, 570f, 1f) } },
         // Bag05 1662x1167 (bản 2 theo ảnh mẫu, 2026-12-16, Level 61): hộp bento đỏ 2 ngăn lót xà lách, mỗi ngăn 3x4 ô 240 px.
         // Grid_1 (-384, 18.5), Grid_2 (384, 18.5). Không có _top.
         ["lunchbox-a"] = new LayoutOverride

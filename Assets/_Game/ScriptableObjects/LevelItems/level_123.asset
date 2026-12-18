@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_123
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 180
   items:
   - defId: mayphacafe_2x2
-    sprite: {fileID: 21300000, guid: 09999b1028f2c3d4c98719279ea0eed3, type: 3}
+    sprite: {fileID: 21300000, guid: 81ed07b074cc401f8aef04de45ab49bc, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -71,6 +71,106 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: coccafecosua_1x1
     sprite: {fileID: 21300000, guid: d9d90bb918bcb2741b62a4d897dc356d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: amnuocnong_1x2
+    sprite: {fileID: 21300000, guid: 9bc54f39ca0443a99867fb07cf0517bb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diabanhquymatcha_2x1
+    sprite: {fileID: 21300000, guid: 5f0c5d4ce6404e1b9f1ef7e5c7690aa8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taypha_1x1
+    sprite: {fileID: 21300000, guid: 31c6b6e50dd24bc79230713cc3e2c8b2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: casua_1x1
+    sprite: {fileID: 21300000, guid: facc04c42bc24d66b010653885fcb7ef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chenchawan_1x1
+    sprite: {fileID: 21300000, guid: 010afe82a5894dd182e10b4a468936ee, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbotmatcha_1x1
+    sprite: {fileID: 21300000, guid: 60ee3658dec34c54880e081462e128ef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: choitrechasen_1x1
+    sprite: {fileID: 21300000, guid: e1c1309816dd4f7a836046c804674b28, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuitrahoanhai_1x1
+    sprite: {fileID: 21300000, guid: e7440f17a8ea4e4c8a2f7d464124138c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocthuytinhtrong_1x1
+    sprite: {fileID: 21300000, guid: 60f6f3f163fe41b1995c0dff92b03933, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huduong_1x1
+    sprite: {fileID: 21300000, guid: 3cfbe506391e466d8d0affab2fcc7eca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lohoanho_1x1
+    sprite: {fileID: 21300000, guid: b79622fd7aab4dd199d8882d9f25a67f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diamochi_1x1
+    sprite: {fileID: 21300000, guid: 2b7b8dafe7d7446098e5f3174998bc72, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tachespresso_1x1
+    sprite: {fileID: 21300000, guid: 6084d403966048fab750758374a99649, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: casuadanhbot_1x1
+    sprite: {fileID: 21300000, guid: 32d546a8b0ee4aed817d1b7956571d67, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cappuccino_1x1
+    sprite: {fileID: 21300000, guid: b36159523f7d47829c0c7b403d291d7e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chennuocnong_1x1
+    sprite: {fileID: 21300000, guid: e896fe79e3be4370b7a791d35042556f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chenmatcha_1x1
+    sprite: {fileID: 21300000, guid: c321a75257444762bc76a57663d9af17, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: matchadanhbot_1x1
+    sprite: {fileID: 21300000, guid: cf6538dc081948f695d269818bc3a97b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coccotuitra_1x1
+    sprite: {fileID: 21300000, guid: 5fd4b1fae4c7423cb46d9ced599046af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coctrahoanhai_1x1
+    sprite: {fileID: 21300000, guid: 1d542ee7b3d543dc8c330db76c7d3cf4, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

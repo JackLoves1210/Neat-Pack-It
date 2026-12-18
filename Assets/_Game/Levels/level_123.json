@@ -3,16 +3,13 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
+      "width": 4,
       "height": 2,
-      "inactive": [
-        "0,1",
-        "2,1"
-      ]
+      "inactive": []
     },
     {
       "id": "inventory",
-      "width": 4,
+      "width": 6,
       "height": 4,
       "inactive": []
     }
@@ -26,77 +23,140 @@
       "usableTimes": 0
     },
     {
-      "id": "batbotcafe_1x1",
+      "id": "amnuocnong_1x2",
       "width": 1,
-      "height": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "batbotmatcha_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "amnuoc_2x2",
+      "id": "diabanhquymatcha_2x1",
       "width": 2,
-      "height": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopsuaoatmilk_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cocthuytinh01_1x1",
+      "id": "taypha_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "maydanhcafecamtay_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "coccafe_1x1",
+      "id": "casua_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cocthuytinhconuoc_1x1",
+      "id": "chenchawan_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cocnuoccobotmatcha_1x1",
+      "id": "hopbotmatcha_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cocmatcha_1x1",
+      "id": "choitrechasen_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "coccafecosua_1x1",
+      "id": "tuitrahoanhai_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocthuytinhtrong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "huduong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lohoanho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diamochi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tachespresso_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "casuadanhbot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cappuccino_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chennuocnong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chenmatcha_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "matchadanhbot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coccotuitra_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coctrahoanhai_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
@@ -109,104 +169,184 @@
       "grid": "inventory",
       "x": 0,
       "y": 2,
+      "usableTimes": 2,
       "locked": true
     },
     {
-      "def": "batbotcafe_1x1",
+      "def": "amnuocnong_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "diabanhquymatcha_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "taypha_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "casua_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "chenchawan_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "hopbotmatcha_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "choitrechasen_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "tuitrahoanhai_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "cocthuytinhtrong_1x1",
       "grid": "inventory",
       "x": 2,
       "y": 1
     },
     {
-      "def": "batbotmatcha_1x1",
+      "def": "huduong_1x1",
       "grid": "inventory",
       "x": 3,
       "y": 1
     },
     {
-      "def": "amnuoc_2x2",
+      "def": "lohoanho_1x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 2
+      "x": 4,
+      "y": 1
     },
     {
-      "def": "hopsuaoatmilk_1x2",
+      "def": "diamochi_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "cocthuytinh01_1x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
-    },
-    {
-      "def": "maydanhcafecamtay_1x2",
-      "grid": "inventory",
-      "x": 1,
-      "y": 0
+      "x": 5,
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "batbotcafe_1x1",
+        "taypha_1x1",
         "mayphacafe_2x2"
       ],
       "outputs": [
-        "coccafe_1x1"
+        "tachespresso_1x1",
+        "mayphacafe_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "amnuoc_2x2",
-        "cocthuytinh01_1x1"
+        "casua_1x1",
+        "mayphacafe_2x2"
       ],
       "outputs": [
-        "cocthuytinhconuoc_1x1"
-      ],
-      "isBidirectional": true
-    },
-    {
-      "inputs": [
-        "batbotmatcha_1x1",
-        "cocthuytinhconuoc_1x1"
-      ],
-      "outputs": [
-        "cocnuoccobotmatcha_1x1"
-      ],
-      "isBidirectional": true
-    },
-    {
-      "inputs": [
-        "maydanhcafecamtay_1x2",
-        "cocnuoccobotmatcha_1x1"
-      ],
-      "outputs": [
-        "cocmatcha_1x1"
+        "casuadanhbot_1x1",
+        "mayphacafe_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "hopsuaoatmilk_1x2",
-        "coccafe_1x1"
+        "casuadanhbot_1x1",
+        "tachespresso_1x1"
       ],
       "outputs": [
-        "coccafecosua_1x1"
+        "cappuccino_1x1"
       ],
-      "isBidirectional": true
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "amnuocnong_1x2",
+        "chenchawan_1x1"
+      ],
+      "outputs": [
+        "chennuocnong_1x1",
+        "amnuocnong_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hopbotmatcha_1x1",
+        "chennuocnong_1x1"
+      ],
+      "outputs": [
+        "chenmatcha_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "choitrechasen_1x1",
+        "chenmatcha_1x1"
+      ],
+      "outputs": [
+        "matchadanhbot_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuitrahoanhai_1x1",
+        "cocthuytinhtrong_1x1"
+      ],
+      "outputs": [
+        "coccotuitra_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "amnuocnong_1x2",
+        "coccotuitra_1x1"
+      ],
+      "outputs": [
+        "coctrahoanhai_1x1",
+        "amnuocnong_1x2"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:batbotcafe_1x1>mayphacafe_2x2",
-    "combine:coccafe_1x1>hopsuaoatmilk_1x2",
-    "combine:amnuoc_2x2>cocthuytinh01_1x1",
-    "combine:batbotmatcha_1x1>cocthuytinhconuoc_1x1",
-    "combine:maydanhcafecamtay_1x2>cocnuoccobotmatcha_1x1",
-    "place:coccafecosua_1x1@Grid_1:1,1",
-    "place:cocmatcha_1x1@Grid_1:0,0"
+    "combine:amnuocnong_1x2>chenchawan_1x1",
+    "combine:taypha_1x1>mayphacafe_2x2",
+    "combine:casua_1x1>mayphacafe_2x2",
+    "combine:casuadanhbot_1x1>tachespresso_1x1",
+    "combine:hopbotmatcha_1x1>chennuocnong_1x1",
+    "combine:choitrechasen_1x1>chenmatcha_1x1",
+    "combine:tuitrahoanhai_1x1>cocthuytinhtrong_1x1",
+    "combine:amnuocnong_1x2>coccotuitra_1x1",
+    "place:diabanhquymatcha_2x1@Grid_1:0,1",
+    "place:cappuccino_1x1@Grid_1:2,1",
+    "place:matchadanhbot_1x1@Grid_1:3,1",
+    "place:coctrahoanhai_1x1@Grid_1:0,0",
+    "place:huduong_1x1@Grid_1:1,0",
+    "place:lohoanho_1x1@Grid_1:2,0",
+    "place:diamochi_1x1@Grid_1:3,0"
   ]
 }
