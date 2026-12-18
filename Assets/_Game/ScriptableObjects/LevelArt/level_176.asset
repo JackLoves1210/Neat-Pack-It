@@ -89,32 +89,32 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 056384db6c0b4bd4abb1c93fc1485653, type: 3}
   winDecorFixed:
   - sprite: {fileID: 21300000, guid: c42b00fc88dc42c5a346a7faf09df252, type: 3}
-    pos: {x: -0.5, y: 0.36}
-    width: 0.13
+    pos: {x: -0.522, y: 0.457}
+    width: 0.217
     rotation: 0
     front: 0
     order: 0
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: b1553e95d2d247f38429907bf485ae53, type: 3}
-    pos: {x: 0.5, y: 0.37}
-    width: 0.17
+    pos: {x: 0.456, y: 0.452}
+    width: 0.261
     rotation: 0
     front: 0
     order: 1
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: 0e97efc1c0a041e58b2250e407cffef1, type: 3}
-    pos: {x: 0.46, y: -0.4}
-    width: 0.2
+    pos: {x: 0.458, y: -0.485}
+    width: 0.319
     rotation: 0
     front: 1
     order: 0
     swing: 0
     hook: {x: 0.5, y: 0.95}
   - sprite: {fileID: 21300000, guid: c818128c9ff446279e0d64855622fc44, type: 3}
-    pos: {x: -0.47, y: -0.42}
-    width: 0.15
+    pos: {x: -0.47, y: -0.449}
+    width: 0.285
     rotation: 0
     front: 1
     order: 1

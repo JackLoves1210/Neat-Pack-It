@@ -176,6 +176,7 @@ MonoBehaviour:
   button: {fileID: 4200221612921988104}
   frame: {fileID: 7910079921465254803}
   thumb: {fileID: 4549734375800131334}
+  photoOutline: {fileID: 21300000, guid: 8033a7eb1237498ba634594224bc7567, type: 3}
   badge: {fileID: 1750930165564689427}
   numberText: {fileID: 1347595723415024887}
   titleText: {fileID: 2873940699071845234}
@@ -183,6 +184,8 @@ MonoBehaviour:
   currentFrameSprite: {fileID: 21300000, guid: 4c8ef54bd773c0140a0f285c6e74f5e2, type: 3}
   doneBadge: {fileID: 21300000, guid: 997e952e1f6c2a9469edcdc29832cb02, type: 3}
   playBadge: {fileID: 21300000, guid: 859b6b505ff6c9249b1669427d96bfc7, type: 3}
+  earnedStar: {fileID: 21300000, guid: 188ef6886fec4a05afcad1526c82ee19, type: 3}
+  emptyStar: {fileID: 21300000, guid: 3b76c5e660334b1097cc6d50cf9e68cb, type: 3}
   adLockBadge: {fileID: 21300000, guid: 94aeaeb2568401845a4e33528abfaf32, type: 3}
   defaultThumb: {fileID: 21300000, guid: ffef1d433dd5ddf4fb9523852d71b6f0, type: 3}
   mysteryThumb: {fileID: 21300000, guid: 66ef05d3c7fe9a64ea684e26d0301040, type: 3}
@@ -225,8 +228,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 106.5, y: -50.3}
-  m_SizeDelta: {x: 60, y: 60}
+  m_AnchoredPosition: {x: 119, y: -64}
+  m_SizeDelta: {x: 56, y: 56}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8165318860467855574
 CanvasRenderer:
@@ -333,7 +336,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e85039790371101429bf1a939eb19b20, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 59e93786d7744bcd9a742b6db9b247ff, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

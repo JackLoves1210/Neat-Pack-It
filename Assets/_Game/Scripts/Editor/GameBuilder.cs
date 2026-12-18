@@ -305,7 +305,7 @@ public static partial class GameBuilder
         PrefabUtility.InstantiatePrefab(managerPrefab, scene);
 
         var canvas = NewCanvas("LoadingCanvas", null, 100, true);
-        CoverImage(canvas.transform, "bg", ctx.homeBg);
+        CoverImage(canvas.transform, "bg", ctx.loadingBg);
 
         var safe = NewUI("SafeArea", canvas.transform);
         Stretch((RectTransform)safe.transform);
@@ -313,22 +313,22 @@ public static partial class GameBuilder
 
         ArtImage(safe.transform, "logo", ctx.logo, Center, new Vector2(0, 330), 0.95f);
 
-        var loadingLabel = AddTextAt(safe.transform, "loading-text", "Loading...", 76, ColLight, Center, new Vector2(0, -480),
+        var loadingLabel = AddTextAt(safe.transform, "loading-text", "Loading...", 62, ColLight, Center, new Vector2(0, -412),
             new Vector2(600, 90));
         if (ctx.outlineFont != null) loadingLabel.fontSharedMaterial = ctx.outlineFont;
-        var bar = ArtImage(safe.transform, "bar", ctx.loadingBarBg, Center, new Vector2(0, -580), 1f);
+        var bar = ArtImage(safe.transform, "bar", ctx.loadingBarBg, Center, new Vector2(0, -490), 1f);
+        var track = ArtImage(bar.transform, "empty-track", ctx.uiSliced, Center, Vector2.zero, 1f);
+        track.type = Image.Type.Sliced;
+        track.color = new Color32(241, 220, 187, 255);
+        track.rectTransform.sizeDelta = new Vector2(594, 33);
         var fill = ArtImage(bar.transform, "fill", ctx.loadingBarFill, Center, Vector2.zero, 1f);
         fill.type = Image.Type.Filled;
         fill.fillMethod = Image.FillMethod.Horizontal;
         fill.fillOrigin = (int)Image.OriginHorizontal.Left;
         fill.fillAmount = 0f;
 
-        var percent = AddTextAt(safe.transform, "percent", "0%", 48, ColText, Center, new Vector2(0, -660), new Vector2(400, 60),
-            TextAlignmentOptions.Center, FontStyles.Bold);
-
         var loading = canvas.AddComponent<Loading>();
         loading.fillImage = fill;
-        loading.percentText = percent;
 
         EditorSceneManager.SaveScene(scene, LoadingScenePath);
     }

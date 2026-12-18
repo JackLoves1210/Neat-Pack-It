@@ -60,7 +60,8 @@ public class HomeScreen : UICanvas
 
         bool end = lm.IsEndOfContent;
         playImage.sprite = end ? playLockedSprite : playSprite;
-        playLabel.text = end ? "Coming soon" : "Level " + (lm.ProgressIndex + 1);
+        if (end) playLabel.text = "Coming soon";
+        else playLabel.text = $"Play Level {progress + 1}";
     }
 
     void ShowChapter(int index)

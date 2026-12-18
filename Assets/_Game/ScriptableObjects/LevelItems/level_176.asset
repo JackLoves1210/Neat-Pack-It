@@ -13,12 +13,18 @@ MonoBehaviour:
   m_Name: level_176
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 180
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1.184
+  backgroundOffset: {x: 0, y: -0.86}
+  backgroundFollowCamera: 0
+  itemScale: 1.2
   items:
   - defId: khungnhatho_2x3
     sprite: {fileID: 21300000, guid: 049a43162ed84ec595ebf5e5cab2cc10, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.7}
   - defId: giolotvai_2x2
     sprite: {fileID: 21300000, guid: 652d61a9f4e24ce68bd7d05521df0bb3, type: 3}
     scale: 1
@@ -26,9 +32,9 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: mangcotrong_2x1
     sprite: {fileID: 21300000, guid: f0914c2dff9f44ac94d3295dc53f0011, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.2
+    scaleY: 1.2
+    offset: {x: 0, y: 0.1}
   - defId: bocokho_2x1
     sprite: {fileID: 21300000, guid: 96ba463b93f94f81bafd4c948b5af23d, type: 3}
     scale: 1
@@ -41,19 +47,19 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: maichuongtho_2x1
     sprite: {fileID: 21300000, guid: 0643c73b1378463db8b0a685d54a8a5a, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: thodoi_1x2
     sprite: {fileID: 21300000, guid: 3201969bd97748a288c51df890cb2391, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.5}
   - defId: chaucoluamach_1x2
     sprite: {fileID: 21300000, guid: 5713f9b3fec4456b882f0659253c05af, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.3}
   - defId: carot_1x1
     sprite: {fileID: 21300000, guid: a4da39d6af9d41c7846155d3ed612326, type: 3}
     scale: 1
@@ -72,8 +78,8 @@ MonoBehaviour:
   - defId: biententho_1x1
     sprite: {fileID: 21300000, guid: 3e39d2b78ab2468ea592f808e7221932, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 0.1}
   - defId: xalach_1x1
     sprite: {fileID: 21300000, guid: 565cec3772e144b1ab26ec89ab93b43c, type: 3}
     scale: 1
@@ -82,38 +88,38 @@ MonoBehaviour:
   - defId: diatrongtho_1x1
     sprite: {fileID: 21300000, guid: 48165fbc1a024c2295bf3a906f2eb9f2, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 0.12}
   - defId: batnuoctho_1x1
     sprite: {fileID: 21300000, guid: 920766c1618f445d88965b85b5d5d334, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 0.1}
   - defId: nhatho_2x3
     sprite: {fileID: 21300000, guid: c6c4ed5ffaf4488d82aec0a2c0f1aa7d, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.7}
   - defId: nhathocobien_2x3
     sprite: {fileID: 21300000, guid: 883870a27b5e4d8b8dba39465351be95, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.7}
   - defId: nhacothongu_2x3
     sprite: {fileID: 21300000, guid: 407dabcf30ba45228b0018365dfda588, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.7}
   - defId: mangdaycokho_2x1
     sprite: {fileID: 21300000, guid: 3f87b02a86254d6eb95bde8fe494452e, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.2
+    scaleY: 1.2
+    offset: {x: 0, y: 0.1}
   - defId: thogamcarot_1x2
     sprite: {fileID: 21300000, guid: 1ad127469fc94efdb1c703379a4fde08, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.5}
   - defId: giocothocon_2x2
     sprite: {fileID: 21300000, guid: a73292a4ac1b4ffa917f1f6f7b51104c, type: 3}
     scale: 1
@@ -126,6 +132,6 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: nhacothongunobien_2x3
     sprite: {fileID: 21300000, guid: 414222536af84a04b0375dff61b82186, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.7}

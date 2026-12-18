@@ -332,7 +332,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7095e51bc57915b49bf85c82af1b945b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f2de81e78a6159858bd60b04bfca146b, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -341,7 +341,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 3.3275461
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1845712920711808868
 GameObject:
   m_ObjectHideFlags: 0
@@ -793,7 +793,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 52ae0de032a622b498f94491ba33472c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d4e2c718760c56649e26618b96bf54ed, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -802,7 +802,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 3.328125
+  m_PixelsPerUnitMultiplier: 1
 --- !u!114 &8900039632911615977
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1125,7 +1125,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6494ef26c4b389d409939b6a1d9369d2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 24d56cf4ef1950408d211b4ecfb7ff66, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1

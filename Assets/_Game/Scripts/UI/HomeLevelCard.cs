@@ -14,6 +14,7 @@ public class HomeLevelCard : MonoBehaviour
     public Button button;
     public Image frame;
     public Image thumb;
+    public Sprite photoOutline;
     public Image badge;
     public TMP_Text numberText;
     public TMP_Text titleText;
@@ -22,6 +23,8 @@ public class HomeLevelCard : MonoBehaviour
     public Sprite frameSprite;
     public Sprite currentFrameSprite;
     public Sprite doneBadge;
+    public Sprite earnedStar;
+    public Sprite emptyStar;
     public Sprite playBadge;
     public Sprite adLockBadge;
     [Tooltip("Ảnh khi level chưa có thumbnail riêng")]
@@ -39,11 +42,53 @@ public class HomeLevelCard : MonoBehaviour
     [Tooltip("Viết hoa tên level")]
     public bool uppercaseTitle = true;
 
+    public const float BadgeSize = 56f;
+    const float StarSpacing = 39f;
+
     int levelIndex;
+    AspectRatioFitter thumbFit;
+    Image[] stars;
+    Vector2 titlePosition;
+    Vector2 titleSize;
 
     void Awake()
     {
         button.onClick.AddListener(OnClick);
+        thumbFit = thumb.gameObject.AddComponent<AspectRatioFitter>();
+        thumbFit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        if (photoOutline != null)
+        {
+            var window = (RectTransform)thumb.transform.parent;
+            var go = new GameObject("photo-outline", typeof(RectTransform), typeof(Image));
+            var rect = (RectTransform)go.transform;
+            rect.SetParent(window.parent, false);
+            rect.SetSiblingIndex(window.GetSiblingIndex() + 1);
+            rect.anchorMin = window.anchorMin;
+            rect.anchorMax = window.anchorMax;
+            rect.pivot = window.pivot;
+            rect.sizeDelta = window.sizeDelta;
+            rect.anchoredPosition = window.anchoredPosition;
+            var outline = go.GetComponent<Image>();
+            outline.sprite = photoOutline;
+            outline.raycastTarget = false;
+        }
+        titlePosition = titleText.rectTransform.anchoredPosition;
+        titleSize = titleText.rectTransform.sizeDelta;
+        if (earnedStar == null || emptyStar == null) return;
+
+        stars = new Image[LevelClock.MaxStars];
+        for (int i = 0; i < stars.Length; i++)
+        {
+            var go = new GameObject($"rating-star-{i + 1}", typeof(RectTransform), typeof(Image));
+            var rect = (RectTransform)go.transform;
+            rect.SetParent(transform, false);
+            rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0.5f);
+            rect.anchoredPosition = new Vector2((i - (stars.Length - 1) * 0.5f) * StarSpacing, -151f);
+            stars[i] = go.GetComponent<Image>();
+            stars[i].preserveAspect = true;
+            stars[i].raycastTarget = false;
+            go.SetActive(false);
+        }
     }
 
     /// <param name="index">Vị trí chơi của level; âm = chapter không có level ở ô này -> ẩn thẻ.</param>
@@ -56,7 +101,8 @@ public class HomeLevelCard : MonoBehaviour
         if (!exists) return;
 
         bool unlocked = EarlyUnlock.IsOpen(index);   // mở theo tiến trình hoặc đã mở sớm bằng quảng cáo
-        bool done = lm.GetStars(index) > 0;
+        int rating = lm.GetStars(index);
+        bool done = rating > 0;
 
         bool current = unlocked && !done;
         frame.sprite = current ? currentFrameSprite : frameSprite;
@@ -73,10 +119,34 @@ public class HomeLevelCard : MonoBehaviour
         // Level chưa mở: giấu ảnh và tên thật sau ảnh che bí ẩn (không có ảnh che thì tô xám ảnh level như cũ).
         bool mystery = !unlocked && mysteryThumb != null;
         thumb.sprite = mystery ? mysteryThumb : levelThumb;
+        if (thumb.sprite != null)
+            thumbFit.aspectRatio = thumb.sprite.rect.width / Mathf.Max(1f, thumb.sprite.rect.height);
+        ShowRating(rating);
         thumb.material = unlocked || (mystery && !mysteryGray) ? null : grayMaterial;
         badge.sprite = done ? doneBadge : unlocked ? playBadge : adLockBadge;
+        badge.preserveAspect = true;
+        badge.SetNativeSize();
+        badge.rectTransform.localScale = Vector3.one;
         numberText.text = (index + 1).ToString();
         titleText.text = mystery ? mysteryTitle : (uppercaseTitle ? lm.GetInfo(index).title.ToUpperInvariant() : lm.GetInfo(index).title);
+    }
+
+    void ShowRating(int rating)
+    {
+        if (stars == null) return;
+        bool show = rating > 0;
+        var title = titleText.rectTransform;
+        title.anchoredPosition = titlePosition + Vector2.up * (show ? 13f : 0f);
+        title.sizeDelta = new Vector2(titleSize.x, show ? 63f : titleSize.y);
+        for (int i = 0; i < stars.Length; i++)
+        {
+            var star = stars[i];
+            star.gameObject.SetActive(show);
+            star.sprite = i < rating ? earnedStar : emptyStar;
+            star.SetNativeSize();
+            star.rectTransform.localScale = Vector3.one;
+            star.color = i < rating ? new Color32(255, 207, 150, 255) : new Color32(255, 246, 232, 165);
+        }
     }
 
     void OnClick()

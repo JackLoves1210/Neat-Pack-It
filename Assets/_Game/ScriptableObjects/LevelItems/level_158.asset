@@ -13,89 +13,94 @@ MonoBehaviour:
   m_Name: level_158
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 150
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1.254
+  backgroundOffset: {x: 0, y: -0.77}
+  itemScale: 1
   items:
   - defId: conmeongu_2x1
     sprite: {fileID: 21300000, guid: dbf512b02e5c96e47bec8bc01e871716, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: giuongdemchomeo_2x2
     sprite: {fileID: 21300000, guid: 673d2179632d4da449f02e638a9686b0, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: ghesofacomeo_3x2
     sprite: {fileID: 21300000, guid: cd61174d9406e9f47bdfc4f45088cd36, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: conmeodoi_1x2
     sprite: {fileID: 21300000, guid: 0ac15074fbdd402488bf299313eda48b, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: khaydoanchomeotrong_1x1
     sprite: {fileID: 21300000, guid: b5b0f8572d7b4334396b8b7d24e58e7c, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: tuidoanchomeo_1x1
     sprite: {fileID: 21300000, guid: c1a407f2bc87fdb48b8f4fac2fb06f27, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: conmeobeocuontron_2x2
     sprite: {fileID: 21300000, guid: ea4465d9101aeb149839007c7d0874e8, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: cuonlen_1x1
     sprite: {fileID: 21300000, guid: 1602b735edf825145a85c0d5fd24214a, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: giuongdemmeongu_2x2
     sprite: {fileID: 21300000, guid: 2760a0edcd46c9440b10d32f68c05217, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: khaydoanday_1x1
     sprite: {fileID: 21300000, guid: be2cc00088594b6dbaa41eb7116ee058, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: conmeoan_1x2
     sprite: {fileID: 21300000, guid: 3fa9a0e8c7fdc7e4d94233e58fba3a45, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.1}
   - defId: conmeocuonlen_2x2
     sprite: {fileID: 21300000, guid: a1320859536d87d4b95f0b4dbe7f2577, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: ghesofatrong_3x2
     sprite: {fileID: 21300000, guid: 093295b380bb4e7a946d0afd704130c0, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.05}
   - defId: conmeotamthe_2x1
     sprite: {fileID: 21300000, guid: b92aaf5a8b7c4390accc8074e474d44a, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.1
+    scaleY: 1.1
     offset: {x: 0, y: 0}
   - defId: trucaomong_1x2
     sprite: {fileID: 21300000, guid: b25c1b44265b432084f533df7b6ff37d, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.2
+    offset: {x: 0, y: 0.35}
   - defId: bongdochoi_1x1
     sprite: {fileID: 21300000, guid: 5aa1c8d4e64247bbb2201f5d4b73328d, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.05
+    scaleY: 1.05
+    offset: {x: 0, y: 0.03}
   - defId: cadochoi_1x1
     sprite: {fileID: 21300000, guid: 4f4c53441ce34a69af6bf94acb1157e5, type: 3}
-    scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scale: 1.1
+    scaleY: 1.1
+    offset: {x: 0, y: 0.2}

@@ -1,41 +1,9 @@
 {
- "_note": "Trang trí gắn quanh bàn grooming lúc thắng (L177, ChatGPT vẽ, 2026-12-15). Gốc = tâm bancatlong.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau bàn; order lớn vẽ trên. Xe đẩy dụng cụ, chậu sen đá sau bàn; bong bóng, thảm cuộn trước.",
- "items": [
-  {
-   "sprite": "decor_toolcart",
-   "x": -0.47,
-   "y": 0.32,
-   "width": 0.16,
-   "rotation": 0,
-   "front": false,
-   "order": 0
-  },
-  {
-   "sprite": "decor_succulent",
-   "x": 0.49,
-   "y": 0.33,
-   "width": 0.12,
-   "rotation": 0,
-   "front": false,
-   "order": 1
-  },
-  {
-   "sprite": "decor_bubbles",
-   "x": 0.47,
-   "y": -0.05,
-   "width": 0.12,
-   "rotation": 0,
-   "front": true,
-   "order": 0
-  },
-  {
-   "sprite": "decor_bathmat",
-   "x": -0.42,
-   "y": -0.39,
-   "width": 0.2,
-   "rotation": -6,
-   "front": true,
-   "order": 1
-  }
- ]
+  "_note": "Trang trí gắn quanh bàn grooming lúc thắng (L177, ChatGPT vẽ, 2026-12-15). Gốc = tâm bancatlong.png, x/y/width theo bề ngang trọn sprite đó, y lên; rotation độ, dương = ngược chiều kim đồng hồ; front=false nằm sau bàn; order lớn vẽ trên. Xe đẩy dụng cụ, chậu sen đá sau bàn; bong bóng, thảm cuộn trước.",
+  "items": [
+    {"sprite": "decor_toolcart", "x": -0.472, "y": 0.41, "width": 0.191, "rotation": 0, "front": false, "order": 0},
+    {"sprite": "decor_succulent", "x": 0.476, "y": -0.378, "width": 0.168, "rotation": 0, "front": true, "order": 20},
+    {"sprite": "decor_bubbles", "x": 0.443, "y": 0.34, "width": 0.151, "rotation": 0, "front": true, "order": 0},
+    {"sprite": "decor_bathmat", "x": -0.42, "y": -0.39, "width": 0.283, "rotation": -6, "front": true, "order": 1}
+  ]
 }

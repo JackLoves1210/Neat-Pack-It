@@ -141,7 +141,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6de8752546627bb41a16e9c3616c0ab4, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e1166d49c7644c94a92f863ec0d354e4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -414,7 +414,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 475, y: 50}
+  m_AnchoredPosition: {x: 459, y: 50}
   m_SizeDelta: {x: 78.47953, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &542108848576202920
@@ -440,7 +440,7 @@ MonoBehaviour:
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_RaycastPadding: {x: -12, y: -10, z: -12, w: -10}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
@@ -1356,8 +1356,8 @@ MonoBehaviour:
   btnPlay: {fileID: 1116773055384572207}
   playImage: {fileID: 8451680139309225446}
   playLabel: {fileID: 3454783798218195991}
-  playSprite: {fileID: 21300000, guid: bc37c22a4b5c71c4aa7f5269164d1f3f, type: 3}
-  playLockedSprite: {fileID: 21300000, guid: fe8e8db88426d204f94fd32b60ea09f8, type: 3}
+  playSprite: {fileID: 21300000, guid: c642a2b2982b4f8ea5da2b9c0f3c1acb, type: 3}
+  playLockedSprite: {fileID: 21300000, guid: 4e821b93b46e4ff09d478ff81d1f2860, type: 3}
   btnSetting: {fileID: 301746782215917028}
   btnSticker: {fileID: 3212530057510730428}
   decorSlots:
@@ -1596,7 +1596,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -475, y: 50}
+  m_AnchoredPosition: {x: -459, y: 50}
   m_SizeDelta: {x: 77.83626, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7845428420716401226
@@ -1622,7 +1622,7 @@ MonoBehaviour:
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_RaycastPadding: {x: -12, y: -10, z: -12, w: -10}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
@@ -1822,8 +1822,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 80, y: -770}
-  m_SizeDelta: {x: 400, y: 130}
+  m_AnchoredPosition: {x: 112, y: -770}
+  m_SizeDelta: {x: 460, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5751472164839318398
 CanvasRenderer:
@@ -1853,7 +1853,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc37c22a4b5c71c4aa7f5269164d1f3f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c642a2b2982b4f8ea5da2b9c0f3c1acb, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2224,11 +2224,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_text
-      value: Level 1
+      value: Play Level 1
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSize
-      value: 80
+      value: 62
+      objectReference: {fileID: 0}
+    - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
+      propertyPath: m_margin.x
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
+      propertyPath: m_margin.z
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontColor.b
@@ -2244,15 +2252,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSizeMax
-      value: 80
+      value: 62
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSizeMin
-      value: 60
+      value: 43
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_fontSizeBase
-      value: 80
+      value: 62
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_TextWrappingMode
@@ -2260,7 +2268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_characterSpacing
-      value: -8.6
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 2544431761019074484, guid: 2947d8f05741d35429fa617e158162a6, type: 3}
       propertyPath: m_enableAutoSizing

@@ -189,8 +189,7 @@ public static partial class GameBuilder
     static readonly Vector2 CardWindowCenterPx = new Vector2(0, 43.5f);   // lệch so với tâm thẻ (lên trên)
     // Chỉnh tay trên prefab (đã đưa vào code): ô ảnh và huy hiệu, toạ độ trong thẻ.
     static readonly Vector2 CardThumbPos = new Vector2(0f, 36f), CardThumbSize = new Vector2(250f, 205f);
-    static readonly Vector2 CardBadgePos = new Vector2(106.5f, -50.3f);
-    const float CardBadgeSize = 60f;
+    static readonly Vector2 CardBadgePos = new Vector2(119f, -64f);
     const string HomeArt = "10_Trang_chu_Home/9_home_moi/";
     const string HomeChapterDir = "10_Trang_chu_Home/8_chapter";
 
@@ -233,7 +232,7 @@ public static partial class GameBuilder
         ui.btnSetting = ArtButton(safe, "btn-setting", gear, TopRight, new Vector2(-95, -75), Fit(gear, 110f), ctx, null, out _);
 
         // Ruy băng tên chapter (ruy băng trống + TMP)
-        var ribbonSpr = Art(WinArt + "win_header_blank.png", null);
+        var ribbonSpr = UI(ctx, HomeArt + "home_chapter_ribbon.png");
         var ribbon = ArtImage(safe, "chapter-ribbon", ribbonSpr, Center, new Vector2(0f, 706f), Fit(ribbonSpr, 790f));
         ui.chapterText = Txt(ribbon.transform, "chapter", "Chapter 1 · Travel", 72, ColText, new Vector2(0, 38), new Vector2(560, 90));
         ui.chapterText.enableAutoSizing = true;
@@ -288,27 +287,31 @@ public static partial class GameBuilder
         // Mũi tên lật trang ở mép trang
         var arrowL = UI(ctx, HomeArt + "home_arrow_left.png");
         var arrowR = UI(ctx, HomeArt + "home_arrow_right.png");
-        ui.btnPrev = ArtButton(safe, "btn-prev", arrowL, Center, P(65, 910), 110f / arrowL.rect.height, ctx, null, out _);
-        ui.btnNext = ArtButton(safe, "btn-next", arrowR, Center, P(1015, 910), 110f / arrowR.rect.height, ctx, null, out _);
+        ui.btnPrev = ArtButton(safe, "btn-prev", arrowL, Center, P(81, 910), 110f / arrowL.rect.height, ctx, null, out _);
+        ui.btnNext = ArtButton(safe, "btn-next", arrowR, Center, P(999, 910), 110f / arrowR.rect.height, ctx, null, out _);
+        var arrowHitPadding = new Vector4(-12f, -10f, -12f, -10f);
+        ui.btnPrev.targetGraphic.raycastPadding = arrowHitPadding;
+        ui.btnNext.targetGraphic.raycastPadding = arrowHitPadding;
 
         // Dưới: Sticker Book + Play (thân xanh lá 9-slice + tam giác play + "Level N")
         var sticker = UI(ctx, HomeArt + "home_btn_sticker.png");
         ui.btnSticker = ArtButton(safe, "btn-sticker", sticker, Center, P(320, 1730), Fit(sticker, 150f), ctx, null, out _);
-        var green = UI(ctx, SettingArt + "set_btn_green.png");
+        var green = UI(ctx, HomeArt + "home_play_green.png");
         // Chỉ chữ "Level N" giữa nút (không icon), màu xanh ô liu đậm, chữ đậm khít.
-        ui.btnPlay = PillButton(safe, "btn-play", green, null, "Level 1", P(620, 1730), ctx,
-            400f, 130f, fontSize: 80f, iconH: 0.5f);
+        ui.btnPlay = PillButton(safe, "btn-play", green, null, "Play Level 1", P(652, 1730), ctx,
+            460f, 130f, fontSize: 62f, iconH: 0.5f);
         ui.playLabel = ui.btnPlay.transform.Find("label").GetComponent<TMP_Text>();
         Stretch(ui.playLabel.rectTransform);
         ui.playLabel.color = new Color(0.3529412f, 0.4156863f, 0.10196079f, 1f);
         ui.playLabel.fontStyle = FontStyles.Bold;
         ui.playLabel.enableAutoSizing = true;
-        ui.playLabel.fontSizeMin = 60;
-        ui.playLabel.fontSizeMax = 80;
-        ui.playLabel.characterSpacing = -8.6f;
+        ui.playLabel.fontSizeMin = 43;
+        ui.playLabel.fontSizeMax = 62;
+        ui.playLabel.characterSpacing = -2f;
+        ui.playLabel.margin = new Vector4(30f, 0f, 30f, 0f);
         ui.playImage = (Image)ui.btnPlay.targetGraphic;
         ui.playSprite = green;
-        ui.playLockedSprite = UI(ctx, SettingArt + "set_btn_yellow.png");
+        ui.playLockedSprite = UI(ctx, HomeArt + "home_play_yellow.png");
 
         SavePrefab(ui.gameObject, UICanvasDir + "/HomeScreen.prefab");
     }
@@ -377,6 +380,8 @@ public static partial class GameBuilder
         card.currentFrameSprite = currentSpr;
         card.currentFrameScale = new Vector2(currentSpr.rect.width / cardSpr.rect.width, currentSpr.rect.height / cardSpr.rect.height);
         card.doneBadge = UI(ctx, HomeArt + "home_badge_check.png");
+        card.earnedStar = UI(ctx, HomeArt + "home_rating_star_on.png");
+        card.emptyStar = UI(ctx, HomeArt + "home_rating_star_off.png");
         card.playBadge = UI(ctx, HomeArt + "home_badge_play.png");
         card.adLockBadge = UI(ctx, HomeArt + "home_badge_lock.png");
         card.defaultThumb = ctx.thumbDefault;
@@ -395,13 +400,14 @@ public static partial class GameBuilder
         // Ảnh level đặt lên ô ảnh be (bo góc bằng photo_mask)
         var window = NewUI("thumb-mask", root.transform);
         Place(window, Center, Center, CardThumbPos, CardThumbSize);
-        AddImage(window, Art(WinArt + "photo_mask.png", null), Color.white, false).raycastTarget = false;
+        AddImage(window, UI(ctx, HomeArt + "home_photo_mask.png"), Color.white, false).raycastTarget = false;
         window.AddComponent<Mask>().showMaskGraphic = false;
         var thumbGo = NewUI("thumb", window.transform);
         Stretch((RectTransform)thumbGo.transform);
         card.thumb = AddImage(thumbGo, ctx.thumbDefault, Color.white, false);
         card.thumb.raycastTarget = false;
         card.thumb.preserveAspect = false;
+        card.photoOutline = UI(ctx, "10_Trang_chu_Home/9_home_moi/home_photo_outline.png");
 
         // Ô số góc trên-trái (~95)
         var numSpr = UI(ctx, HomeArt + "home_card_numtag.png");
@@ -411,7 +417,7 @@ public static partial class GameBuilder
 
         // Huy hiệu góc dưới-phải ô ảnh (~85)
         var badgeGo = NewUI("badge", root.transform);
-        Place(badgeGo, Center, Center, CardBadgePos, Vector2.one * CardBadgeSize);
+        Place(badgeGo, Center, Center, CardBadgePos, Vector2.one * HomeLevelCard.BadgeSize);
         card.badge = AddImage(badgeGo, card.playBadge, Color.white, false);
         card.badge.raycastTarget = false;
         card.badge.preserveAspect = true;
@@ -458,14 +464,14 @@ public static partial class GameBuilder
         ui.btnPause = ArtButton(top.transform, "btn-pause", pauseSpr, TopLeft, L(80, 90), 110f / pauseSpr.rect.height, ctx, null, out _);
 
         // Thanh thời gian: x 165..875, tâm y 100, cao 64. Khung + dải xanh đều 9-slice (bo tròn hai đầu).
-        var frameSpr = UI(ctx, hud + "hud_bar_frame.png");
-        var fillSpr = UI(ctx, hud + "hud_bar_fill.png");
+        var frameSpr = UI(ctx, hud + "hud_bar_frame_native.png");
+        var fillSpr = UI(ctx, hud + "hud_bar_fill_native.png");
         const float barW = 600f, barH = 64f;
         var bar = NewUI("timebar", top.transform);
         Place(bar, TopCenter, TopCenter, C(510, 100), new Vector2(barW, barH));
         var frameImg = AddImage(bar, frameSpr, Color.white, false);
         frameImg.type = Image.Type.Sliced;
-        frameImg.pixelsPerUnitMultiplier = frameSpr.rect.height / barH;
+        frameImg.pixelsPerUnitMultiplier = 1f;
         frameImg.raycastTarget = false;
         // Dải xanh nằm trong rãnh (rãnh ~ 54% bề cao khung, lệch trái/phải ~ 5% bề cao)
         float fillH = barH * 0.54f, inset = barH * 0.2f;
@@ -478,7 +484,7 @@ public static partial class GameBuilder
         fillRt.sizeDelta = new Vector2(barW - inset * 2f, fillH);
         var fillImg = AddImage(fillGo, fillSpr, Color.white, false);
         fillImg.type = Image.Type.Sliced;
-        fillImg.pixelsPerUnitMultiplier = fillSpr.rect.height / fillH;
+        fillImg.pixelsPerUnitMultiplier = 1f;
         fillImg.raycastTarget = false;
         ui.timeFill = fillImg;
 
@@ -513,7 +519,7 @@ public static partial class GameBuilder
         ui.timeText = AddTextAt(timer.transform, "time", "3:00", 42, ColText, Center, new Vector2(-ts.x * 0.02f, -ts.y * 0.07f),
             new Vector2(ts.x * 0.7f, ts.y * 0.4f), TextAlignmentOptions.Center, FontStyles.Bold);
         var adSpr = UI(ctx, hud + "hud_badge_ad.png");
-        AdBadge(timer.transform, adSpr, ts.x);
+        AdBadge(timer.transform, UI(ctx, hud + "hud_timer_badge_ad.png"), ts.x);
 
         // Tên level (thay cho "Level N"): giữa màn, y 180
         ui.levelText = null;
