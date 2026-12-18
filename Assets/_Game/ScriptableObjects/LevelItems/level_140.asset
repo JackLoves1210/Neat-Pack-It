@@ -99,3 +99,53 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: quagac_2x2
+    sprite: {fileID: 21300000, guid: 83fae64c71b04754b844ee93096b70c5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lachuoi_2x2
+    sprite: {fileID: 21300000, guid: e730513ad60edf141850ccafcbd22234, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batnguyenlieunem_2x2
+    sprite: {fileID: 21300000, guid: a29189d161b0bbe41b77aec1665c70cd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaylanem_2x2
+    sprite: {fileID: 21300000, guid: 2e8c78f0adf6fc046b4fae2900d9afd8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: noihap_2x2
+    sprite: {fileID: 21300000, guid: bbc52c72fdba62f4092e1d99c8956657, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: noihaplachuoi_2x2
+    sprite: {fileID: 21300000, guid: 39795a713422bf444ae35bf47d1b523a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batthitgac_2x2
+    sprite: {fileID: 21300000, guid: f9d43d09820a6f043b69ba2bf4784653, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batxoitrongac_2x2
+    sprite: {fileID: 21300000, guid: d8c63ad82dd004f41a3eb77cd0b93523, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caplachuoi_2x2
+    sprite: {fileID: 21300000, guid: 46c748f7f55ac4d4c914078ec05cbbb6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lachuoidacat_2x2
+    sprite: {fileID: 21300000, guid: 58bdb5f7682b642468860a6195dfcc21, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

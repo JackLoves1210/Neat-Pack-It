@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: df8aef9f52a012d4e935257594ab96fb, type: 2}
   stageId: eventbox-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 7035e0057e09ea44fbd7190b7e391832, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: bfc3facb5c11d1e4f92ae2752edf245a, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: -2.85, y: 0.22125006}
     sortingOrder: -45
     scale: 0.8
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.1
   cellGap: 0.04
   grids:
@@ -41,8 +44,6 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 4167f3b161888f14ea477854e10783f5, type: 3}
   - defId: napbingo_2x2
     sprite: {fileID: 21300000, guid: d86dcb30d08491644a15275f677ade2d, type: 3}
-  - defId: nenthom_1x1
-    sprite: {fileID: 21300000, guid: 7da9687b6936bf54aadf4a66795a5f53, type: 3}
   - defId: mottuikeocandycorn_1x1
     sprite: {fileID: 21300000, guid: c1c8139297592d943bfdd4aed565af63, type: 3}
   - defId: 2caykeomuteyeball_1x2
@@ -71,6 +72,16 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 314582c4b496ee647a696ceb1d369f15, type: 3}
   - defId: khanhalloweenmauvangcamdagap_2x2
     sprite: {fileID: 21300000, guid: 9a38826b24e8a2445834668710601389, type: 3}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 3a1eb868a7c460247b437d62a0feeb22, type: 3}
+  - defId: bingo_3x3
+    sprite: {fileID: 21300000, guid: 0a42280d40a878c48858471ba9749437, type: 3}
+  - defId: macamkeo_2x2
+    sprite: {fileID: 21300000, guid: 00c9bfc26465c6e428c287700b49f3dd, type: 3}
+  - defId: macamvong_2x2
+    sprite: {fileID: 21300000, guid: b5e253db85b851a4bbb0fa84dc2ed5d1, type: 3}
+  - defId: macamkeovavong_2x2
+    sprite: {fileID: 21300000, guid: eee261cf0dd761f4bafd91fe9038407d, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: d15f31fbf0be5a3439513b1f4bd628bd, type: 3}
@@ -83,6 +94,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7ce3ef0886ac1c847ba6a5bf13f71166, type: 3}
   - {fileID: 21300000, guid: 1ddab198da926134abdb0b1a401b553f, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}
