@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_191
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
+  items:
+  - defId: bangdinh_1x1
+    sprite: {fileID: 21300000, guid: c82da112451efea4aa97d37ad324a812, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caybua_2x2
+    sprite: {fileID: 21300000, guid: 4b29a2c1e60930c49b3d2a9830a971ca, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caykim_1x2
+    sprite: {fileID: 21300000, guid: 81765e7d3c8808a4e9923422e469bfdc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: colenho_1x2
+    sprite: {fileID: 21300000, guid: b81d66a18e809bc4d8c3e6b06433c8cd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cole_2x2
+    sprite: {fileID: 21300000, guid: e4ba56c2b02c254428378047c2693363, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dongbulong_1x1
+    sprite: {fileID: 21300000, guid: 1d9fc207b71a07745bb681a8f4f722b5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaychuabulong_2x2
+    sprite: {fileID: 21300000, guid: 291e02c370b2e4f4f904ce778674c5e2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoandien_2x2
+    sprite: {fileID: 21300000, guid: 0ab910eeb76d73640a270f8e362282a7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pinkkhoandien_2x1
+    sprite: {fileID: 21300000, guid: bddac05bf69887048b24a87fc9401d6f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuavitdet_2x1
+    sprite: {fileID: 21300000, guid: 0f9a665de32f26842856bf9bc8be52c3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuavitnhon_2x1
+    sprite: {fileID: 21300000, guid: 02ddbffe37e99f24ba9e8f7ca73845fe, type: 3}
+    scale: 1
+    scaleY: 1
+    offset: {x: 0, y: 3.582}
+  - defId: coledoi_2x2
+    sprite: {fileID: 21300000, guid: 796de04ca888f2b4db5455a98add2342, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaychuabulongdafull_2x2
+    sprite: {fileID: 21300000, guid: 79f7452ad87836c4eb3e0f975902b028, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoandiendalappin_2x2
+    sprite: {fileID: 21300000, guid: 49cedbc349124474f9dd075983005c04, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

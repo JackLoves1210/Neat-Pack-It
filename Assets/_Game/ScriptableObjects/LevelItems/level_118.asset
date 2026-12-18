@@ -46,8 +46,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: 909f490385fb15d468b35109b410433e, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 0.9
+    scaleY: 0.9
     offset: {x: 0, y: 0}
   - defId: nhieuchuoicat_1x2
     sprite: {fileID: 21300000, guid: 5e46b98bfc0b98a4f9846e3db86d8ad3, type: 3}
@@ -101,6 +101,76 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: toyenmachhoanthien_3x3
     sprite: {fileID: 21300000, guid: 84ab5d7a84adf61468ae0bca28fa147d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlon_3x2
+    sprite: {fileID: 21300000, guid: 441012791a16a85448351aef3dd07f80, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: tuihat_2x2
+    sprite: {fileID: 21300000, guid: 652080f376cf8534e95d3ac13b3b6dfc, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: losuachua_2x2
+    sprite: {fileID: 21300000, guid: 0a3738000a385f74b91d7ccbd4f3350e, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: chuoi_1x2
+    sprite: {fileID: 21300000, guid: 0d9820add1925674ba540e966f4619f2, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: dauchuacat_1x1
+    sprite: {fileID: 21300000, guid: e0b075280748ba544be7d1af64248137, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: batlonhat_3x2
+    sprite: {fileID: 21300000, guid: 62f59c363c610704e9460f4a4d40f24b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlonsuachua_3x2
+    sprite: {fileID: 21300000, guid: 7874412451e9f464e94508b3115bb948, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlonsuachuahatvachuoi_3x2
+    sprite: {fileID: 21300000, guid: 8181989798178684e9f3fc6faeca62f5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlonsuachuahatvadau_3x2
+    sprite: {fileID: 21300000, guid: 53c6e277bd5e7274094bc30722ac80ad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlonsuachuavahat_3x2
+    sprite: {fileID: 21300000, guid: b4be6ee7d2245b243b9f2a489d87752d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daudacat_1x1
+    sprite: {fileID: 21300000, guid: def57c3ac8a9efc48929de6cbb48a8a0, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: diachuoi_1x1
+    sprite: {fileID: 21300000, guid: b7d3d586f17cea44e9efcb0f086b7c52, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: batlonsuachuahatdauchuoi_3x2
+    sprite: {fileID: 21300000, guid: bac27ab8f26dc704b9b00bf459844027, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daongandung1lan_1x2
+    sprite: {fileID: 21300000, guid: 3dcf43deefc49ce4fa3db6f2b352c625, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

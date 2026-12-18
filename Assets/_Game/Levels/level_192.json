@@ -1,0 +1,337 @@
+{
+  "stageId": "jobskit-f",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 2,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_4",
+      "width": 2,
+      "height": 2,
+      "inactive": [
+        "0,0",
+        "1,0"
+      ]
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 5,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "bangdinh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "bomhoi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "chupflash_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "debi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "flashchualappin_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "hopthenho_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "khanlau_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "khung3chan_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": []
+    },
+    {
+      "id": "mayanh_2x2",
+      "width": 3,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "napongfilter_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "ongfilter_2x1",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "phuibui_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "pinaa_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "pinmayanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "thenho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "flashdanappin_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "ongfilterdadaynap_2x1",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "flashdachup_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "hopthenhodong_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "khung3chandalapde_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": []
+    },
+    {
+      "id": "mayanhdalapfilter_2x2",
+      "width": 3,
+      "height": 2,
+      "cells": []
+    }
+  ],
+  "blocks": [
+    {
+      "def": "bangdinh_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "bomhoi_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    },
+    {
+      "def": "chupflash_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "debi_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "flashchualappin_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "hopthenho_2x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "khanlau_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "khung3chan_1x3",
+      "grid": "inventory",
+      "x": 6,
+      "y": 0
+    },
+    {
+      "def": "mayanh_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "napongfilter_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "def": "ongfilter_2x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "phuibui_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "def": "pinaa_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "pinmayanh_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 0
+    },
+    {
+      "def": "thenho_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "napongfilter_1x1",
+        "ongfilter_2x1"
+      ],
+      "outputs": [
+        "ongfilterdadaynap_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "debi_1x1",
+        "khung3chan_1x3"
+      ],
+      "outputs": [
+        "khung3chandalapde_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "ongfilterdadaynap_2x1",
+        "mayanh_2x2"
+      ],
+      "outputs": [
+        "mayanhdalapfilter_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "pinaa_1x1",
+        "flashchualappin_1x2"
+      ],
+      "outputs": [
+        "flashdanappin_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "chupflash_1x1",
+        "flashdanappin_1x2"
+      ],
+      "outputs": [
+        "flashdachup_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thenho_1x1",
+        "hopthenho_2x2"
+      ],
+      "outputs": [
+        "hopthenhodong_2x1"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:debi_1x1>khung3chan_1x3",
+    "combine:napongfilter_1x1>ongfilter_2x1",
+    "combine:ongfilterdadaynap_2x1>mayanh_2x2",
+    "combine:pinaa_1x1>flashchualappin_1x2",
+    "combine:chupflash_1x1>flashdanappin_1x2",
+    "combine:thenho_1x1>hopthenho_2x2",
+    "place:mayanhdalapfilter_2x2@Grid_1:0,0",
+    "place:khanlau_2x2@Grid_2:0,1",
+    "place:khung3chandalapde_1x3@Grid_2:2,0",
+    "place:bomhoi_1x2@Grid_3:0,1",
+    "place:flashdachup_1x2@Grid_3:1,1",
+    "place:hopthenhodong_2x1@Grid_2:0,0",
+    "place:phuibui_2x1@Grid_3:0,0",
+    "place:bangdinh_1x1@Grid_4:0,1",
+    "place:pinmayanh_1x1@Grid_4:1,1"
+  ]
+}

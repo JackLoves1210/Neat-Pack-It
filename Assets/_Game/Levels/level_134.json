@@ -9,7 +9,7 @@
     },
     {
       "id": "inventory",
-      "width": 5,
+      "width": 6,
       "height": 5,
       "inactive": []
     }
@@ -23,9 +23,9 @@
       "usableTimes": 0
     },
     {
-      "id": "noibepkhong_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noibepkhong_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0
     },
@@ -65,25 +65,25 @@
       "usableTimes": 0
     },
     {
-      "id": "noiphomai01_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noiphomai01_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
     },
     {
-      "id": "noikemsua_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noikemsua_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
     },
     {
-      "id": "noisotphomaichay_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noisotphomaichay_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
@@ -103,25 +103,25 @@
       "usableTimes": 0
     },
     {
-      "id": "noinui_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noinui_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
     },
     {
-      "id": "noinuisua_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noinuisua_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
     },
     {
-      "id": "noinuiphomai_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "noinuiphomai_3x3",
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0,
       "locked": true
@@ -131,39 +131,39 @@
     {
       "def": "batnuiluoc01_2x2",
       "grid": "inventory",
-      "x": 3,
+      "x": 0,
       "y": 3
     },
     {
-      "def": "noibepkhong_2x2",
+      "def": "noibepkhong_3x3",
       "grid": "inventory",
       "x": 3,
-      "y": 1,
+      "y": 0,
       "locked": true
     },
     {
       "def": "nhieuloaiphomainguyen_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 3,
+      "y": 3
     },
     {
       "def": "caybaophomai_1x2",
       "grid": "inventory",
       "x": 2,
-      "y": 0
+      "y": 3
     },
     {
       "def": "chaikemsua_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
+      "x": 5,
+      "y": 3
     },
     {
       "def": "lonuongvuong02_3x3",
       "grid": "inventory",
       "x": 0,
-      "y": 2,
+      "y": 0,
       "locked": true
     }
   ],
@@ -181,47 +181,47 @@
     {
       "inputs": [
         "dianhieuloaiphomaibaosoi_2x1",
-        "noibepkhong_2x2"
+        "noibepkhong_3x3"
       ],
       "outputs": [
-        "noiphomai01_2x2"
+        "noiphomai01_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "chaikemsua_1x1",
-        "noibepkhong_2x2"
+        "noibepkhong_3x3"
       ],
       "outputs": [
-        "noikemsua_2x2"
+        "noikemsua_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "chaikemsua_1x1",
-        "noiphomai01_2x2"
+        "noiphomai01_3x3"
       ],
       "outputs": [
-        "noisotphomaichay_2x2"
+        "noisotphomaichay_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "dianhieuloaiphomaibaosoi_2x1",
-        "noikemsua_2x2"
+        "noikemsua_3x3"
       ],
       "outputs": [
-        "noisotphomaichay_2x2"
+        "noisotphomaichay_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "batnuiluoc01_2x2",
-        "noisotphomaichay_2x2"
+        "noisotphomaichay_3x3"
       ],
       "outputs": [
         "khaynuisotphomai_3x2"
@@ -241,37 +241,37 @@
     {
       "inputs": [
         "batnuiluoc01_2x2",
-        "noibepkhong_2x2"
+        "noibepkhong_3x3"
       ],
       "outputs": [
-        "noinui_2x2"
+        "noinui_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "chaikemsua_1x1",
-        "noinui_2x2"
+        "noinui_3x3"
       ],
       "outputs": [
-        "noinuisua_2x2"
+        "noinuisua_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "dianhieuloaiphomaibaosoi_2x1",
-        "noinui_2x2"
+        "noinui_3x3"
       ],
       "outputs": [
-        "noinuiphomai_2x2"
+        "noinuiphomai_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "chaikemsua_1x1",
-        "noinuiphomai_2x2"
+        "noinuiphomai_3x3"
       ],
       "outputs": [
         "khaynuisotphomai_3x2"
@@ -281,7 +281,7 @@
     {
       "inputs": [
         "dianhieuloaiphomaibaosoi_2x1",
-        "noinuisua_2x2"
+        "noinuisua_3x3"
       ],
       "outputs": [
         "khaynuisotphomai_3x2"
@@ -291,29 +291,29 @@
     {
       "inputs": [
         "batnuiluoc01_2x2",
-        "noiphomai01_2x2"
+        "noiphomai01_3x3"
       ],
       "outputs": [
-        "noinuiphomai_2x2"
+        "noinuiphomai_3x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "batnuiluoc01_2x2",
-        "noikemsua_2x2"
+        "noikemsua_3x3"
       ],
       "outputs": [
-        "noinuisua_2x2"
+        "noinuisua_3x3"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:batnuiluoc01_2x2>noibepkhong_2x2",
+    "combine:batnuiluoc01_2x2>noibepkhong_3x3",
     "combine:nhieuloaiphomainguyen_2x1>caybaophomai_1x2",
-    "combine:dianhieuloaiphomaibaosoi_2x1>noinui_2x2",
-    "combine:chaikemsua_1x1>noinuiphomai_2x2",
+    "combine:dianhieuloaiphomaibaosoi_2x1>noinui_3x3",
+    "combine:chaikemsua_1x1>noinuiphomai_3x3",
     "combine:khaynuisotphomai_3x2>lonuongvuong02_3x3",
     "place:khaymacncheese_3x2@Grid_1:0,0"
   ]

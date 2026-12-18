@@ -109,3 +109,83 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: caykimmaydo_1x1
+    sprite: {fileID: 21300000, guid: 9e49fcc30c3e29242a2dad51f0edd0aa, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: cucao_1x1
+    sprite: {fileID: 21300000, guid: f6b1ea306faf1d145a75aab646fe7409, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: keocatchi2_1x2
+    sprite: {fileID: 21300000, guid: 74fdb3254d4e85e41bfa2cf0ee08bbff, type: 3}
+    scale: 0.9
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: khaychi_1x3
+    sprite: {fileID: 21300000, guid: d4c0577bc03619548b62638d7b9238cb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydungcuc_2x1
+    sprite: {fileID: 21300000, guid: 1db79bb7bc5951f4f939fc0ccff02c32, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khungtheu_3x3
+    sprite: {fileID: 21300000, guid: 838cf3c2028e45e46875dc0c3833a3b7, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: tamvai_2x2
+    sprite: {fileID: 21300000, guid: 4cd21bce9150a0344bf8d7cc2f756f9c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thuocday2_1x1
+    sprite: {fileID: 21300000, guid: 91f1f99fee9e0d847b6c7817955692b2, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: thuocmaydo_1x2
+    sprite: {fileID: 21300000, guid: b2103ea318cbd1545a47e2992edd869c, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: cuonchido2_1x1
+    sprite: {fileID: 21300000, guid: b3a0c1f516561f147a78f79308be7961, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: khungtheudaganvai_3x3
+    sprite: {fileID: 21300000, guid: a605518e45428864a81ae809cf6f24c5, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: kimluonchi_2x2
+    sprite: {fileID: 21300000, guid: 76cffbdabbf456d43a873cd9bcbc4c06, type: 3}
+    scale: 1.104
+    scaleY: 1.104
+    offset: {x: 0, y: 0}
+  - defId: khaydungcucdaycuc_2x1
+    sprite: {fileID: 21300000, guid: 617a2f4ad5239a2428875e5d9d309f22, type: 3}
+    scale: 1
+    scaleY: 1
+    offset: {x: 0, y: 0}
+  - defId: khungtheudatheu_3x3
+    sprite: {fileID: 21300000, guid: 10689187989dea545935df37595ff987, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: kimluonchidacat_1x1
+    sprite: {fileID: 21300000, guid: 33a83f541e9dfa84f9edfa07bbad7736, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: khaychidathemchido_1x3
+    sprite: {fileID: 21300000, guid: e139261815a2fd542952f909dca2d0b7, type: 3}
+    scale: 1.21
+    scaleY: 1.21
+    offset: {x: 0, y: 0}

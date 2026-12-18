@@ -180,6 +180,7 @@ public class ItemInfo
     public Sprite Sprite;
     public string SpritePath;
     public string SpriteFolder;
+    public List<string> AllSpritePaths = new List<string>();   // mọi bản ảnh trong 5_/6_/7_ (một món có thể có nhiều bản)
     public LevelItemConfigSO.Item Tweak;
     public Cell[] Cells;
 }
@@ -206,6 +207,7 @@ public class LevelDetails
     public int MergeCount;
     public float TimeLimit;
     public bool TimeIsOverride;
+    public LevelItemConfigSO Config;   // ScriptableObjects/LevelItems/level_###.asset (null nếu chưa Build)
     public List<ItemInfo> Items = new List<ItemInfo>();
     public Dictionary<string, ItemInfo> ItemById = new Dictionary<string, ItemInfo>();
     public List<SolutionStep> Steps = new List<SolutionStep>();
@@ -213,17 +215,22 @@ public class LevelDetails
     public List<Sprite> Backgrounds = new List<Sprite>();
     public List<Sprite> Containers = new List<Sprite>();
 
-    const string IngameArtDir = "Assets/_Game/Art/Ingame";
-    const string ItemConfigDir = "Assets/_Game/ScriptableObjects/LevelItems";
+    public const string IngameArtDir = "Assets/_Game/Art/Ingame";
+    public const string ItemConfigDir = "Assets/_Game/ScriptableObjects/LevelItems";
     // Cùng thứ tự tìm ảnh với GameBuilder.CreateLevelArt.
-    static readonly string[] ItemFolders = { "5_mon_ban_dau", "6_mon_trung_gian", "7_mon_hoan_thanh" };
+    public static readonly string[] ItemFolders = { "5_mon_ban_dau", "6_mon_trung_gian", "7_mon_hoan_thanh" };
 
     public static string ShortName(string defId) => Regex.Replace(defId ?? "", @"_\d+x\d+$", "");
 
     public static LevelDetails Load(LevelEntry entry)
     {
-        var d = new LevelDetails { Entry = entry };
-        d.Model = JsonUtility.FromJson<LevelModel>(File.ReadAllText(entry.JsonPath));
+        return FromModel(entry, JsonUtility.FromJson<LevelModel>(File.ReadAllText(entry.JsonPath)));
+    }
+
+    /// <summary>Tính mọi thông tin từ một model có sẵn (bản nháp đang sửa hoặc vừa đọc từ đĩa).</summary>
+    public static LevelDetails FromModel(LevelEntry entry, LevelModel model)
+    {
+        var d = new LevelDetails { Entry = entry, Model = model };
         var m = d.Model;
         m.grids = m.grids ?? new GridModel[0];
         m.defs = m.defs ?? new BlockDefModel[0];
@@ -249,6 +256,7 @@ public class LevelDetails
 
         string cfgPath = $"{ItemConfigDir}/{entry.FileName}.asset";
         var cfg = AssetDatabase.LoadAssetAtPath<LevelItemConfigSO>(cfgPath);
+        d.Config = cfg;
         if (cfg != null && cfg.timeToWin > 0f) { d.TimeLimit = cfg.timeToWin; d.TimeIsOverride = true; }
         else
         {
@@ -259,10 +267,10 @@ public class LevelDetails
 
         foreach (var def in m.defs)
         {
-            if (d.ItemById.ContainsKey(def.id)) { d.Warnings.Add($"Món '{def.id}' khai báo 2 lần trong defs"); continue; }
+            if (def.id == null || d.ItemById.ContainsKey(def.id)) continue;   // trùng/thiếu id: LevelValidator báo
             var it = new ItemInfo { Def = def, Locked = def.locked, Tweak = cfg != null ? cfg.Get(def.id) : null };
             try { it.Cells = BlockDef.From(def).Cells; }
-            catch (Exception) { it.Cells = new Cell[0]; d.Warnings.Add($"Món '{def.id}' có cells sai định dạng"); }
+            catch (Exception) { it.Cells = new Cell[0]; }   // cells sai: LevelValidator báo
 
             foreach (var b in m.blocks)
             {
@@ -288,8 +296,8 @@ public class LevelDetails
                     string p = $"{d.ArtDir}/{folder}/{def.id}.png";
                     var s = AssetDatabase.LoadAssetAtPath<Sprite>(p);
                     if (s == null) continue;
-                    it.Sprite = s; it.SpritePath = p; it.SpriteFolder = folder;
-                    break;
+                    it.AllSpritePaths.Add(p);
+                    if (it.Sprite == null) { it.Sprite = s; it.SpritePath = p; it.SpriteFolder = folder; }
                 }
             }
             if (it.Sprite == null) d.Warnings.Add($"Thiếu ảnh món '{def.id}'");
@@ -298,11 +306,6 @@ public class LevelDetails
             d.ItemById[def.id] = it;
         }
         d.Items = d.Items.OrderBy(i => (int)i.Role).ToList();
-
-        foreach (var id in m.blocks.Select(b => b.def)
-                     .Concat(m.rules.SelectMany(r => (r.inputs ?? new string[0]).Concat(r.outputs ?? new string[0])))
-                     .Distinct())
-            if (!d.ItemById.ContainsKey(id)) d.Warnings.Add($"'{id}' được dùng nhưng chưa khai báo trong defs");
 
         d.ParseSolution();
         return d;
@@ -360,7 +363,7 @@ public class LevelDetails
         return (r.inputs[0] == a && r.inputs[1] == b) || (r.isBidirectional && r.inputs[0] == b && r.inputs[1] == a);
     }
 
-    static string FindArtDir(int number, string stageId)
+    public static string FindArtDir(int number, string stageId)
     {
         if (!Directory.Exists(IngameArtDir)) return null;
         foreach (var dir in Directory.GetDirectories(IngameArtDir, $"L{number:000}_{stageId}", SearchOption.AllDirectories))

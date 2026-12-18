@@ -73,6 +73,14 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d4f2eb14a2a6acb4798b6372f55d480a, type: 3}
   - defId: diadoansangkieumy_3x3
     sprite: {fileID: 21300000, guid: 5f71bc032d215d24aa94bf68bfde6792, type: 3}
+  - defId: mayvatnuoccamconuoccam_2x2
+    sprite: {fileID: 21300000, guid: 01c1b048ccb00ab4a96f6dcb9e6fc4e7, type: 3}
+  - defId: chaorankembepcodau_2x2
+    sprite: {fileID: 21300000, guid: af6cabf17b0e3d44f94538cd0b61aa97, type: 3}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: f423009317082044aa8ba93907c2aedd, type: 3}
+  - defId: coctrong_1x2
+    sprite: {fileID: 21300000, guid: c094fbc97fc37004b94af08a47b3fbe6, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 750a7b0ad77e869458c6472866435ad1, type: 3}

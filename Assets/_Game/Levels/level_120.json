@@ -9,12 +9,54 @@
     },
     {
       "id": "inventory",
-      "width": 4,
+      "width": 5,
       "height": 4,
       "inactive": []
     }
   ],
   "defs": [
+    {
+      "id": "salami_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bathoaqua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "phomai_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "diabanhquy_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "duiheomuoi_3x3",
+      "width": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lomut_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
     {
       "id": "daongan_1x2",
       "width": 1,
@@ -23,175 +65,140 @@
       "usableTimes": 0
     },
     {
-      "id": "binhquaoliungam_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "batkhong_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cucphomaicheddarlon_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "nhieubanhcrackervuong_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "cayxucxichsalami_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "duilonmuoi_2x2",
+      "id": "diaduiheodacat_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieumiengxucxichsalamicatlat_2x1",
+      "id": "diaphomaicomut_2x2",
       "width": 2,
-      "height": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieuphomaicheddarcatvuongnho_1x1",
+      "id": "batphomaidacat_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieumiengthitmuoicat_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "batquaoliungam_1x1",
+      "id": "daongandung1lan_1x2",
       "width": 1,
-      "height": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     }
   ],
   "blocks": [
     {
+      "def": "salami_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "bathoaqua_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "phomai_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "diabanhquy_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "lomut_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
       "def": "daongan_1x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 2,
-      "usableTimes": 3
-    },
-    {
-      "def": "binhquaoliungam_1x2",
-      "grid": "inventory",
-      "x": 3,
+      "x": 4,
       "y": 2
     },
     {
-      "def": "batkhong_1x1",
-      "grid": "inventory",
-      "x": 3,
-      "y": 1
-    },
-    {
-      "def": "cucphomaicheddarlon_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
-      "def": "nhieubanhcrackervuong_1x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
-    },
-    {
-      "def": "cayxucxichsalami_2x1",
+      "def": "duiheomuoi_3x3",
       "grid": "inventory",
       "x": 0,
       "y": 0
-    },
-    {
-      "def": "duilonmuoi_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 2
     }
   ],
   "rules": [
     {
       "inputs": [
         "daongan_1x2",
-        "cayxucxichsalami_2x1"
+        "duiheomuoi_3x3"
       ],
       "outputs": [
-        "nhieumiengxucxichsalamicatlat_2x1",
-        "daongan_1x2"
+        "diaduiheodacat_2x2",
+        "daongandung1lan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daongandung1lan_1x2",
+        "duiheomuoi_3x3"
+      ],
+      "outputs": [
+        "diaduiheodacat_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "daongan_1x2",
-        "cucphomaicheddarlon_2x1"
+        "phomai_2x1"
       ],
       "outputs": [
-        "nhieuphomaicheddarcatvuongnho_1x1",
-        "daongan_1x2"
+        "batphomaidacat_1x1",
+        "daongandung1lan_1x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "daongan_1x2",
-        "duilonmuoi_2x2"
+        "daongandung1lan_1x2",
+        "phomai_2x1"
       ],
       "outputs": [
-        "nhieumiengthitmuoicat_2x1",
-        "daongan_1x2"
+        "batphomaidacat_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "binhquaoliungam_1x2",
-        "batkhong_1x1"
+        "lomut_1x1",
+        "diabanhquy_2x2"
       ],
       "outputs": [
-        "batquaoliungam_1x1"
+        "diaphomaicomut_2x2"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:daongan_1x2>cucphomaicheddarlon_2x1",
-    "combine:daongan_1x2>duilonmuoi_2x2",
-    "place:daongan_1x2@Grid_1:0,1",
-    "place:binhquaoliungam_1x2@Grid_1:1,1",
-    "place:batkhong_1x1@Grid_1:2,2",
-    "place:nhieuphomaicheddarcatvuongnho_1x1@Grid_1:2,1",
-    "place:nhieubanhcrackervuong_1x2@Grid_1:3,1",
-    "place:cayxucxichsalami_2x1@Grid_1:0,0",
-    "place:nhieumiengthitmuoicat_2x1@Grid_1:2,0"
+    "combine:lomut_1x1>diabanhquy_2x2",
+    "combine:daongan_1x2>phomai_2x1",
+    "combine:daongandung1lan_1x2>duiheomuoi_3x3",
+    "place:diaphomaicomut_2x2@Grid_1:0,1",
+    "place:diaduiheodacat_2x2@Grid_1:2,1",
+    "place:salami_2x1@Grid_1:0,0",
+    "place:bathoaqua_1x1@Grid_1:2,0",
+    "place:batphomaidacat_1x1@Grid_1:3,0"
   ]
 }

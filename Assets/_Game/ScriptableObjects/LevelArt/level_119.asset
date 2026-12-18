@@ -31,24 +31,24 @@ MonoBehaviour:
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
-  - defId: latbanhminuong_2x2
-    sprite: {fileID: 21300000, guid: 963480329758fbf4bbc917eea5805157, type: 3}
-  - defId: chaokembepkieuanh_3x3
-    sprite: {fileID: 21300000, guid: 47a742370f9fab0478702ecd09a72648, type: 3}
-  - defId: khaytrungsong_2x2
-    sprite: {fileID: 21300000, guid: d9621f31e5a6c8447849370fa5da9184, type: 3}
-  - defId: nhieumiengbaconsong_3x1
-    sprite: {fileID: 21300000, guid: a98e31d7a67f9974fb5ed646b15b36a7, type: 3}
-  - defId: xucxichran_1x2
-    sprite: {fileID: 21300000, guid: 5aad2561ac36e4f4ca6a131a2c9aaba8, type: 3}
-  - defId: chaidauoliu_1x1
-    sprite: {fileID: 21300000, guid: 7084505ace557f54dbf832abdb5ffbcf, type: 3}
-  - defId: chaorandauan_3x3
-    sprite: {fileID: 21300000, guid: ad28c579b8a53554c9a00016d02e1c14, type: 3}
-  - defId: motquatrungopla_2x2
-    sprite: {fileID: 21300000, guid: c038d8fffc4630a4cb6fc1c313b43d3e, type: 3}
-  - defId: nhieumiengbaconchin_2x1
-    sprite: {fileID: 21300000, guid: b402f7628fd4bef42a70a14beb895548, type: 3}
+  - defId: baconsong_2x2
+    sprite: {fileID: 21300000, guid: 9af3fbb50d255ec41a4f735472246867, type: 3}
+  - defId: banhmi_2x2
+    sprite: {fileID: 21300000, guid: 7da6dafeea4ed4f49a4571f54bf85404, type: 3}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: 1b49936bc02c91748a071187ae8c5a0d, type: 3}
+  - defId: chaoran_3x3
+    sprite: {fileID: 21300000, guid: bc3c2ad8cf3c8d04693c87644d0b2767, type: 3}
+  - defId: khaytrung_2x2
+    sprite: {fileID: 21300000, guid: dbd60916834eca14c835de91889215bd, type: 3}
+  - defId: chaorancodau_3x3
+    sprite: {fileID: 21300000, guid: d95f5932537221f4ea58c69de4bba18e, type: 3}
+  - defId: diatrungran_2x2
+    sprite: {fileID: 21300000, guid: ede7d9f8ea67f374e9815a8a254e24b4, type: 3}
+  - defId: naconchin_2x2
+    sprite: {fileID: 21300000, guid: 21dc8cf507b944d49a13521e312ee020, type: 3}
+  - defId: chaorancodaudung1lan_3x3
+    sprite: {fileID: 21300000, guid: 6d1ede3140e468b46a7ab660e2a21cfd, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: a9293e3e39f48fb4790ff2b912a261f5, type: 3}

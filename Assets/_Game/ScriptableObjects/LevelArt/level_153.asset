@@ -37,16 +37,12 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 2a9a8dca85af36c4aad578de8cb7e296, type: 3}
   - defId: nhieucarotconla_1x3
     sprite: {fileID: 21300000, guid: e3064ee6aad48f7489a52fd6a8a927b3, type: 3}
-  - defId: daongan_2x1
-    sprite: {fileID: 21300000, guid: 597f71546a6b0c5469f954c0f278650d, type: 3}
   - defId: catim_1x2
     sprite: {fileID: 21300000, guid: b84cc0857ef2bd64b9c85ae9d55e50ab, type: 3}
   - defId: naichuoi_2x2
     sprite: {fileID: 21300000, guid: ef9746348ce01424f9b84b45755012e5, type: 3}
   - defId: thitbosong01_3x2
     sprite: {fileID: 21300000, guid: bfd855f69229cae44b4379f1274d5411, type: 3}
-  - defId: tuizip_3x2
-    sprite: {fileID: 21300000, guid: f9f9ef64deca3a3408531478f6925a99, type: 3}
   - defId: miengcahoi_2x2
     sprite: {fileID: 21300000, guid: f439684c89025c34792bfd2864960ee5, type: 3}
   - defId: khayxop_2x2
@@ -57,14 +53,30 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 4e0e39b26ae1f2e459035b64dcfe5fb1, type: 3}
   - defId: giaybocphomai_2x2
     sprite: {fileID: 21300000, guid: 4d845cfe9dba4f44ca65dc2a4e8370d0, type: 3}
-  - defId: nhieucarot_1x2
-    sprite: {fileID: 21300000, guid: c02fc9fed7e80214184ebc6ef1ba9cef, type: 3}
   - defId: thitbosongtuizip_3x2
     sprite: {fileID: 21300000, guid: cbb7265490e39494d99e85bc7b4b460b, type: 3}
   - defId: miengcahoikhay_2x2
     sprite: {fileID: 21300000, guid: b2b51f34a684fe1419063bde33482421, type: 3}
   - defId: miengcahoikhayboc_2x2
     sprite: {fileID: 21300000, guid: 9b14b1a0c68e86c4fa3199df1b2e1bac, type: 3}
+  - defId: tuizipdoi_2x2
+    sprite: {fileID: 21300000, guid: 88ab9f4988081ee47b8fb3adb73988dd, type: 3}
+  - defId: tuizipchuacarot_2x2
+    sprite: {fileID: 21300000, guid: 000ac7c70f3406243a678a125e58ad49, type: 3}
+  - defId: tuizipchuacatim_2x2
+    sprite: {fileID: 21300000, guid: 2cc1a8f22b1411d48b93ea6662585e3b, type: 3}
+  - defId: tuizipchuachanh_2x2
+    sprite: {fileID: 21300000, guid: f0197faf59e4464468a663fda114edf5, type: 3}
+  - defId: tuizipchuachuoi_2x2
+    sprite: {fileID: 21300000, guid: a3a5194538f74754fa6df664a9728d6d, type: 3}
+  - defId: tuizipchuacarotvacatim_2x2
+    sprite: {fileID: 21300000, guid: fef1ccc137591d7439051f0d4ae140cf, type: 3}
+  - defId: tuizipchuachuoivachanh_2x2
+    sprite: {fileID: 21300000, guid: cab7655b59ee70f4c80ac9e2b7592d16, type: 3}
+  - defId: tuizipdoi_1_2x2
+    sprite: {fileID: 21300000, guid: 56dab415c1e8b4641b6f4508b62a3e38, type: 3}
+  - defId: tuizip_3x2
+    sprite: {fileID: 21300000, guid: f9f9ef64deca3a3408531478f6925a99, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 35ce6b4141a19bd48b9b78ef9baa1943, type: 3}

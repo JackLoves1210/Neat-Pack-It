@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
+  m_Name: level_192
+  m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
+  timeToWin: 0
+  items:
+  - defId: bangdinh_1x1
+    sprite: {fileID: 21300000, guid: fe2f63254fa898945be08dab9de23c5d, type: 3}
+    scale: 1.2
+    scaleY: 1.2
+    offset: {x: 0, y: 0}
+  - defId: bomhoi_1x2
+    sprite: {fileID: 21300000, guid: c7f74ea552ddc4f4584aa95fa0652e2c, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: chupflash_1x1
+    sprite: {fileID: 21300000, guid: 34658188a1e184242a29bca52fc1e493, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: debi_1x1
+    sprite: {fileID: 21300000, guid: da53b6cc60175de42a7445fa636f58d0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: flashchualappin_1x2
+    sprite: {fileID: 21300000, guid: 743c2fec29378a84f819311c07bae2e0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopthenho_2x2
+    sprite: {fileID: 21300000, guid: e85b0f75ac1409a46993c74544caaad7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khanlau_2x2
+    sprite: {fileID: 21300000, guid: 4b0d210b63a00124eab6720aede33193, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khung3chan_1x3
+    sprite: {fileID: 21300000, guid: eb9dd4384a98f0a4789b7c164cb75e18, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: mayanh_2x2
+    sprite: {fileID: 21300000, guid: fa4df386e00f0994083d521efbd5c3bb, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: napongfilter_1x1
+    sprite: {fileID: 21300000, guid: fa44beeb85de49b458822569b78f4903, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongfilter_2x1
+    sprite: {fileID: 21300000, guid: d6689d167fde98f47bf04d45f371722f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phuibui_2x1
+    sprite: {fileID: 21300000, guid: 971b6c7b10c25b14b893dd2b2aad8b63, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pinaa_1x1
+    sprite: {fileID: 21300000, guid: cc265037f152ffb4fadeb7cdedac3618, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pinmayanh_1x1
+    sprite: {fileID: 21300000, guid: c1916efabfc9a0147a6d2d70aa3b2f5c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thenho_1x1
+    sprite: {fileID: 21300000, guid: fa47a20203f5ffa498a87179f0442987, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: flashdanappin_1x2
+    sprite: {fileID: 21300000, guid: 1a2c070f3386eca44811e07681ac9d24, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongfilterdadaynap_2x1
+    sprite: {fileID: 21300000, guid: c5918fd731c4ce24aaf892951c1fb72f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: flashdachup_1x2
+    sprite: {fileID: 21300000, guid: a7d90308c6413194f8560c7d838a75f8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopthenhodong_2x1
+    sprite: {fileID: 21300000, guid: 8d2b77339bc1bd64f8227285a2769a2f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khung3chandalapde_1x3
+    sprite: {fileID: 21300000, guid: eef30d6f13a98e14dadf8687b9157351, type: 3}
+    scale: 0.85
+    scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: mayanhdalapfilter_2x2
+    sprite: {fileID: 21300000, guid: 30582469bdf992e458c75ba338c0f33d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

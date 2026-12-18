@@ -3,14 +3,14 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 5,
+      "width": 4,
       "height": 5,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 7,
-      "height": 7,
+      "width": 6,
+      "height": 6,
       "inactive": []
     }
   ],
@@ -33,13 +33,6 @@
       "id": "napbingo_2x2",
       "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "nenthom_1x1",
-      "width": 1,
-      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -94,8 +87,8 @@
     },
     {
       "id": "khanhalloweenmauvangcam_3x3",
-      "width": 3,
-      "height": 3,
+      "width": 2,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
@@ -140,29 +133,46 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "daongan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bingo_3x3",
+      "width": 3,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "macamkeo_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "macamvong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "macamkeovavong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "quabingokhachinhmaa_3x3",
-      "grid": "inventory",
-      "x": 0,
-      "y": 4
-    },
-    {
       "def": "caynento_1x3",
-      "grid": "inventory",
-      "x": 6,
-      "y": 4
-    },
-    {
-      "def": "napbingo_2x2",
-      "grid": "inventory",
-      "x": 3,
-      "y": 2
-    },
-    {
-      "def": "nenthom_1x1",
       "grid": "inventory",
       "x": 5,
       "y": 1
@@ -170,8 +180,8 @@
     {
       "def": "mottuikeocandycorn_1x1",
       "grid": "inventory",
-      "x": 6,
-      "y": 1
+      "x": 5,
+      "y": 0
     },
     {
       "def": "2caykeomuteyeball_1x2",
@@ -182,7 +192,7 @@
     {
       "def": "bongmanhoibong_2x2",
       "grid": "inventory",
-      "x": 5,
+      "x": 3,
       "y": 2
     },
     {
@@ -220,9 +230,32 @@
       "grid": "inventory",
       "x": 0,
       "y": 1
+    },
+    {
+      "def": "bingo_3x3",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "daongan_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
     }
   ],
   "rules": [
+    {
+      "inputs": [
+        "daongan_1x2",
+        "bingo_3x3"
+      ],
+      "outputs": [
+        "quabingokhachinhmaa_3x3",
+        "napbingo_2x2"
+      ],
+      "isBidirectional": false
+    },
     {
       "inputs": [
         "caynento_1x3",
@@ -292,21 +325,61 @@
         "khanhalloweenmauvangcamdagap_2x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "2caykeomuteyeball_1x2",
+        "bongmanhoibong_2x2"
+      ],
+      "outputs": [
+        "macamkeo_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "vongtayphatsang_1x1",
+        "bongmanhoibong_2x2"
+      ],
+      "outputs": [
+        "macamvong_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "vongtayphatsang_1x1",
+        "macamkeo_2x2"
+      ],
+      "outputs": [
+        "macamkeovavong_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "2caykeomuteyeball_1x2",
+        "macamvong_2x2"
+      ],
+      "outputs": [
+        "macamkeovavong_2x2"
+      ],
+      "isBidirectional": true
     }
   ],
   "solution": [
+    "combine:2caykeomuteyeball_1x2>bongmanhoibong_2x2",
+    "combine:macamkeo_2x2>vongtayphatsang_1x1",
+    "combine:figurebodyboxuong_1x2>figurebase_1x1",
+    "combine:figuredaulau_1x1>figurebodyboxuongcobase_1x2",
+    "combine:khanhalloweenmauvangcam_3x3>khanhalloweenmauvangcam_3x3",
+    "combine:daongan_1x2>bingo_3x3",
     "combine:caynento_1x3>quabingokhachinhmaa_3x3",
     "combine:napbingo_2x2>quabingokhachinhmacocaynen_3x3",
-    "combine:figurebodyboxuong_1x2>figurebase_1x1",
-    "combine:khanhalloweenmauvangcam_3x3>khanhalloweenmauvangcam_3x3",
     "place:quabingokhachinhmaconap_3x3@Grid_1:0,2",
-    "place:nenthom_1x1@Grid_1:3,4",
-    "place:mottuikeocandycorn_1x1@Grid_1:4,4",
-    "place:2caykeomuteyeball_1x2@Grid_1:3,2",
-    "place:bongmanhoibong_2x2@Grid_1:0,0",
-    "place:vongtayphatsang_1x1@Grid_1:4,3",
-    "place:figuredaulau_1x1@Grid_1:4,2",
-    "place:figurebodyboxuongcobase_1x2@Grid_1:2,0",
-    "place:khanhalloweenmauvangcamdagap_2x2@Grid_1:3,0"
+    "place:macamkeovavong_2x2@Grid_1:0,0",
+    "place:khanhalloweenmauvangcamdagap_2x2@Grid_1:2,0",
+    "place:figureboxuonghoanchinh_1x2@Grid_1:3,3",
+    "place:mottuikeocandycorn_1x1@Grid_1:3,2"
   ]
 }

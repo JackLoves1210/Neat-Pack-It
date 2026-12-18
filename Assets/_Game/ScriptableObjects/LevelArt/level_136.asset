@@ -65,6 +65,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: c774c65fac8931d47902976672089b77, type: 3}
   - defId: dianachos_3x3
     sprite: {fileID: 21300000, guid: 0ce0b2c56d6ae104b8003ec4f459ed81, type: 3}
+  - defId: chaorankembep_2x2
+    sprite: {fileID: 21300000, guid: 426dd1e05a5cc2b478f4c13558c7265e, type: 3}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: d97e65b6700f3864bbf067764a8cf7ee, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 9bc79edae533a274dab89fe4e79fe6ac, type: 3}

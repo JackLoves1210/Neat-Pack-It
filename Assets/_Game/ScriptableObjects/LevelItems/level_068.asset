@@ -104,3 +104,28 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: daongan_1x2
+    sprite: {fileID: 21300000, guid: 3a1eb868a7c460247b437d62a0feeb22, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bingo_3x3
+    sprite: {fileID: 21300000, guid: 0a42280d40a878c48858471ba9749437, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: macamkeo_2x2
+    sprite: {fileID: 21300000, guid: 00c9bfc26465c6e428c287700b49f3dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: macamvong_2x2
+    sprite: {fileID: 21300000, guid: b5e253db85b851a4bbb0fa84dc2ed5d1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: macamkeovavong_2x2
+    sprite: {fileID: 21300000, guid: eee261cf0dd761f4bafd91fe9038407d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

@@ -3,13 +3,13 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 4,
-      "height": 3,
+      "width": 2,
+      "height": 2,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 7,
+      "width": 8,
       "height": 6,
       "inactive": []
     }
@@ -31,8 +31,8 @@
     },
     {
       "id": "bepnuong_3x2",
-      "width": 3,
-      "height": 2,
+      "width": 4,
+      "height": 3,
       "cells": [],
       "usableTimes": 0
     },
@@ -216,53 +216,53 @@
     {
       "def": "phannapbanhburger_2x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 4
+      "x": 2,
+      "y": 3
     },
     {
       "def": "phandebanhburger_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 2
+      "x": 6,
+      "y": 0
     },
     {
       "def": "bepnuong_3x2",
       "grid": "inventory",
       "x": 0,
-      "y": 4,
+      "y": 0,
       "usableTimes": 3,
       "locked": true
     },
     {
       "def": "miengthivaitbo_2x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 2
+      "x": 4,
+      "y": 3
     },
     {
       "def": "mayxaythit_2x3",
       "grid": "inventory",
-      "x": 3,
-      "y": 3,
+      "x": 4,
+      "y": 0,
       "locked": true
-    },
-    {
-      "def": "latxalachlon_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 1
-    },
-    {
-      "def": "latcachualon_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
     },
     {
       "def": "latphomailon_2x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 0
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "latcachualon_2x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "latxalachlon_2x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 4
     }
   ],
   "rules": [
@@ -646,10 +646,10 @@
     "combine:miengthivaitbo_2x2>mayxaythit_2x3",
     "combine:phanthitbobamsongburger_2x2>bepnuong_3x2",
     "combine:phanthitburgerchin_2x2>phandebanhnuong_2x2",
-    "combine:latxalachlon_2x2>burgerthit_2x2",
-    "combine:latcachualon_2x2>burgerthitrau_2x2",
-    "combine:latphomailon_2x2>burgerthitraucachua_2x2",
+    "combine:latphomailon_2x2>burgerthit_2x2",
+    "combine:latcachualon_2x2>burgerthitphomai_2x2",
+    "combine:latxalachlon_2x2>burgerthitcachuaphomai_2x2",
     "combine:phannapbanhnuong_2x2>burgerdunhan_2x2",
-    "place:burgerhoanthien_2x2@Grid_1:0,1"
+    "place:burgerhoanthien_2x2@Grid_1:0,0"
   ]
 }

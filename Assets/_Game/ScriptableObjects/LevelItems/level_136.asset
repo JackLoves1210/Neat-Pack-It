@@ -99,3 +99,13 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: chaorankembep_2x2
+    sprite: {fileID: 21300000, guid: 426dd1e05a5cc2b478f4c13558c7265e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: d97e65b6700f3864bbf067764a8cf7ee, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

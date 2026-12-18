@@ -22,215 +22,215 @@
   ],
   "defs": [
     {
-      "id": "binhcafethuytinhmo_2x2",
+      "id": "tachcaphe_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chaisyrup_1x4",
+      "width": 1,
+      "height": 4,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cadanhsua_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "napbinhcafethuytinhmo_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "thanmayxaycaphecamtay_1x2",
+      "id": "coccapherong_1x2",
       "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "demayxaycaphecamtay_1x1",
+      "id": "dungcunen_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "keptuicaphe_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "amdunnuoc_2x2",
+      "id": "lohatcaphe_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "pheuloccaphe_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "can_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "batinoxdongcaphe_1x1",
+      "id": "napcoccaphe_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cocthuytinh_1x1",
-      "width": 1,
+      "id": "naplohatcaphe_2x1",
+      "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "miengxuccaphe_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "canxuccaphe_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "binhcafethuytinh_2x2",
+      "id": "tuihatcaphemo_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "mayxaycaphecamtay_1x3",
-      "width": 1,
-      "height": 3,
+      "id": "tayphacaphe_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "xuccaphe_1x3",
+      "id": "coccapheday_1x2",
       "width": 1,
-      "height": 3,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuicaphedong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "lohatcaphedong_2x2",
+      "width": 2,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "binhcafethuytinhmo_2x2",
+      "def": "tachcaphe_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 3
+      "x": 1,
+      "y": 4
     },
     {
-      "def": "napbinhcafethuytinhmo_1x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 2
-    },
-    {
-      "def": "thanmayxaycaphecamtay_1x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 1
-    },
-    {
-      "def": "demayxaycaphecamtay_1x1",
+      "def": "chaisyrup_1x4",
       "grid": "inventory",
       "x": 5,
-      "y": 2
-    },
-    {
-      "def": "amdunnuoc_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 3
-    },
-    {
-      "def": "pheuloccaphe_2x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 3
-    },
-    {
-      "def": "can_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
-      "def": "batinoxdongcaphe_1x1",
-      "grid": "inventory",
-      "x": 4,
-      "y": 1
-    },
-    {
-      "def": "cocthuytinh_1x1",
-      "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "miengxuccaphe_1x1",
-      "grid": "inventory",
-      "x": 0,
       "y": 0
     },
     {
-      "def": "canxuccaphe_1x2",
+      "def": "cadanhsua_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "coccapherong_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "dungcunen_1x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "keptuicaphe_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "lohatcaphe_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "napcoccaphe_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "def": "naplohatcaphe_2x1",
       "grid": "inventory",
       "x": 3,
-      "y": 1
+      "y": 4
+    },
+    {
+      "def": "tuihatcaphemo_2x2",
+      "grid": "inventory",
+      "x": 3,
+      "y": 0
+    },
+    {
+      "def": "tayphacaphe_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
     }
   ],
   "rules": [
     {
       "inputs": [
-        "napbinhcafethuytinhmo_1x1",
-        "binhcafethuytinhmo_2x2"
+        "napcoccaphe_1x1",
+        "coccapherong_1x2"
       ],
       "outputs": [
-        "binhcafethuytinh_2x2"
+        "coccapheday_1x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "thanmayxaycaphecamtay_1x2",
-        "demayxaycaphecamtay_1x1"
+        "keptuicaphe_1x1",
+        "tuihatcaphemo_2x2"
       ],
       "outputs": [
-        "mayxaycaphecamtay_1x3"
+        "tuicaphedong_2x2"
       ],
-      "isBidirectional": true
+      "isBidirectional": false
     },
     {
       "inputs": [
-        "miengxuccaphe_1x1",
-        "canxuccaphe_1x2"
+        "naplohatcaphe_2x1",
+        "lohatcaphe_2x2"
       ],
       "outputs": [
-        "xuccaphe_1x3"
+        "lohatcaphedong_2x2"
       ],
-      "isBidirectional": true
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:napbinhcafethuytinhmo_1x1>binhcafethuytinhmo_2x2",
-    "place:binhcafethuytinh_2x2@Grid_1:0,2",
-    "place:thanmayxaycaphecamtay_1x2@Grid_1:2,2",
-    "place:demayxaycaphecamtay_1x1@Grid_1:0,1",
-    "place:amdunnuoc_2x2@Grid_1:1,0",
-    "place:pheuloccaphe_2x2@Grid_2:0,2",
-    "place:can_2x2@Grid_2:0,0",
-    "place:batinoxdongcaphe_1x1@Grid_1:0,0",
-    "place:cocthuytinh_1x1@Grid_2:2,3",
-    "place:miengxuccaphe_1x1@Grid_2:2,2",
-    "place:canxuccaphe_1x2@Grid_2:2,0"
+    "combine:keptuicaphe_1x1>tuihatcaphemo_2x2",
+    "combine:napcoccaphe_1x1>coccapherong_1x2",
+    "combine:naplohatcaphe_2x1>lohatcaphe_2x2",
+    "place:chaisyrup_1x4@Grid_1:0,0",
+    "place:cadanhsua_2x2@Grid_1:1,2",
+    "place:lohatcaphedong_2x2@Grid_1:1,0",
+    "place:tuicaphedong_2x2@Grid_2:0,2",
+    "place:coccapheday_1x2@Grid_2:2,2",
+    "place:dungcunen_1x2@Grid_2:0,0",
+    "place:tachcaphe_2x1@Grid_2:1,1",
+    "place:tayphacaphe_2x1@Grid_2:1,0"
   ]
 }

@@ -9,7 +9,7 @@
     },
     {
       "id": "inventory",
-      "width": 6,
+      "width": 7,
       "height": 4,
       "inactive": []
     }
@@ -38,8 +38,8 @@
     },
     {
       "id": "lonuongvuong_2x2",
-      "width": 2,
-      "height": 2,
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0
     },
@@ -83,39 +83,39 @@
     {
       "def": "khaydungnhieucucbot_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 2
+      "x": 5,
+      "y": 0
     },
     {
       "def": "daocatbot_1x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 1
+      "x": 2,
+      "y": 3
     },
     {
       "def": "diakeohinhcucarot_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 2
+      "x": 3,
+      "y": 0
     },
     {
       "def": "lonuongvuong_2x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 2,
+      "x": 0,
+      "y": 0,
       "locked": true
     },
     {
       "def": "rotrungtrang_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
+      "x": 5,
+      "y": 2
     },
     {
       "def": "bangmauvabutmauve_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 0
+      "x": 3,
+      "y": 2
     }
   ],
   "rules": [

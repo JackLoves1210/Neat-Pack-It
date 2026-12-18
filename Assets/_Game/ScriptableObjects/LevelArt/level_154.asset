@@ -65,6 +65,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: e7040f47e0f72e1489a200d011ddd6a7, type: 3}
   - defId: vayphanggap_2x2
     sprite: {fileID: 21300000, guid: f1d4454aee94d7e4ab56c6d85d4c3c6e, type: 3}
+  - defId: chongquanao_2x2
+    sprite: {fileID: 21300000, guid: 59cef0fcd85e4d3439c67c1b37fbac84, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 379630c3053c0c446b8af6951e9aa133, type: 3}

@@ -59,6 +59,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 85cc6c0410e1d9a49b7d64f0ef797755, type: 3}
   - defId: lycaphelattekemdia_1x1
     sprite: {fileID: 21300000, guid: 26e1893f55249d44caa5a9ef0d9bc37f, type: 3}
+  - defId: banhvong_2x2
+    sprite: {fileID: 21300000, guid: a9ef11f1e1e89574a8ffae2caa507882, type: 3}
+  - defId: banhvongphetmut_2x2
+    sprite: {fileID: 21300000, guid: 31bb6b6398318274a8383ef2485684bb, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: dacdd7fadec811249b51a6b0cc6a1aeb, type: 3}

@@ -272,8 +272,10 @@
    "levels": [
     { "stageId": "jobskit-b", "file": "level_046", "name": "Barista Set", "difficulty": 8.6 },
     { "stageId": "jobskit-c", "file": "level_047", "name": "First Aid Box", "difficulty": 11.1 },
+    { "stageId": "jobskit-e", "file": "level_191", "name": "Mechanic Toolbox", "difficulty": 14 },
     { "stageId": "jobskit-d", "file": "level_048", "name": "Painting set", "difficulty": 18.9 },
-    { "stageId": "jobskit-a", "file": "level_045", "name": "Sewing box", "difficulty": 19.4 }
+    { "stageId": "jobskit-a", "file": "level_045", "name": "Sewing box", "difficulty": 19.4 },
+    { "stageId": "jobskit-f", "file": "level_192", "name": "Photographer Bag", "difficulty": 22 }
    ],
    "missing": 2
   },
