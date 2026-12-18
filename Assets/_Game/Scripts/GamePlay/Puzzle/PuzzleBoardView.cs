@@ -192,6 +192,7 @@ public class PuzzleBoardView : MonoBehaviour
                 if (!origins.ContainsKey(g.Id)) Debug.LogError($"[Puzzle] Scene level thiếu anchor lưới {g.Id}", this);
         }
         else BuildStage(art);
+        if (IsBaked) LayoutBackground(art, true);
         foreach (var decor in GetComponentsInChildren<WinRevealDecor>(false))
             if (decor.enabled) decor.ResetOpacity();
         TightenTray();
@@ -253,29 +254,119 @@ public class PuzzleBoardView : MonoBehaviour
         origins.Clear();
     }
 
-    /// <summary>Nền, khung chứa, khay và gốc toạ độ của từng lưới.</summary>
-    void BuildStage(LevelArtSO art)
+    // ---- Nền: sprite theo thư mục 1_nen (LevelArt) hoặc LevelItemConfigSO.background, cộng phóng / dịch đã lưu ----
+    SpriteRenderer bgTopSr, bgBottomSr;
+    Vector2 bgTopBasePos;
+    float bgTopBaseScale;
+
+    /// <summary>Đặt sprite + vị trí + cỡ nền. reuse = dùng lại object Background có sẵn trong scene level (đã bake).</summary>
+    void LayoutBackground(LevelArtSO art, bool reuse)
     {
-        if (art != null && art.background != null && art.backgroundBottom != null)
+        var cfg = art != null ? art.itemConfig : null;
+        bool custom = cfg != null && cfg.background != null;
+        Sprite top = custom ? cfg.background : art != null ? art.background : null;
+        Sprite bottom = custom ? cfg.backgroundBottom : art != null ? art.backgroundBottom : null;
+        bgTopSr = reuse ? ChildRenderer("Background") : null;
+        bgBottomSr = reuse ? ChildRenderer("BackgroundBottom") : null;
+        bgTopBaseScale = 0f;
+        bgFollowing = false;
+        if (top == null)
+        {
+            if (bgTopSr != null) bgTopSr.gameObject.SetActive(false);
+            if (bgBottomSr != null) bgBottomSr.gameObject.SetActive(false);
+            return;
+        }
+        float k = cfg != null ? cfg.BackgroundScale : 1f;
+        Vector2 off = cfg != null ? cfg.backgroundOffset : Vector2.zero;
+        Vector2 posT = Vector2.zero, posB = Vector2.zero;
+        float scaleT, scaleB = 1f;
+        if (bottom != null)
         {
             // Nền 2 mảnh cùng bề rộng: ghép dọc, phủ bề rộng 10.8, căn giữa theo tổng chiều cao.
-            Vector2 ts = art.background.bounds.size, bs2 = art.backgroundBottom.bounds.size;
+            Vector2 ts = top.bounds.size, bs2 = bottom.bounds.size;
             float kt = 10.8f / ts.x, kb = 10.8f / bs2.x;
             float total = ts.y * kt + bs2.y * kb;
             float s = Mathf.Max(1f, 19.6f / total);
-            float top = total * s * 0.5f;
-            var bgT = NewStatic("Background", art.background, -100, new Vector2(0f, top - ts.y * kt * s * 0.5f));
-            bgT.transform.localScale = Vector3.one * kt * s;
-            var bgB = NewStatic("BackgroundBottom", art.backgroundBottom, -100,
-                new Vector2(0f, top - ts.y * kt * s - bs2.y * kb * s * 0.5f));
-            bgB.transform.localScale = Vector3.one * kb * s;
+            float topY = total * s * 0.5f;
+            posT = new Vector2(0f, topY - ts.y * kt * s * 0.5f);
+            posB = new Vector2(0f, topY - ts.y * kt * s - bs2.y * kb * s * 0.5f);
+            scaleT = kt * s; scaleB = kb * s;
         }
-        else if (art != null && art.background != null)
+        else
         {
-            var bg = NewStatic("Background", art.background, -100, Vector2.zero);
-            Vector2 bs = art.background.bounds.size;
-            bg.transform.localScale = Vector3.one * Mathf.Max(10.8f / bs.x, 24f / bs.y);
+            Vector2 bs = top.bounds.size;
+            scaleT = Mathf.Max(10.8f / bs.x, 24f / bs.y);
         }
+        if (bgTopSr == null) bgTopSr = NewStatic("Background", top, -100, Vector2.zero);
+        bgTopSr.sprite = top;
+        bgTopSr.gameObject.SetActive(true);
+        bgTopSr.transform.position = posT * k + off;
+        bgTopSr.transform.localScale = Vector3.one * scaleT * k;
+        bgTopBasePos = posT; bgTopBaseScale = scaleT;
+        bgTopDesign = (bgTopSr.transform.position, scaleT * k);
+        if (bottom != null)
+        {
+            if (bgBottomSr == null) bgBottomSr = NewStatic("BackgroundBottom", bottom, -100, Vector2.zero);
+            bgBottomSr.sprite = bottom;
+            bgBottomSr.gameObject.SetActive(true);
+            bgBottomSr.transform.position = posB * k + off;
+            bgBottomSr.transform.localScale = Vector3.one * scaleB * k;
+            bgBottomDesign = (bgBottomSr.transform.position, scaleB * k);
+        }
+        else if (bgBottomSr != null) bgBottomSr.gameObject.SetActive(false);
+    }
+
+    // Vị trí / cỡ nền ở khung thiết kế (camera chưa zoom); nền bám camera thì quy đổi theo camera mỗi khung hình.
+    (Vector3 pos, float scale) bgTopDesign, bgBottomDesign;
+    bool bgFollowing;
+    CameraFit camFit;
+
+    bool BackgroundFollows => Art != null && Art.itemConfig != null && Art.itemConfig.backgroundFollowCamera;
+
+    void FollowCameraBackground()
+    {
+        if (bgTopSr == null || bgTopBaseScale <= 0f) return;
+        bool follow = BackgroundFollows;
+        if (!follow && !bgFollowing) return;
+        var c = Camera.main;
+        if (camFit == null && c != null) camFit = c.GetComponent<CameraFit>();
+        if (c == null || camFit == null || camFit.HomeSize <= 0f) return;
+        float f = follow ? c.orthographicSize / camFit.HomeSize : 1f;
+        Vector2 d = follow ? (Vector2)(c.transform.position - camFit.HomePosition) : Vector2.zero;
+        Vector2 home = camFit.HomePosition;
+        Place(bgTopSr, bgTopDesign);
+        if (bgBottomSr != null && bgBottomSr.gameObject.activeSelf) Place(bgBottomSr, bgBottomDesign);
+        bgFollowing = follow;
+
+        void Place(SpriteRenderer sr, (Vector3 pos, float scale) design)
+        {
+            Vector2 p = home + d + ((Vector2)design.pos - home) * f;
+            sr.transform.position = new Vector3(p.x, p.y, design.pos.z);
+            sr.transform.localScale = Vector3.one * design.scale * f;
+        }
+    }
+
+    SpriteRenderer ChildRenderer(string name)
+    {
+        var t = transform.Find(name);
+        return t != null ? t.GetComponent<SpriteRenderer>() : null;
+    }
+
+    /// <summary>Đọc phóng / dịch nền đang hiện so với nền gốc (để lưu vào LevelItemConfigSO). false = chưa có nền.</summary>
+    public bool TryReadBackgroundTweak(out float scale, out Vector2 offset)
+    {
+        scale = 1f; offset = Vector2.zero;
+        // Nền đang bám camera thì vị trí trên scene không phải số đã lưu: không đọc (giữ số cũ).
+        if (bgTopSr == null || bgTopBaseScale <= 0f || bgFollowing) return false;
+        scale = bgTopSr.transform.localScale.x / bgTopBaseScale;
+        offset = (Vector2)bgTopSr.transform.position - bgTopBasePos * scale;
+        return true;
+    }
+
+    /// <summary>Nền, khung chứa, khay và gốc toạ độ của từng lưới.</summary>
+    void BuildStage(LevelArtSO art)
+    {
+        LayoutBackground(art, false);
 
         if (art != null && art.container != null)
         {
@@ -433,6 +524,7 @@ public class PuzzleBoardView : MonoBehaviour
         var art = Art != null ? Art.GetBlockSprite(b.Def.Id) : null;
         if (art == null) Debug.LogWarning($"[Puzzle] Thiếu sprite cho block {b.Def.Id}");
         float bs = Art != null && Art.blockScale > 0f ? Art.blockScale : 1f;
+        if (Art != null && Art.itemConfig != null) bs *= Art.itemConfig.ItemScale;
         v.Setup(b.Uid, b.Def, art, new Vector2(b.Def.Width * Pitch - cellGap, b.Def.Height * Pitch - cellGap) * bs, OrderFor(b));
         var it = Art != null && Art.itemConfig != null ? Art.itemConfig.Get(b.Def.Id) : null;
         if (it != null && !it.IsDefault) v.SetArtTweak(it.scale, it.offset * Pitch, it.scaleY);
@@ -504,7 +596,7 @@ public class PuzzleBoardView : MonoBehaviour
     /// </summary>
     public void CoverView(Camera camera)
     {
-        if (camera == null) return;
+        if (camera == null || BackgroundFollows) return;
         var bgs = new List<SpriteRenderer>();
         foreach (var sr in GetComponentsInChildren<SpriteRenderer>(false))
             if (sr.sprite != null && sr.sortingOrder == -100) bgs.Add(sr);
@@ -587,6 +679,7 @@ public class PuzzleBoardView : MonoBehaviour
     /// <summary>Ô có món đặt lên thì mờ đi hẳn; món đang được nhấc lên không tính, nên ô cũ hiện lại ngay khi nhấc.</summary>
     void LateUpdate()
     {
+        FollowCameraBackground();
         if (Rules == null || slotCells.Count == 0) return;
         coveredSlots.Clear();
         foreach (var b in Rules.Blocks.Values)

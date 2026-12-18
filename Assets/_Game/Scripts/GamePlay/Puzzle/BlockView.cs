@@ -30,6 +30,14 @@ public class BlockView : MonoBehaviour
         SetBadge(null);
     }
 
+    /// <summary>Đổi cỡ khớp ô theo tỉ lệ (VD đổi phóng chung LevelItemConfigSO.itemScale lúc Play), giữ phóng / dịch riêng.</summary>
+    public void RescaleFit(float ratio)
+    {
+        if (ratio <= 0f || Mathf.Approximately(ratio, 1f)) return;
+        FitScale *= ratio;
+        SetArtTweak(ArtScale, ArtOffset, ArtScaleY);
+    }
+
     /// <summary>Cỡ khớp ô (trước khi phóng riêng).</summary>
     public float FitScale { get; private set; } = 1f;
     /// <summary>Phóng riêng ảnh món (LevelArtSO.BlockArt.scale).</summary>

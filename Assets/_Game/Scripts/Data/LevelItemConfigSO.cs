@@ -33,8 +33,27 @@ public class LevelItemConfigSO : ScriptableObject
     [Tooltip("Thời gian chơi level này (giây). 0 = dùng số chung GameConfig.timeToWin")]
     [Min(0f)] public float timeToWin;
 
+    [Header("Nền")]
+    [Tooltip("Thay nền của level. Để trống = nền theo thư mục 1_nen (Build Game điền vào LevelArt). Build không ghi đè ô này")]
+    public Sprite background;
+    [Tooltip("Nền 2 mảnh: mảnh dưới, ghép ngay dưới background (cùng bề rộng). Chỉ dùng khi đã đặt background ở trên")]
+    public Sprite backgroundBottom;
+    [Tooltip("Phóng nền (cả 2 mảnh) quanh tâm màn hình. 1 = phủ vừa màn hình như cũ. Lúc Play kéo / phóng object Background rồi Ctrl+S để lưu")]
+    [Min(0.1f)] public float backgroundScale = 1f;
+    [Tooltip("Dịch nền (world, x phải, y lên)")]
+    public Vector2 backgroundOffset;
+    [Tooltip("Nền bám camera: camera zoom vào (lúc chơi) hay zoom ra (lúc thắng) thì nền vẫn giữ nguyên cỡ / vị trí trên màn hình như khung thiết kế, không bị phóng to. Bật thì không kéo nền bằng tay lúc Play được, chỉnh qua số")]
+    public bool backgroundFollowCamera;
+
+    public float BackgroundScale => backgroundScale > 0f ? backgroundScale : 1f;
+
     [Header("Đồ trong level")]
+    [Tooltip("Phóng chung ảnh mọi món trong level, nhân thêm vào cỡ khớp ô (và blockScale của layout) trước scale riêng từng món. 1 = như cũ")]
+    [Min(0.1f)] public float itemScale = 1f;
     public Item[] items = new Item[0];
+
+    /// <summary>Phóng chung thật (số lỗi / chưa có trong file cũ thì 1).</summary>
+    public float ItemScale => itemScale > 0f ? itemScale : 1f;
 
     public Item Get(string defId)
     {

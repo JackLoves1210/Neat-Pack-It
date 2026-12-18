@@ -14,6 +14,12 @@ static class EditorHotkeysBinder
         var cfg = board != null && board.Art != null ? board.Art.itemConfig : null;
         if (cfg != null)
         {
+            // Nền đã kéo / phóng lúc Play (object Background) -> lưu phóng / dịch vào cấu hình level.
+            if (board.TryReadBackgroundTweak(out float bgScale, out Vector2 bgOff))
+            {
+                cfg.backgroundScale = Mathf.Round(bgScale * 1000f) / 1000f;
+                cfg.backgroundOffset = new Vector2(Mathf.Round(bgOff.x * 1000f) / 1000f, Mathf.Round(bgOff.y * 1000f) / 1000f);
+            }
             EditorUtility.SetDirty(cfg);
             AssetDatabase.SaveAssetIfDirty(cfg);
             parts.Add("Đã lưu cấu hình đồ " + cfg.name);

@@ -75,6 +75,23 @@ public class ItemArtEditor : EditorWindow
 
     static float Round(float x) => Mathf.Round(x * 1000f) / 1000f;
 
+    Vector2 allOffset;
+
+    /// <summary>Cộng (hoặc đặt) offset cho mọi món của level, áp ngay lên các món đang trên bàn.</summary>
+    void OffsetAll(LevelItemConfigSO cfg, float pitch, bool set)
+    {
+        if (cfg.items == null) return;
+        Undo.RecordObject(cfg, set ? "Set all item offsets" : "Add all item offsets");
+        foreach (var it in cfg.items)
+        {
+            if (it == null) continue;
+            var o = set ? allOffset : it.offset + allOffset;
+            it.offset = new Vector2(Round(o.x), Round(o.y));
+            ApplyAll(it, pitch);
+        }
+        EditorUtility.SetDirty(cfg);
+    }
+
     static void ApplyAll(LevelItemConfigSO.Item it, float pitch)
     {
         foreach (var v in Views(it.defId)) v.SetArtTweak(it.scale, it.offset * pitch, it.scaleY);
@@ -102,6 +119,29 @@ public class ItemArtEditor : EditorWindow
         {
             EditorGUILayout.ObjectField(cfg, typeof(LevelItemConfigSO), false);
             if (GUILayout.Button("Lưu", GUILayout.Width(60))) AssetDatabase.SaveAssetIfDirty(cfg);
+        }
+        using (new EditorGUILayout.HorizontalScope())
+        {
+            GUILayout.Label(new GUIContent("Phóng chung (itemScale)", "Nhân cho ảnh mọi món trong level, trước scale riêng từng món"), GUILayout.Width(200));
+            float old = cfg.ItemScale;
+            float g = EditorGUILayout.FloatField(old, GUILayout.Width(60));
+            if (g > 0.09f && !Mathf.Approximately(g, old))
+            {
+                Undo.RecordObject(cfg, "Edit item scale");
+                cfg.itemScale = Round(g);
+                EditorUtility.SetDirty(cfg);
+                foreach (var v in Views(null)) v.RescaleFit(cfg.ItemScale / old);
+            }
+        }
+        using (new EditorGUILayout.HorizontalScope())
+        {
+            GUILayout.Label(new GUIContent("Offset cho tất cả món", "Cộng / đặt offset x, y (theo cỡ một ô) cho mọi món trong level"), GUILayout.Width(200));
+            GUILayout.Label("x", GUILayout.Width(12));
+            allOffset.x = EditorGUILayout.FloatField(allOffset.x, GUILayout.Width(50));
+            GUILayout.Label("y", GUILayout.Width(12));
+            allOffset.y = EditorGUILayout.FloatField(allOffset.y, GUILayout.Width(50));
+            if (GUILayout.Button(new GUIContent("Cộng", "offset từng món += (x, y)"), GUILayout.Width(55))) OffsetAll(cfg, board.CellPitch, false);
+            if (GUILayout.Button(new GUIContent("Đặt", "offset từng món = (x, y)"), GUILayout.Width(55))) OffsetAll(cfg, board.CellPitch, true);
         }
         EditorGUILayout.HelpBox("scale X / Y nhân thêm vào cỡ khớp ô (1 = như cũ). offset theo cỡ một ô, x phải, y lên. " +
                                 "Chọn món rồi W để kéo, R để phóng (kéo ô vuông giữa). Chỉ ảnh đổi, ô logic giữ nguyên.", MessageType.None);

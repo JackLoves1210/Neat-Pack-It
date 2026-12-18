@@ -60,6 +60,11 @@ public class CameraFit : MonoBehaviour
         Apply();
     }
 
+    /// <summary>Cỡ camera ở khung thiết kế (chưa zoom vào level).</summary>
+    public float HomeSize => BaseSize;
+    /// <summary>Vị trí camera ở khung thiết kế.</summary>
+    public Vector3 HomePosition => homePos;
+
     float Aspect => lastH > 0 ? (float)lastW / lastH : 0.5625f;
 
     float BaseSize => Mathf.Max(minHalfHeight, minHalfWidth / Aspect);
