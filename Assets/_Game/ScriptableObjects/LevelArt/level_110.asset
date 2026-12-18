@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: f39a22f0e13b5c04caf29caefb75f3ab, type: 2}
   stageId: asiahotpot-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 1f5909dfba5c3eb4d9f36dd0b8c8dec3, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: a41cd7740a63f8a459075f9883431c88, type: 3}
@@ -23,19 +24,19 @@ MonoBehaviour:
   containerFrontOffset: {x: 0, y: 0}
   overlays:
   - sprite: {fileID: 21300000, guid: af9f28436d1993545ab6de9256d97839, type: 3}
-    center: {x: 2.6, y: 3.18}
+    center: {x: 2.6, y: 3.075932}
     sortingOrder: -45
-    scale: 0.85096157
+    scale: 0.75
     scaleY: 0
-    ghostAlpha: 0.5
-    revealOnWin: 1
+    ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: cd57ef2f0ed146c69145ff0beb6842d9, type: 3}
-    center: {x: 0, y: 2.83}
+    center: {x: 0, y: 2.597532}
     sortingOrder: 40
-    scale: 0.5786539
+    scale: 0.48
     scaleY: 0
-    ghostAlpha: 0.5
-    revealOnWin: 1
+    ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1
   cellGap: 0.04
   grids:
@@ -86,8 +87,6 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 475ac7781eef44f4a2c5ef44a244c2c2, type: 3}
   - defId: batnuocchamhanh_1x1
     sprite: {fileID: 21300000, guid: 3e80db2d10394cc1baa4c560e35bd1f6, type: 3}
-  - defId: diamitrung_2x2
-    sprite: {fileID: 21300000, guid: 7b7a13bae1a949b7b4db1ed124592dca, type: 3}
   - defId: diachaca_2x1
     sprite: {fileID: 21300000, guid: 21a336e9af9c4530b4a7fe335db5b1ee, type: 3}
   - defId: chaixidau_1x2

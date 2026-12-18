@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 9f7833ba91be8774490776b24c1a5dd9, type: 2}
   stageId: sweetbox-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 11c41c8299d20d14e94b8be0bd12bc8a, type: 3}
   backgroundBottom: {fileID: 21300000, guid: 3c992784c6cfe394a8fe8cb588c59c4c, type: 3}
   container: {fileID: 21300000, guid: d0b9963aa79510b45a52b4424bf4e563, type: 3}
@@ -65,6 +66,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 3a4ead5d9e1b07d47a3b74b88385b76f, type: 3}
   - {fileID: 21300000, guid: 52ec9cd9c5db06a488a80ab08ede73bf, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

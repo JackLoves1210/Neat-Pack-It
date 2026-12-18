@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: ba1fa4427516ab844b7ce2df60e311e8, type: 2}
   stageId: roomcabinet-f
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 78e4ee1bd199d654b830ccdcbe9ed0bf, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 4ac7231ef411e7946a70658e3db413fa, type: 3}
@@ -26,17 +27,23 @@ MonoBehaviour:
     center: {x: 0.3843478, y: 2.5136232}
     sortingOrder: -45
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 475c4a6804b6f054aa4b68eb1487f35b, type: 3}
     center: {x: -2.863768, y: 6.3043475}
     sortingOrder: -45
     scale: 0.6
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 14a3c6f68f0386547b467b0a1392ceb5, type: 3}
     center: {x: 2.9391303, y: 6.0556517}
     sortingOrder: -45
     scale: 0.85
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1
   cellGap: 0.04
   grids:
@@ -92,6 +99,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5ea5b0ba546813441a11ea041d022d17, type: 3}
   - {fileID: 21300000, guid: 618beb628f3f6574899ec2e5df959231, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

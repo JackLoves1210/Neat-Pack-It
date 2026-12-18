@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 9a0251ff30148db4c846c4740c0a3d7e, type: 2}
   stageId: travel-f
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 12c3755aee2b0dc4cb7ca1a758154e31, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 64dc2805a46f81c4f8e1b8170e69ab3b, type: 3}
@@ -133,6 +134,7 @@ MonoBehaviour:
     order: 4
     swing: 0
     hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: be8ae01b2c1829c4885c745d2ff86621, type: 3}
   tagBadge: {fileID: 0}

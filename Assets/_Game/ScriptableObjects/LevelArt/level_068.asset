@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: df8aef9f52a012d4e935257594ab96fb, type: 2}
   stageId: eventbox-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 7035e0057e09ea44fbd7190b7e391832, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: bfc3facb5c11d1e4f92ae2752edf245a, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: -2.85, y: 0.22125006}
     sortingOrder: -45
     scale: 0.8
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.1
   cellGap: 0.04
   grids:
@@ -83,6 +86,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7ce3ef0886ac1c847ba6a5bf13f71166, type: 3}
   - {fileID: 21300000, guid: 1ddab198da926134abdb0b1a401b553f, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

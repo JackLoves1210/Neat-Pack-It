@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 946ff06d08abbd2498bde83b076acb26, type: 2}
   stageId: cozycorners-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: a2f72a39ad146ef418f91dd087b5d6ca, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 69e9a17a6df97634ebb1d5b502b815c8, type: 3}
@@ -26,22 +27,30 @@ MonoBehaviour:
     center: {x: 2.6044998, y: 5.0838666}
     sortingOrder: -75
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: ffb048ce31d04ecc8c4476c5d47af9fb, type: 3}
     center: {x: -0.6, y: 2.7624998}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 53d037cfaa474ac589164c93b7a6a832, type: 3}
     center: {x: -0.6, y: -0.2231667}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: db61fb3970c61c04cafcd935ebaf1a16, type: 3}
     center: {x: 2.6044998, y: 5.0383663}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1
   cellGap: 0.04
   grids:
@@ -110,6 +119,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 3c9a71bb0c5c40e44b55040dc4cfeef4, type: 3}
   - {fileID: 21300000, guid: 40a2f38975894054cb71006464b3c102, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

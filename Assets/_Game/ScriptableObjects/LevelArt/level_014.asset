@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 4710c8c7475632f47b718a220789b627, type: 2}
   stageId: sweetbox-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 3c3f2506407418045bce9b971aa651a0, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: d975e1004f74de54da9b5f43d7947908, type: 3}
@@ -26,47 +27,65 @@ MonoBehaviour:
     center: {x: 0, y: 2.0549295}
     sortingOrder: -75
     scale: 0.55
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 7196696a144111548a65610f4247afb6, type: 3}
     center: {x: -0.645, y: 4.498662}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: a2dd8f7ec9b2b3d4888ea591e0b3ec6a, type: 3}
     center: {x: 1.935, y: 4.498662}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 54310a5627ddba24e9fc78644ad836b0, type: 3}
     center: {x: -1.935, y: 3.3630986}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: e9ac46b9f233f4842998c57d989b8079, type: 3}
     center: {x: 0.645, y: 3.3630986}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 7196696a144111548a65610f4247afb6, type: 3}
     center: {x: 1.935, y: 3.3630986}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: e9ac46b9f233f4842998c57d989b8079, type: 3}
     center: {x: -1.935, y: 2.2366197}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: 54310a5627ddba24e9fc78644ad836b0, type: 3}
     center: {x: -0.645, y: 2.2366197}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   - sprite: {fileID: 21300000, guid: a2dd8f7ec9b2b3d4888ea591e0b3ec6a, type: 3}
     center: {x: 0.645, y: 2.2366197}
     sortingOrder: -45
     scale: 0.5
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.25
   cellGap: 0.04
   grids:
@@ -135,6 +154,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6eb906d172fbb1a4388143e443a1b504, type: 3}
   - {fileID: 21300000, guid: d3bb4586965b6de48ac2e6efcf0640a7, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

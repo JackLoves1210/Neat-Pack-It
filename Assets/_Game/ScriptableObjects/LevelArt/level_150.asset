@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 9d59b011fc8a3f34bbfce0325816c5f5, type: 2}
   stageId: noodle-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 84063969502225f4b9d9212b240d0276, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: e96e11adae040114796ea46c678fb239, type: 3}
@@ -86,6 +87,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6638e2fdd2b886549af20e92f403f6ca, type: 3}
   - {fileID: 21300000, guid: 57fadd9fbc66dc643adf6a234d1d3a34, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

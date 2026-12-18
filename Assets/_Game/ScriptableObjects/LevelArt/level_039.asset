@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 20e01b1163218f84eb5506c5e822cb74, type: 2}
   stageId: roomcabinet-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 664be021fb8262043b4f3c74d9aaa49f, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 0116a997c28d5a94dbe992a4c7b4bf8d, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: 2.5479999, y: 0.78}
     sortingOrder: -45
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1
   cellGap: 0.04
   grids:
@@ -77,6 +80,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 93752c23b2149c646b26425c1a9e891c, type: 3}
   - {fileID: 21300000, guid: a6e6ce9f072bbb5428b01e565ccf96ba, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

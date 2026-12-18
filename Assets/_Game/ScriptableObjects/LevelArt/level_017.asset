@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 8c4c3cb9d3636004487c8bab33be2f2c, type: 2}
   stageId: kitpack-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: e260ab2c3333f704390d8ef833bcb854, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 581dd3f05515ba84389de62928ce76b1, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: 0.006162162, y: 3.6324325}
     sortingOrder: 40
     scale: 1
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.1
   cellGap: 0.04
   grids:
@@ -163,6 +166,7 @@ MonoBehaviour:
     order: 8
     swing: 0
     hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

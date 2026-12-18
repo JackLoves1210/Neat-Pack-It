@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 011a1cfa598e13d48954e886836fa925, type: 2}
   stageId: packagedelivery-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: aa8a7772384696a468f76a2e9f52df3b, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: a4f87a27628914542aa765df2fd8e5d7, type: 3}
@@ -83,6 +84,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 9604fcce3cf99ec4a935cad7a4f8cb25, type: 3}
   - {fileID: 21300000, guid: d859f75129d012c4f85327b5f9879387, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: bb6aaf7ab9e8bc8468149f94e019a1f9, type: 2}
   stageId: westernfood-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 560289b1e101f8d42838ae579a78c71e, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: c5876c7716f317d4eae122e1e8c8e20e, type: 3}
@@ -57,6 +58,7 @@ MonoBehaviour:
   winPhoto: {fileID: 0}
   winDecor: []
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

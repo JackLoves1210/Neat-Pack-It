@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 57af63c91ab59df458f94d9db56e349f, type: 2}
   stageId: brunch-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 39dae24befef2254f9f8753765402ffe, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 179d8386da65fb248bdef38a060f3025, type: 3}
@@ -83,6 +84,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: c67fa3fd6c74a0547be82447a86d2c34, type: 3}
   - {fileID: 21300000, guid: 4a4e30eadc6134641bdb2335ed327037, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

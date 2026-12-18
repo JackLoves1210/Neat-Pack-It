@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 5e44ebf28522c4447a2d7492fb551f92, type: 2}
   stageId: suitcase-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 10cefb67d0fa92b4382935b2bf8ebe2b, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 58e9f1c4d14a7e84b97f72ded99b3755, type: 3}
@@ -26,7 +27,9 @@ MonoBehaviour:
     center: {x: -0.25316668, y: 2.2228332}
     sortingOrder: -75
     scale: 1.22
+    scaleY: 0
     ghostAlpha: 0
+    revealOnWin: 0
   cellSize: 1.2
   cellGap: 0.04
   grids:
@@ -151,6 +154,7 @@ MonoBehaviour:
     order: 3
     swing: 0
     hook: {x: 0.5, y: 0.95}
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: b312dd242d2263447ae021ac7adf3083, type: 3}
   tagBadge: {fileID: 0}
