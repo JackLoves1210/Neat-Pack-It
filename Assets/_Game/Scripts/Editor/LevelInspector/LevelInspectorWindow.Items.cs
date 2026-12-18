@@ -68,19 +68,25 @@ public partial class LevelInspectorWindow
         var card = Div("li-card li-newitem");
         card.Add(Text("Món mới", "li-card-title"));
         var row = Div("li-wrap");
-        // Đã chọn ảnh thì id = tên file ảnh, nên ô Tên bị khoá
+        // Chọn ảnh xong vẫn tự đặt tên/id được. Tên khác tên file ảnh thì ảnh được CHÉP sang <id>.png (xem CreateItemFromForm),
+        // nên nhiều món dùng chung một hình mà game vẫn tìm ảnh theo đúng <id>.png như cũ.
         bool hasPng = !string.IsNullOrEmpty(newPng);
-        var nameField = Labeled("Tên (không dấu, không khoảng trắng)", StrF(newName, v => newName = v, 150f));
-        nameField.SetEnabled(!hasPng);
-        row.Add(nameField);
+        row.Add(Labeled("Tên (không dấu, không khoảng trắng)", StrF(newName, v => { newName = v; RenderBody(); }, 150f)));
         row.Add(Labeled("Rộng", IntF(newW, v => { newW = Mathf.Clamp(v, 1, 8); RenderBody(); }, 40f)));
         row.Add(Labeled("Cao", IntF(newH, v => { newH = Mathf.Clamp(v, 1, 8); RenderBody(); }, 40f)));
         card.Add(row);
 
         string name = (newName ?? "").Trim();
-        string preview = hasPng ? Path.GetFileNameWithoutExtension(newPng) + " (theo tên file ảnh)"
-            : name.Length > 0 ? LevelOps.MakeId(name, newW, newH) : "(nhập tên)";
+        string pngId = hasPng ? Path.GetFileNameWithoutExtension(newPng) : null;
+        string preview = name.Length > 0 ? LevelOps.MakeId(name, newW, newH) : "(nhập tên)";
         card.Add(Text("id sẽ là: " + preview, "li-muted"));
+        if (hasPng && name.Length > 0)
+        {
+            string want = LevelOps.MakeId(name, newW, newH);
+            card.Add(Text(want == pngId
+                ? "Dùng thẳng file " + pngId + ".png."
+                : "Ảnh được CHÉP từ " + pngId + ".png sang " + want + ".png (hai món cùng hình nhưng là hai file riêng, thay ảnh món này không đổi ảnh món kia).", "li-muted"));
+        }
 
         var row2 = Div("li-wrap");
         var folder = new DropdownField(new List<string>(FolderLabels), Mathf.Clamp(newFolder, 0, 2));
@@ -126,6 +132,16 @@ public partial class LevelInspectorWindow
             newW = Mathf.Clamp(w, 1, 8);
             newH = Mathf.Clamp(h, 1, 8);
         }
+        // Ảnh đang được món khác dùng: gợi ý tên mới (name_2, name_3...) để chép ảnh ra món thứ hai
+        if (draft != null && LevelOps.FindDef(draft.Model, LevelOps.MakeId(newName, newW, newH)) != null)
+        {
+            string baseName = newName;
+            for (int n = 2; n < 100; n++)
+            {
+                newName = baseName + "_" + n;
+                if (LevelOps.FindDef(draft.Model, LevelOps.MakeId(newName, newW, newH)) == null) break;
+            }
+        }
         RenderBody();
     }
 
@@ -155,9 +171,10 @@ public partial class LevelInspectorWindow
         string name = (newName ?? "").Trim();
         int w = newW, h = newH;
         bool hasPng = !string.IsNullOrEmpty(newPng);
-        // Có ảnh: id = tên file, dùng thẳng file đó (không chép, không đổi tên)
-        string id = hasPng ? Path.GetFileNameWithoutExtension(newPng) : LevelOps.MakeId(name, w, h);
-        if (!LevelOps.IsValidName(hasPng ? id : name)) { Notify("Tên chỉ gồm chữ không dấu, số, _ và -"); return; }
+        // id luôn do người dùng đặt (tên + _WxH). Có ảnh mà id trùng tên file thì dùng thẳng file đó;
+        // id khác tên file thì chép ảnh sang <id>.png cùng thư mục (game tìm ảnh theo <id>.png nên không cần đổi code game).
+        string id = LevelOps.MakeId(name, w, h);
+        if (!LevelOps.IsValidName(name)) { Notify("Tên chỉ gồm chữ không dấu, số, _ và -"); return; }
         if (LevelOps.FindDef(draft.Model, id) != null) { Notify("Đã có món " + id); return; }
 
         if (hasPng)
@@ -165,9 +182,24 @@ public partial class LevelInspectorWindow
             int folderIndex;
             if (!TryFindItemArt(newPng, out folderIndex)) { NotifyArtOutside(); return; }
             newFolder = folderIndex;
+            string pngId = Path.GetFileNameWithoutExtension(newPng);
             string assetPath = details.ArtDir + "/" + LevelDetails.ItemFolders[folderIndex] + "/" + Path.GetFileName(newPng);
-            AssetDatabase.ImportAsset(assetPath, ImportAssetOptions.ForceUpdate | ImportAssetOptions.ForceSynchronousImport);
-            if (AssetDatabase.LoadAssetAtPath<Sprite>(assetPath) == null) { Notify("Unity chưa nhận ảnh này là Sprite: " + assetPath); return; }
+            if (id != pngId)
+            {
+                // Không để trùng tên ở bất kỳ thư mục 5_/6_/7_ nào (game tìm theo thứ tự 5 -> 6 -> 7, trùng sẽ lấy nhầm)
+                foreach (var f in LevelDetails.ItemFolders)
+                {
+                    string clash = details.ArtDir + "/" + f + "/" + id + ".png";
+                    if (File.Exists(ArtOps.AbsPath(clash))) { Notify("Đã có file ảnh " + clash + ", chọn tên khác"); return; }
+                }
+                string copyErr;
+                if (!ArtOps.InstallNew(details.ArtDir, LevelDetails.ItemFolders[folderIndex], id, newPng, out copyErr)) { Notify("Không chép được ảnh: " + copyErr); return; }
+            }
+            else
+            {
+                AssetDatabase.ImportAsset(assetPath, ImportAssetOptions.ForceUpdate | ImportAssetOptions.ForceSynchronousImport);
+                if (AssetDatabase.LoadAssetAtPath<Sprite>(assetPath) == null) { Notify("Unity chưa nhận ảnh này là Sprite: " + assetPath); return; }
+            }
         }
         bool toTray = newToTray && newFolder == 0;
         bool noRoom = false;
