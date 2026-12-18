@@ -3,22 +3,22 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
+      "width": 2,
       "height": 2,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 5,
-      "height": 6,
+      "width": 6,
+      "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
       "id": "chaorankhongdau_2x2",
-      "width": 2,
-      "height": 2,
+      "width": 3,
+      "height": 3,
       "cells": [],
       "usableTimes": 0
     },
@@ -178,51 +178,51 @@
       "def": "chaorankhongdau_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 4,
+      "y": 0,
       "locked": true
     },
     {
       "def": "tobotbanhkep_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 4
+      "x": 3,
+      "y": 2
     },
     {
       "def": "binhxitdauan_1x2",
       "grid": "inventory",
-      "x": 4,
-      "y": 4
+      "x": 5,
+      "y": 0
     },
     {
       "def": "xenglatbanh_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1,
+      "x": 3,
+      "y": 4,
       "usableTimes": 2
     },
     {
       "def": "chaimatong_1x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 3
+      "x": 5,
+      "y": 2
     },
     {
       "def": "latbo_1x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 2
+      "x": 2,
+      "y": 3
     },
     {
       "def": "diatraicaycatnho_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 2
+      "y": 3
     },
     {
       "def": "diasu_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 2
+      "x": 3,
+      "y": 0
     }
   ],
   "rules": [
@@ -419,8 +419,8 @@
     "combine:latbanhpancake02_2x2>diasu_2x2",
     "combine:diatraicaycatnho_2x2>diabpancake01_2x2",
     "combine:latbanhpancake02_2x2>diatraicaypancake01_2x2",
-    "place:chaimatong_1x1@Grid_1:0,1",
-    "place:latbo_1x1@Grid_1:0,0",
-    "place:diabanhpancakehoaqua_2x2@Grid_1:1,0"
+    "combine:chaimatong_1x1>diabanhpancakehoaqua_2x2",
+    "combine:latbo_1x1>diabanhpancakehoaquamatong_2x2",
+    "place:diabanhpancakehoanthien_2x2@Grid_1:0,0"
   ]
 }

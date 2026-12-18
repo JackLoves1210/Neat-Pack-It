@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: e0584d7a01f7048449a2e47b90be3ba0, type: 2}
   stageId: brunch-d
+  gameplayLift: 0
   background: {fileID: 21300000, guid: ca4db20ae8bbedf41a3cdaef6f744974, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 0b2bca562c2e22f4ebf1af2e37113b8c, type: 3}
@@ -30,28 +31,28 @@ MonoBehaviour:
   - gridId: inventory
     center: {x: 0, y: -4.3}
   blocks:
+  - defId: salami_2x1
+    sprite: {fileID: 21300000, guid: 9976dfd5438b50f4398c4cdf51183a3b, type: 3}
+  - defId: bathoaqua_1x1
+    sprite: {fileID: 21300000, guid: 10b1f89003340504da9902fbee0f7667, type: 3}
+  - defId: phomai_2x1
+    sprite: {fileID: 21300000, guid: 535418839b32c6147ba02ea8a5f2bec4, type: 3}
+  - defId: diabanhquy_2x2
+    sprite: {fileID: 21300000, guid: 79db7181a82f79d419d860fe056be9bd, type: 3}
+  - defId: duiheomuoi_3x3
+    sprite: {fileID: 21300000, guid: c92730eec970b134499d976f14e07024, type: 3}
+  - defId: lomut_1x1
+    sprite: {fileID: 21300000, guid: 89f5988e60fa85545b5a20d765c317b7, type: 3}
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: 6b658f82cc3ab31488660444faed93cb, type: 3}
-  - defId: binhquaoliungam_1x2
-    sprite: {fileID: 21300000, guid: ac89c9231a852ab458b1d79a1bc2dc21, type: 3}
-  - defId: batkhong_1x1
-    sprite: {fileID: 21300000, guid: f6ef6323d136e1c43a764d74f14fda47, type: 3}
-  - defId: cucphomaicheddarlon_2x1
-    sprite: {fileID: 21300000, guid: 3062255e532c9ac4295b71bed1f9e87c, type: 3}
-  - defId: nhieubanhcrackervuong_1x2
-    sprite: {fileID: 21300000, guid: d5c906c5eb102e547bc653a924e8ab90, type: 3}
-  - defId: cayxucxichsalami_2x1
-    sprite: {fileID: 21300000, guid: 6644b8bc966572d47945c4d40532539c, type: 3}
-  - defId: duilonmuoi_2x2
-    sprite: {fileID: 21300000, guid: 96532c02f14512e4ab8079a05108dcea, type: 3}
-  - defId: nhieumiengxucxichsalamicatlat_2x1
-    sprite: {fileID: 21300000, guid: 7cbd0b523aae635478386b4fd87e24d7, type: 3}
-  - defId: nhieuphomaicheddarcatvuongnho_1x1
-    sprite: {fileID: 21300000, guid: 1165a5940bf742d4383ee6c3e1b858e5, type: 3}
-  - defId: nhieumiengthitmuoicat_2x1
-    sprite: {fileID: 21300000, guid: eaddcdd85ae7db34ab43536f24facedf, type: 3}
-  - defId: batquaoliungam_1x1
-    sprite: {fileID: 21300000, guid: 72e4fdf591af21849a9419f6731fb949, type: 3}
+  - defId: diaduiheodacat_2x2
+    sprite: {fileID: 21300000, guid: c0a7c4fc959c40347a7f25be58f38b24, type: 3}
+  - defId: diaphomaicomut_2x2
+    sprite: {fileID: 21300000, guid: 7804d52ea360e4d408541c808f235399, type: 3}
+  - defId: batphomaidacat_1x1
+    sprite: {fileID: 21300000, guid: fe44bfad7805976439f8938a00e6b772, type: 3}
+  - defId: daongandung1lan_1x2
+    sprite: {fileID: 21300000, guid: 5f0c8bf04686b6047987a99a00eda445, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 4d01ae90a548b664ea1308282430eeef, type: 3}
@@ -62,6 +63,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: c2c9c9310630b1642b39ce537352c64b, type: 3}
   - {fileID: 21300000, guid: 9a45ca3a3f787e44a9b271464482d2ed, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

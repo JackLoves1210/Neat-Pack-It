@@ -48,8 +48,6 @@ MonoBehaviour:
   - gridId: inventory
     center: {x: 0, y: -3.6}
   blocks:
-  - defId: caykimmaydo_1x1
-    sprite: {fileID: 21300000, guid: 9e49fcc30c3e29242a2dad51f0edd0aa, type: 3}
   - defId: cucao_1x1
     sprite: {fileID: 21300000, guid: f6b1ea306faf1d145a75aab646fe7409, type: 3}
   - defId: keocatchi2_1x2
@@ -66,8 +64,6 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 91f1f99fee9e0d847b6c7817955692b2, type: 3}
   - defId: thuocmaydo_1x2
     sprite: {fileID: 21300000, guid: b2103ea318cbd1545a47e2992edd869c, type: 3}
-  - defId: cuonchido2_1x1
-    sprite: {fileID: 21300000, guid: b3a0c1f516561f147a78f79308be7961, type: 3}
   - defId: khungtheudaganvai_3x3
     sprite: {fileID: 21300000, guid: a605518e45428864a81ae809cf6f24c5, type: 3}
   - defId: kimluonchi_2x2
@@ -80,6 +76,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 33a83f541e9dfa84f9edfa07bbad7736, type: 3}
   - defId: khaychidathemchido_1x3
     sprite: {fileID: 21300000, guid: e139261815a2fd542952f909dca2d0b7, type: 3}
+  - defId: cuonchido2_1x1
+    sprite: {fileID: 21300000, guid: b3a0c1f516561f147a78f79308be7961, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: b648166386ff30c4ab46129278c9a833, type: 3}

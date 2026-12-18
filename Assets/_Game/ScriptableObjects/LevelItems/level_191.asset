@@ -67,8 +67,8 @@ MonoBehaviour:
   - defId: tuavitnhon_2x1
     sprite: {fileID: 21300000, guid: 02ddbffe37e99f24ba9e8f7ca73845fe, type: 3}
     scale: 1
-    scaleY: 0
-    offset: {x: 0, y: 0}
+    scaleY: 1
+    offset: {x: 0, y: 3.582}
   - defId: coledoi_2x2
     sprite: {fileID: 21300000, guid: 796de04ca888f2b4db5455a98add2342, type: 3}
     scale: 1

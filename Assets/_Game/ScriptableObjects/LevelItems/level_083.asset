@@ -119,3 +119,23 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: mayvatnuoccamconuoccam_2x2
+    sprite: {fileID: 21300000, guid: 01c1b048ccb00ab4a96f6dcb9e6fc4e7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaorankembepcodau_2x2
+    sprite: {fileID: 21300000, guid: af6cabf17b0e3d44f94538cd0b61aa97, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: f423009317082044aa8ba93907c2aedd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coctrong_1x2
+    sprite: {fileID: 21300000, guid: c094fbc97fc37004b94af08a47b3fbe6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

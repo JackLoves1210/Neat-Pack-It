@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: b5c703884c230584780f936682ec1644, type: 2}
   stageId: fastfood-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 31e0c2cad3c014340a26c7d406c5dfb2, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 9d956c9e2f4a1b049845031548fdd3a0, type: 3}
@@ -80,6 +81,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: cfcaf4067675c2547965cb100f3acab7, type: 3}
   - {fileID: 21300000, guid: faf88ad522136a84fa8f859da34b201c, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

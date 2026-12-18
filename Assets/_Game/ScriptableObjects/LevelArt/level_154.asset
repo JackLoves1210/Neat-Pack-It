@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: fa75c5b429312ec449e7e3cd86076aea, type: 2}
   stageId: packagedelivery-b
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 54b0526fbe55afd49a7585ae56eec657, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: dd5672fe5a17aa6409d64f83140e69ee, type: 3}
@@ -64,6 +65,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: e7040f47e0f72e1489a200d011ddd6a7, type: 3}
   - defId: vayphanggap_2x2
     sprite: {fileID: 21300000, guid: f1d4454aee94d7e4ab56c6d85d4c3c6e, type: 3}
+  - defId: chongquanao_2x2
+    sprite: {fileID: 21300000, guid: 59cef0fcd85e4d3439c67c1b37fbac84, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 379630c3053c0c446b8af6951e9aa133, type: 3}
@@ -77,6 +80,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: db1f860afed69f948ac913f5611f584c, type: 3}
   - {fileID: 21300000, guid: 32935718f195f3842b3754c68f8cf77a, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

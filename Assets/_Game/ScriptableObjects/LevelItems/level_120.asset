@@ -16,8 +16,8 @@ MonoBehaviour:
   items:
   - defId: daongan_1x2
     sprite: {fileID: 21300000, guid: 6b658f82cc3ab31488660444faed93cb, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 0.85
+    scaleY: 0.85
     offset: {x: 0, y: 0}
   - defId: binhquaoliungam_1x2
     sprite: {fileID: 21300000, guid: ac89c9231a852ab458b1d79a1bc2dc21, type: 3}
@@ -3086,6 +3086,56 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopdungtainghenapkinh_2x2
     sprite: {fileID: 0}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: salami_2x1
+    sprite: {fileID: 21300000, guid: 9976dfd5438b50f4398c4cdf51183a3b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bathoaqua_1x1
+    sprite: {fileID: 21300000, guid: 10b1f89003340504da9902fbee0f7667, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomai_2x1
+    sprite: {fileID: 21300000, guid: 535418839b32c6147ba02ea8a5f2bec4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diabanhquy_2x2
+    sprite: {fileID: 21300000, guid: 79db7181a82f79d419d860fe056be9bd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duiheomuoi_3x3
+    sprite: {fileID: 21300000, guid: c92730eec970b134499d976f14e07024, type: 3}
+    scale: 0.9
+    scaleY: 0.9
+    offset: {x: 0, y: 0}
+  - defId: lomut_1x1
+    sprite: {fileID: 21300000, guid: 89f5988e60fa85545b5a20d765c317b7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diaduiheodacat_2x2
+    sprite: {fileID: 21300000, guid: c0a7c4fc959c40347a7f25be58f38b24, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diaphomaicomut_2x2
+    sprite: {fileID: 21300000, guid: 7804d52ea360e4d408541c808f235399, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batphomaidacat_1x1
+    sprite: {fileID: 21300000, guid: fe44bfad7805976439f8938a00e6b772, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daongandung1lan_1x2
+    sprite: {fileID: 21300000, guid: 5f0c8bf04686b6047987a99a00eda445, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

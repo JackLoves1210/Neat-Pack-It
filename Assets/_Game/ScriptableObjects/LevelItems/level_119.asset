@@ -59,3 +59,48 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
+  - defId: baconsong_2x2
+    sprite: {fileID: 21300000, guid: 9af3fbb50d255ec41a4f735472246867, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhmi_2x2
+    sprite: {fileID: 21300000, guid: 7da6dafeea4ed4f49a4571f54bf85404, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaidau_1x3
+    sprite: {fileID: 21300000, guid: 1b49936bc02c91748a071187ae8c5a0d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaoran_3x3
+    sprite: {fileID: 21300000, guid: bc3c2ad8cf3c8d04693c87644d0b2767, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaytrung_2x2
+    sprite: {fileID: 21300000, guid: dbd60916834eca14c835de91889215bd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaorancodau_3x3
+    sprite: {fileID: 21300000, guid: d95f5932537221f4ea58c69de4bba18e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diatrungran_2x2
+    sprite: {fileID: 21300000, guid: ede7d9f8ea67f374e9815a8a254e24b4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: naconchin_2x2
+    sprite: {fileID: 21300000, guid: 21dc8cf507b944d49a13521e312ee020, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaorancodaudung1lan_3x3
+    sprite: {fileID: 21300000, guid: 6d1ede3140e468b46a7ab660e2a21cfd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}

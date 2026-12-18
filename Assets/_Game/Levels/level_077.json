@@ -203,68 +203,67 @@
       "def": "tobotmi_2x2",
       "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 0
     },
     {
       "def": "batnuocmen_1x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 1
+      "x": 5,
+      "y": 2
     },
     {
       "def": "chaidauoliunho_1x2",
       "grid": "inventory",
-      "x": 6,
+      "x": 3,
       "y": 3
     },
     {
       "def": "batmuoi01_1x1",
       "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "caylanbot_3x1",
-      "grid": "inventory",
       "x": 4,
       "y": 2
     },
     {
-      "def": "khaykimloaisotcachua_1x2",
+      "def": "caylanbot_3x1",
       "grid": "inventory",
       "x": 0,
+      "y": 3
+    },
+    {
+      "def": "khaykimloaisotcachua_1x2",
+      "grid": "inventory",
+      "x": 6,
       "y": 0
     },
     {
       "def": "khaydungphomaibaosoi_1x2",
       "grid": "inventory",
-      "x": 1,
-      "y": 0
+      "x": 6,
+      "y": 2
     },
     {
       "def": "batxucxichcat_1x1",
       "grid": "inventory",
-      "x": 6,
-      "y": 1
+      "x": 5,
+      "y": 3
     },
     {
       "def": "batlathomkho_1x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 0
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "daocatpizza_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 4
     },
     {
       "def": "lonuonggachkieuy_4x3",
       "grid": "inventory",
       "x": 0,
-      "y": 2,
-      "locked": true
-    },
-    {
-      "def": "daocatpizza_2x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 1
+      "y": 0
     }
   ],
   "rules": [

@@ -166,13 +166,13 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: kimluonchi_2x2
     sprite: {fileID: 21300000, guid: 76cffbdabbf456d43a873cd9bcbc4c06, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.104
+    scaleY: 1.104
     offset: {x: 0, y: 0}
   - defId: khaydungcucdaycuc_2x1
     sprite: {fileID: 21300000, guid: 617a2f4ad5239a2428875e5d9d309f22, type: 3}
     scale: 1
-    scaleY: 0
+    scaleY: 1
     offset: {x: 0, y: 0}
   - defId: khungtheudatheu_3x3
     sprite: {fileID: 21300000, guid: 10689187989dea545935df37595ff987, type: 3}
@@ -186,6 +186,6 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: khaychidathemchido_1x3
     sprite: {fileID: 21300000, guid: e139261815a2fd542952f909dca2d0b7, type: 3}
-    scale: 1
-    scaleY: 0
+    scale: 1.21
+    scaleY: 1.21
     offset: {x: 0, y: 0}

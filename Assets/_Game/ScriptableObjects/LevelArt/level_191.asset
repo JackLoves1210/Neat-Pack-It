@@ -19,7 +19,7 @@ MonoBehaviour:
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: b4902ec0640bf464483ae2d119b51b30, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 1.9309762}
+  containerCenter: {x: 0.05, y: 2.15}
   containerWidth: 18.412798
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
@@ -27,15 +27,15 @@ MonoBehaviour:
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.75, y: 3.65}
+    center: {x: -1.7, y: 5.4500003}
   - gridId: Grid_2
-    center: {x: -1.75, y: -0.35}
+    center: {x: -1.7, y: 1.2}
   - gridId: Grid_3
-    center: {x: 2.3500001, y: -0.35}
+    center: {x: 2.4, y: 1.2}
   - gridId: Grid_4
-    center: {x: 2.3500001, y: 3.6000001}
+    center: {x: 2.4, y: 5.4500003}
   - gridId: inventory
-    center: {x: -0.15, y: -4.3}
+    center: {x: -0.05, y: -4.3}
   blocks:
   - defId: bangdinh_1x1
     sprite: {fileID: 21300000, guid: c82da112451efea4aa97d37ad324a812, type: 3}

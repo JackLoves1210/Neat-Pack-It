@@ -4,14 +4,17 @@
     {
       "id": "Grid_1",
       "width": 3,
-      "height": 5,
+      "height": 4,
       "inactive": []
     },
     {
       "id": "Grid_2",
       "width": 3,
-      "height": 5,
-      "inactive": []
+      "height": 4,
+      "inactive": [
+        "2,0",
+        "2,1"
+      ]
     },
     {
       "id": "inventory",
@@ -132,6 +135,13 @@
       "height": 2,
       "cells": [],
       "usableTimes": 0
+    },
+    {
+      "id": "chongquanao_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
@@ -217,17 +227,7 @@
       "outputs": [
         "aoquanbo_2x2"
       ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "quanbo_2x3",
-        "aokhoacbo_2x2"
-      ],
-      "outputs": [
-        "aoquanbo_2x2"
-      ],
-      "isBidirectional": false
+      "isBidirectional": true
     },
     {
       "inputs": [
@@ -258,20 +258,30 @@
         "vayphanggap_2x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "aoquanbo_2x2",
+        "vayphanggap_2x2"
+      ],
+      "outputs": [
+        "chongquanao_2x2"
+      ],
+      "isBidirectional": true
     }
   ],
   "solution": [
     "combine:aokhoacbo_2x2>quanbo_2x3",
     "combine:banla_2x2>vaybinhan_2x3",
+    "combine:aoquanbo_2x2>vayphanggap_2x2",
+    "combine:tattrai_1x2>tattphai_1x2",
     "combine:naphopdep_2x2>hopdepmo_2x2",
-    "place:aoquanbo_2x2@Grid_1:0,3",
-    "place:vayphanggap_2x2@Grid_1:0,1",
-    "place:tattrai_1x2@Grid_1:2,3",
-    "place:tattphai_1x2@Grid_1:2,1",
-    "place:muluoitrai_2x1@Grid_1:0,0",
-    "place:nuochoaxitquancao_1x2@Grid_2:0,3",
-    "place:thucamon_1x2@Grid_2:0,1",
-    "place:hopdepdong_2x2@Grid_2:1,3",
-    "place:thobong_2x3@Grid_2:1,0"
+    "place:thobong_2x3@Grid_1:0,1",
+    "place:chongquanao_2x2@Grid_2:0,2",
+    "place:hopdepdong_2x2@Grid_2:0,0",
+    "place:doitat_1x2@Grid_1:2,2",
+    "place:nuochoaxitquancao_1x2@Grid_1:2,0",
+    "place:thucamon_1x2@Grid_2:2,2",
+    "place:muluoitrai_2x1@Grid_1:0,0"
   ]
 }

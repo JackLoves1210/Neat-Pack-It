@@ -29,7 +29,9 @@
       "id": "Grid_5",
       "width": 1,
       "height": 5,
-      "inactive": []
+      "inactive": [
+        "0,0"
+      ]
     },
     {
       "id": "inventory",
@@ -284,12 +286,12 @@
     "combine:doimigia_2x1>khaydungmigiathieu_2x2",
     "place:bangphandohong_2x2@Grid_1:0,0",
     "place:goimatna_2x2@Grid_2:0,0",
-    "place:luocgoto_1x2@Grid_3:0,1",
-    "place:chailankhumui_1x2@Grid_3:1,1",
-    "place:bangdo_2x1@Grid_3:0,0",
-    "place:kepmi_2x1@Grid_4:0,2",
-    "place:khaydungmigia_2x2@Grid_4:0,0",
+    "place:khaydungmigia_2x2@Grid_3:0,1",
+    "place:luocgoto_1x2@Grid_4:0,1",
+    "place:chailankhumui_1x2@Grid_4:1,1",
     "place:damassage_1x2@Grid_5:0,3",
-    "place:son01_1x2@Grid_5:0,1"
+    "place:son01_1x2@Grid_5:0,1",
+    "place:bangdo_2x1@Grid_3:0,0",
+    "place:kepmi_2x1@Grid_4:0,0"
   ]
 }

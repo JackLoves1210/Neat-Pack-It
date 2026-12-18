@@ -146,8 +146,8 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: khaymau_2x2
     sprite: {fileID: 21300000, guid: ff13469b8ecef5a4284c46354b66744e, type: 3}
-    scale: 1
-    scaleY: 1
+    scale: 1.098
+    scaleY: 0.906
     offset: {x: 0, y: 0}
   - defId: albumtranhdong_2x2
     sprite: {fileID: 21300000, guid: e8d2bef83b23e754e8603a14c2ffb984, type: 3}

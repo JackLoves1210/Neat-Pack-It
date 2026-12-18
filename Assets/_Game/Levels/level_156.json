@@ -4,12 +4,14 @@
     {
       "id": "Grid_1",
       "width": 4,
-      "height": 4,
-      "inactive": []
+      "height": 3,
+      "inactive": [
+        "3,2"
+      ]
     },
     {
       "id": "inventory",
-      "width": 7,
+      "width": 8,
       "height": 6,
       "inactive": []
     }
@@ -59,8 +61,8 @@
     },
     {
       "id": "mayxay_2x3",
-      "width": 2,
-      "height": 3,
+      "width": 3,
+      "height": 4,
       "cells": [],
       "usableTimes": 0
     },
@@ -157,8 +159,15 @@
     },
     {
       "id": "tuigiaydungdaonia_1x2",
-      "width": 1,
-      "height": 2,
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopsandwichvahopsalad_2x3",
+      "width": 2,
+      "height": 3,
       "cells": [],
       "usableTimes": 0
     }
@@ -167,7 +176,7 @@
     {
       "def": "sandwich_2x2",
       "grid": "inventory",
-      "x": 2,
+      "x": 0,
       "y": 4
     },
     {
@@ -180,66 +189,66 @@
       "def": "napdungsandwich_2x2",
       "grid": "inventory",
       "x": 2,
-      "y": 2
+      "y": 4
     },
     {
       "def": "batsalad_2x2",
       "grid": "inventory",
-      "x": 4,
+      "x": 3,
       "y": 2
     },
     {
       "def": "hopgiaydungsaladthieu_2x2",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 6,
+      "y": 0
     },
     {
       "def": "napdunghopsalad_2x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 0
-    },
-    {
-      "def": "mayxay_2x3",
-      "grid": "inventory",
-      "x": 0,
-      "y": 3
+      "x": 6,
+      "y": 2
     },
     {
       "def": "batduahaucatmieng_2x2",
       "grid": "inventory",
-      "x": 4,
+      "x": 3,
       "y": 0
     },
     {
       "def": "chaithuytinhtrongmo_1x2",
       "grid": "inventory",
-      "x": 6,
+      "x": 7,
       "y": 4
     },
     {
       "def": "napchaithuytinh_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
+      "x": 5,
+      "y": 1
     },
     {
       "def": "goisotsalad_1x1",
       "grid": "inventory",
-      "x": 1,
+      "x": 5,
       "y": 0
     },
     {
       "def": "tuigiaytrong_1x2",
       "grid": "inventory",
-      "x": 6,
+      "x": 5,
       "y": 2
     },
     {
       "def": "bodaonia_1x2",
       "grid": "inventory",
       "x": 6,
+      "y": 4
+    },
+    {
+      "def": "mayxay_2x3",
+      "grid": "inventory",
+      "x": 0,
       "y": 0
     }
   ],
@@ -323,6 +332,16 @@
         "tuigiaydungdaonia_1x2"
       ],
       "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hopgiaydungsaladdong_2x2",
+        "hopdungsandwichdong_2x2"
+      ],
+      "outputs": [
+        "hopsandwichvahopsalad_2x3"
+      ],
+      "isBidirectional": true
     }
   ],
   "solution": [
@@ -330,14 +349,14 @@
     "combine:napdungsandwich_2x2>hopdungsandwich_2x2",
     "combine:batsalad_2x2>hopgiaydungsaladthieu_2x2",
     "combine:napdunghopsalad_2x2>hopgiaydungsaladmo_2x2",
+    "combine:hopdungsandwichdong_2x2>hopgiaydungsaladdong_2x2",
     "combine:batduahaucatmieng_2x2>mayxay_2x3",
+    "combine:bodaonia_1x2>tuigiaytrong_1x2",
     "combine:mayxaynuocduahau_2x3>chaithuytinhtrongmo_1x2",
-    "place:hopdungsandwichdong_2x2@Grid_1:0,2",
-    "place:hopgiaydungsaladdong_2x2@Grid_1:2,2",
-    "place:chainuocduahaumo_1x2@Grid_1:0,0",
-    "place:napchaithuytinh_1x1@Grid_1:1,1",
-    "place:goisotsalad_1x1@Grid_1:1,0",
-    "place:tuigiaytrong_1x2@Grid_1:2,0",
-    "place:bodaonia_1x2@Grid_1:3,0"
+    "combine:napchaithuytinh_1x1>chainuocduahaumo_1x2",
+    "place:hopsandwichvahopsalad_2x3@Grid_1:0,0",
+    "place:chainuocduahaudong_1x2@Grid_1:2,1",
+    "place:tuigiaydungdaonia_1x2@Grid_1:2,0",
+    "place:goisotsalad_1x1@Grid_1:3,1"
   ]
 }

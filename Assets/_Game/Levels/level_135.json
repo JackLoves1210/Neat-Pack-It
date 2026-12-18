@@ -4,7 +4,7 @@
     {
       "id": "Grid_1",
       "width": 3,
-      "height": 3,
+      "height": 2,
       "inactive": []
     },
     {
@@ -168,37 +168,37 @@
       "def": "tambanhtortilla_3x3",
       "grid": "inventory",
       "x": 0,
-      "y": 2
+      "y": 0
     },
     {
       "def": "khaythitbonuongxesoi_2x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 1
+      "x": 2,
+      "y": 3
     },
     {
       "def": "khaysotguacamole_2x1",
       "grid": "inventory",
       "x": 2,
-      "y": 1
+      "y": 4
     },
     {
       "def": "khaypicodegallo_2x1",
       "grid": "inventory",
-      "x": 4,
-      "y": 1
+      "x": 0,
+      "y": 3
     },
     {
       "def": "losotsourcream_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
+      "x": 4,
+      "y": 3
     },
     {
       "def": "chaorankembep_3x3",
       "grid": "inventory",
       "x": 3,
-      "y": 2,
+      "y": 0,
       "locked": true
     }
   ],
@@ -500,6 +500,6 @@
     "combine:khaypicodegallo_2x1>tambanhthitsot_3x3",
     "combine:losotsourcream_1x1>tambanhthitsotpico_3x3",
     "combine:cuonbanhburritos_3x2>chaorankembep_3x3",
-    "place:cuonbanhburritosapchao_3x2@Grid_1:0,1"
+    "place:cuonbanhburritosapchao_3x2@Grid_1:0,0"
   ]
 }

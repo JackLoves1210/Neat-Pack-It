@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: e70634a85720dff4490331d7beddf9ac, type: 2}
   stageId: festival-a
+  gameplayLift: 0
   background: {fileID: 21300000, guid: 63aa5e8e21144a347b65eebe1d25af7b, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 798c326bb1657c747a4fad1bd0dde050, type: 3}
@@ -62,6 +63,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b352319b614dd254d9c7eb012148f6e9, type: 3}
   - {fileID: 21300000, guid: 38cad04453cb71b4c9eff27416f27335, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 0}
   tagBadge: {fileID: 0}

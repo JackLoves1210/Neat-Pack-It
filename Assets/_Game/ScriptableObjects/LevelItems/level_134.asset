@@ -19,7 +19,7 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noibepkhong_2x2
+  - defId: noibepkhong_3x3
     sprite: {fileID: 21300000, guid: 6d5ded1821cd732418c3d2f0c620edf9, type: 3}
     scale: 1
     scaleY: 0
@@ -49,17 +49,17 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noiphomai01_2x2
+  - defId: noiphomai01_3x3
     sprite: {fileID: 21300000, guid: bf4669e20556abc46b054adf31457558, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noikemsua_2x2
+  - defId: noikemsua_3x3
     sprite: {fileID: 21300000, guid: 9be2053648a67914fa85d0b78d38aad3, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noisotphomaichay_2x2
+  - defId: noisotphomaichay_3x3
     sprite: {fileID: 21300000, guid: dd6cb581e6700414cb7123fdc56b33f4, type: 3}
     scale: 1
     scaleY: 0
@@ -74,17 +74,17 @@ MonoBehaviour:
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noinui_2x2
+  - defId: noinui_3x3
     sprite: {fileID: 21300000, guid: b14b2b16352ba624fa7befa963cd4066, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noinuisua_2x2
+  - defId: noinuisua_3x3
     sprite: {fileID: 21300000, guid: 250e54f79b88c374b8c79ea7a7ff782b, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
-  - defId: noinuiphomai_2x2
+  - defId: noinuiphomai_3x3
     sprite: {fileID: 21300000, guid: 7867803dc6ef1e547bf3b7074f5ebd3e, type: 3}
     scale: 1
     scaleY: 0
