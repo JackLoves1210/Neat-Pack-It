@@ -1,0 +1,237 @@
+{
+  "stageId": "jobskit-e",
+  "grids": [
+    {
+      "id": "Grid_1",
+      "width": 3,
+      "height": 2,
+      "inactive": [
+        "2,0",
+        "2,1"
+      ]
+    },
+    {
+      "id": "Grid_2",
+      "width": 3,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_3",
+      "width": 2,
+      "height": 3,
+      "inactive": []
+    },
+    {
+      "id": "Grid_4",
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "inventory",
+      "width": 7,
+      "height": 4,
+      "inactive": []
+    }
+  ],
+  "defs": [
+    {
+      "id": "bangdinh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "caybua_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "caykim_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "colenho_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "cole_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "dongbulong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "khaychuabulong_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "khoandien_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "pinkkhoandien_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "tuavitdet_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "tuavitnhon_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": []
+    },
+    {
+      "id": "coledoi_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "khaychuabulongdafull_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    },
+    {
+      "id": "khoandiendalappin_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": []
+    }
+  ],
+  "blocks": [
+    {
+      "def": "bangdinh_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "caybua_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "def": "caykim_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 0
+    },
+    {
+      "def": "colenho_1x2",
+      "grid": "inventory",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "def": "cole_2x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "dongbulong_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "khaychuabulong_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "def": "khoandien_2x2",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "pinkkhoandien_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "tuavitdet_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "tuavitnhon_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 0
+    }
+  ],
+  "rules": [
+    {
+      "inputs": [
+        "cole_2x2",
+        "colenho_1x2"
+      ],
+      "outputs": [
+        "coledoi_2x2"
+      ],
+      "isBidirectional": true
+    },
+    {
+      "inputs": [
+        "pinkkhoandien_2x1",
+        "khoandien_2x2"
+      ],
+      "outputs": [
+        "khoandiendalappin_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dongbulong_1x1",
+        "khaychuabulong_2x2"
+      ],
+      "outputs": [
+        "khaychuabulongdafull_2x2"
+      ],
+      "isBidirectional": false
+    }
+  ],
+  "solution": [
+    "combine:colenho_1x2>cole_2x2",
+    "combine:dongbulong_1x1>khaychuabulong_2x2",
+    "combine:pinkkhoandien_2x1>khoandien_2x2",
+    "place:caybua_2x2@Grid_1:0,0",
+    "place:coledoi_2x2@Grid_2:0,1",
+    "place:khaychuabulongdafull_2x2@Grid_3:0,1",
+    "place:khoandiendalappin_2x2@Grid_4:0,0",
+    "place:caykim_1x2@Grid_2:2,1",
+    "place:tuavitdet_2x1@Grid_2:0,0",
+    "place:tuavitnhon_2x1@Grid_3:0,0",
+    "place:bangdinh_1x1@Grid_2:2,0"
+  ]
+}
