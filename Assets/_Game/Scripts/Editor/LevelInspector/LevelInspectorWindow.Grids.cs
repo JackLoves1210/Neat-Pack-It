@@ -19,13 +19,14 @@ public partial class LevelInspectorWindow
     string paletteDef;           // món đang cầm để đặt
     bool toggleCellsMode;        // true = click ô để bật/tắt; false = đặt / dời món
 
-    bool GridsEditable { get { return editMode && !showSolved && !showCompare && draft != null; } }
+    bool GridsEditable { get { return editMode && !showSolved && !showCompare && !showLayout && draft != null; } }
 
-    /// <summary>Chế độ xem của tab Lưới: 0 = lúc vào màn, 1 = đã xếp theo lời giải, 2 = so sánh đầu và cuối.</summary>
+    /// <summary>Chế độ xem của tab Lưới: 0 = lúc vào màn, 1 = đã xếp theo lời giải, 2 = so sánh đầu và cuối, 3 = bố cục (xếp lưới lên khung).</summary>
     void SetGridView(int view)
     {
         showSolved = view == 1;
         showCompare = view == 2;
+        showLayout = view == 3;
         if (view != 0) { paletteDef = null; selectedBlock = -1; }
         RenderBody();
     }
@@ -51,9 +52,9 @@ public partial class LevelInspectorWindow
 
     void BuildGrids()
     {
-        int view = showCompare ? 2 : showSolved ? 1 : 0;
+        int view = showLayout ? 3 : showCompare ? 2 : showSolved ? 1 : 0;
         var toggle = Div("li-seg li-seg--inline");
-        string[] labels = { "Lúc vào màn", "Đã xếp theo lời giải", "So sánh đầu và cuối" };
+        string[] labels = { "Lúc vào màn", "Đã xếp theo lời giải", "So sánh đầu và cuối", "Bố cục (xếp lưới lên khung)" };
         for (int i = 0; i < labels.Length; i++)
         {
             int v = i;
@@ -64,6 +65,7 @@ public partial class LevelInspectorWindow
         content.Add(toggle);
 
         if (view == 2) { BuildCompare(); return; }
+        if (view == 3) { BuildLayout(); return; }
 
         bool edit = GridsEditable;
         if (selectedBlock >= details.Model.blocks.Length) selectedBlock = -1;

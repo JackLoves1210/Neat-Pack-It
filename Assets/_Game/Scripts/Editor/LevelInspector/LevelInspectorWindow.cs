@@ -29,6 +29,7 @@ public partial class LevelInspectorWindow : EditorWindow
     [SerializeField] int tab;
     [SerializeField] bool showSolved;
     [SerializeField] bool showCompare;   // tab Lưới: xem "So sánh đầu và cuối" (loại trừ với showSolved)
+    [SerializeField] bool showLayout;    // tab Lưới: "Bố cục" xếp lưới lên khung (loại trừ với showSolved, showCompare)
     [SerializeField] int roleFilter = -1;
     [SerializeField] bool editMode;
 
@@ -70,7 +71,7 @@ public partial class LevelInspectorWindow : EditorWindow
     class Settings
     {
         public string selectedFile;
-        public bool byFile, showSolved, showCompare, editMode, toggleCellsMode;
+        public bool byFile, showSolved, showCompare, showLayout, editMode, toggleCellsMode;
         public int tab, roleFilter = -1;
         public string lastPngDir;
         public float solveSeconds = 10f;
@@ -90,6 +91,7 @@ public partial class LevelInspectorWindow : EditorWindow
         byFile = s.byFile;
         showSolved = s.showSolved;
         showCompare = s.showCompare && !s.showSolved;
+        showLayout = s.showLayout && !s.showSolved && !s.showCompare;
         editMode = s.editMode;
         toggleCellsMode = s.toggleCellsMode;
         tab = Mathf.Clamp(s.tab, 0, TabNames.Length - 1);
@@ -102,7 +104,7 @@ public partial class LevelInspectorWindow : EditorWindow
     {
         var s = new Settings
         {
-            selectedFile = selectedFile, byFile = byFile, showSolved = showSolved, showCompare = showCompare, editMode = editMode,
+            selectedFile = selectedFile, byFile = byFile, showSolved = showSolved, showCompare = showCompare, showLayout = showLayout, editMode = editMode,
             toggleCellsMode = toggleCellsMode, tab = tab, roleFilter = roleFilter, lastPngDir = lastPngDir,
             solveSeconds = solveSeconds,
         };
@@ -308,7 +310,7 @@ public partial class LevelInspectorWindow : EditorWindow
         demoCache.Clear();
         catalog = LevelCatalog.Load(out catalogWarning);
         var entry = catalog.FirstOrDefault(e => e.FileName == selectedFile) ?? Ordered().FirstOrDefault();
-        bool keep = draft != null && entry != null && entry.FileName == selectedFile && (draft.Dirty || draft.DiskUnchanged());
+        bool keep = draft != null && entry != null && entry.FileName == selectedFile && (draft.Dirty || draft.DiskUnchanged() || LayoutDirty);
         if (keep)
         {
             externalChange = draft.Dirty && !draft.DiskUnchanged();
@@ -374,6 +376,7 @@ public partial class LevelInspectorWindow : EditorWindow
     /// <summary>Hỏi lưu/bỏ/huỷ khi bản nháp đang dở. true = được rời đi.</summary>
     bool ConfirmLeave()
     {
+        if (!ConfirmLeaveLayout()) return false;
         if (draft == null || !draft.Dirty) return true;
         int r = EditorUtility.DisplayDialogComplex("Level chưa lưu",
             $"{selectedFile} có thay đổi chưa lưu.", "Lưu", "Huỷ", "Bỏ thay đổi");
@@ -398,12 +401,14 @@ public partial class LevelInspectorWindow : EditorWindow
         draft = null;
         planned = null;
         banner = null;
+        layoutEdit = null;
         externalChange = false;
         selectedBlock = -1;
         paletteDef = null;
         selectedItemId = null;
         CloseItemPicker();
         newItemOpen = false;
+        newLvOpen = false;
         if (e == null) return;
         selectedFile = e.FileName;
         if (e.Planned) { planned = e; return; }
@@ -555,6 +560,7 @@ public partial class LevelInspectorWindow : EditorWindow
         string built;
         bool builtOk = GameBuilder.BuildLevel(number, rebuild, out built);
         bool sceneStale = gridChanged && !(rebuild && builtOk);
+        if (layoutEdit != null && !layoutEdit.Dirty) layoutEdit = null;   // LevelArt vừa dựng lại: nạp lại bố cục khi mở tab
 
         var todo = new List<string>();
         todo.Add(built);
@@ -710,6 +716,7 @@ public partial class LevelInspectorWindow : EditorWindow
         header.Add(chips);
 
         var actions = Div("li-wrap");
+        actions.Add(Btn("Tạo level mới", "Tạo file JSON, thư mục art, chapters.json, asset và scene cho level này", () => OpenNewLevelForm(e), "li-action li-action--primary"));
         actions.Add(Btn("Mở plan", LevelCatalog.PlanDocPath, () => OpenFile(LevelCatalog.PlanDocPath), "li-action"));
         var demoBtn = Btn("Mở ảnh demo", p.demo, () => OpenFile(p.demo), "li-action");
         demoBtn.SetEnabled(!string.IsNullOrEmpty(p.demo) && File.Exists(p.demo));
@@ -727,6 +734,7 @@ public partial class LevelInspectorWindow : EditorWindow
         content = Div("li-content");
         bodyHost.Add(content);
         content.Add(new HelpBox("Level chưa có file JSON. Đây là ý tưởng trong plan; món và công thức sẽ chốt khi làm level.", HelpBoxMessageType.Info));
+        if (newLvOpen) content.Add(NewLevelForm(e));
 
         var body = Div("li-plan-body");
         var demo = LoadDemo(p.demo);

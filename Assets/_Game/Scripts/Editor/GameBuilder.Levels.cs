@@ -543,7 +543,9 @@ public static partial class GameBuilder
     static void LayoutLevel(LevelArtSO art, LevelModel model)
     {
         TryGetLayout(model.stageId, out var ov);
+        var saved = LevelLayoutStore.Load(model.stageId);   // bố cục do Level Inspector lưu (tab Lưới > Bố cục), đè lên LayoutOverrides
         if (ov != null && ov.cellSize > 0f) art.cellSize = ov.cellSize;
+        if (saved != null && saved.cellSize > 0f) art.cellSize = saved.cellSize;
         art.winDecorScale = ov != null && ov.decorScale > 0f ? ov.decorScale : 1f;
         art.blockScale = ov != null && ov.itemScale > 0f ? ov.itemScale : 1f;
         float pitch = art.cellSize + art.cellGap;
@@ -561,7 +563,8 @@ public static partial class GameBuilder
         if (ov != null)
         {
             float k = pitch / ov.cellPx;          // world / pixel
-            art.containerCenter = ov.containerCenter;
+            Vector2 cc = saved != null && saved.hasContainer ? saved.containerCenter : ov.containerCenter;
+            art.containerCenter = cc;
             art.containerWidth = containerPxW * k;
             art.containerFrontOffset = ov.frontPx * k;
             foreach (var g in boardGrids)
@@ -571,7 +574,7 @@ public static partial class GameBuilder
                     Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: LayoutOverrides thiếu {g.id}");
                     px = Vector2.zero;
                 }
-                placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = ov.containerCenter + px * k });
+                placements.Add(new LevelArtSO.GridPlacement { gridId = g.id, center = cc + px * k });
             }
             var overlays = new List<LevelArtSO.Overlay>();
             var layers = new List<(string sub, string name, Vector3 px, int order, float ghost)>();
@@ -591,7 +594,7 @@ public static partial class GameBuilder
                 string file = kv.name.Split('#')[0];
                 var sp = levelDir != null ? AssetDatabase.LoadAssetAtPath<Sprite>($"{levelDir}/{kv.sub}/{file}.png") : null;
                 if (sp == null) { Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: thiếu lớp {kv.name}.png"); continue; }
-                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = ov.containerCenter + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f, ghostAlpha = kv.ghost });
+                overlays.Add(new LevelArtSO.Overlay { sprite = sp, center = cc + (Vector2)kv.px * k, sortingOrder = kv.order, scale = kv.px.z > 0f ? kv.px.z : 1f, ghostAlpha = kv.ghost });
             }
             art.overlays = overlays.ToArray();
         }
@@ -610,11 +613,22 @@ public static partial class GameBuilder
             }
             art.containerWidth = Mathf.Max(totalW, 1f) * 1.12f;
             art.containerCenter = boardCenter - new Vector2(0f, 0.08f * art.containerWidth);
+            if (saved != null && saved.hasContainer) art.containerCenter = saved.containerCenter;
             Debug.LogWarning($"[{GameInfo.Name}] {model.stageId}: bố cục khung ước lượng — thêm LayoutOverrides theo art.");
         }
 
         if (tray != null)
-            placements.Add(new LevelArtSO.GridPlacement { gridId = tray.id, center = ov?.trayCenter ?? DefaultTrayCenter });
+        {
+            Vector2 trayAt = ov?.trayCenter ?? DefaultTrayCenter;
+            if (saved != null && saved.hasTrayX) trayAt.x = saved.trayX;   // y do PuzzleBoardView.TightenTray tự kéo lên sát dưới khung
+            placements.Add(new LevelArtSO.GridPlacement { gridId = tray.id, center = trayAt });
+        }
+        if (saved != null)
+        {
+            // Vị trí lưới người dùng đã xếp trong tool: ưu tiên hơn số đo trong code.
+            foreach (var pl in placements)
+                if (pl.gridId != PuzzleRules.InventoryId && saved.TryGetGrid(pl.gridId, out var at)) pl.center = at;
+        }
         art.grids = placements.ToArray();
     }
 

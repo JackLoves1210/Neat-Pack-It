@@ -66,6 +66,19 @@ Tab **Lưới** (chế độ "Lúc vào màn"):
 
 Sau khi **đổi lưới hoặc khay** phải dựng lại scene level (mục J).
 
+### D2. Xếp các lưới lên khung / màn chơi (Bố cục)
+
+Tab **Lưới** > nút **Bố cục (xếp lưới lên khung)**. Không cần bật Chế độ sửa. Tool vẽ nền + khung của level theo toạ độ world như trong game (màn 10.8 x 19.2, gốc giữa màn, y hướng lên), kèm các lưới (nét xanh mint) và khay (nét cam).
+
+1. **Dời lưới**: kéo lưới bằng chuột, hoặc gõ **x, y** ở bảng "Vị trí tâm" bên phải. Số là tâm lưới theo world.
+2. **Dời khung**: kéo ảnh khung. Mặc định các lưới đi theo khung (bỏ tick **Kéo khung thì lưới đi theo** nếu chỉ muốn dời khung).
+3. **Khay**: chỉ kéo ngang được (x). Chiều dọc game tự kéo khay lên sát dưới khung lúc chơi (`PuzzleBoardView.TightenTray`), nên y trong tool chỉ là xem trước.
+4. **Cỡ ô (world)**: đổi thì khung co giãn theo, vị trí các lưới giữ nguyên.
+5. Nút **Xếp ngang / Xếp dọc**: xếp các lưới cạnh nhau (cách 0.4) căn giữa theo khung. **Đưa về giữa khung**: dời cả cụm lưới sao cho tâm cụm trùng tâm khung. **Bám lưới 0.05** làm tròn khi kéo.
+6. **Lưu bố cục** ghi `Assets/_Game/LevelLayouts/<stageId>.json`, dựng lại level, rồi hỏi có dựng lại scene `Level_###` không (vị trí lưới được bake trong scene, chỉnh tay trong scene đó sẽ mất). Chọn "Để sau" thì dùng nút **Rebuild scene level này** ở khung nhắc việc.
+7. Bố cục đã lưu **đè lên** `LayoutOverrides` trong code (và đè ước lượng của level mới) mỗi lần Build. **Xoá bố cục đã lưu** để quay về bố cục cũ. Bố cục có nút Lưu riêng, không nằm trong Undo của level; rời level khi bố cục còn dở thì tool hỏi.
+8. Ảnh phần trước của khung (`*_top`) và lớp phủ hiện mờ đè lên lưới, chỉ để nhìn. Level chưa Build thì chưa có ảnh xem trước (vẫn xếp và lưu được).
+
 ### E. Sửa hình dạng, kích thước, thuộc tính món
 
 Tab **Món**, mở **Sửa món** trên thẻ:
@@ -102,6 +115,7 @@ Sau Lưu có khung nhắc việc. Tuỳ bạn đã sửa gì:
 
 | Đã sửa | Làm gì |
 |---|---|
+| Bố cục (vị trí lưới trên khung) | Lưu bố cục đã dựng LevelArt; scene cần dựng lại (hộp thoại hỏi sau khi lưu, hoặc nút "Rebuild scene level này"). |
 | Lưới, khay (kích thước, ô tắt, thêm/xoá lưới) | Mở scene level rồi **MakeItFit > Rebuild This Level Scene** (nút "Rebuild scene level này" làm cả hai bước). Build Game **không** ghi đè scene đã có. |
 | Thêm / đổi / xoá món, ảnh mới | **MakeItFit > Build Game** để nối sprite và thêm món vào asset LevelItems. Log `thiếu sprite block '...'` = tên PNG chưa khớp id. |
 | Công thức, lời giải, vị trí món | Chạy kiểm thắng (mục H), Play thử. |
@@ -119,6 +133,16 @@ Sau Lưu có khung nhắc việc. Tuỳ bạn đã sửa gì:
 
 Tab **Lời giải** > **Tự giải**: tự ghép theo công thức rồi xếp bảng, dừng ở cách thắng đầu tiên. Chạy trên bản đang sửa (không cần Lưu). Ô **Giới hạn (giây)** mặc định 10. Kết quả: thắng được / **nguy cơ stuck** (hết giờ) / không thắng được. Muốn ghi vào level: bật chế độ sửa, **Dùng làm lời giải của level**, rồi Lưu. Tool chỉ kiểm level có cách thắng, không kiểm người chơi đi sai thì có bị kẹt không.
 
+### M. Tạo level mới từ plan
+
+1. Chọn một level **dự kiến** (dòng có dấu `+` ở danh sách bên trái), bấm **Tạo level mới**.
+2. Form điền sẵn từ plan: số file, stageId, tên, độ khó, **lưới** (đọc từ ô "Khung chứa", VD `4x2`; không đọc được thì mặc định `3x3`), khay (mặc định 4x4). Sửa tuỳ ý. Lưới nhập dạng `4x2; 3x3` nếu có nhiều lưới.
+3. **Tạo level** làm lần lượt: ghi `level_###.json` (lưới + khay, chưa có món) → tạo thư mục art `L###_<stageId>` (cùng thư mục chủ đề với các level khác trong chương) với `1_nen`, `2_khung_chua`, `5_`, `6_`, `7_` và **ảnh nền + khung tạm** (tick được tắt) → chèn dòng vào `Design/chapters.json` đúng chỗ theo độ khó → tạo asset `LevelItems/level_###.asset` nếu chưa có → `GameBuilder.BuildLevel` (nối LevelArt, **thêm level vào GameConfig, tạo scene `Level_###`, thêm scene vào Build Settings, Sync Chapters**; không cần Build Game cả dự án) → `MakeItFit > Sync Chapters`.
+4. Xong tool chọn luôn level mới, bật Chế độ sửa, hiện khung nhắc việc. Làm tiếp ở mục B (thêm món), C (công thức), H (lời giải).
+5. Thư mục art đã có sẵn (VD hoạ sĩ giao trước) thì dùng lại, **không đè** ảnh đang có. Level dự kiến tạo xong thì tự biến mất khỏi danh sách dự kiến (vì đã có file).
+6. Ảnh khung/nền tạm chỉ để có chỗ dựng scene: cỡ ô 128px, tên `khung.png`, `khung_o.png`, `nen.png`. Thay bằng ảnh thật cùng tên (hoặc đặt ảnh mới vào cùng thư mục).
+7. Lỗi giữa chừng thì phần đã tạo vẫn còn trên đĩa (xem Console). Muốn làm lại: xoá `level_###.json`, thư mục art, dòng trong chapters.json rồi tạo lại.
+
 ## 3. Khung "lỗi / cảnh báo"
 
 Tool kiểm liên tục. Lỗi (đỏ) nên sửa trước khi lưu, bấm **Tới tab** để nhảy đến chỗ sai. Lưu khi còn lỗi thì tool hỏi lại.
@@ -135,8 +159,8 @@ Tool kiểm liên tục. Lỗi (đỏ) nên sửa trước khi lưu, bấm **T�
 ## 5. Tool làm và không làm
 
 - Ghi JSON **đúng khuôn file gốc** (repo có hai kiểu: mở rộng 164 file, gọn 7 file; tool giữ nguyên kiểu từng file), nên git diff chỉ hiện phần thật sự đổi.
-- Không tạo **level mới** (tạo file `level_###.json`, thư mục art, dòng chapters, scene). Việc đó dùng `Tools/mklevel.py` / quy trình `HANDOFF.md` mục 3, rồi mở level trong tool để dựng tiếp.
-- Không sửa `Assets/_Core`, không tự Build Game / Rebuild scene (chỉ có nút nhắc).
+- Không tạo level mới **từ trống**. Level đã có trong plan (`Design/planned_levels.json`) thì tạo được bằng nút **Tạo level mới** (mục M). Level không có trong plan: dùng `Tools/mklevel.py` / `HANDOFF.md` mục 3.
+- Không sửa `Assets/_Core`. Không tự Build Game cả dự án; Lưu / Tạo level mới thì tự dựng riêng level đó (`GameBuilder.BuildLevel`), còn dựng lại scene khi đổi lưới hoặc bố cục thì có hỏi.
 - Đang sửa dở trong tool mà file JSON bị sửa ở ngoài (git pull, editor khác): tool báo vàng, Lưu sẽ ghi đè (có backup).
 
 ## 6. Ghi chú kỹ thuật (cho người sửa tool)
@@ -148,7 +172,10 @@ Tool kiểm liên tục. Lỗi (đỏ) nên sửa trước khi lưu, bấm **T�
 | `LevelValidator.cs` | Kiểm lỗi data (C# thuần) |
 | `LevelDraft.cs` | Bản nháp: Undo/Redo, Lưu có backup |
 | `ArtOps.cs`, `ChaptersEditor.cs`, `SimRunner.cs` | Thao tác ảnh/asset, vá `chapters.json`, chạy Sim |
+| `LevelLayoutStore.cs` | Đọc/ghi bố cục world `Assets/_Game/LevelLayouts/<stageId>.json` (GameBuilder.LayoutLevel đọc để đè LayoutOverrides) |
+| `LevelInspectorWindow.Layout.cs` | Tab Lưới > Bố cục: vẽ nền/khung/lưới theo world, kéo thả, bảng số, xếp tự động, lưu |
 | `LevelInspectorData.cs` | Danh mục level, đọc thông tin hiển thị |
-| `LevelInspectorWindow*.cs` + `.uss` | Giao diện (partial: Grids, Items, Rules, Solution) |
+| `LevelCreator.cs` | Tạo level mới từ plan: JSON, thư mục art + ảnh tạm, chapters.json, asset, BuildLevel |
+| `LevelInspectorWindow*.cs` + `.uss` | Giao diện (partial: Grids, Items, Rules, Solution, NewLevel) |
 
 Đã kiểm ngoài Unity: writer ghi lại **171/171** level giống từng byte; thao tác sửa/undo/chồng món/ô món; file tool ghi ra được `Sim` đọc và giải được; mã compile với C# 9. Phần giao diện UI Toolkit chưa chạy thử trong Unity, nếu gặp lỗi hãy gửi nội dung Console.

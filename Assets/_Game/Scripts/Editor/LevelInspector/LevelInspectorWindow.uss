@@ -898,6 +898,10 @@
     -unity-font-style: bold-and-italic;
 }
 
+.li-newlevel {
+    margin-bottom: 12px;
+}
+
 .li-plan-body {
     flex-direction: row;
     align-items: flex-start;
@@ -1014,4 +1018,105 @@
 .li-popup-list {
     flex-shrink: 1;
     max-height: 250px;
+}
+
+/* ---------- Tab Lưới > Bố cục (xếp lưới lên khung) ---------- */
+
+.li-lay-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.li-lay-holder {
+    flex-shrink: 0;
+    padding: 8px;
+    margin: 0 12px 12px 0;
+}
+
+.li-lay-canvas {
+    flex-shrink: 0;
+    overflow: hidden;
+    background-color: rgb(24, 27, 33);
+    border-width: 1px;
+    border-color: rgb(70, 78, 94);
+}
+
+.li-lay-axis {
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.li-lay-container {
+    position: absolute;
+    border-width: 1px;
+    border-color: rgba(94, 220, 184, 0.35);
+}
+
+.li-lay-grid {
+    position: absolute;
+    border-width: 1px;
+    border-color: rgb(94, 220, 184);
+    background-color: rgba(94, 220, 184, 0.10);
+}
+
+.li-lay-tray {
+    border-color: rgb(240, 180, 90);
+    background-color: rgba(240, 180, 90, 0.12);
+}
+
+.li-lay-cell {
+    position: absolute;
+    border-radius: 3px;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.li-lay-cell--off {
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.li-root .li-lay-name {
+    position: absolute;
+    left: 3px;
+    top: 1px;
+    font-size: 9px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 0 3px;
+    border-radius: 3px;
+}
+
+.li-lay-ghost {
+    position: absolute;
+    opacity: 0.45;
+}
+
+.li-lay--sel {
+    border-width: 2px;
+    border-color: rgb(255, 214, 102);
+}
+
+.li-lay-panel {
+    flex-shrink: 1;
+    min-width: 280px;
+    padding: 10px;
+}
+
+.li-lay-line {
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 2px 4px;
+    border-radius: 6px;
+}
+
+.li-lay-line--on {
+    background-color: rgba(255, 214, 102, 0.12);
+}
+
+.li-root .li-lay-linename {
+    width: 110px;
+    flex-shrink: 0;
+    font-size: 11px;
+    color: rgb(226, 229, 235);
 }

@@ -37,7 +37,7 @@ Ngày đối chiếu, repo chỉ có bản **chỉ xem** (`LevelInspectorData.cs
 | Thời gian riêng, scale/offset ảnh món | `Assets/_Game/ScriptableObjects/LevelItems/level_###.asset` |
 | Thời gian chung | `ScriptableObjects/GameConfig.asset` (`timeToWin`) |
 | Ảnh món, nền, khung | `Assets/_Game/Art/Ingame/<NN_Theme>/L###_<stageId>/` (mục 6) |
-| Bố cục khung, tâm lưới, cỡ ô | `LayoutOverride` theo stageId trong `Editor/GameBuilder.Levels.cs` (L1–25) hoặc `Editor/Layouts/*.cs` |
+| Bố cục khung, tâm lưới, cỡ ô | `Assets/_Game/LevelLayouts/<stageId>.json` (do tool lưu, ưu tiên cao nhất) → `LayoutOverride` theo stageId trong `Editor/GameBuilder.Levels.cs` (L1–25) hoặc `Editor/Layouts/*.cs` → ước lượng |
 | Luật chơi | `Scripts/Core/Rules/` (C# thuần), `HANDOFF.md` mục 4, `Design/GDD.md` |
 | Công thức dạng người đọc | `Design/merge_book.md` mục `## L<số>` |
 | Level dự kiến (chưa làm) | `Design/planned_levels.json`, `Design/new_levels_plan.md` |
@@ -54,6 +54,8 @@ Ngày đối chiếu, repo chỉ có bản **chỉ xem** (`LevelInspectorData.cs
 | Cuộn trang (header + stats + tab + nội dung cuộn chung) | `Win.cs` → `CreateGUI` (`mainScroll` bao `headerHost` + `bodyHost`); `content` chỉ là `VisualElement`, KHÔNG tự cuộn; `.li-main-scroll` |
 | Lưu, Undo, hỏi khi rời, giữ nháp qua compile | `Win.cs` → `Save`, `DoUndo`, `ConfirmLeave`, `StashDraft`; `LevelDraft.cs` |
 | Màn level dự kiến | `Win.cs` → `RenderPlanned`; `Data.cs` → `LoadPlanned` |
+| Tab Lưới > Bố cục (xếp lưới lên khung, kéo thả, lưu bố cục) | `Win.Layout.cs` → `BuildLayout`, `BuildLayoutCanvas`, `AttachLayoutDrag`, `ArrangeLayout`, `SaveLayout`, `AfterLayoutChange`; `LevelLayoutStore.cs`; `GameBuilder.Levels.cs` → `LayoutLevel` (biến `saved`) |
+| Nút "Tạo level mới" (từ level dự kiến): form, tạo JSON/art/chapters/asset/scene | `Win.NewLevel.cs` → `OpenNewLevelForm`, `NewLevelForm`, `CreateNewLevel`; `LevelCreator.cs` → `Validate`, `NewModel`, `Create`; `ChaptersEditor.PlanInsert` |
 | Tab Lưới | `Win.Grids.cs` → `BuildGrids`, `SetGridView` (0 vào màn / 1 đã giải / 2 so sánh), `BuildCompare`, `PlacedAtStart`, `PlacedSolved`, `GridCard`, `OnBoardClick`, `ResizeGrid` |
 | Tab Món | `Win.Items.cs` → `ItemTile` (ô nhỏ), `ItemDetail` (panel món đang chọn), `ItemEditor`, `NewItemForm`, `RenameItem`, `DeleteItem`, `ReplaceArt` |
 | Chọn món bằng danh sách có icon (thay dropdown) | `Win.Items.cs` → `ItemPick`, `OpenItemPicker`, `CloseItemPicker` (popup nằm trên `rootVisualElement`, Esc để đóng); dùng ở `Win.Rules.cs` `PickerCell`, `Win.Solution.cs` `AddStepForm` |
@@ -74,7 +76,9 @@ Ngày đối chiếu, repo chỉ có bản **chỉ xem** (`LevelInspectorData.cs
 |---|---|---|
 | `LevelInspectorData.cs` | 385 | `LevelCatalog` (ghép JSON + chapters + planned), `LevelEntry`, `ItemInfo`, `SolutionStep`, `LevelDetails.FromModel` (sprite, role, số ô, parse lời giải) |
 | `LevelInspectorWindow.cs` | 1122 | Khung cửa sổ (partial), sidebar, header, lưu, helper UI (`Div`, `Text`, `Btn`, `Chip`, `IntF`, `FloatF`, `StrF`, `Tog`, `Dd`) |
-| `LevelInspectorWindow.Grids.cs` | 378 | Tab Lưới: 3 chế độ xem (vào màn / đã giải / so sánh đầu và cuối), bật/tắt ô, đổi cỡ, đặt/dời/xoá món, khay, ảnh nền/khung |
+| `LevelInspectorWindow.Layout.cs` | ~480 | Tab Lưới > Bố cục: canvas world (nền, khung, lưới, khay, lớp phủ mờ), kéo thả, bảng x/y, xếp ngang/dọc/giữa, lưu + dựng lại level |
+| `LevelLayoutStore.cs` | ~100 | `LevelLayoutData` + đọc/ghi/xoá `Assets/_Game/LevelLayouts/<stageId>.json` (ngoài `Levels/` để GameBuilder không coi là level) |
+| `LevelInspectorWindow.Grids.cs` | 378 | Tab Lưới: 4 chế độ xem (thêm "Bố cục"; 3 chế độ cũ (vào màn / đã giải / so sánh đầu và cuối), bật/tắt ô, đổi cỡ, đặt/dời/xoá món, khay, ảnh nền/khung |
 | `LevelInspectorWindow.Items.cs` | 707 | Tab Món: lưới ô nhỏ + panel chi tiết, thêm/sửa/xoá, đổi id, hình dạng, ảnh, scale/offset; popup chọn món có icon |
 | `LevelInspectorWindow.Rules.cs` | 177 | Tab Công thức, nút copy công thức dạng chữ |
 | `LevelInspectorWindow.Solution.cs` | 237 | Tab Lời giải, chạy Sim, ghi lời giải bot |
@@ -82,14 +86,16 @@ Ngày đối chiếu, repo chỉ có bản **chỉ xem** (`LevelInspectorData.cs
 | `LevelDraft.cs` | 150 | Bản nháp: `Load`, `Edit`, `Undo/Redo` (60 bước), `Revert`, `Save` (backup 30 bản/level) |
 | `LevelWriter.cs` | 218 | `Detect` kiểu file, `Write` model → JSON |
 | `LevelAutoSolver.cs` | 380 | Ghép theo chiều sâu + xếp bảng bitmask, dùng `PuzzleRules`; trả `Solved/NoSolution/Timeout/Cancelled` |
+| `LevelInspectorWindow.NewLevel.cs` | 116 | Form + nút "Tạo level mới" ở màn level dự kiến, chọn level mới và hiện nhắc việc sau khi tạo |
+| `LevelCreator.cs` | 338 | Tạo level mới: `ParseGrids`, `NewModel`, `Validate`, `Create` (JSON → art + ảnh nền/khung tạm → chapters.json → import → `BuildLevel` → asset LevelItems → Sync Chapters) |
 | `LevelInspectorWindow.AutoSolve.cs` | 150 | Thẻ Tự giải ở tab Lời giải, chạy thread nền |
 | `LevelOps.cs` | 370 | Thao tác thuần trên model: def, block, grid, rule, step, `CanPlace`, `FindFreeSpot`, `RenameDef`, `RemoveDefCascade` |
 | `LevelValidator.cs` | 136 | Trả `LevelIssue { Error, Message, Tab }`, Tab: 0 Lưới, 1 Món, 2 Công thức, 3 Lời giải |
 | `ArtOps.cs` | 136 | Đọc cỡ PNG, backup, thay/cài/đổi tên ảnh, ghi `LevelItemConfigSO` |
-| `ChaptersEditor.cs` | 39 | Vá tên/độ khó trong `chapters.json` bằng regex |
+| `ChaptersEditor.cs` | 117 | Vá tên/độ khó trong `chapters.json` bằng regex; `PlanInsert` chèn level mới (sao khuôn dòng bên cạnh, tự kiểm lại bằng JsonUtility) |
 | `SimRunner.cs` | 69 | Chạy `dotnet run --project Sim` ở nền; thắng = output có `THẮNG sau` |
 | `README.md` | 145 | Hướng dẫn dùng tool (vài chỗ cũ, mục 8) |
-| `../GameBuilder.SingleLevel.cs` | 66 | `GameBuilder.BuildLevel(number, rebuildScene, out message)`: nối lại LevelArt cho 1 level, tuỳ chọn dựng lại scene |
+| `../GameBuilder.SingleLevel.cs` | ~115 | `GameBuilder.BuildLevel(number, rebuildScene, out message)`: nối lại LevelArt cho 1 level, tuỳ chọn dựng lại scene. **Level mới** (chưa có trong `GameConfig` / chưa có scene) được thêm đủ: nới `levels/levelArts/levelThumbs`, `SyncChapters`, tạo scene `Level_###`, thêm vào Build Settings. `LoadLevelArtAsset(number)` cho tool xem trước bố cục |
 | `*.meta` | | Của Unity, giữ nguyên |
 
 Tool dựa vào code game (grep trước khi dùng field, đừng đoán):
@@ -186,6 +192,7 @@ L###_<stageId>/
 | Đã sửa | Cần làm |
 |---|---|
 | Món, ảnh, công thức, vị trí | Lưu trong tool tự dựng level đó. Sửa tay ngoài tool: **MakeItFit > Build Game** |
+| Bố cục (vị trí lưới) | Lưu bố cục trong tool (ghi `LevelLayouts/<stageId>.json`, tự dựng LevelArt) rồi dựng lại scene (hộp thoại hỏi) |
 | Lưới, khay, bố cục | **MakeItFit > Rebuild This Level Scene** (mất chỉnh tay trong scene). Lòng khung phải khớp lưới (`cellPx`, `grids` trong `LayoutOverride`) |
 | Tên, độ khó, chapter | **MakeItFit > Sync Chapters** |
 | Level chưa từng Build | **Build Game** một lần |
@@ -193,10 +200,13 @@ L###_<stageId>/
 
 Log `thiếu sprite block '...'` = tên PNG không khớp `id`. Log `bố cục khung ước lượng` = Unity chưa compile Layouts mới.
 
-Tạo **level mới** tool chưa làm được: theo `HANDOFF.md` mục 3.
+Tạo **level mới**: nút **Tạo level mới** ở màn level dự kiến (README mục M). Level không có trong plan thì theo `HANDOFF.md` mục 3.
 
 ## 8. Bẫy và giới hạn đã biết của tool
 
+- **Tạo level mới** (`LevelCreator`): chưa chạy thử trong Unity. Chưa đọc được `GameBuilder.Levels.cs`/`SingleLevel.cs` khi viết, nên tên ảnh tạm (`nen.png`, `khung.png`, `khung_o.png`, ô 128px) và việc `BuildLevel` có tự tạo asset LevelItems hay không là **đoán**; thiếu asset thì `LevelCreator` tự tạo rỗng. Lưới lấy từ ô "Khung chứa" của plan bằng regex `WxH`, khay mặc định 4x4. `chapters.json` chèn bằng sao khuôn dòng level bên cạnh: nếu dòng đó có field lạ thì field đó bị sao theo.
+- **Bố cục lưu riêng**: `GameBuilder.LayoutLevel` đọc `LevelLayoutStore.Load(stageId)` và ĐÈ lên `LayoutOverrides` (vị trí lưới, tâm khung, cỡ ô, x khay). Khay: y luôn do `PuzzleBoardView.TightenTray` tính lúc chạy, nên chỉ lưu x. Tool lấy giá trị ban đầu từ asset LevelArt đã Build (level chưa Build thì không có ảnh xem trước). Chưa chạy thử trong Unity: kiểm kéo thả (`AttachLayoutDrag`, PointerCapture) và độ khớp xem trước với game.
+- **Lỗi "chapters.json thiếu level_###.json" sau khi tạo level mới** (đã sửa): `BuildLevel` cũ thoát sớm khi level nằm ngoài `GameConfig.levels` nên `Sync Chapters` không thấy level. Nay `BuildLevel` tự nới mảng, tạo scene, thêm Build Settings và chạy `SyncChapters`.
 - **Đổi id món** đổi tên PNG và entry asset ngay, còn JSON đợi Lưu. Đổi xong mà Huỷ/Undo thì JSON trỏ id cũ, ảnh mang tên mới. Luôn Lưu ngay sau khi đổi id.
 - README mục 5 ghi tool không tự build: **sai**, `Save()` và thay ảnh đều gọi `BuildLevel`.
 - README ghi 171 level và "writer giống từng byte 171/171": repo hiện có 169, chưa kiểm lại.
@@ -209,7 +219,7 @@ Tạo **level mới** tool chưa làm được: theo `HANDOFF.md` mục 3.
 
 ## 9. Khi giao code tool
 
-Giao đúng cấu trúc: `LevelInspector/` (kèm `.meta` cũ) và `GameBuilder.SingleLevel.cs`. Nói rõ file nào đổi, chỗ nào chưa chắc, cần bấm gì để thử. Thêm/đổi file, hàm hay định dạng data thì **cập nhật CODEMAP này**.
+Giao đúng cấu trúc: `LevelInspector/` (kèm `.meta` cũ), `GameBuilder.SingleLevel.cs` và `GameBuilder.Levels.cs` (đã vá `LayoutLevel` đọc `LevelLayoutStore`; hai file này nằm ở `Assets/_Game/Scripts/Editor/`, ngoài thư mục tool). Nói rõ file nào đổi, chỗ nào chưa chắc, cần bấm gì để thử. Thêm/đổi file, hàm hay định dạng data thì **cập nhật CODEMAP này**.
 
 ## Phụ lục A: scan_levels.py
 
