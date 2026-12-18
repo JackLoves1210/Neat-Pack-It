@@ -14,29 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelArtSO
   itemConfig: {fileID: 11400000, guid: 5a38ca48298476444930826942a7a17e, type: 2}
   stageId: journal-c
+  gameplayLift: 0
   background: {fileID: 21300000, guid: dae68ea71e8f2534f96c3bef32943593, type: 3}
   backgroundBottom: {fileID: 0}
   container: {fileID: 21300000, guid: 5042d256788c19647a7395ca8dc0ce50, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 3}
-  containerWidth: 11.244957
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 6.22125
   containerFrontOffset: {x: 0, y: 0}
   overlays: []
-  cellSize: 0.85
+  cellSize: 0.75
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -2.2598262, y: 2.466}
+    center: {x: -1.6754583, y: 3.0217292}
   - gridId: Grid_2
-    center: {x: -2.2598262, y: -0.3510437}
+    center: {x: -1.6754583, y: 0.94139576}
   - gridId: Grid_3
-    center: {x: 0.4566087, y: 2.876174}
+    center: {x: 0.404875, y: 3.4167292}
   - gridId: Grid_4
-    center: {x: 0.4566087, y: 0.10556507}
+    center: {x: 0.404875, y: 1.3363959}
   - gridId: Grid_5
-    center: {x: 2.8170435, y: 2.466}
+    center: {x: 2.0902083, y: 3.4167292}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.8}
   blocks:
   - defId: cuonbangdinh_1x1
     sprite: {fileID: 21300000, guid: a116ff1564625874eb8a4d5d3ddb26bf, type: 3}
@@ -58,6 +59,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: f133fc7e6f82b5648aaf7fac1b9e9db2, type: 3}
   - defId: hopdungkeonen_1x3
     sprite: {fileID: 21300000, guid: 8cd2d6a7cd2d56b4f9ab90692b0c4ccc, type: 3}
+  - defId: keocatgiay_1x2
+    sprite: {fileID: 21300000, guid: 33bbdba6c5f8460695cd16e766c020d2, type: 3}
+  - defId: giaymautrong_3x2
+    sprite: {fileID: 21300000, guid: 0f058d2723f240d2b4051fac0e1c0cd5, type: 3}
   - defId: cuonruybangcobangdinh_2x2
     sprite: {fileID: 21300000, guid: 3ded944e92e7c354996ee114c8ad6feb, type: 3}
   - defId: hopdung1caykeonen_1x3
@@ -68,6 +73,12 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 41cfd5407acee0c4c873814e8e66c61d, type: 3}
   - defId: nhieucanhcaybonghoakho_2x1
     sprite: {fileID: 21300000, guid: ed284afe733b9d74ca5410de5f26a9f8, type: 3}
+  - defId: sungbankeonennapkeo_3x3
+    sprite: {fileID: 21300000, guid: 52e2df1f2a6c411b8b3bf81b8e78752b, type: 3}
+  - defId: giaycathoa_2x2
+    sprite: {fileID: 21300000, guid: 970147abe44b4847ad6f75942ac7d2a9, type: 3}
+  - defId: vungiay_1x1
+    sprite: {fileID: 21300000, guid: c8a1f7bf0a3047d29dcb7c2a9d0da722, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: c04dcc066cb7d7f44abf842ad676ae1d, type: 3}
@@ -75,7 +86,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 890cba429d31135418d88c09308d7aff, type: 3}
   - {fileID: 21300000, guid: 5eff97fe3fe2f114caad81844f992d96, type: 3}
   winDecorFixed: []
+  frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: daea0197fea249b3be9bff23deb0543f, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

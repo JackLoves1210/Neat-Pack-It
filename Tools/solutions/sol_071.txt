@@ -1,9 +1,12 @@
-level_071.json (sushi-c): THẮNG sau 8 bước, duyệt 4214 trạng thái
-    ghép: kéo miengluonsong_2x2 lên beplothan_2x2
-    ghép: kéo daonhatngan_1x2 lên nhieunhimbienconnap_2x1
-    ghép: kéo nhieunhimbiencontrung_2x1 lên hopgodungdalanh_2x2
-    ghép: kéo daonhatngan_1x2 lên bachtuoclon_2x2
-    đặt hopdungtrungnhimbien_2x2 vào Grid_1(0,1)
-    đặt miengluonnuong_2x2 vào Grid_1(2,1)
-    đặt duoibachtuoclon_2x1 vào Grid_1(0,0)
-    đặt hoptrungcaalmascaviarvang_1x1 vào Grid_1(2,0)
+level_071.json (sushi-c): THẮNG sau 11 bước (6 lần ghép), bot nhanh
+    ghép: kéo daobep_1x2 lên khucacahoi_2x2
+    ghép: kéo daobep_1x2 lên quabo_1x2
+    ghép: kéo daobep_1x2 lên quadualeo_2x1
+    ghép: kéo battrungdanh_1x1 lên chaotamago_2x2
+    ghép: kéo chaotrungcuon_2x2 lên diadaitrong_2x1
+    ghép: kéo quatgiay_1x1 lên thungcomnong_2x2
+    đặt dialatcahoi_2x1 vào Grid_1(0,1)
+    đặt thungcomnguoi_2x2 vào Grid_1(2,0)
+    đặt batbothai_1x1 vào Grid_1(4,1)
+    đặt batdualeothai_1x1 vào Grid_1(4,0)
+    đặt diatrungcuon_2x1 vào Grid_1(0,0)

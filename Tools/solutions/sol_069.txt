@@ -1,9 +1,14 @@
-level_069.json (sushi-a): THẮNG sau 8 bước, duyệt 307504 trạng thái
+level_069.json (sushi-a): THẮNG sau 13 bước (6 lần ghép), bot nhanh
     ghép: kéo caywasabi_1x2 lên thotbaowasabi_1x2
     ghép: kéo batgao_1x1 lên noicommo_2x2
     ghép: kéo batnuoc_1x1 lên noicomcogao_2x2
     ghép: kéo batgiamtrang_1x1 lên khaygodungcom_2x2
     ghép: kéo batvungden_1x1 lên khaygodungcomgiam_2x2
+    ghép: kéo hunuoctuong_1x1 lên diachamtrong_1x1
     đặt diawasabi_1x1 vào Grid_1(0,2)
     đặt khaygodungcomvung_2x2 vào Grid_1(1,1)
-    đặt hoptrungcahoi_1x1 vào Grid_1(0,1)
+    đặt hoptrungcahoi_1x1 vào Grid_1(3,2)
+    đặt diachamnuoctuong_1x1 vào Grid_1(0,1)
+    đặt doiduagacdua_2x1 vào Grid_1(0,0)
+    đặt mancuonsushi_2x1 vào Grid_1(2,0)
+    đặt diagunghong_1x1 vào Grid_1(3,1)

@@ -191,9 +191,11 @@
     { "stageId": "sushi-a", "file": "level_069", "name": "Sushi Craft", "difficulty": 8.8 },
     { "stageId": "sushi-c", "file": "level_071", "name": "Mise en place", "difficulty": 12.1 },
     { "stageId": "sushi-d", "file": "level_072", "name": "Sushi Platter", "difficulty": 15.7 },
-    { "stageId": "sushi-b", "file": "level_070", "name": "Leaf Wrap Sushi", "difficulty": 18 }
+    { "stageId": "sushi-b", "file": "level_070", "name": "Leaf Wrap Sushi", "difficulty": 18 },
+    { "stageId": "sushi-e", "file": "level_185", "name": "Nigiri Counter", "difficulty": 20 },
+    { "stageId": "sushi-f", "file": "level_186", "name": "Chirashi Bowl", "difficulty": 23 }
    ],
-   "missing": 2
+   "missing": 0
   },
   {
    "chapter": 15,

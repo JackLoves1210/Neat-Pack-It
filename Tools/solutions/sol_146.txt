@@ -1,14 +1,18 @@
-level_146.json (journal-c): THẮNG sau 13 bước (3 lần ghép), bot nhanh
+level_146.json (journal-c): THẮNG sau 17 bước (7 lần ghép), bot nhanh
+    ghép: kéo cuonbangdinh_1x1 lên cuonruybang_2x2
+    ghép: kéo caykeonen_1x3 lên sungbankeonen_3x3
     ghép: kéo caykeonen_1x3 lên hopdungkeonen_1x3
     ghép: kéo caykeonen_1x3 lên hopdung1caykeonen_1x3
     ghép: kéo caykeonen_1x3 lên hopdung2caykeonen_1x3
-    đặt cuonbangdinh_1x1 vào Grid_1(0,3)
-    đặt cuonruybang_2x2 vào Grid_3(0,0)
-    đặt lokeo_1x2 vào Grid_1(1,2)
-    đặt sungbankeonen_3x3 vào Grid_3(0,0)
-    đặt dungcubangdinh2mat_2x2 vào Grid_4(0,0)
-    đặt lokeokho_1x2 vào Grid_1(0,1)
-    đặt lokeokho_1x2 vào Grid_4(2,0)
-    đặt bonghoakho_2x1 vào Grid_1(0,0)
-    đặt nhieucanhcaykho_2x1 vào Grid_2(0,0)
+    ghép: kéo bonghoakho_2x1 lên nhieucanhcaykho_2x1
+    ghép: kéo keocatgiay_1x2 lên giaymautrong_3x2
+    rác: bỏ vungiay_1x1
+    đặt cuonruybangcobangdinh_2x2 vào Grid_1(0,2)
+    đặt lokeo_1x2 vào Grid_1(0,0)
+    đặt sungbankeonennapkeo_3x3 vào Grid_3(0,0)
+    đặt dungcubangdinh2mat_2x2 vào Grid_3(0,0)
+    đặt lokeokho_1x2 vào Grid_1(1,0)
+    đặt nhieucanhcaybonghoakho_2x1 vào Grid_2(0,0)
     đặt hopdung3caykeonen_1x3 vào Grid_5(0,0)
+    đặt keocatgiay_1x2 vào Grid_4(0,0)
+    đặt giaycathoa_2x2 vào Grid_4(1,0)

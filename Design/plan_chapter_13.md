@@ -28,3 +28,8 @@ Style Chương 1 (viền cacao, pastel phẳng, không chữ). Chương không p
 - Bản cũ: bàn 4x3 (12 ô, khít), 4 ghép. Art đợt 25 level đầu, đã cozy → giữ; loa có chữ "Minh Anh" → vẽ lại.
 - Giữ laptop, khung ảnh, tai nghe. Hoa thành chuỗi: ca nước → lọ rỗng ⇒ lọ có nước; bó tulip → lọ có nước ⇒ lọ hoa. Mới: phích cắm → loa ⇒ loa phát nhạc; chuột → bàn di trống ⇒ chuột trên bàn di. Không ghép: sổ note.
 - Khay 6x5. Thời gian 180 s (7 đặt, 7 ghép: 166 → 180). Art: vẽ lại loa, vẽ mới 6 món.
+
+## Level 78 · L146 journal-c · Handmade Kit (7 ghép + rác, người dùng duyệt 2026-12-17)
+- Bản cũ: ngăn kéo 5 ngăn (28 ô), 5 công thức nhưng bot chỉ cần 3 ghép; art gốc có chữ "White Glue", "Glue Stick".
+- Giữ băng dính → ruy băng, hoa khô → cành khô, chuỗi 3 thỏi keo nến → hộp (bắt buộc đủ 3). Mới: thỏi keo thứ 4 → súng bắn keo ⇒ súng nạp keo; kéo → giấy màu 3x2 ⇒ kéo + hoa giấy 2x2 + vụn giấy (rác). Không ghép: lọ keo, thỏi keo khô, hộp cắt băng dính. Bảng khít 28 ô.
+- Khay 8x7. Thời gian 195 s (9 đặt, 7 ghép, 1 rác: 184 → 195). Art: vẽ lại TOÀN BỘ (khung, nền, decor, món) + 5 món mới.
