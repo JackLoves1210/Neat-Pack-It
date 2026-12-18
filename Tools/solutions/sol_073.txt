@@ -1,10 +1,15 @@
-level_073.json (westernfood-a): THẮNG sau 9 bước, duyệt 13304 trạng thái
-    ghép: kéo diabovahuongthao_2x1 lên chaokembepkhongdau_3x3
-    ghép: kéo miengbosteaksongtamgiavi_2x2 lên chaobohuongthao_3x3
-    ghép: kéo daongan01_2x1 lên miengsteakchin_2x2
-    ghép: kéo daongan01_2x1 lên rokhoaitay_2x2
-    ghép: kéo khoaitaycatlat_2x2 lên lonuongvuong02_2x2
-    ghép: kéo bomangtaysong_3x1 lên chaonuocthitbo_3x3
-    đặt miengsteakchincat_3x2 vào Grid_1(0,1)
-    đặt khoaitaynuong_2x2 vào Grid_1(3,1)
-    đặt mangtaychin_3x1 vào Grid_1(0,0)
+level_073.json (westernfood-a): THẮNG sau 14 bước (10 lần ghép), bot nhanh
+    ghép: kéo muoihat_1x1 lên steaksong_2x2
+    ghép: kéo bothaomoc_1x1 lên steakuop_2x2
+    ghép: kéo steakbo_2x2 lên chaogang_2x2
+    ghép: kéo huongthao_1x1 lên steakchin_2x2
+    ghép: kéo bo_1x1 lên bapngo_2x1
+    ghép: kéo otbot_1x1 lên bapbo_2x1
+    ghép: kéo maycatkhoai_1x1 lên khoaitay_2x1
+    ghép: kéo khoaitaythanh_1x1 lên conggiay_1x2
+    ghép: kéo tuongca_1x1 lên conkhoai_1x2
+    ghép: kéo sottieu_1x1 lên chensot_1x1
+    đặt steakhuongthao_2x2 vào Grid_1(0,1)
+    đặt bapngovang_2x1 vào Grid_1(0,0)
+    đặt conkhoaituong_1x2 vào Grid_1(2,1)
+    đặt chensotday_1x1 vào Grid_1(2,0)

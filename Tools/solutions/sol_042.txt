@@ -1,13 +1,16 @@
-level_042.json (roomcabinet-f): THẮNG sau 12 bước (1 lần ghép), bot nhanh
-    ghép: kéo nhieubonggon_2x1 lên hopbonggonmo_1x2
-    đặt hopbonggondong_1x2 vào Grid_1(0,0)
-    đặt hopbanggau_1x2 vào Grid_1(1,0)
-    đặt lothuocmo_1x2 vào Grid_1(2,0)
-    đặt naplothuoc_1x1 vào Grid_2(0,0)
-    đặt nhieuthuocgiamdau_2x1 vào Grid_1(3,1)
-    đặt chaicon_1x2 vào Grid_1(5,0)
-    đặt hopthuocgoi_2x2 vào Grid_4(0,0)
-    đặt goidanchanthuong_2x1 vào Grid_1(3,0)
-    đặt nhietke_2x1 vào Grid_2(1,0)
-    đặt hopdungnhietkemo_2x1 vào Grid_3(0,0)
-    đặt hopdungkhanuot_2x1 vào Grid_3(2,0)
+level_042.json (roomcabinet-f): THẮNG sau 15 bước (9 lần ghép), bot nhanh
+    ghép: kéo binhnuocam_1x2 lên tuichuom_1x1
+    ghép: kéo binhnuocam_1x2 lên cocrong_1x1
+    ghép: kéo nhietke_2x1 lên hopnhietkemo_2x1
+    ghép: kéo bonggon_1x1 lên hubongrong_1x2
+    ghép: kéo naphu_1x1 lên hubong_1x2
+    ghép: kéo cuonbang_1x1 lên hopsocuu_2x2
+    ghép: kéo hopbangdan_1x1 lên hopsocuu1_2x2
+    ghép: kéo keoyte_1x1 lên hopsocuu2_2x2
+    ghép: kéo tuitragung_1x1 lên cocnuocam_1x1
+    đặt hopsocuuday_2x2 vào Grid_3(0,0)
+    đặt hubongdong_1x2 vào Grid_3(2,0)
+    đặt hopnhietkedong_2x1 vào Grid_1(0,0)
+    đặt hopkhangiay_2x1 vào Grid_2(0,0)
+    đặt tuichuomnong_1x1 vào Grid_1(2,0)
+    đặt coctragung_1x1 vào Grid_2(2,0)

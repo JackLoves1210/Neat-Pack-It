@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_038
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   items:
   - defId: muongdongto_2x1
     sprite: {fileID: 21300000, guid: b80a1ae00c4fd444a915a34bd8be6974, type: 3}
@@ -70,7 +70,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thotgo_2x2
-    sprite: {fileID: 21300000, guid: 5f7e254e11de40d44ad3fc92fa7d1fe8, type: 3}
+    sprite: {fileID: 21300000, guid: ddadd4b2b35a46b58b6ea3c41d7d1d9c, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -101,6 +101,101 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: boduagodu_2x1
     sprite: {fileID: 21300000, guid: 84e3bb196194a98439f58f234646cacd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giadia_3x1
+    sprite: {fileID: 21300000, guid: bb11656e038b4ec1bedf701aa8d8cb0f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caycoc_1x2
+    sprite: {fileID: 21300000, guid: 6a273de0159b4eeaaa2b342dbd6c5b2c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hurong_1x2
+    sprite: {fileID: 21300000, guid: a4096a9ff77545ec9e5f939348c0119e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongdua_1x2
+    sprite: {fileID: 21300000, guid: 00db6cb2eb0c468795f3abd7e5cb158c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khanlau_1x1
+    sprite: {fileID: 21300000, guid: fb980bfac8bb4d068bf456ade0689bd7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diabui_1x1
+    sprite: {fileID: 21300000, guid: 6f69d959a50b40e0ae548e0ab87db243, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coc_1x1
+    sprite: {fileID: 21300000, guid: 0ba2868959a949259964abdd8fca72b7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bat_1x1
+    sprite: {fileID: 21300000, guid: 323905695da7432a9a2603bb865f3250, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: goibot_1x1
+    sprite: {fileID: 21300000, guid: 8fac78c000fd4f1f8c141c3674018637, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: napgo_1x1
+    sprite: {fileID: 21300000, guid: 3a109f6ceb78443296e8e0430e6ebc3a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diasach_1x1
+    sprite: {fileID: 21300000, guid: 80d45175bcce4c8f9131ff6712e2b63b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giadia1_3x1
+    sprite: {fileID: 21300000, guid: bcfa798e95d640179060ffb9748b5c43, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giadiaday_3x1
+    sprite: {fileID: 21300000, guid: 4e4db7cee6a14c99abfffe949ac615f8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caycoc1_1x2
+    sprite: {fileID: 21300000, guid: 66e807df6e964837acd2489657c9878a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caycocday_1x2
+    sprite: {fileID: 21300000, guid: ede8a461d15c4411af5585c63d9d5501, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chongbat2_1x1
+    sprite: {fileID: 21300000, guid: d45081069c884db6bb8a6dda642dd1a5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chongbat3_1x1
+    sprite: {fileID: 21300000, guid: f8dede2816794e2cb7c1a8e67879b25c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hubot_1x2
+    sprite: {fileID: 21300000, guid: 2f585d274a9b43c28ee81dd3d37a255d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hubotdong_1x2
+    sprite: {fileID: 21300000, guid: 5d99288fd05a4a0f91025d35b5d53f89, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
