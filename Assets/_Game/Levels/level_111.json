@@ -15,7 +15,7 @@
     {
       "id": "inventory",
       "width": 6,
-      "height": 5,
+      "height": 4,
       "inactive": []
     }
   ],
@@ -176,67 +176,67 @@
       "def": "tuibaduigadonglanh_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 3
+      "y": 2
     },
     {
       "def": "daocanngan_1x2",
       "grid": "inventory",
       "x": 0,
-      "y": 1,
+      "y": 0,
       "usableTimes": 3
     },
     {
       "def": "diarauxanh_2x1",
       "grid": "inventory",
-      "x": 1,
-      "y": 2
+      "x": 2,
+      "y": 1
     },
     {
       "def": "sotottieucay_1x1",
       "grid": "inventory",
-      "x": 3,
+      "x": 4,
       "y": 1
     },
     {
       "def": "diabapbothailat_1x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 1
+      "x": 1,
+      "y": 0
     },
     {
       "def": "rohauchuatachvo_2x2",
       "grid": "inventory",
       "x": 2,
-      "y": 3
+      "y": 2
     },
     {
       "def": "tuitomdonglanh_2x2",
       "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 2
     },
     {
       "def": "chanhcat_1x1",
       "grid": "inventory",
-      "x": 4,
+      "x": 5,
       "y": 1
     },
     {
       "def": "batmuoitieu_1x1",
       "grid": "inventory",
-      "x": 0,
+      "x": 2,
       "y": 0
     },
     {
       "def": "diangobaby_1x1",
       "grid": "inventory",
-      "x": 1,
+      "x": 3,
       "y": 0
     },
     {
       "def": "otxanh_1x1",
       "grid": "inventory",
-      "x": 2,
+      "x": 4,
       "y": 0
     }
   ],
