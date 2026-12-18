@@ -1,9 +1,17 @@
-level_074.json (westernfood-b): THẮNG sau 8 bước, duyệt 467 trạng thái
-    ghép: kéo diacachualotvo_2x1 lên noihamkembep_2x2
-    ghép: kéo chaidauoliu_1x2 lên noihamcachua_2x2
-    ghép: kéo batgiavimuoitieuhuongthao_1x1 lên noihamcachuaoliu_2x2
-    ghép: kéo daocanngan1_1x2 lên roraucucatimduachuototvangotdo_2x2
-    ghép: kéo roraucucatlat_2x2 lên noihamsotcachua_2x2
-    ghép: kéo noihamratatouille_2x2 lên lonuongvuong01_2x2
-    ghép: kéo noihamratatouillechinh_2x2 lên diahoavankieuy_3x2
-    đặt diaratatouillephucvu_3x2 vào Grid_1(0,0)
+level_074.json (westernfood-b): THẮNG sau 16 bước (12 lần ghép), bot nhanh
+    ghép: kéo sotcachua_1x1 lên khayham_2x2
+    ghép: kéo toibam_1x1 lên khaysot1_2x2
+    ghép: kéo baolat_1x1 lên catim_1x2
+    ghép: kéo catimlat_1x1 lên khaysot_2x2
+    ghép: kéo baolat_1x1 lên bixanh_1x2
+    ghép: kéo bixanhlat_1x1 lên khay1_2x2
+    ghép: kéo baolat_1x1 lên otchuong_1x2
+    ghép: kéo otlat_1x1 lên khay2_2x2
+    ghép: kéo huongtay_1x1 lên khay3_2x2
+    ghép: kéo dauoliu_1x1 lên ratasong_2x2
+    ghép: kéo botoi_1x1 lên banhmilat_2x1
+    ghép: kéo huongque_1x1 lên banhmibo_2x1
+    đặt ratatouille_2x2 vào Grid_1(0,0)
+    đặt bruschetta_2x1 vào Grid_2(0,0)
+    đặt binhchanh_1x2 vào Grid_1(2,0)
+    đặt lavender_1x2 vào Grid_1(3,0)

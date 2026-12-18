@@ -17,54 +17,84 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 7eccbe82d0ff7c146926257c3049f0ca, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: e4f9ea224e4bc4c4a9b9838c5e82ed46, type: 3}
+  container: {fileID: 21300000, guid: 208195880f564146b23a26a05f94a75c, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: -0.08, y: 3.9}
-  containerWidth: 15.213714
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 6.3219995
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 1
+  overlays:
+  - sprite: {fileID: 21300000, guid: 8c24b2f397fe42d293d091d521ddb594, type: 3}
+    center: {x: -1.9074998, y: 5.2974997}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 8d3ac945948e4d5abc827f1a8faefa85, type: 3}
+    center: {x: 1.9074998, y: 5.252083}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1.05
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0.0017142817, y: 1.7234287}
+    center: {x: -1.1354165, y: 3.2310414}
+  - gridId: Grid_2
+    center: {x: 1.6713332, y: 3.2310414}
+  - gridId: Grid_3
+    center: {x: -0.0045416662, y: 1.4325417}
   - gridId: inventory
-    center: {x: 0, y: -4}
+    center: {x: 0, y: -4.8}
   blocks:
-  - defId: hopbutmautrong_2x2
-    sprite: {fileID: 21300000, guid: 85fb1474292e99e40a05e416633c4100, type: 3}
-  - defId: nhieubutmau_1x2
-    sprite: {fileID: 21300000, guid: ebac80b0996ff3346bf0d4d7edddab91, type: 3}
+  - defId: sotay_2x2
+    sprite: {fileID: 21300000, guid: df613be49d5d4c54a788b15baa4df6c0, type: 3}
+  - defId: hopbutrong_3x1
+    sprite: {fileID: 21300000, guid: 4e9bf26a364944f1830db58323678426, type: 3}
+  - defId: dapghimrong_2x1
+    sprite: {fileID: 21300000, guid: 0e55e2e042ae418285c0ac957e332482, type: 3}
+  - defId: maytinhtat_2x1
+    sprite: {fileID: 21300000, guid: 02d5d1e7315c40529c9ac5b9bc8d0ea1, type: 3}
+  - defId: thuocke_2x1
+    sprite: {fileID: 21300000, guid: 5eac0ac6e5fa46ec882a55f79449dbef, type: 3}
+  - defId: lokeprong_1x2
+    sprite: {fileID: 21300000, guid: 87455c42e3b14f3ea85978fde526d9b9, type: 3}
   - defId: gotbutchi_1x1
-    sprite: {fileID: 21300000, guid: 9eec0ae815e296743897d170fcce8ceb, type: 3}
-  - defId: cuctay_1x1
-    sprite: {fileID: 21300000, guid: 21adb7cdc9b6ee4468e88bc3de2b5962, type: 3}
-  - defId: giaynote_1x1
-    sprite: {fileID: 21300000, guid: b5030503271b22a45996df11ad2724a8, type: 3}
-  - defId: butdanhdaumo_1x2
-    sprite: {fileID: 21300000, guid: c61a8289dfb41764a9db655701021d56, type: 3}
-  - defId: napbutdanhdau_1x1
-    sprite: {fileID: 21300000, guid: add504563bb65354894dc0dfa3e14b8d, type: 3}
-  - defId: khaydungbutdanhdauthieu_2x3
-    sprite: {fileID: 21300000, guid: 126dfaa346769974397bc28883b66323, type: 3}
-  - defId: maytinhcamtay_2x3
-    sprite: {fileID: 21300000, guid: b4b8e2bda6dff304ea461c58d0fd7a0d, type: 3}
-  - defId: nhieughimbangnhieumau_1x1
-    sprite: {fileID: 21300000, guid: 3a1595143839d0d46ab7b1c25f2be124, type: 3}
-  - defId: lodungghimbangthieu_2x2
-    sprite: {fileID: 21300000, guid: 12cac46ef7741644598a51c6929e4f5c, type: 3}
-  - defId: ghimbam_2x1
-    sprite: {fileID: 21300000, guid: 017e8525457cb7340ad6dd7222e03615, type: 3}
-  - defId: butxoa_1x2
-    sprite: {fileID: 21300000, guid: 51616e977cafa5843ac5083283338ad6, type: 3}
-  - defId: hopbutmauday_2x2
-    sprite: {fileID: 21300000, guid: 43fabce575e454c42a5c66f7999c3088, type: 3}
-  - defId: butdanhdaudong_1x2
-    sprite: {fileID: 21300000, guid: 60e08598207ae5f4d9ab72240a1a3077, type: 3}
-  - defId: khaydungbutdanhdaudong_2x2
-    sprite: {fileID: 21300000, guid: a85061f40005eab42bae34444f0cf38e, type: 3}
-  - defId: lodungghimbang_2x2
-    sprite: {fileID: 21300000, guid: 5b4c2e2551ab2384da1afe11abfdab15, type: 3}
+    sprite: {fileID: 21300000, guid: cd34e76f8029489d92c1346a68395420, type: 3}
+  - defId: butchicun_1x1
+    sprite: {fileID: 21300000, guid: df2053cc81094614a0a465f35bd3b794, type: 3}
+  - defId: hopghim_1x1
+    sprite: {fileID: 21300000, guid: f73c9c0cd1ee4ac384d3458c78bc0434, type: 3}
+  - defId: vienpin_1x1
+    sprite: {fileID: 21300000, guid: cbc9eb748ab246099080b9d6aae9ea73, type: 3}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 7d82469362c74bc48725a2191577a5b6, type: 3}
+  - defId: condau_1x1
+    sprite: {fileID: 21300000, guid: a41fab723f4447cab8fbc8573388b770, type: 3}
+  - defId: hopmucdau_1x1
+    sprite: {fileID: 21300000, guid: 040b4fa4023348708ccf740a85dcdb59, type: 3}
+  - defId: kepgiay_1x1
+    sprite: {fileID: 21300000, guid: 19246200fa91434fb4d939aa0c4bd2c7, type: 3}
+  - defId: butchinhon_1x1
+    sprite: {fileID: 21300000, guid: 613d047975634909bbd5e66b7510844e, type: 3}
+  - defId: hopbut1_3x1
+    sprite: {fileID: 21300000, guid: 1c6e81bfa9c944c7a26c0bf092223dc5, type: 3}
+  - defId: hopbutday_3x1
+    sprite: {fileID: 21300000, guid: 1c1223b427854aebb36d23488679293b, type: 3}
+  - defId: dapghimday_2x1
+    sprite: {fileID: 21300000, guid: 9f812c34f4ef40ea87f6dd0f5fe8d8b0, type: 3}
+  - defId: maytinhsang_2x1
+    sprite: {fileID: 21300000, guid: 8e24fe49753f450a93ed9656a561033e, type: 3}
+  - defId: sodanhdau_2x2
+    sprite: {fileID: 21300000, guid: 2e8059ad9fe6469899b43097383f8012, type: 3}
+  - defId: condaumuc_1x1
+    sprite: {fileID: 21300000, guid: dbbf43ba81524cafa2eee7b83b581d47, type: 3}
+  - defId: sodongdau_2x2
+    sprite: {fileID: 21300000, guid: efc2ab6785354b72a815ef255e792506, type: 3}
+  - defId: lokepday_1x2
+    sprite: {fileID: 21300000, guid: ba2c8c8a04f143aea2b57c20d862c7a4, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: a77f4a4053f9b6a4aad9fe8f2fad55e5, type: 3}
@@ -73,6 +103,6 @@ MonoBehaviour:
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: 80eea71f018340aba066373c810f2178, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

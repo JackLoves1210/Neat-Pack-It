@@ -3,8 +3,8 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 6,
-      "height": 4,
+      "width": 5,
+      "height": 3,
       "inactive": []
     },
     {
@@ -16,23 +16,86 @@
   ],
   "defs": [
     {
-      "id": "tamjigsawthieu_2x2",
+      "id": "gaurach_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "miengjigsaw_1x1",
+      "id": "hopthahinh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coctap_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "kimchi_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "bupbe_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xethieubanh_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vongto_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopdochoivuongtrontamgiac_2x2",
-      "width": 2,
-      "height": 2,
+      "id": "vongvua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vongnho_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nolua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "vaihoa_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhxe_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
@@ -44,15 +107,43 @@
       "usableTimes": 0
     },
     {
-      "id": "khoitamgiac_1x1",
+      "id": "khoisao_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "bupbethieu_1x2",
+      "id": "thap1_1x3",
       "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thap2_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "thapvong_1x3",
+      "width": 1,
+      "height": 3,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gauva_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "gaunolua_2x2",
+      "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
@@ -65,186 +156,240 @@
       "usableTimes": 0
     },
     {
-      "id": "gaubong_2x2",
+      "id": "bupbevay_2x1",
       "width": 2,
-      "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "dochoithapvongthieu_1x3",
-      "width": 1,
-      "height": 3,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "vongthap_1x1",
-      "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopdunglego_3x2",
-      "width": 3,
-      "height": 2,
+      "id": "xedochoi_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tamjigsawdu_2x2",
+      "id": "hopthahinh1_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "bupbemacvay_1x2",
-      "width": 1,
+      "id": "hopthahinhday_2x2",
+      "width": 2,
       "height": 2,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "dochoithapvong_1x3",
-      "width": 1,
-      "height": 3,
       "cells": [],
       "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "tamjigsawthieu_2x2",
+      "def": "gaurach_2x2",
       "grid": "inventory",
-      "x": 3,
+      "x": 0,
       "y": 3
     },
     {
-      "def": "miengjigsaw_1x1",
+      "def": "hopthahinh_2x2",
       "grid": "inventory",
-      "x": 5,
-      "y": 1
+      "x": 2,
+      "y": 3
     },
     {
-      "def": "hopdochoivuongtrontamgiac_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 1
-    },
-    {
-      "def": "khoitron_1x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "khoitamgiac_1x1",
-      "grid": "inventory",
-      "x": 1,
-      "y": 0
-    },
-    {
-      "def": "bupbethieu_1x2",
+      "def": "coctap_1x3",
       "grid": "inventory",
       "x": 4,
-      "y": 1
+      "y": 2
     },
     {
-      "def": "vaybupbe_1x1",
+      "def": "kimchi_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3,
+      "usableTimes": 2
+    },
+    {
+      "def": "bupbe_2x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "xethieubanh_2x1",
       "grid": "inventory",
       "x": 2,
-      "y": 0
+      "y": 2
     },
     {
-      "def": "gaubong_2x2",
-      "grid": "inventory",
-      "x": 2,
-      "y": 1
-    },
-    {
-      "def": "dochoithapvongthieu_1x3",
+      "def": "vongto_1x1",
       "grid": "inventory",
       "x": 5,
       "y": 2
     },
     {
-      "def": "vongthap_1x1",
-      "grid": "inventory",
-      "x": 3,
-      "y": 0
-    },
-    {
-      "def": "hopdunglego_3x2",
+      "def": "vongvua_1x1",
       "grid": "inventory",
       "x": 0,
-      "y": 3
+      "y": 1
+    },
+    {
+      "def": "vongnho_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "nolua_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "vaihoa_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "def": "banhxe_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "def": "khoitron_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "def": "khoisao_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 0
     }
   ],
   "rules": [
     {
       "inputs": [
-        "miengjigsaw_1x1",
-        "tamjigsawthieu_2x2"
+        "vongto_1x1",
+        "coctap_1x3"
       ],
       "outputs": [
-        "tamjigsawdu_2x2"
+        "thap1_1x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khoitron_1x1",
-        "hopdochoivuongtrontamgiac_2x2"
+        "vongvua_1x1",
+        "thap1_1x3"
       ],
       "outputs": [
-        "hopdochoivuongtrontamgiac_2x2"
+        "thap2_1x3"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khoitamgiac_1x1",
-        "hopdochoivuongtrontamgiac_2x2"
+        "vongnho_1x1",
+        "thap2_1x3"
       ],
       "outputs": [
-        "hopdochoivuongtrontamgiac_2x2"
+        "thapvong_1x3"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "kimchi_1x2",
+        "gaurach_2x2"
+      ],
+      "outputs": [
+        "gauva_2x2",
+        "kimchi_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nolua_1x1",
+        "gauva_2x2"
+      ],
+      "outputs": [
+        "gaunolua_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "kimchi_1x2",
+        "vaihoa_1x1"
+      ],
+      "outputs": [
+        "vaybupbe_1x1",
+        "kimchi_1x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "vaybupbe_1x1",
-        "bupbethieu_1x2"
+        "bupbe_2x1"
       ],
       "outputs": [
-        "bupbemacvay_1x2"
+        "bupbevay_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "vongthap_1x1",
-        "dochoithapvongthieu_1x3"
+        "banhxe_1x1",
+        "xethieubanh_2x1"
       ],
       "outputs": [
-        "dochoithapvong_1x3"
+        "xedochoi_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoitron_1x1",
+        "hopthahinh_2x2"
+      ],
+      "outputs": [
+        "hopthahinh1_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoisao_1x1",
+        "hopthahinh1_2x2"
+      ],
+      "outputs": [
+        "hopthahinhday_2x2"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:miengjigsaw_1x1>tamjigsawthieu_2x2",
-    "combine:khoitron_1x1>hopdochoivuongtrontamgiac_2x2",
-    "combine:khoitamgiac_1x1>hopdochoivuongtrontamgiac_2x2",
-    "combine:vaybupbe_1x1>bupbethieu_1x2",
-    "place:tamjigsawdu_2x2@Grid_1:0,2",
-    "place:hopdochoivuongtrontamgiac_2x2@Grid_1:2,2",
-    "place:bupbemacvay_1x2@Grid_1:4,2",
-    "place:gaubong_2x2@Grid_1:0,0",
-    "place:dochoithapvongthieu_1x3@Grid_1:5,1",
-    "place:vongthap_1x1@Grid_1:5,0",
-    "place:hopdunglego_3x2@Grid_1:2,0"
+    "combine:kimchi_1x2>gaurach_2x2",
+    "combine:kimchi_1x2>vaihoa_1x1",
+    "combine:vongto_1x1>coctap_1x3",
+    "combine:vongvua_1x1>thap1_1x3",
+    "combine:vongnho_1x1>thap2_1x3",
+    "combine:nolua_1x1>gauva_2x2",
+    "combine:vaybupbe_1x1>bupbe_2x1",
+    "combine:banhxe_1x1>xethieubanh_2x1",
+    "combine:khoitron_1x1>hopthahinh_2x2",
+    "combine:khoisao_1x1>hopthahinh1_2x2",
+    "place:gaunolua_2x2@Grid_1:0,1",
+    "place:hopthahinhday_2x2@Grid_1:2,1",
+    "place:thapvong_1x3@Grid_1:4,0",
+    "place:bupbevay_2x1@Grid_1:0,0",
+    "place:xedochoi_2x1@Grid_1:2,0"
   ]
 }

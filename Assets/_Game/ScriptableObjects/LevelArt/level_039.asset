@@ -17,61 +17,88 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 664be021fb8262043b4f3c74d9aaa49f, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 0116a997c28d5a94dbe992a4c7b4bf8d, type: 3}
+  container: {fileID: 21300000, guid: ac65db02b6ed49099f818ef5cce500f7, type: 3}
   containerFront: {fileID: 0}
   containerCenter: {x: 0, y: 2.6}
-  containerWidth: 9.813143
+  containerWidth: 4.6984587
   containerFrontOffset: {x: 0, y: 0}
   overlays:
-  - sprite: {fileID: 21300000, guid: 715368981ca8bad4993b6cabbd1a2649, type: 3}
-    center: {x: 2.5479999, y: 0.78}
+  - sprite: {fileID: 21300000, guid: 7102315373324d629daf13664f087e9d, type: 3}
+    center: {x: -3.1891668, y: 3.82375}
     sortingOrder: -45
-    scale: 1
+    scale: 1.4
     scaleY: 0
     ghostAlpha: 0
     revealOnWin: 0
-  cellSize: 1
+  - sprite: {fileID: 21300000, guid: f2fbed39b4204b5c9c490bee7a99e3de, type: 3}
+    center: {x: 3.1891668, y: 0.8570832}
+    sortingOrder: -45
+    scale: 1.4
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 0.85
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -0.051999997, y: 4.0114284}
+    center: {x: 0.0018541667, y: 3.3546457}
   - gridId: Grid_2
-    center: {x: -0.051999997, y: 0.78}
+    center: {x: 0.0018541667, y: 1.200104}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -5.1}
   blocks:
-  - defId: batotkho_3x2
-    sprite: {fileID: 21300000, guid: e9d5197115f11044b8daad10b18e858c, type: 3}
-  - defId: bathuongthao_1x1
-    sprite: {fileID: 21300000, guid: aa42b783c2ef47f4896bf855efe27d42, type: 3}
-  - defId: lothuytinhnho_1x2
-    sprite: {fileID: 21300000, guid: 9eeeb13b0ee43194eba62fbcff63f9f0, type: 3}
-  - defId: logiavibotnghe_1x2
-    sprite: {fileID: 21300000, guid: 71165401c3fa77b468cd95c2991b7fc2, type: 3}
-  - defId: logiavithyme_1x2
-    sprite: {fileID: 21300000, guid: 8ece36684618c6342a20254105d3c390, type: 3}
-  - defId: logiavicarry_1x2
-    sprite: {fileID: 21300000, guid: 4f6cb0d1617ce6849a43839714e3c902, type: 3}
-  - defId: loractieubanggo_1x2
-    sprite: {fileID: 21300000, guid: 92897cbb0e1f44c47a8ca22e73b49f3e, type: 3}
-  - defId: chaituongosrirachatmo_1x2
-    sprite: {fileID: 21300000, guid: 9f2d0d35046e1f647a085b551034b723, type: 3}
-  - defId: napchaisriracha_1x1
-    sprite: {fileID: 21300000, guid: 64991d8c9364c07409cdd0540b019ccf, type: 3}
-  - defId: chaiketchup_1x2
-    sprite: {fileID: 21300000, guid: 2369479898068804fb8d932b54d06c95, type: 3}
-  - defId: chaimutat_1x2
-    sprite: {fileID: 21300000, guid: f1b5c54015524e04e90bf57cc60e2b04, type: 3}
-  - defId: mayxaybot_2x3
-    sprite: {fileID: 21300000, guid: 48a0d4d31398fad4ba123b2299354db5, type: 3}
-  - defId: batbotot_2x1
-    sprite: {fileID: 21300000, guid: 3a9a2ef7c16040640bc9d9ba0a388b0d, type: 3}
-  - defId: logiavibotot_1x2
-    sprite: {fileID: 21300000, guid: 1d7ffff202179ef4cbaedc8e24672583, type: 3}
-  - defId: logiavihuongthao_1x2
-    sprite: {fileID: 21300000, guid: a688a2f6ae1b7f84b900c0b85b9d1bd4, type: 3}
-  - defId: chaituongosriracha_1x3
-    sprite: {fileID: 21300000, guid: 10d1206db4c7a8e4fa80ba8ca33b3334, type: 3}
+  - defId: coida_2x2
+    sprite: {fileID: 21300000, guid: 0b342c0dd5b2489bbeffd702b15f3d24, type: 3}
+  - defId: lothuytinhrong_1x2
+    sprite: {fileID: 21300000, guid: ff8faecddc714139a4fd1f346265c33b, type: 3}
+  - defId: keobep_1x2
+    sprite: {fileID: 21300000, guid: 1eec03304525444ea66696b0d5d5e9de, type: 3}
+  - defId: bohuongthao_1x2
+    sprite: {fileID: 21300000, guid: 095ae3b637ba439d960604497123fb97, type: 3}
+  - defId: chairong_1x2
+    sprite: {fileID: 21300000, guid: 9dcc337808a94c95a271f7eb7807d673, type: 3}
+  - defId: chaidauoliu_1x2
+    sprite: {fileID: 21300000, guid: 55aac7f1781b4d7ea98319c0b50c37e6, type: 3}
+  - defId: giohanhtim_2x1
+    sprite: {fileID: 21300000, guid: 1749e3da92a04bf493bc1573b47e5d9f, type: 3}
+  - defId: otkho_1x1
+    sprite: {fileID: 21300000, guid: 9d866a14af4240cd9ef7d3b46cc77eee, type: 3}
+  - defId: hattieu_1x1
+    sprite: {fileID: 21300000, guid: 6aa9e1045dc04459961652e3d651670a, type: 3}
+  - defId: tuiquethanh_1x1
+    sprite: {fileID: 21300000, guid: 880707554fd2436a9a6f3947c019834f, type: 3}
+  - defId: ottuoi_1x1
+    sprite: {fileID: 21300000, guid: cee5203b171a4c7e8ee2a63f0cf043e8, type: 3}
+  - defId: cutoi_1x1
+    sprite: {fileID: 21300000, guid: 49d0ffb543d443d6a8e3b0f2f42c85a0, type: 3}
+  - defId: napchai_1x1
+    sprite: {fileID: 21300000, guid: 2eae55eb1eee408b8ac2c613709aa54f, type: 3}
+  - defId: hopmuoi_1x1
+    sprite: {fileID: 21300000, guid: 4762515764b44c47814a661568a1b6a5, type: 3}
+  - defId: huduong_1x1
+    sprite: {fileID: 21300000, guid: 946674d477454c66be551d21fb36535c, type: 3}
+  - defId: botot_1x1
+    sprite: {fileID: 21300000, guid: 4ac02891a9684362b0c9ae88eb81344c, type: 3}
+  - defId: bottieu_1x1
+    sprite: {fileID: 21300000, guid: 2fcfa52001d24ea9a296a0d43285f3d9, type: 3}
+  - defId: lobotot_1x2
+    sprite: {fileID: 21300000, guid: 7c72da8e579149e6a69682f33787043d, type: 3}
+  - defId: lotieu_1x2
+    sprite: {fileID: 21300000, guid: 8bb2e7b582554657b9d002e70709b85f, type: 3}
+  - defId: huongthaocat_1x1
+    sprite: {fileID: 21300000, guid: 2707ed17bba543cba341c67532925832, type: 3}
+  - defId: lohuongthao_1x2
+    sprite: {fileID: 21300000, guid: 337096cac9c44d7d8f477152af078ffa, type: 3}
+  - defId: quethanh_1x1
+    sprite: {fileID: 21300000, guid: de65006c33f94011826b9ac2c8955921, type: 3}
+  - defId: loque_1x2
+    sprite: {fileID: 21300000, guid: 46f3ba9c4dae4968aacae21b3b78a100, type: 3}
+  - defId: ottoibam_1x1
+    sprite: {fileID: 21300000, guid: cfdcf6e1e9d54230b8e238ffe08b7da1, type: 3}
+  - defId: chaituongot_1x2
+    sprite: {fileID: 21300000, guid: 143ff6743da048c0a2907ceaf2bd9985, type: 3}
+  - defId: chaituongotnap_1x2
+    sprite: {fileID: 21300000, guid: 4daaa3c6d5f4464e8268bbc08bb51faf, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: 301348f25f37d7449a6c914ac1c48314, type: 3}
@@ -82,6 +109,6 @@ MonoBehaviour:
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: b6318a702c454c10992b300ec6c98f8e, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

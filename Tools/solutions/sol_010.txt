@@ -1,10 +1,16 @@
-level_010.json (grill-b): THẮNG sau 9 bước, duyệt 510749 trạng thái
-    ghép: kéo xiengo_1x2 lên batthitbootcat_1x1
-    ghép: kéo diaxucxichsong_2x1 lên xiengo01_2x1
-    ghép: kéo sotphetcocayphet_1x1 lên gasong_2x2
-    ghép: kéo cucbo_1x1 lên khaykhoaitaycat_2x2
-    đặt gaphetsot_2x2 vào Grid_1(0,2)
-    đặt khoaitaycatbo_2x2 vào Grid_1(2,2)
-    đặt xienraucu_1x2 vào Grid_1(0,0)
-    đặt xienxucxich_2x1 vào Grid_1(1,1)
-    đặt xienthitdaydu_1x2 vào Grid_1(3,0)
+level_010.json (grill-b): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo giavi_1x1 lên gasong_2x2
+    ghép: kéo chanh_1x1 lên gauop_2x2
+    ghép: kéo thaomoc_1x1 lên gachanh_2x2
+    ghép: kéo matong_1x1 lên gathaomoc_2x2
+    ghép: kéo matong_1x1 lên quadao_1x1
+    ghép: kéo matong_1x1 lên quadao_1x1
+    ghép: kéo nam_1x1 lên giorau_2x2
+    ghép: kéo bixanh_1x1 lên giorau1_2x2
+    ghép: kéo cachuabi_1x1 lên giorau2_2x2
+    ghép: kéo kemvani_1x1 lên daomat_1x1
+    ghép: kéo kemvani_1x1 lên daomat_1x1
+    đặt gaquay_2x2 vào Grid_1(0,0)
+    đặt giorau3_2x2 vào Grid_1(2,0)
+    đặt daokem_1x1 vào Grid_2(0,0)
+    đặt daokem_1x1 vào Grid_2(1,0)

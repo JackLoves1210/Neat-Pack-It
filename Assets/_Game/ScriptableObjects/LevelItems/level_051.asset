@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_051
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 225
   items:
   - defId: cocthutinh_1x1
     sprite: {fileID: 21300000, guid: ec1b081053af63948a0316e9072b7891, type: 3}
@@ -111,6 +111,136 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: cocmatchada_1x1
     sprite: {fileID: 21300000, guid: f5038e53952ee6143afae903f5684484, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoibot_2x2
+    sprite: {fileID: 21300000, guid: e1901f60ab554de0883ca7e7400b1dbb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaynuong_2x2
+    sprite: {fileID: 21300000, guid: fb23cad1b7f84dd4812c0d4547cf743f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lonuong_2x2
+    sprite: {fileID: 21300000, guid: 307fb66d8dcf4ff4ba0ecad3023ef6bb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daobanh_1x2
+    sprite: {fileID: 21300000, guid: b537ba6eb30147e1bf4439e9a3e8de4d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caycanbot_1x2
+    sprite: {fileID: 21300000, guid: b77feba2e76f409da1aaed2b8d7b1e60, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lysuada_1x2
+    sprite: {fileID: 21300000, guid: 0b9f63fbcb2e4726a222f11eb566a747, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: baguette_3x1
+    sprite: {fileID: 21300000, guid: 00598dab0c0c49b186619fa3f14a8023, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thanhbo_1x1
+    sprite: {fileID: 21300000, guid: 139d991d7a7e4fd5ad062f5274687c3b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batlongdo_1x1
+    sprite: {fileID: 21300000, guid: e9ba095ccb404167924227d81c3405db, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huhanhnhan_1x1
+    sprite: {fileID: 21300000, guid: bb1282c22ec740c1953fa0950ab6d8d2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: latgiamboong_1x1
+    sprite: {fileID: 21300000, guid: 41c17a95917b453886ed95fa1e433cbd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hubotmatcha_1x1
+    sprite: {fileID: 21300000, guid: 944969e3534340c390532d0359f7743c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: humutmo_1x1
+    sprite: {fileID: 21300000, guid: 43b7a0f4b8bf4d18a1bf5712317edf2c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tachcafe_1x1
+    sprite: {fileID: 21300000, guid: 56a5dc88ae7a49d6b87c9d4faa6c1b5c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lohoatulip_1x1
+    sprite: {fileID: 21300000, guid: 38032f7e3fbd41bab828afec206d503b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botgoibo_2x2
+    sprite: {fileID: 21300000, guid: f44ddf8917d34022b9d0f58bd752fb31, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tambotmong_2x2
+    sprite: {fileID: 21300000, guid: 06bac7ec6681496d8dfd6bc2b2c884e3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: croissantsong_1x1
+    sprite: {fileID: 21300000, guid: 62b5c8bc8af34ebd81abbfd3005152a5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaymotbanh_2x2
+    sprite: {fileID: 21300000, guid: 3c897092509249b4b20e6db98bf232ce, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khayhaibanh_2x2
+    sprite: {fileID: 21300000, guid: 9b1c99a6dee54206968a4222c4f3ea1e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khayphettrung_2x2
+    sprite: {fileID: 21300000, guid: 2f3ad08fba204ce589d74f42b1fc2a39, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: croissant_1x1
+    sprite: {fileID: 21300000, guid: 8a16532d33334670b55b7710c360d4ed, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: croissanthanhnhan_1x1
+    sprite: {fileID: 21300000, guid: a76d06365d5241a2b5c1932cb1199856, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: croissantxe_1x1
+    sprite: {fileID: 21300000, guid: 65e8db38ffae4373a3d63aa5b6788da8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: croissantsandwich_1x1
+    sprite: {fileID: 21300000, guid: 4eafa8253c8c4d7a95ca501902510fbd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lymatchalatte_1x2
+    sprite: {fileID: 21300000, guid: a56ad68bb49141eb9c3d91e9e0002b71, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

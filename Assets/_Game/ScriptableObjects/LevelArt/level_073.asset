@@ -17,48 +17,82 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 187122ef7ef030c42b75c05733483036, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 52af1f50b553c554ebc64feb234c949a, type: 3}
+  container: {fileID: 21300000, guid: eda16a7929ea464e8b38110bdeb4662f, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.8}
-  containerWidth: 9.742345
+  containerCenter: {x: 0, y: 2.2}
+  containerWidth: 5.66675
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 1.4
+  overlays:
+  - sprite: {fileID: 21300000, guid: 01d0a6e3289c4c59a10980b15740484f, type: 3}
+    center: {x: -3.135, y: 0.3950001}
+    sortingOrder: -45
+    scale: 0.7
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 8f5845011cad46b6b5241b701897af89, type: 3}
+    center: {x: 3.1825, y: 0.20500016}
+    sortingOrder: -45
+    scale: 0.7
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1.1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: 0, y: 3.1277242}
+    center: {x: -0.0071249995, y: 1.9316251}
   - gridId: inventory
-    center: {x: 0, y: -4.3}
+    center: {x: 0, y: -4.8}
   blocks:
-  - defId: miengbosteaksongtamgiavi_2x2
-    sprite: {fileID: 21300000, guid: a0e160a331264d54e8aee0a09e740430, type: 3}
-  - defId: rokhoaitay_2x2
-    sprite: {fileID: 21300000, guid: c2d5dc3dac30cea4b9cae3a8cfd9b443, type: 3}
-  - defId: chaokembepkhongdau_3x3
-    sprite: {fileID: 21300000, guid: eccb172355c6045478ae28767f12e73c, type: 3}
-  - defId: diabovahuongthao_2x1
-    sprite: {fileID: 21300000, guid: ee00ad8e473edf84c8a5df99f68bdb7f, type: 3}
-  - defId: daongan01_2x1
-    sprite: {fileID: 21300000, guid: 7c345daf56fbf4747bda7e35c2df3a6a, type: 3}
-  - defId: lonuongvuong02_2x2
-    sprite: {fileID: 21300000, guid: f166a795f27b7ee4c8bdbbc33ba594dc, type: 3}
-  - defId: bomangtaysong_3x1
-    sprite: {fileID: 21300000, guid: 61954f87ac97a4f4f84763542d53caeb, type: 3}
-  - defId: chaobohuongthao_3x3
-    sprite: {fileID: 21300000, guid: ee1304693d384d54a90872a702aecc8e, type: 3}
-  - defId: chaonuocthitbo_3x3
-    sprite: {fileID: 21300000, guid: 51968acd53b260c4884a4440cbef5974, type: 3}
-  - defId: miengsteakchin_2x2
-    sprite: {fileID: 21300000, guid: ae65430b6247a264aa1c24fa7bcbe8ab, type: 3}
-  - defId: mangtaychin_3x1
-    sprite: {fileID: 21300000, guid: 9335cae18f1554548b1fbf2a65fc00a8, type: 3}
-  - defId: miengsteakchincat_3x2
-    sprite: {fileID: 21300000, guid: 84d87bbf384074f45a0d0e26402c0701, type: 3}
-  - defId: khoaitaycatlat_2x2
-    sprite: {fileID: 21300000, guid: 31cec72a0c0180340a4426172df24f37, type: 3}
-  - defId: khoaitaynuong_2x2
-    sprite: {fileID: 21300000, guid: 9a64de802ef9f464fb5987db07c7b5ff, type: 3}
+  - defId: steaksong_2x2
+    sprite: {fileID: 21300000, guid: 3596e74b895540faaf41c8880369f1d8, type: 3}
+  - defId: chaogang_2x2
+    sprite: {fileID: 21300000, guid: 12c3bc5bf1c442dda051949f34414e84, type: 3}
+  - defId: bapngo_2x1
+    sprite: {fileID: 21300000, guid: b965aafe25dc49a4a8e5efcb7007bac7, type: 3}
+  - defId: khoaitay_2x1
+    sprite: {fileID: 21300000, guid: dbd94f020494444e949b760797128d01, type: 3}
+  - defId: conggiay_1x2
+    sprite: {fileID: 21300000, guid: 75d3aac09a064665bb330764bf881d04, type: 3}
+  - defId: muoihat_1x1
+    sprite: {fileID: 21300000, guid: 2a2cc39ff8c8465080076457f7543f49, type: 3}
+  - defId: bothaomoc_1x1
+    sprite: {fileID: 21300000, guid: b54f916fab8247db9ed64c293b806a5c, type: 3}
+  - defId: huongthao_1x1
+    sprite: {fileID: 21300000, guid: cbb1cb931c6b4eb298559392d854697e, type: 3}
+  - defId: bo_1x1
+    sprite: {fileID: 21300000, guid: 1f66884519ce4c509f1643197e20ba5f, type: 3}
+  - defId: otbot_1x1
+    sprite: {fileID: 21300000, guid: e9ab7fd931b1406c8297035c6475c112, type: 3}
+  - defId: maycatkhoai_1x1
+    sprite: {fileID: 21300000, guid: 2578be846bf6488ca99ee746bcdbb5b7, type: 3}
+  - defId: tuongca_1x1
+    sprite: {fileID: 21300000, guid: 861d9a4ea5ab482c92d8feb82f9f3416, type: 3}
+  - defId: chensot_1x1
+    sprite: {fileID: 21300000, guid: 5e75b67a56404da8bfc2f33bab1dcc4c, type: 3}
+  - defId: sottieu_1x1
+    sprite: {fileID: 21300000, guid: 9dc95474fd9b41c48e81dd7dc4fa8ed5, type: 3}
+  - defId: steakuop_2x2
+    sprite: {fileID: 21300000, guid: dd976a9a80054a6ab33bf480de9f8bcc, type: 3}
+  - defId: steakbo_2x2
+    sprite: {fileID: 21300000, guid: 62e4bb4ad9b9443a8d14cb0a1166450d, type: 3}
+  - defId: steakchin_2x2
+    sprite: {fileID: 21300000, guid: 51401b719dbb41489cee4ae12c9f47b1, type: 3}
+  - defId: steakhuongthao_2x2
+    sprite: {fileID: 21300000, guid: 631be94cc50242e7824b6a8b22fe68b3, type: 3}
+  - defId: bapbo_2x1
+    sprite: {fileID: 21300000, guid: 01017d34e32d44999c752d74f7e7953d, type: 3}
+  - defId: bapngovang_2x1
+    sprite: {fileID: 21300000, guid: c1a7482491014811ba269bab32bc30b3, type: 3}
+  - defId: khoaitaythanh_1x1
+    sprite: {fileID: 21300000, guid: bbe0df61b365499eb1766c99e9d709cf, type: 3}
+  - defId: conkhoai_1x2
+    sprite: {fileID: 21300000, guid: 554f3f172c57470887e820843701ae98, type: 3}
+  - defId: conkhoaituong_1x2
+    sprite: {fileID: 21300000, guid: 76d2f00f015c4a66a8a6f745af29ae92, type: 3}
+  - defId: chensotday_1x1
+    sprite: {fileID: 21300000, guid: 6beb71fa12624a57a60111d0714f1d1b, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
   - {fileID: 21300000, guid: c424717491966d24dbd8a1a589017485, type: 3}
@@ -66,13 +100,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7ce27ee3649180746b1f8fcb1208ca79, type: 3}
   - {fileID: 21300000, guid: 92e444e5721f5334781a1633c5a7485a, type: 3}
   - {fileID: 21300000, guid: c4db5cf43f6e88943ab4fb973b62fc30, type: 3}
-  - {fileID: 21300000, guid: a266701e18963fc4597b03e3cbb7637c, type: 3}
-  - {fileID: 21300000, guid: f18a113241cd7aa46be5f08af701a96a, type: 3}
-  - {fileID: 21300000, guid: 217f02cdcfbdaf245999d6ed52ae1488, type: 3}
-  - {fileID: 21300000, guid: ade2a514d7b91d946b98a98dee13ed2d, type: 3}
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: 654e319bf8f8437cb2c2023505f6afc1, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

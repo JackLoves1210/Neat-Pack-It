@@ -50,3 +50,18 @@ Thứ tự (chapters.json): Level 91 level_122 Charcuterie Board · 92 level_123
 - Lên bảng: hộp quà đầy 4 | ấm trà sen 2 + đèn ông sao 2 = 8/8. Solver thử: thắng 15 bước, 12 ghép.
 - Thời gian 210 s (3 đặt, 12 ghép: 202 → 210).
 - Art: nền xưởng bánh Trung thu (lồng đèn đỏ, trăng tròn ngoài cửa sổ, kệ gỗ), không chữ, không mặt. Trang trí: lồng đèn kéo quân, đĩa bưởi. Endings mới.
+
+## Level 96 · L051 teabreak-c · Matcha & Croissant (11 ghép, người dùng duyệt 2026-12-18)
+- Bản cũ: khay gỗ 3x2 (6 ô), 10 ghép toàn về matcha (đun nước, rây bột, đánh trà, latte và matcha đá), không có croissant; art gốc → vẽ lại toàn bộ.
+- Nghiêng về croissant như đã ghi ở Level 92: tiệm bánh buổi sáng; matcha chỉ còn một ly latte.
+- Bàn đá cẩm thạch làm bánh 5x2 = 10 ô, khít (khung dài, khác Level 91–95).
+- Khay 7x5: khối bột ủ 2x2, khay nướng lót giấy 2x2, lò nướng 2x2 (khoá, nướng 1 lần), dao bánh 1x2 (dùng 2 lần), cây cán bột 1x2, ly sữa đá 1x2, ổ baguette 3x1, thanh bơ lạnh, bát trứng quét, hũ hạnh nhân lát, lát giăm bông phô mai, hũ bột matcha, hũ mứt mơ, tách cà phê, lọ hoa tulip (tổng 29 ô).
+- 11 ghép:
+  - Bột: bơ → khối bột ⇒ bột gói bơ; cây cán → bột gói bơ ⇒ tấm bột mỏng; dao → tấm bột ⇒ 2 croissant sống (+dao).
+  - Nướng: croissant sống → khay nướng ⇒ khay 1 bánh; croissant sống → khay 1 bánh ⇒ khay 2 bánh; trứng → khay 2 bánh ⇒ khay quét trứng; khay quét trứng → lò ⇒ 2 croissant vàng (khay biến mất).
+  - Hoàn thiện: hạnh nhân → croissant ⇒ croissant hạnh nhân; dao → croissant ⇒ croissant xẻ (dao hết lượt); giăm bông phô mai → croissant xẻ ⇒ croissant sandwich.
+  - Matcha: bột matcha → ly sữa đá ⇒ ly matcha latte đá.
+- Không bỏ qua được: lò làm giảm diện tích (khay 4 ô → 2 bánh 2 ô), bước kẹp sandwich gộp 2 ô thành 1.
+- Lên bảng: baguette 3 + matcha latte 2 + croissant hạnh nhân, croissant sandwich, mứt mơ, tách cà phê, lọ tulip = 10/10. Solver thử: thắng 18 bước, 11 ghép.
+- Thời gian 225 s (7 đặt, 11 ghép: 214 → 225).
+- Art: nền tiệm bánh Pháp buổi sáng (tủ kính bánh, bảng đen không chữ, nắng sớm), không mặt, không chữ. Trang trí: giỏ bánh mì, cối xay cà phê. Lò khác lò của Level 93 và 95 (lò thép đen kiểu tiệm bánh).

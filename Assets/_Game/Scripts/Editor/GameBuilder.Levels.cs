@@ -242,29 +242,14 @@ public static partial class GameBuilder
             cellSize = 0.8f,
             grids = { ["Grid_1"] = new Vector2(-249f, -102f), ["Grid_2"] = new Vector2(248f, -102f) },
         },
-        // vinuong1 823x594: vỉ nướng x 116..699, y 43..459 (từ đỉnh) -> 4x3 ô ~143 px, tâm (-4, 46).
-        ["grill-a"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 143f,
-            grids = { ["Grid_1"] = new Vector2(-4f, 46f) },
-        },
-        // vinuong2 1198x1016 (lò tròn): vỉ x 79..1108, y 12..931 -> lưới 4x4 ô ~175 px ở giữa, tâm (-5, 36).
-        // 3_trang_tri: vòng rau củ bag_10_01 lót quanh mép vỉ, bánh mì tuỷ bò (trái) + cà tím (phải) nằm ngoài lưới.
-        ["grill-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 175f,
-            cellSize = 1.12f,
-            trayCenter = new Vector2(0f, -4.8f),
-            grids = { ["Grid_1"] = new Vector2(-5f, 36f) },
-            decor =
-            {
-                ["bag_10_01"] = new Vector2(-5f, 36f),
-                ["xuongtuybonuong_1x2_"] = new Vector2(-440f, 36f),
-                ["nhieucatimnuong_1x2"] = new Vector2(430f, 36f),
-            },
-        },
+        // vinuongtron 1372x1232 (vẽ lại Ch1 2026-12-18, Level 107): lò nướng tròn nhìn từ trên, vỉ vuông 3x3 ô 240 px, Grid_1 (-1, 10). Bình chanh + ghế xếp hai bên.
+        ["grill-a"] = new LayoutOverride { containerName = "vinuongtron", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-1f, 10f) },
+            decor = { ["binhchanh"] = new Vector3(-640f, -540f, 0.75f), ["ghexep"] = new Vector3(640f, -560f, 0.75f) } },
+        // lonuongthung 1723x1318 (vẽ lại Ch1 2026-12-18, Level 108): lò thùng mở nắp, vỉ Grid_1 4x2 (-246.5, -117) + kệ gỗ bên phải Grid_2 2x1 (589.5, -124), ô 240 px. Xô dưa hấu + khăn caro bên dưới.
+        ["grill-b"] = new LayoutOverride { containerName = "lonuongthung", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-246.5f, -117f), ["Grid_2"] = new Vector2(589.5f, -124f) },
+            decor = { ["xodaxigua"] = new Vector3(690f, -510f, 0.7f), ["khangingham"] = new Vector3(-790f, -560f, 0.55f) } },
         // vinuong1_dim 1350x1352 (vẽ lại 2026-12-16, Hearty Skewers): lòng vỉ 4x4 ô 240 px x 194..1154, y 90..1050 -> tâm (-1, 106).
         ["grill-c"] = new LayoutOverride
         {

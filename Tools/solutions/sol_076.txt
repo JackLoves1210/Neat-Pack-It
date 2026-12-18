@@ -1,10 +1,16 @@
-level_076.json (westernfood-d): THẮNG sau 9 bước (1 lần ghép), bot nhanh
-    ghép: kéo daongan_1x2 lên miengthitnguoilon_2x2
-    đặt rotaoxanhtaodo_2x2 vào Grid_1(0,2)
-    đặt daongan_1x2 vào Grid_1(3,0)
-    đặt robanhmibaguette_1x3 vào Grid_1(2,1)
-    đặt diaxucxichcat_2x1 vào Grid_1(3,3)
-    đặt diakhoaitaybinuong_1x2 vào Grid_1(5,2)
-    đặt diathitnguoicatmiengvuong_2x1 vào Grid_1(3,2)
-    đặt phomaitamgiac_2x2 vào Grid_1(0,0)
-    đặt noisukembepnen_2x2 vào Grid_1(4,0)
+level_076.json (westernfood-d): THẮNG sau 15 bước (10 lần ghép), bot nhanh
+    ghép: kéo daongan_1x1 lên bongcai_2x2
+    ghép: kéo daongan_1x1 lên baguette_1x3
+    ghép: kéo daongan_1x1 lên xucxich_2x1
+    ghép: kéo xucxichcat_1x1 lên diatrong_2x1
+    ghép: kéo niadai_1x1 lên banhmivuong_1x2
+    ghép: kéo cachuabi_1x1 lên diaxucxich_2x1
+    ghép: kéo toi_1x1 lên noifondue_2x2
+    ghép: kéo phomai_2x2 lên noixattoi_2x2
+    ghép: kéo nen_1x1 lên noiphomai_2x2
+    ghép: kéo tieu_1x1 lên batkhoaitay_1x2
+    đặt noiphomaitan_2x2 vào Grid_1(0,1)
+    đặt bongcaicat_2x1 vào Grid_1(2,2)
+    đặt banhmixien_1x2 vào Grid_1(2,0)
+    đặt diaxucxichday_2x1 vào Grid_1(0,0)
+    đặt batkhoaitaytieu_1x2 vào Grid_1(3,0)

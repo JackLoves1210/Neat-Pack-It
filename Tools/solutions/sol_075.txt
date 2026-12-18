@@ -1,9 +1,17 @@
-level_075.json (westernfood-c): THẮNG sau 8 bước, duyệt 10153 trạng thái
-    ghép: kéo miengthanloibo_2x1 lên chaokembep01_2x2
-    ghép: kéo batmutatvangkemcayphet_1x1 lên khaytthanloiboapchao_2x2
-    ghép: kéo khaybophetmutat_2x2 lên botbanhthitnamxay_2x2
-    ghép: kéo daongan_1x2 lên khaybowellington_2x2
-    ghép: kéo khaybowellingtonrach_2x2 lên lonuongvuong01_2x2
-    ghép: kéo daocatthitbo_1x2 lên khaybowellingtonnuong_2x2
-    ghép: kéo miengbowellingtonnuong_1x1 lên diaphucvukemkhoainghienraucucat_2x2
-    đặt diabowellingtonphuvukemkhoainghien_2x2 vào Grid_1(0,2)
+level_075.json (westernfood-c): THẮNG sau 16 bước (10 lần ghép), bot nhanh
+    ghép: kéo muoitieu_1x1 lên thanbo_3x1
+    ghép: kéo mutat_1x1 lên thanboutt_3x1
+    ghép: kéo namxay_1x1 lên thanbophet_3x1
+    ghép: kéo thanbonam_3x1 lên botbanh_3x2
+    ghép: kéo trungquet_1x1 lên banhcuon_3x1
+    ghép: kéo bo_1x1 lên batkhoai_1x2
+    ghép: kéo chaynghien_1x1 lên batkhoaibo_1x2
+    ghép: kéo hanhla_1x1 lên khoainghien_1x1
+    ghép: kéo chanh_1x1 lên mangtay_2x1
+    ghép: kéo sotnau_1x1 lên thuyensot_1x1
+    đặt banhvang_3x1 vào Grid_1(0,1)
+    đặt khoainghienhanh_1x1 vào Grid_1(3,1)
+    đặt mangtaychanh_2x1 vào Grid_1(0,0)
+    đặt salad_2x1 vào Grid_1(2,0)
+    đặt thuyensotday_1x1 vào Grid_1(4,1)
+    đặt banhmicuon_1x1 vào Grid_1(4,0)

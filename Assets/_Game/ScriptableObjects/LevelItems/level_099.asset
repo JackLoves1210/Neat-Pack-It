@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_099
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   items:
   - defId: obanhmikepdai_4x1
     sprite: {fileID: 21300000, guid: 090ec56fb29d6124c8fc7e94ed04d869, type: 3}
@@ -81,6 +81,131 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopcupcakehoanthien_1x2
     sprite: {fileID: 21300000, guid: 8149df99bf106d440891d3a9e0786f30, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vobanh_2x2
+    sprite: {fileID: 21300000, guid: 22d63fa08f7343c19fad688fcfb81481, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhgiunhiet_1x2
+    sprite: {fileID: 21300000, guid: e3feb8712049428eac219e936093de28, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huthuytinh_1x2
+    sprite: {fileID: 21300000, guid: fd6b3a44154c4d7b90cd029ca8d2806c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quego_1x2
+    sprite: {fileID: 21300000, guid: ffdfe9f4cdcb4926a00bff804cc24e7d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhmigoi_2x1
+    sprite: {fileID: 21300000, guid: 453885aa956d49259f970ee31858c572, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botcacao_1x1
+    sprite: {fileID: 21300000, guid: 19ceadb16f4f4ee7a82106436e774fd3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: suanong_1x1
+    sprite: {fileID: 21300000, guid: 417259ada80b4195aa6232f60b0bcb60, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quethanh_1x1
+    sprite: {fileID: 21300000, guid: 64ada6d19e634961b34de7bfa26d0f78, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binghien_1x1
+    sprite: {fileID: 21300000, guid: fdb93c1a96844843991431ce7d79a1ec, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kemtuoi_1x1
+    sprite: {fileID: 21300000, guid: 51908987880e4fe3b14cc2259b09cf36, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomai_1x1
+    sprite: {fileID: 21300000, guid: 64147c666fd24460aa20dedd2646052d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taolat_1x1
+    sprite: {fileID: 21300000, guid: 7aa996d3a9784cdeb715c4869c44f700, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taodo_1x1
+    sprite: {fileID: 21300000, guid: daa9fe753cda4c2c87f333b7ca117802, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: caramel_1x1
+    sprite: {fileID: 21300000, guid: aca9d2f78aeb4c11a84d51489ad805a7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhcacao_1x2
+    sprite: {fileID: 21300000, guid: 1f0ef336ef2549f0a794d08386608c4e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhsua_1x2
+    sprite: {fileID: 21300000, guid: 85d2b206a0154d14a58d00fa975f334f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhque_1x2
+    sprite: {fileID: 21300000, guid: f8f9333acdef492f8eb119f679d5b239, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: husup_1x2
+    sprite: {fileID: 21300000, guid: 9315e2c4ecb44eb388392f7746952aab, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: husupkem_1x2
+    sprite: {fileID: 21300000, guid: 6b2539b3d4f14de9b36fc2fc8f0b4d35, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhbi_2x2
+    sprite: {fileID: 21300000, guid: 48a504f96f2142159916962dc367a43d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhbikem_2x2
+    sprite: {fileID: 21300000, guid: ea0c9cf8aecb4e0bbe937161896426af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sandwichphomai_2x1
+    sprite: {fileID: 21300000, guid: 71ce36dd00e84c8eac7fd38355e3316a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sandwichtao_2x1
+    sprite: {fileID: 21300000, guid: f5600b9e70a648e7b85c280ad3c19210, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taoque_1x2
+    sprite: {fileID: 21300000, guid: bc7753516811405d8efa3d35cdd3ac06, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taocaramel_1x2
+    sprite: {fileID: 21300000, guid: 775524adae134143b5457255fcd9b544, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

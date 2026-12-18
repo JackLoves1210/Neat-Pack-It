@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_043
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   items:
   - defId: hopbutmautrong_2x2
     sprite: {fileID: 21300000, guid: 85fb1474292e99e40a05e416633c4100, type: 3}
@@ -25,7 +25,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: gotbutchi_1x1
-    sprite: {fileID: 21300000, guid: 9eec0ae815e296743897d170fcce8ceb, type: 3}
+    sprite: {fileID: 21300000, guid: cd34e76f8029489d92c1346a68395420, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -96,6 +96,116 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: lodungghimbang_2x2
     sprite: {fileID: 21300000, guid: 5b4c2e2551ab2384da1afe11abfdab15, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sotay_2x2
+    sprite: {fileID: 21300000, guid: df613be49d5d4c54a788b15baa4df6c0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbutrong_3x1
+    sprite: {fileID: 21300000, guid: 4e9bf26a364944f1830db58323678426, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dapghimrong_2x1
+    sprite: {fileID: 21300000, guid: 0e55e2e042ae418285c0ac957e332482, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maytinhtat_2x1
+    sprite: {fileID: 21300000, guid: 02d5d1e7315c40529c9ac5b9bc8d0ea1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thuocke_2x1
+    sprite: {fileID: 21300000, guid: 5eac0ac6e5fa46ec882a55f79449dbef, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lokeprong_1x2
+    sprite: {fileID: 21300000, guid: 87455c42e3b14f3ea85978fde526d9b9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butchicun_1x1
+    sprite: {fileID: 21300000, guid: df2053cc81094614a0a465f35bd3b794, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopghim_1x1
+    sprite: {fileID: 21300000, guid: f73c9c0cd1ee4ac384d3458c78bc0434, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: vienpin_1x1
+    sprite: {fileID: 21300000, guid: cbc9eb748ab246099080b9d6aae9ea73, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ruybang_1x1
+    sprite: {fileID: 21300000, guid: 7d82469362c74bc48725a2191577a5b6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: condau_1x1
+    sprite: {fileID: 21300000, guid: a41fab723f4447cab8fbc8573388b770, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopmucdau_1x1
+    sprite: {fileID: 21300000, guid: 040b4fa4023348708ccf740a85dcdb59, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kepgiay_1x1
+    sprite: {fileID: 21300000, guid: 19246200fa91434fb4d939aa0c4bd2c7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butchinhon_1x1
+    sprite: {fileID: 21300000, guid: 613d047975634909bbd5e66b7510844e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbut1_3x1
+    sprite: {fileID: 21300000, guid: 1c6e81bfa9c944c7a26c0bf092223dc5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopbutday_3x1
+    sprite: {fileID: 21300000, guid: 1c1223b427854aebb36d23488679293b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dapghimday_2x1
+    sprite: {fileID: 21300000, guid: 9f812c34f4ef40ea87f6dd0f5fe8d8b0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maytinhsang_2x1
+    sprite: {fileID: 21300000, guid: 8e24fe49753f450a93ed9656a561033e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sodanhdau_2x2
+    sprite: {fileID: 21300000, guid: 2e8059ad9fe6469899b43097383f8012, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: condaumuc_1x1
+    sprite: {fileID: 21300000, guid: dbbf43ba81524cafa2eee7b83b581d47, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sodongdau_2x2
+    sprite: {fileID: 21300000, guid: efc2ab6785354b72a815ef255e792506, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: lokepday_1x2
+    sprite: {fileID: 21300000, guid: ba2c8c8a04f143aea2b57c20d862c7a4, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

@@ -115,28 +115,39 @@ Sinh tự động bởi `tools/merge_book.py` từ `levels/stages.json`. Ký hi�
 - **Ghi chú 2026-12-13:** đổi hai công thức trùng chapter 1 (tất trái + phải, bàn là) thành thiệp → phong bì (một chiều) và giấy lụa → váy; kích thước món giữ nguyên.
 
 ## L9 · grill-a — "Patio Grill Out" (Grill)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 4x3:** `suontomahawkgiavi_1x2`[2], `suontomahawknguocgiavi_1x2`[2], `suonlon_2x1`[2], `nhieungocat_2x1`[2], `xiengo_1x2`[2], `nhieumangtay_1x2`[2]  → tổng 12 ô
-- **Công thức (1/1 dùng được):**
-  1. `nhieungocat_2x1`[2] ⇄ `xiengo_1x2`[2] ⇒ `ngoxien_1x2`[2]  _[xienthit Visual]_
-- **Khi thắng:** `suontomahawkgiavi_1x2` → Cooked, `suontomahawknguocgiavi_1x2` → Cooked, `suonlon_2x1` → Cooked, `nhieumangtay_1x2` → Cooked, `ngoxien_1x2` → Cooked
-- **Lời giải (0 lần ghép, 2 trạng thái khả dĩ):**
-  → còn 6 món lên bảng: `nhieumangtay_1x2`[2], `nhieungocat_2x1`[2], `suonlon_2x1`[2], `suontomahawkgiavi_1x2`[2], `suontomahawknguocgiavi_1x2`[2], `xiengo_1x2`[2] — 12/12 ô (khít)
+- _Level 107, thiết kế lại 2026-12-18 (vỉ nướng than ngoài sân: xiên thịt, xiên tôm dứa, chổi sốt BBQ 2 lần, hot dog, s'mores)_
+- **Bảng:** 9 ô — Grid_1 3x3 (vỉ nướng tròn)
+- **Khay 5x5:** `quexien_3x1` ×2, `xucxich_2x1`, `banhmihotdog_2x1`, `thitvien_1x1`, `otchuong_1x1`, `hanhtay_1x1`, `tom_1x1`, `dua_1x1`, `choisot_1x1` (dùng 2 lần), `marshmallow_1x1`, `banhquy_1x1`, `socola_1x1`
+- **Công thức (10/10 dùng được, 10 lần ghép):**
+  1. `thitvien_1x1` → `quexien_3x1` ⇒ `xienthit1_3x1`
+  2. `otchuong_1x1` → `xienthit1_3x1` ⇒ `xienthit2_3x1`
+  3. `hanhtay_1x1` → `xienthit2_3x1` ⇒ `xienthit3_3x1`
+  4. `tom_1x1` → `quexien_3x1` ⇒ `xientom1_3x1`
+  5. `dua_1x1` → `xientom1_3x1` ⇒ `xientom2_3x1`
+  6. `choisot_1x1` → `xienthit3_3x1` ⇒ `xienthitsot_3x1` + chổi giữ lại
+  7. `choisot_1x1` → `xientom2_3x1` ⇒ `xientomsot_3x1` + chổi giữ lại (chổi hết lượt sau 2 lần)
+  8. `xucxich_2x1` → `banhmihotdog_2x1` ⇒ `hotdog_2x1`
+  9. `marshmallow_1x1` → `banhquy_1x1` ⇒ `banhquymarsh_1x1`
+  10. `socola_1x1` → `banhquymarsh_1x1` ⇒ `smores_1x1`
+- **Lời giải (10 lần ghép, 14 bước):** xem `Tools/solutions/sol_009.txt`
+  → xiên thịt sốt (3) | xiên tôm sốt (3) | hot dog (2) + s'mores (1) — 9/9 ô (khít)
 
 ## L10 · grill-b — "Whole Roast BBQ" (Grill)
-- **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 5x4:** `gasong_2x2`[4], `sotphetcocayphet_1x1`[1], `xiengo_1x2`[2], `khaykhoaitaycat_2x2`[4], `cucbo_1x1`[1], `batthitbootcat_1x1`[1], `xienraucu_1x2`[2], `diaxucxichsong_2x1`[2], `xiengo01_2x1`[2]  → tổng 19 ô
-- **Công thức (4/5 dùng được):**
-  1. `sotphetcocayphet_1x1`[1] → `gasong_2x2`[4] ⇒ `gaphetsot_2x2`[4]  _[phetBo_tomHum 58 Visual]_
-  2. `cucbo_1x1`[1] → `khaykhoaitaycat_2x2`[4] ⇒ `khoaitaycatbo_2x2`[4]
-  3. `diaxucxichsong_2x1`[2] ⇄ `xiengo01_2x1`[2] ⇒ `xienxucxich_2x1`[2]
-  4. `batthitbootcat_1x1`[1] ⇄ `xiengo_1x2`[2] ⇒ `xienthitdaydu_1x2`[2]
-  5. ✗ `batotchuongnhieumau_1x1`[1] ⇄ `xienthit_1x2`[2] ⇒ `xienthitdaydu_1x2`[2]
-- **Khi thắng:** `gaphetsot_2x2` → Cooked, `khoaitaycatbo_2x2` → Cooked, `miengsteaksong_2x1` → Cooked, `xienraucu_1x2` → Cooked, `xienthitdaydu_1x2` → Cooked, `xienxucxich_2x1` → Cooked
-- **Lời giải (2 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `sotphetcocayphet_1x1` lên `gasong_2x2`
-  2. #3: kéo `diaxucxichsong_2x1` lên `xiengo01_2x1`
-  → còn 7 món lên bảng: `batthitbootcat_1x1`[1], `cucbo_1x1`[1], `gaphetsot_2x2`[4], `khaykhoaitaycat_2x2`[4], `xiengo_1x2`[2], `xienraucu_1x2`[2], `xienxucxich_2x1`[2] — 16/16 ô (khít)
+- _Level 108, thiết kế lại 2026-12-18 (lò nướng thùng: gà quay nhồi chanh thảo mộc, giỏ rau nướng, đào nướng mật ong kem; mật ong dùng 3 lần)_
+- **Bảng:** 10 ô — Grid_1 4x2 (vỉ nướng) | Grid_2 2x1 (kệ bên)
+- **Khay 5x5:** `gasong_2x2`, `giorau_2x2`, `giavi_1x1`, `chanh_1x1`, `thaomoc_1x1`, `matong_1x1` (dùng 3 lần), `nam_1x1`, `bixanh_1x1`, `cachuabi_1x1`, `quadao_1x1` ×2, `kemvani_1x1` ×2
+- **Công thức (9/9 dùng được, 11 lần ghép):**
+  1. `giavi_1x1` → `gasong_2x2` ⇒ `gauop_2x2`
+  2. `chanh_1x1` → `gauop_2x2` ⇒ `gachanh_2x2`
+  3. `thaomoc_1x1` → `gachanh_2x2` ⇒ `gathaomoc_2x2`
+  4. `matong_1x1` → `gathaomoc_2x2` ⇒ `gaquay_2x2` + mật ong giữ lại
+  5. `nam_1x1` → `giorau_2x2` ⇒ `giorau1_2x2`
+  6. `bixanh_1x1` → `giorau1_2x2` ⇒ `giorau2_2x2`
+  7. `cachuabi_1x1` → `giorau2_2x2` ⇒ `giorau3_2x2`
+  8. `matong_1x1` → `quadao_1x1` ⇒ `daomat_1x1` + mật ong giữ lại (×2; mật ong hết lượt sau lần 3)
+  9. `kemvani_1x1` → `daomat_1x1` ⇒ `daokem_1x1` (×2)
+- **Lời giải (11 lần ghép, 15 bước):** xem `Tools/solutions/sol_010.txt`
+  → gà quay (4) + giỏ rau (4) | 2 đào kem (2) — 10/10 ô (khít)
 
 ## L11 · grill-c — "Hearty Skewers" (Grill)
 - **Bảng:** 16 ô — Grid_1 4x4 (bếp nướng điện, bỏ 2 ô chết và cà chua trang trí)
@@ -580,30 +591,40 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 9 món lên bảng: `hopmigoidong_2x2`[4], `lokinhbanhcracker_2x2`[4], `lokinhcaoyenmach_1x3`[3], `lokinhhatoccho_1x2`[2], `lokinhngucoc01_1x3`[3], `lokinhnhohanhnhan_1x2`[2], `lokinhthapcookies_2x2`[4], `londauxanhdonghop_1x2`[2], `lonngodonghop_1x2`[2] — 26/26 ô (khít)
 
 ## L38 · roomcabinet-b — "Kitchen Cupboard" (Kitchen Cabinet)
-- **Bảng:** 33 ô — Grid_1 2x1; Grid_2 3x1; Grid_3 2x2; Grid_4 2x2; Grid_5 2x3; Grid_6 1x3; Grid_7 1x3; Grid_8 2x2; Grid_9 2x2
-- **Khay 8x5:** `muongdongto_2x1`[2], `bomuongdongthieu_2x2`[4], `daonho_2x1`[2], `baodaonho_2x1`[2], `daototrongbao_3x1`[3], `boduadenthieu_2x1`[2], `duaden_2x1`[2], `boduagothieu_2x1`[2], `duago_2x1`[2], `muonggo_1x3`[3], `muongxao_1x3`[3], `thotgo_2x2`[4], `nhieuthia_2x2`[4], `nhieudia_2x2`[4]  → tổng 39 ô
-- **Công thức (4/4 dùng được):**
-  1. `muongdongto_2x1`[2] → `bomuongdongthieu_2x2`[4] ⇒ `bomuongdongdu_2x2`[4]
-  2. `baodaonho_2x1`[2] ⇄ `daonho_2x1`[2] ⇒ `daonhotrongbao_2x1`[2]  _[nhetDaoVaoBao Visual]_
-  3. `duaden_2x1`[2] → `boduadenthieu_2x1`[2] ⇒ `boduadendu_2x1`[2]
-  4. `duago_2x1`[2] → `boduagothieu_2x1`[2] ⇒ `boduagodu_2x1`[2]
-- **Lời giải (3 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `muongdongto_2x1` lên `bomuongdongthieu_2x2`
-  2. #2: kéo `baodaonho_2x1` lên `daonho_2x1`
-  3. #3: kéo `duaden_2x1` lên `boduadenthieu_2x1`
-  → còn 11 món lên bảng: `boduadendu_2x1`[2], `boduagothieu_2x1`[2], `bomuongdongdu_2x2`[4], `daonhotrongbao_2x1`[2], `daototrongbao_3x1`[3], `duago_2x1`[2], `muonggo_1x3`[3], `muongxao_1x3`[3], `nhieudia_2x2`[4], `nhieuthia_2x2`[4], `thotgo_2x2`[4] — 33/33 ô (khít)
+- _Level 102, thiết kế lại 2026-12-18 (tủ chén gỗ cửa kính: lau đĩa úp giá, treo cốc, chồng bát, hũ bột đậy nắp)_
+- **Bảng:** 14 ô — Grid_1 4x1 (kệ trên) | Grid_2 3x2 (kệ giữa) | Grid_3 2x2 (ngăn dưới)
+- **Khay 7x5:** `thotgo_2x2`, `giadia_3x1`, `caycoc_1x2`, `hurong_1x2`, `ongdua_1x2`, `khanlau_1x1` (dùng 2 lần), `diabui_1x1` ×2, `coc_1x1` ×2, `bat_1x1` ×3, `goibot_1x1`, `napgo_1x1`
+- **Công thức (9/9 dùng được, 10 lần ghép):**
+  1. `khanlau_1x1` → `diabui_1x1` ⇒ `diasach_1x1` + khăn giữ lại (×2, lần 2 hết lượt)
+  2. `diasach_1x1` → `giadia_3x1` ⇒ `giadia1_3x1`
+  3. `diasach_1x1` → `giadia1_3x1` ⇒ `giadiaday_3x1`
+  4. `coc_1x1` → `caycoc_1x2` ⇒ `caycoc1_1x2`
+  5. `coc_1x1` → `caycoc1_1x2` ⇒ `caycocday_1x2`
+  6. `bat_1x1` → `bat_1x1` ⇒ `chongbat2_1x1`
+  7. `bat_1x1` → `chongbat2_1x1` ⇒ `chongbat3_1x1`
+  8. `goibot_1x1` → `hurong_1x2` ⇒ `hubot_1x2`
+  9. `napgo_1x1` → `hubot_1x2` ⇒ `hubotdong_1x2`
+- **Lời giải (10 lần ghép, 16 bước):** xem `Tools/solutions/sol_038.txt`
+  → giá đĩa đủ (3) + chồng 3 bát (1) | thớt (4) + hũ đậy nắp (2) | cây treo cốc (2) + ống đũa (2) — 14/14 ô (khít)
 
 ## L39 · roomcabinet-c — "Spice Cabinet" (Kitchen Cabinet)
-- **Bảng:** 30 ô — Grid_1 6x3; Grid_2 6x2
-- **Khay 7x5:** `batotkho_3x2`[6], `bathuongthao_1x1`[1], `lothuytinhnho_1x2`[2], `lothuytinhnho_1x2`[2], `logiavibotnghe_1x2`[2], `logiavithyme_1x2`[2], `logiavicarry_1x2`[2], `loractieubanggo_1x2`[2], `chaituongosrirachatmo_1x2`[2], `napchaisriracha_1x1`[1], `chaiketchup_1x2`[2], `chaimutat_1x2`[2], `mayxaybot_2x3`[6]  → tổng 32 ô
-- **Công thức (4/4 dùng được):**
-  1. `batotkho_3x2`[6] → `mayxaybot_2x3`[6] ⇒ `batbotot_2x1`[2] + `mayxaybot_2x3`[6] giữ lại  _[mayxaybot Visual]_
-  2. `batbotot_2x1`[2] → `lothuytinhnho_1x2`[2] ⇒ `logiavibotot_1x2`[2]
-  3. `bathuongthao_1x1`[1] → `lothuytinhnho_1x2`[2] ⇒ `logiavihuongthao_1x2`[2]
-  4. `napchaisriracha_1x1`[1] → `chaituongosrirachatmo_1x2`[2] ⇒ `chaituongosriracha_1x3`[3]  _[chaidongnap Visual]_
-- **Lời giải (1 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `batotkho_3x2` lên `mayxaybot_2x3`
-  → còn 13 món lên bảng: `batbotot_2x1`[2], `bathuongthao_1x1`[1], `chaiketchup_1x2`[2], `chaimutat_1x2`[2], `chaituongosrirachatmo_1x2`[2], `logiavibotnghe_1x2`[2], `logiavicarry_1x2`[2], `logiavithyme_1x2`[2], `loractieubanggo_1x2`[2], `lothuytinhnho_1x2`[2], `lothuytinhnho_1x2`[2], `mayxaybot_2x3`[6], `napchaisriracha_1x1`[1] — 28/30 ô (dư 2)
+- _Level 97, thiết kế lại 2026-12-18 (cối giã, kéo cắt, cho gia vị vào lọ, làm tương ớt; không thiết bị khoá)_
+- **Bảng:** 16 ô — Grid_1 4x2 (tầng trên) | Grid_2 4x2 (tầng dưới) (tủ gia vị gỗ treo tường)
+- **Khay 7x6:** `coida_2x2` (dùng 2 lần), `lothuytinhrong_1x2` ×4, `keobep_1x2` (dùng 2 lần), `bohuongthao_1x2`, `chairong_1x2`, `chaidauoliu_1x2`, `giohanhtim_2x1`, `otkho_1x1`, `hattieu_1x1`, `tuiquethanh_1x1`, `ottuoi_1x1`, `cutoi_1x1`, `napchai_1x1`, `hopmuoi_1x1`, `huduong_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `coida_2x2` → `otkho_1x1` ⇒ `botot_1x1` + cối giữ lại
+  2. `coida_2x2` → `hattieu_1x1` ⇒ `bottieu_1x1` + cối (hết lượt)
+  3. `botot_1x1` → `lothuytinhrong_1x2` ⇒ `lobotot_1x2`
+  4. `bottieu_1x1` → `lothuytinhrong_1x2` ⇒ `lotieu_1x2`
+  5. `keobep_1x2` → `bohuongthao_1x2` ⇒ `huongthaocat_1x1` + kéo giữ lại
+  6. `huongthaocat_1x1` → `lothuytinhrong_1x2` ⇒ `lohuongthao_1x2`
+  7. `keobep_1x2` → `tuiquethanh_1x1` ⇒ `quethanh_1x1` + kéo (hết lượt)
+  8. `quethanh_1x1` → `lothuytinhrong_1x2` ⇒ `loque_1x2`
+  9. `cutoi_1x1` → `ottuoi_1x1` ⇒ `ottoibam_1x1`
+  10. `ottoibam_1x1` → `chairong_1x2` ⇒ `chaituongot_1x2`
+  11. `napchai_1x1` → `chaituongot_1x2` ⇒ `chaituongotnap_1x2`
+- **Lời giải (11 lần ghép, 20 bước):** xem `Tools/solutions/sol_039.txt`
+  → 4 lọ gia vị (8), chai tương ớt (2), dầu ô liu (2), giỏ hành tím (2), hộp muối, hũ đường — 16/16 ô (khít)
 
 ## L40 · roomcabinet-d — "Ceramic Tea Set" (Kitchen Cabinet)
 - **Bảng:** 24 ô — Grid_1 2x2; Grid_2 2x2; Grid_3 2x2; Grid_4 2x2; Grid_5 2x3; Grid_6 2x1
@@ -622,64 +643,72 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 9 món lên bảng: `bolydiacaphe02_2x2`[4], `bolydiacaphe_2x2`[4], `goicacao_1x2`[2], `goimatcha_1x2`[2], `hopgodungcaphe_2x2`[4], `hoptrakieuanh_2x1`[2], `loduongnau_1x2`[2], `loduongvien_1x2`[2], `nhieugoitratuiloc_2x1`[2] — 24/24 ô (khít)
 
 ## L41 · roomcabinet-e — "Bathroom Shelves" (Family room)
-- **Bảng:** 19 ô — Grid_1 5x2 (9 ô); Grid_2 5x2
-- **Khay 7x5:** `khantam01_2x2`[4], `khantam02_2x2`[4], `chaidaugoi_1x2`[2], `chaidauxa_1x2`[2], `cuongiay_1x1`[1], `hopbongtaimo_1x2`[2], `nhieubongtai_1x2`[2], `hoptamnhakhoa_1x2`[2], `chairuataytrong_1x2`[2], `napchainuocruatay_1x2`[2], `binhnuocruatayto_2x2`[4], `cocnhua_1x1`[1], `banchai_1x2`[2]  → tổng 30 ô
-- **Công thức (6/6 dùng được):**
-  1. `khantam01_2x2`[4] → `khantam02_2x2`[4] ⇒ `chongkhantam_2x2`[4]  _[chongKhanTam Visual]_
-  2. `khantam02_2x2`[4] → `khantam01_2x2`[4] ⇒ `chongkhantam_2x2`[4]  _[chongKhanTam Visual]_
-  3. `nhieubongtai_1x2`[2] → `hopbongtaimo_1x2`[2] ⇒ `hopbongtaidong_1x2`[2]
-  4. `binhnuocruatayto_2x2`[4] → `chairuataytrong_1x2`[2] ⇒ `chairuatayday_1x2`[2]  _[doNuocVaoBinh Visual]_
-  5. `napchainuocruatay_1x2`[2] → `chairuatayday_1x2`[2] ⇒ `chairuataydong_1x2`[2]
-  6. `banchai_1x2`[2] → `cocnhua_1x1`[1] ⇒ `cocdungbanchai_1x2`[2]
-- **Lời giải (4 lần ghép, 24 trạng thái khả dĩ):**
-  1. #1: kéo `khantam01_2x2` lên `khantam02_2x2`
-  2. #3: kéo `nhieubongtai_1x2` lên `hopbongtaimo_1x2`
-  3. #4: kéo `binhnuocruatayto_2x2` lên `chairuataytrong_1x2`
-  4. #6: kéo `banchai_1x2` lên `cocnhua_1x1`
-  → còn 9 món lên bảng: `chaidaugoi_1x2`[2], `chaidauxa_1x2`[2], `chairuatayday_1x2`[2], `chongkhantam_2x2`[4], `cocdungbanchai_1x2`[2], `cuongiay_1x1`[1], `hopbongtaidong_1x2`[2], `hoptamnhakhoa_1x2`[2], `napchainuocruatay_1x2`[2] — 19/19 ô (khít)
+- _Level 101, thiết kế lại 2026-12-18 (kệ gỗ spa 2 tầng: gấp khăn, lọ muối tắm, rót xà bông, cốc bàn chải)_
+- **Bảng:** 16 ô — Grid_1 3x2 (tầng trên) | Grid_2 5x2 (tầng dưới)
+- **Khay 7x5:** `khantam01_2x2`, `khantam02_2x2`, `canxabong_2x2` (dùng 2 lần), `lothuytinh_1x2`, `chairong_1x2` ×2, `banchai_1x2`, `chauduongxi_1x2`, `daybuoc_1x1`, `muoihong_1x1`, `canhhoakho_1x1`, `voibom_1x1` ×2, `cocsu_1x1`, `kemdanhrang_1x1`, `xaphong_1x1`, `bongbien_1x1`
+- **Công thức (8/8 dùng được, 10 lần ghép):**
+  1. `khantam01_2x2` ↔ `khantam02_2x2` ⇒ `chongkhan_2x2` (hai chiều)
+  2. `daybuoc_1x1` → `chongkhan_2x2` ⇒ `chongkhanbuoc_2x2`
+  3. `muoihong_1x1` → `lothuytinh_1x2` ⇒ `lomuoi_1x2`
+  4. `canhhoakho_1x1` → `lomuoi_1x2` ⇒ `lomuoihoa_1x2`
+  5. `canxabong_2x2` → `chairong_1x2` ⇒ `chaiday_1x2` + can giữ lại (×2, lần 2 hết lượt)
+  6. `voibom_1x1` → `chaiday_1x2` ⇒ `chaibom_1x2` (×2)
+  7. `banchai_1x2` → `cocsu_1x1` ⇒ `cocbanchai_1x2`
+  8. `kemdanhrang_1x1` → `cocbanchai_1x2` ⇒ `cocbanchaidu_1x2`
+- **Lời giải (10 lần ghép, 18 bước):** xem `Tools/solutions/sol_041.txt`
+  → chồng khăn buộc (4) + lọ muối hoa (2) | 2 chai vòi bơm (4) + cốc bàn chải (2) + chậu dương xỉ (2) + xà phòng + bọt biển — 16/16 ô (khít)
 
 ## L42 · roomcabinet-f — "Medical Cabinet" (Family room)
-- **Bảng:** 24 ô — Grid_1 6x2; Grid_2 4x1; Grid_3 4x1; Grid_4 2x2
-- **Khay 6x5:** `nhieubonggon_2x1`[2], `hopbonggonmo_1x2`[2], `hopbanggau_1x2`[2], `lothuocmo_1x2`[2], `naplothuoc_1x1`[1], `nhieuthuocgiamdau_2x1`[2], `chaicon_1x2`[2], `hopthuocgoi_2x2`[4], `goidanchanthuong_2x1`[2], `nhietke_2x1`[2], `hopdungnhietkemo_2x1`[2], `hopdungkhanuot_2x1`[2]  → tổng 25 ô
-- **Công thức (4/4 dùng được):**
-  1. `nhieubonggon_2x1`[2] → `hopbonggonmo_1x2`[2] ⇒ `hopbonggondong_1x2`[2]
-  2. `nhieuthuocgiamdau_2x1`[2] → `lothuocmo_1x2`[2] ⇒ `lothuocday_1x2`[2]
-  3. `naplothuoc_1x1`[1] → `lothuocday_1x2`[2] ⇒ `lothuocdong_1x2`[2]
-  4. `nhietke_2x1`[2] → `hopdungnhietkemo_2x1`[2] ⇒ `hopdungnhietkedong_2x1`[2]  _[datvaohopvadoi Visual]_
-- **Lời giải (1 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `nhieubonggon_2x1` lên `hopbonggonmo_1x2`
-  → còn 11 món lên bảng: `chaicon_1x2`[2], `goidanchanthuong_2x1`[2], `hopbanggau_1x2`[2], `hopbonggondong_1x2`[2], `hopdungkhanuot_2x1`[2], `hopdungnhietkemo_2x1`[2], `hopthuocgoi_2x2`[4], `lothuocmo_1x2`[2], `naplothuoc_1x1`[1], `nhietke_2x1`[2], `nhieuthuocgiamdau_2x1`[2] — 23/24 ô (dư 1)
+- _Level 98, thiết kế lại 2026-12-18 (tủ sơ cứu 3 tầng: soạn hộp sơ cứu, hũ bông, hộp nhiệt kế, túi chườm, trà gừng; không vẽ viên thuốc)_
+- **Bảng:** 12 ô — Grid_1 3x1 (trên) | Grid_2 3x1 (giữa) | Grid_3 3x2 (dưới)
+- **Khay 6x5:** `hopsocuu_2x2`, `hubongrong_1x2`, `binhnuocam_1x2` (dùng 2 lần), `nhietke_2x1`, `hopnhietkemo_2x1`, `hopkhangiay_2x1`, `bonggon_1x1`, `naphu_1x1`, `cuonbang_1x1`, `hopbangdan_1x1`, `keoyte_1x1`, `tuichuom_1x1`, `cocrong_1x1`, `tuitragung_1x1`
+- **Công thức (9/9 dùng được, 9 lần ghép):**
+  1. `bonggon_1x1` → `hubongrong_1x2` ⇒ `hubong_1x2`
+  2. `naphu_1x1` → `hubong_1x2` ⇒ `hubongdong_1x2`
+  3. `nhietke_2x1` → `hopnhietkemo_2x1` ⇒ `hopnhietkedong_2x1`
+  4. `cuonbang_1x1` → `hopsocuu_2x2` ⇒ `hopsocuu1_2x2`
+  5. `hopbangdan_1x1` → `hopsocuu1_2x2` ⇒ `hopsocuu2_2x2`
+  6. `keoyte_1x1` → `hopsocuu2_2x2` ⇒ `hopsocuuday_2x2`
+  7. `binhnuocam_1x2` → `tuichuom_1x1` ⇒ `tuichuomnong_1x1` + bình giữ lại
+  8. `binhnuocam_1x2` → `cocrong_1x1` ⇒ `cocnuocam_1x1` + bình (hết lượt)
+  9. `tuitragung_1x1` → `cocnuocam_1x1` ⇒ `coctragung_1x1`
+- **Lời giải (9 lần ghép, 15 bước):** xem `Tools/solutions/sol_042.txt`
+  → hộp sơ cứu đầy (4) + hũ bông (2) | hộp nhiệt kế (2) + túi chườm | hộp khăn giấy (2) + cốc trà gừng — 12/12 ô (khít)
 
 ## L43 · roomcabinet-g — "Desk drawers" (Family room)
-- **Bảng:** 25 ô — Grid_1 5x5
-- **Khay 7x5:** `hopbutmautrong_2x2`[4], `nhieubutmau_1x2`[2], `gotbutchi_1x1`[1], `cuctay_1x1`[1], `giaynote_1x1`[1], `butdanhdaumo_1x2`[2], `napbutdanhdau_1x1`[1], `khaydungbutdanhdauthieu_2x3`[6], `maytinhcamtay_2x3`[6], `nhieughimbangnhieumau_1x1`[1], `lodungghimbangthieu_2x2`[4], `ghimbam_2x1`[2], `butxoa_1x2`[2]  → tổng 33 ô
-- **Công thức (4/4 dùng được):**
-  1. `nhieubutmau_1x2`[2] → `hopbutmautrong_2x2`[4] ⇒ `hopbutmauday_2x2`[4]
-  2. `napbutdanhdau_1x1`[1] ⇄ `butdanhdaumo_1x2`[2] ⇒ `butdanhdaudong_1x2`[2]  _[Nhet A vao B Visual]_
-  3. `butdanhdaudong_1x2`[2] → `khaydungbutdanhdauthieu_2x3`[6] ⇒ `khaydungbutdanhdaudong_2x2`[4]  _[Nhet A vao B Visual]_
-  4. `nhieughimbangnhieumau_1x1`[1] → `lodungghimbangthieu_2x2`[4] ⇒ `lodungghimbang_2x2`[4]
-- **Lời giải (4 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `nhieubutmau_1x2` lên `hopbutmautrong_2x2`
-  2. #2: kéo `napbutdanhdau_1x1` lên `butdanhdaumo_1x2`
-  3. #3: kéo `butdanhdaudong_1x2` lên `khaydungbutdanhdauthieu_2x3`
-  4. #4: kéo `nhieughimbangnhieumau_1x1` lên `lodungghimbangthieu_2x2`
-  → còn 9 món lên bảng: `butxoa_1x2`[2], `cuctay_1x1`[1], `ghimbam_2x1`[2], `giaynote_1x1`[1], `gotbutchi_1x1`[1], `hopbutmauday_2x2`[4], `khaydungbutdanhdaudong_2x2`[4], `lodungghimbang_2x2`[4], `maytinhcamtay_2x3`[6] — 25/25 ô (khít)
+- _Level 100, thiết kế lại 2026-12-18 (ngăn kéo có khay chia 3 ngăn: gọt bút chì, nạp ghim, lắp pin, đóng dấu sổ)_
+- **Bảng:** 15 ô — Grid_1 3x2 (ngăn lớn) | Grid_2 2x2 (ngăn vuông) | Grid_3 5x1 (rãnh dài)
+- **Khay 6x5:** `sotay_2x2`, `hopbutrong_3x1`, `dapghimrong_2x1`, `maytinhtat_2x1`, `thuocke_2x1`, `lokeprong_1x2`, `gotbutchi_1x1` (dùng 2 lần), `butchicun_1x1` ×2, `hopghim_1x1`, `vienpin_1x1`, `ruybang_1x1`, `condau_1x1`, `hopmucdau_1x1`, `kepgiay_1x1`
+- **Công thức (9/9 dùng được, 10 lần ghép):**
+  1. `gotbutchi_1x1` → `butchicun_1x1` ⇒ `butchinhon_1x1` + gọt giữ lại (×2, lần 2 hết lượt)
+  2. `butchinhon_1x1` → `hopbutrong_3x1` ⇒ `hopbut1_3x1`
+  3. `butchinhon_1x1` → `hopbut1_3x1` ⇒ `hopbutday_3x1`
+  4. `hopghim_1x1` → `dapghimrong_2x1` ⇒ `dapghimday_2x1`
+  5. `vienpin_1x1` → `maytinhtat_2x1` ⇒ `maytinhsang_2x1`
+  6. `ruybang_1x1` → `sotay_2x2` ⇒ `sodanhdau_2x2`
+  7. `hopmucdau_1x1` → `condau_1x1` ⇒ `condaumuc_1x1`
+  8. `condaumuc_1x1` → `sodanhdau_2x2` ⇒ `sodongdau_2x2`
+  9. `kepgiay_1x1` → `lokeprong_1x2` ⇒ `lokepday_1x2`
+- **Lời giải (10 lần ghép, 16 bước):** xem `Tools/solutions/sol_043.txt`
+  → sổ đóng dấu (4) + lọ kẹp (2) | máy tính (2) + dập ghim (2) | hộp bút chì (3) + thước (2) — 15/15 ô (khít)
 
 ## L44 · roomcabinet-h — "Toy storage cabinet" (Family room)
-- **Bảng:** 24 ô — Grid_1 6x4
-- **Khay 6x5:** `tamjigsawthieu_2x2`[4], `miengjigsaw_1x1`[1], `hopdochoivuongtrontamgiac_2x2`[4], `khoitron_1x1`[1], `khoitamgiac_1x1`[1], `bupbethieu_1x2`[2], `vaybupbe_1x1`[1], `gaubong_2x2`[4], `dochoithapvongthieu_1x3`[3], `vongthap_1x1`[1], `hopdunglego_3x2`[6]  → tổng 28 ô
-- **Công thức (5/5 dùng được):**
-  1. `miengjigsaw_1x1`[1] → `tamjigsawthieu_2x2`[4] ⇒ `tamjigsawdu_2x2`[4]  _[Nhet A vao B Visual]_
-  2. `khoitron_1x1`[1] → `hopdochoivuongtrontamgiac_2x2`[4] ⇒ `hopdochoivuongtrontamgiac_2x2`[4] giữ lại  _[Nhet A vao B Visual]_
-  3. `khoitamgiac_1x1`[1] → `hopdochoivuongtrontamgiac_2x2`[4] ⇒ `hopdochoivuongtrontamgiac_2x2`[4] giữ lại  _[Nhet A vao B Visual]_
-  4. `vaybupbe_1x1`[1] → `bupbethieu_1x2`[2] ⇒ `bupbemacvay_1x2`[2]
-  5. `vongthap_1x1`[1] → `dochoithapvongthieu_1x3`[3] ⇒ `dochoithapvong_1x3`[3]
-- **Lời giải (4 lần ghép, 32 trạng thái khả dĩ):**
-  1. #1: kéo `miengjigsaw_1x1` lên `tamjigsawthieu_2x2`
-  2. #2: kéo `khoitron_1x1` lên `hopdochoivuongtrontamgiac_2x2`
-  3. #3: kéo `khoitamgiac_1x1` lên `hopdochoivuongtrontamgiac_2x2`
-  4. #4: kéo `vaybupbe_1x1` lên `bupbethieu_1x2`
-  → còn 7 món lên bảng: `bupbemacvay_1x2`[2], `dochoithapvongthieu_1x3`[3], `gaubong_2x2`[4], `hopdochoivuongtrontamgiac_2x2`[4], `hopdunglego_3x2`[6], `tamjigsawdu_2x2`[4], `vongthap_1x1`[1] — 24/24 ô (khít)
+- _Level 99, thiết kế lại 2026-12-18 (rương đồ chơi: xếp tháp vòng, vá gấu, may váy búp bê, lắp bánh xe, thả khối hình)_
+- **Bảng:** 15 ô — Grid_1 5x3 (rương gỗ mở nắp)
+- **Khay 6x5:** `gaurach_2x2`, `hopthahinh_2x2`, `coctap_1x3`, `kimchi_1x2` (dùng 2 lần), `bupbe_2x1`, `xethieubanh_2x1`, `vongto_1x1`, `vongvua_1x1`, `vongnho_1x1`, `nolua_1x1`, `vaihoa_1x1`, `banhxe_1x1`, `khoitron_1x1`, `khoisao_1x1`
+- **Công thức (10/10 dùng được, 10 lần ghép):**
+  1. `vongto_1x1` → `coctap_1x3` ⇒ `thap1_1x3`
+  2. `vongvua_1x1` → `thap1_1x3` ⇒ `thap2_1x3`
+  3. `vongnho_1x1` → `thap2_1x3` ⇒ `thapvong_1x3`
+  4. `kimchi_1x2` → `gaurach_2x2` ⇒ `gauva_2x2` + kim chỉ giữ lại
+  5. `nolua_1x1` → `gauva_2x2` ⇒ `gaunolua_2x2`
+  6. `kimchi_1x2` → `vaihoa_1x1` ⇒ `vaybupbe_1x1` + kim chỉ (hết lượt)
+  7. `vaybupbe_1x1` → `bupbe_2x1` ⇒ `bupbevay_2x1`
+  8. `banhxe_1x1` → `xethieubanh_2x1` ⇒ `xedochoi_2x1`
+  9. `khoitron_1x1` → `hopthahinh_2x2` ⇒ `hopthahinh1_2x2`
+  10. `khoisao_1x1` → `hopthahinh1_2x2` ⇒ `hopthahinhday_2x2`
+- **Lời giải (10 lần ghép, 15 bước):** xem `Tools/solutions/sol_044.txt`
+  → gấu đeo nơ (4), hộp thả hình (4), tháp vòng (3), búp bê váy (2), xe gỗ (2) — 15/15 ô (khít)
 
 ## L45 · jobskit-a — "Sewing box" (Jobs Kit)
 - **Bảng:** 20 ô — Grid_1 1x3; Grid_2 3x3; Grid_3 2x1; Grid_4 2x1; Grid_5 1x2; Grid_6 1x2
@@ -798,27 +827,23 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → tháp bánh đầy (6), bình hoa hồng (2), trà chanh, trà sữa, chuông bạc, kẹp đường — 12/12 ô (khít)
 
 ## L51 · teabreak-c — "Matcha & Croissant" (Tea Break)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 5x5:** `cocthutinh_1x1`[1], `cocthutinh_1x1`[1], `caydanhmatcha_1x1`[1], `rayloc_2x1`[2], `amgomdunnuoc_2x2`[4], `bepdunnuoc_2x2`[4], `goitramatcha_2x2`[4], `hopsuahat_1x2`[2], `binhnuoclanh_1x2`[2], `batgomdanhtra_1x1`[1], `keo02_1x2`[2]  → tổng 24 ô
-- **Công thức (10/10 dùng được):**
-  1. `keo02_1x2`[2] → `goitramatcha_2x2`[4] ⇒ `tuitracat_2x2`[4]
-  2. `rayloc_2x1`[2] → `batgomdanhtra_1x1`[1] ⇒ `batkemrayloc_2x1`[2]
-  3. `amgomdunnuoc_2x2`[4] → `bepdunnuoc_2x2`[4] ⇒ `amnuocsoi_2x2`[4]
-  4. `tuitracat_2x2`[4] → `batkemrayloc_2x1`[2] ⇒ `batbottra_1x1`[1]
-  5. `amnuocsoi_2x2`[4] → `batbottra_1x1`[1] ⇒ `batdonuocsoi_1x1`[1]
-  6. `caydanhmatcha_1x1`[1] → `batdonuocsoi_1x1`[1] ⇒ `battradanh_1x1`[1] (dùng 2 lần)
-  7. `hopsuahat_1x2`[2] → `cocthutinh_1x1`[1] ⇒ `cocsuahat_1x1`[1]
-  8. `binhnuoclanh_1x2`[2] → `cocthutinh_1x1`[1] ⇒ `cocnuoclanh_1x1`[1]
-  9. `battradanh_1x1`[1] → `cocsuahat_1x1`[1] ⇒ `cocmatchalatte_1x1`[1] + `battradanh_1x1`[1] giữ lại
-  10. `battradanh_1x1`[1] → `cocnuoclanh_1x1`[1] ⇒ `cocmatchada_1x1`[1] + `battradanh_1x1`[1] giữ lại
-- **Lời giải (6 lần ghép, 53 trạng thái khả dĩ):**
-  1. #1: kéo `keo02_1x2` lên `goitramatcha_2x2`
-  2. #2: kéo `rayloc_2x1` lên `batgomdanhtra_1x1`
-  3. #3: kéo `amgomdunnuoc_2x2` lên `bepdunnuoc_2x2`
-  4. #4: kéo `tuitracat_2x2` lên `batkemrayloc_2x1`
-  5. #5: kéo `amnuocsoi_2x2` lên `batbottra_1x1`
-  6. #7: kéo `hopsuahat_1x2` lên `cocthutinh_1x1`
-  → còn 5 món lên bảng: `batdonuocsoi_1x1`[1], `binhnuoclanh_1x2`[2], `caydanhmatcha_1x1`[1], `cocsuahat_1x1`[1], `cocthutinh_1x1`[1] — 6/6 ô (khít)
+- _Level 96, thiết kế lại 2026-12-18 (tiệm bánh Pháp: cán bột, cắt, nướng croissant; một ly matcha latte; lò khoá nướng 1 lần)_
+- **Bảng:** 10 ô — Grid_1 5x2 (bàn đá cẩm thạch làm bánh)
+- **Khay 7x5:** `khoibot_2x2`, `khaynuong_2x2`, `lonuong_2x2` (khoá, dùng 1 lần), `daobanh_1x2` (dùng 2 lần), `caycanbot_1x2`, `lysuada_1x2`, `baguette_3x1`, `thanhbo_1x1`, `batlongdo_1x1`, `huhanhnhan_1x1`, `latgiamboong_1x1`, `hubotmatcha_1x1`, `humutmo_1x1`, `tachcafe_1x1`, `lohoatulip_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `thanhbo_1x1` → `khoibot_2x2` ⇒ `botgoibo_2x2`
+  2. `caycanbot_1x2` → `botgoibo_2x2` ⇒ `tambotmong_2x2`
+  3. `daobanh_1x2` → `tambotmong_2x2` ⇒ `croissantsong_1x1` ×2 + dao giữ lại
+  4. `croissantsong_1x1` → `khaynuong_2x2` ⇒ `khaymotbanh_2x2`
+  5. `croissantsong_1x1` → `khaymotbanh_2x2` ⇒ `khayhaibanh_2x2`
+  6. `batlongdo_1x1` → `khayhaibanh_2x2` ⇒ `khayphettrung_2x2`
+  7. `khayphettrung_2x2` → `lonuong_2x2` (khoá) ⇒ `croissant_1x1` ×2
+  8. `huhanhnhan_1x1` → `croissant_1x1` ⇒ `croissanthanhnhan_1x1`
+  9. `daobanh_1x2` → `croissant_1x1` ⇒ `croissantxe_1x1` + dao (hết lượt)
+  10. `latgiamboong_1x1` → `croissantxe_1x1` ⇒ `croissantsandwich_1x1`
+  11. `hubotmatcha_1x1` → `lysuada_1x2` ⇒ `lymatchalatte_1x2`
+- **Lời giải (11 lần ghép, 18 bước):** xem `Tools/solutions/sol_051.txt`
+  → baguette (3), matcha latte (2), croissant hạnh nhân, croissant sandwich, mứt mơ, tách cà phê, lọ tulip — 10/10 ô (khít)
 
 ## L52 · teabreak-d — "Mooncake Atelier" (Tea Break)
 - _Level 95, thiết kế lại 2026-12-18 (bánh nướng + bánh dẻo vào hộp quà, trà sen, đèn ông sao; lò khoá 2x2 nướng 1 lần)_
@@ -1229,80 +1254,80 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 6 món lên bảng: `nigiricahoi_1x2` x2, `nigiritrungrong_1x2` (Grid_1); `diamakikhoanh_2x1`, `diagunghong_1x1`, `diawasabi_1x1` (Grid_2) — 10/10 ô (khít)
 
 ## L73 · westernfood-a — "Sizzling Steak" (Western Food)
-- **Bảng:** 15 ô — Grid_1 5x3
-- **Khay 5x6:** `miengbosteaksongtamgiavi_2x2`[4], `rokhoaitay_2x2`[4], `chaokembepkhongdau_3x3`[9] (KHÓA), `diabovahuongthao_2x1`[2], `daongan01_2x1`[2] (dùng 2 lần), `lonuongvuong02_2x2`[4] (KHÓA), `bomangtaysong_3x1`[3]  → tổng 28 ô
-- **Công thức (6/6 dùng được):**
-  1. `diabovahuongthao_2x1`[2] → `chaokembepkhongdau_3x3`[9] ⇒ `chaobohuongthao_3x3`[9] (KHÓA)
-  2. `miengbosteaksongtamgiavi_2x2`[4] → `chaobohuongthao_3x3`[9] ⇒ `chaonuocthitbo_3x3`[9] (KHÓA) + `miengsteakchin_2x2`[4]
-  3. `bomangtaysong_3x1`[3] → `chaonuocthitbo_3x3`[9] ⇒ `mangtaychin_3x1`[3]
-  4. `daongan01_2x1`[2] → `miengsteakchin_2x2`[4] ⇒ `miengsteakchincat_3x2`[6] + `daongan01_2x1`[2] giữ lại
-  5. `daongan01_2x1`[2] → `rokhoaitay_2x2`[4] ⇒ `khoaitaycatlat_2x2`[4] + `daongan01_2x1`[2] giữ lại
-  6. `khoaitaycatlat_2x2`[4] → `lonuongvuong02_2x2`[4] ⇒ `khoaitaynuong_2x2`[4]
-- **Lời giải (5 lần ghép, 18 trạng thái khả dĩ):**
-  1. #1: kéo `diabovahuongthao_2x1` lên `chaokembepkhongdau_3x3`
-  2. #2: kéo `miengbosteaksongtamgiavi_2x2` lên `chaobohuongthao_3x3`
-  3. #3: kéo `bomangtaysong_3x1` lên `chaonuocthitbo_3x3`
-  4. #5: kéo `daongan01_2x1` lên `rokhoaitay_2x2`
-  5. #6: kéo `khoaitaycatlat_2x2` lên `lonuongvuong02_2x2`
-  → còn 4 món lên bảng: `daongan01_2x1`[2], `khoaitaynuong_2x2`[4], `mangtaychin_3x1`[3], `miengsteakchin_2x2`[4] — 13/15 ô (dư 2)
+- _Level 105, thiết kế lại 2026-12-18 (đĩa gang xèo xèo: chảo gang khoá nướng steak, bắp bơ paprika, cốc khoai chiên, chén sốt tiêu; không dao)_
+- **Bảng:** 9 ô — Grid_1 3x3 (đĩa gang trên đế gỗ)
+- **Khay 6x5:** `steaksong_2x2`, `chaogang_2x2` (khoá, dùng 1 lần), `bapngo_2x1`, `khoaitay_2x1`, `conggiay_1x2`, `muoihat_1x1`, `bothaomoc_1x1`, `huongthao_1x1`, `bo_1x1`, `otbot_1x1`, `maycatkhoai_1x1`, `tuongca_1x1`, `chensot_1x1`, `sottieu_1x1`
+- **Công thức (10/10 dùng được, 10 lần ghép):**
+  1. `muoihat_1x1` → `steaksong_2x2` ⇒ `steakuop_2x2`
+  2. `bothaomoc_1x1` → `steakuop_2x2` ⇒ `steakbo_2x2`
+  3. `steakbo_2x2` → `chaogang_2x2` (khoá) ⇒ `steakchin_2x2`
+  4. `huongthao_1x1` → `steakchin_2x2` ⇒ `steakhuongthao_2x2`
+  5. `bo_1x1` → `bapngo_2x1` ⇒ `bapbo_2x1`
+  6. `otbot_1x1` → `bapbo_2x1` ⇒ `bapngovang_2x1`
+  7. `maycatkhoai_1x1` → `khoaitay_2x1` ⇒ `khoaitaythanh_1x1`
+  8. `khoaitaythanh_1x1` → `conggiay_1x2` ⇒ `conkhoai_1x2`
+  9. `tuongca_1x1` → `conkhoai_1x2` ⇒ `conkhoaituong_1x2`
+  10. `sottieu_1x1` → `chensot_1x1` ⇒ `chensotday_1x1`
+- **Lời giải (10 lần ghép, 14 bước):** xem `Tools/solutions/sol_073.txt`
+  → steak (4) + cốc khoai (2) | bắp ngô (2) + chén sốt (1) — 9/9 ô (khít)
 
 ## L74 · westernfood-b — "Ratatouille" (Western Food)
-- **Bảng:** 6 ô — Grid_1 3x2
-- **Khay 6x5:** `noihamkembep_2x2`[4], `diacachualotvo_2x1`[2], `chaidauoliu_1x2`[2], `batgiavimuoitieuhuongthao_1x1`[1], `roraucucatimduachuototvangotdo_2x2`[4], `daocanngan1_1x2`[2], `lonuongvuong01_2x2`[4], `diahoavankieuy_3x2`[6]  → tổng 25 ô
-- **Công thức (14/14 dùng được):**
-  1. `diacachualotvo_2x1`[2] → `noihamkembep_2x2`[4] ⇒ `noihamcachua_2x2`[4] (KHÓA)
-  2. `chaidauoliu_1x2`[2] → `noihamkembep_2x2`[4] ⇒ `noihamoliu_2x2`[4] (KHÓA)
-  3. `batgiavimuoitieuhuongthao_1x1`[1] → `noihamkembep_2x2`[4] ⇒ `noihamgiavi_2x2`[4] (KHÓA)
-  4. `batgiavimuoitieuhuongthao_1x1`[1] → `noihamoliu_2x2`[4] ⇒ `noihamoliugiavi_2x2`[4] (KHÓA)
-  5. `chaidauoliu_1x2`[2] → `noihamcachua_2x2`[4] ⇒ `noihamcachuaoliu_2x2`[4] (KHÓA)
-  6. `batgiavimuoitieuhuongthao_1x1`[1] → `noihamcachua_2x2`[4] ⇒ `noihamcachuagiavi_2x2`[4] (KHÓA)
-  7. `chaidauoliu_1x2`[2] → `noihamgiavi_2x2`[4] ⇒ `noihamoliugiavi_2x2`[4] (KHÓA)
-  8. `chaidauoliu_1x2`[2] → `noihamcachuagiavi_2x2`[4] ⇒ `noihamsotcachua_2x2`[4] (KHÓA)
-  9. `batgiavimuoitieuhuongthao_1x1`[1] → `noihamcachuaoliu_2x2`[4] ⇒ `noihamsotcachua_2x2`[4] (KHÓA)
-  10. `diacachualotvo_2x1`[2] → `noihamoliugiavi_2x2`[4] ⇒ `noihamsotcachua_2x2`[4] (KHÓA)
-  11. `daocanngan1_1x2`[2] → `roraucucatimduachuototvangotdo_2x2`[4] ⇒ `roraucucatlat_2x2`[4]
-  12. `roraucucatlat_2x2`[4] → `noihamsotcachua_2x2`[4] ⇒ `noihamratatouille_2x2`[4]
-  13. `noihamratatouille_2x2`[4] → `lonuongvuong01_2x2`[4] ⇒ `noihamratatouillechinh_2x2`[4]
-  14. `noihamratatouillechinh_2x2`[4] → `diahoavankieuy_3x2`[6] ⇒ `diaratatouillephucvu_3x2`[6]
-- **Lời giải (7 lần ghép, 36 trạng thái khả dĩ):**
-  1. #1: kéo `diacachualotvo_2x1` lên `noihamkembep_2x2`
-  2. #5: kéo `chaidauoliu_1x2` lên `noihamcachua_2x2`
-  3. #9: kéo `batgiavimuoitieuhuongthao_1x1` lên `noihamcachuaoliu_2x2`
-  4. #11: kéo `daocanngan1_1x2` lên `roraucucatimduachuototvangotdo_2x2`
-  5. #12: kéo `roraucucatlat_2x2` lên `noihamsotcachua_2x2`
-  6. #13: kéo `noihamratatouille_2x2` lên `lonuongvuong01_2x2`
-  7. #14: kéo `noihamratatouillechinh_2x2` lên `diahoavankieuy_3x2`
-  → còn 1 món lên bảng: `diaratatouillephucvu_3x2`[6] — 6/6 ô (khít)
+- _Level 106, thiết kế lại 2026-12-18 (bàn bếp Provence: sốt theo thứ tự tuỳ ý, bào lát 3 lần, xếp vòng xoáy 3 màu, bruschetta)_
+- **Bảng:** 10 ô — Grid_1 4x2 (khăn trải bàn) | Grid_2 2x1 (thớt bánh mì)
+- **Khay 6x5:** `khayham_2x2`, `catim_1x2`, `bixanh_1x2`, `otchuong_1x2`, `banhmilat_2x1`, `binhchanh_1x2`, `lavender_1x2`, `sotcachua_1x1`, `toibam_1x1`, `baolat_1x1` (dùng 3 lần), `huongtay_1x1`, `dauoliu_1x1`, `botoi_1x1`, `huongque_1x1`
+- **Công thức (14 luật, 12 lần ghép mỗi lượt):**
+  1. `sotcachua_1x1` → `khayham_2x2` ⇒ `khaysot1_2x2`
+  2. `toibam_1x1` → `khayham_2x2` ⇒ `khaytoi_2x2`
+  3. `toibam_1x1` → `khaysot1_2x2` ⇒ `khaysot_2x2`
+  4. `sotcachua_1x1` → `khaytoi_2x2` ⇒ `khaysot_2x2` (sốt và tỏi theo thứ tự tuỳ ý)
+  5. `baolat_1x1` → `catim_1x2` ⇒ `catimlat_1x1` + bào giữ lại
+  6. `baolat_1x1` → `bixanh_1x2` ⇒ `bixanhlat_1x1` + bào giữ lại
+  7. `baolat_1x1` → `otchuong_1x2` ⇒ `otlat_1x1` + bào giữ lại (bào hết lượt sau 3 lần)
+  8. `catimlat_1x1` → `khaysot_2x2` ⇒ `khay1_2x2`
+  9. `bixanhlat_1x1` → `khay1_2x2` ⇒ `khay2_2x2`
+  10. `otlat_1x1` → `khay2_2x2` ⇒ `khay3_2x2`
+  11. `huongtay_1x1` → `khay3_2x2` ⇒ `ratasong_2x2`
+  12. `dauoliu_1x1` → `ratasong_2x2` ⇒ `ratatouille_2x2`
+  13. `botoi_1x1` → `banhmilat_2x1` ⇒ `banhmibo_2x1`
+  14. `huongque_1x1` → `banhmibo_2x1` ⇒ `bruschetta_2x1`
+- **Lời giải (12 lần ghép, 16 bước):** xem `Tools/solutions/sol_074.txt`
+  → ratatouille (4) + bình chanh (2) + lọ oải hương (2) | bruschetta (2) — 10/10 ô (khít)
 
 ## L75 · westernfood-c — "Beef Wellington" (Western Food)
-- **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 6x5:** `miengthanloibo_2x1`[2], `batmutatvangkemcayphet_1x1`[1], `botbanhthitnamxay_2x2`[4], `diaphucvukemkhoainghienraucucat_2x2`[4], `chaokembep01_2x2`[4], `lonuongvuong01_2x2`[4], `daongan_1x2`[2], `daocatthitbo_1x2`[2]  → tổng 23 ô
-- **Công thức (7/7 dùng được):**
-  1. `miengthanloibo_2x1`[2] → `chaokembep01_2x2`[4] ⇒ `khaytthanloiboapchao_2x2`[4]
-  2. `batmutatvangkemcayphet_1x1`[1] → `khaytthanloiboapchao_2x2`[4] ⇒ `khaybophetmutat_2x2`[4]
-  3. `khaybophetmutat_2x2`[4] → `botbanhthitnamxay_2x2`[4] ⇒ `khaybowellington_2x2`[4]
-  4. `daongan_1x2`[2] → `khaybowellington_2x2`[4] ⇒ `khaybowellingtonrach_2x2`[4]
-  5. `khaybowellingtonrach_2x2`[4] → `lonuongvuong01_2x2`[4] ⇒ `khaybowellingtonnuong_2x2`[4]
-  6. `daocatthitbo_1x2`[2] → `khaybowellingtonnuong_2x2`[4] ⇒ `miengbowellingtonnuong_1x1`[4]
-  7. `miengbowellingtonnuong_1x1`[4] → `diaphucvukemkhoainghienraucucat_2x2`[4] ⇒ `diabowellingtonphuvukemkhoainghien_2x2`[4]
-- **Lời giải (3 lần ghép, 8 trạng thái khả dĩ):**
-  1. #1: kéo `miengthanloibo_2x1` lên `chaokembep01_2x2`
-  2. #2: kéo `batmutatvangkemcayphet_1x1` lên `khaytthanloiboapchao_2x2`
-  3. #3: kéo `khaybophetmutat_2x2` lên `botbanhthitnamxay_2x2`
-  → còn 5 món lên bảng: `daocatthitbo_1x2`[2], `daongan_1x2`[2], `diaphucvukemkhoainghienraucucat_2x2`[4], `khaybowellington_2x2`[4], `lonuongvuong01_2x2`[4] — 16/16 ô (khít)
+- _Level 104, thiết kế lại 2026-12-18 (thớt gỗ dài tiệc tối: cuộn Wellington 5 bước, khoai nghiền, măng tây chanh, thuyền sốt; không lò, không rượu)_
+- **Bảng:** 10 ô — Grid_1 5x2 (thớt gỗ dài)
+- **Khay 6x6:** `botbanh_3x2`, `thanbo_3x1`, `batkhoai_1x2`, `mangtay_2x1`, `salad_2x1`, `muoitieu_1x1`, `mutat_1x1`, `namxay_1x1`, `trungquet_1x1`, `bo_1x1`, `chaynghien_1x1`, `hanhla_1x1`, `chanh_1x1`, `thuyensot_1x1`, `sotnau_1x1`, `banhmicuon_1x1`
+- **Công thức (10/10 dùng được, 10 lần ghép):**
+  1. `muoitieu_1x1` → `thanbo_3x1` ⇒ `thanboutt_3x1`
+  2. `mutat_1x1` → `thanboutt_3x1` ⇒ `thanbophet_3x1`
+  3. `namxay_1x1` → `thanbophet_3x1` ⇒ `thanbonam_3x1`
+  4. `thanbonam_3x1` → `botbanh_3x2` ⇒ `banhcuon_3x1`
+  5. `trungquet_1x1` → `banhcuon_3x1` ⇒ `banhvang_3x1`
+  6. `bo_1x1` → `batkhoai_1x2` ⇒ `batkhoaibo_1x2`
+  7. `chaynghien_1x1` → `batkhoaibo_1x2` ⇒ `khoainghien_1x1`
+  8. `hanhla_1x1` → `khoainghien_1x1` ⇒ `khoainghienhanh_1x1`
+  9. `chanh_1x1` → `mangtay_2x1` ⇒ `mangtaychanh_2x1`
+  10. `sotnau_1x1` → `thuyensot_1x1` ⇒ `thuyensotday_1x1`
+- **Lời giải (10 lần ghép, 16 bước):** xem `Tools/solutions/sol_075.txt`
+  → Wellington (3) + măng tây (2) | salad (2) + khoai nghiền (1) + thuyền sốt (1) + bánh mì tròn (1) — 10/10 ô (khít)
 
 ## L76 · westernfood-d — "Cheese Fondue" (Western Food)
-- **Bảng:** 24 ô — Grid_1 6x4
-- **Khay 6x6:** `rotaoxanhtaodo_2x2`[4], `robanhmibaguette_1x3`[3], `diaxucxichcat_2x1`[2], `diakhoaitaybinuong_1x2`[2], `miengthitnguoilon_2x2`[4], `daongan_1x2`[2] (dùng 3 lần), `phomaitamgiac_2x2`[4], `noisukembepnen_2x2`[4]  → tổng 25 ô
-- **Công thức (4/4 dùng được):**
-  1. `daongan_1x2`[2] → `miengthitnguoilon_2x2`[4] ⇒ `diathitnguoicatmiengvuong_2x1`[2] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  2. `daongan_1x2`[2] → `robanhmibaguette_1x3`[3] ⇒ `robanhmicatvuong_2x2`[4] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  3. `daongan_1x2`[2] → `rotaoxanhtaodo_2x2`[4] ⇒ `diataoxanhtaodocatmieng_2x2`[4] + `daongan_1x2`[2] giữ lại  _[daoBepNhat cat sushi Visual]_
-  4. `phomaitamgiac_2x2`[4] → `noisukembepnen_2x2`[4] ⇒ `noiphomaikembep_2x2`[4]  _[bepTu 56 Visual]_
-- **Lời giải (2 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `daongan_1x2` lên `miengthitnguoilon_2x2`
-  2. #2: kéo `daongan_1x2` lên `robanhmibaguette_1x3`
-  → còn 8 món lên bảng: `daongan_1x2`[2], `diakhoaitaybinuong_1x2`[2], `diathitnguoicatmiengvuong_2x1`[2], `diaxucxichcat_2x1`[2], `noisukembepnen_2x2`[4], `phomaitamgiac_2x2`[4], `robanhmicatvuong_2x2`[4], `rotaoxanhtaodo_2x2`[4] — 24/24 ô (khít)
+- _Level 103, thiết kế lại 2026-12-18 (bàn fondue nhà gỗ núi tuyết: dao cắt 3 lần, xiên bánh mì, nồi phô mai chảy bằng nến; không rượu)_
+- **Bảng:** 12 ô — Grid_1 4x3 (thớt gỗ tròn)
+- **Khay 6x6:** `noifondue_2x2`, `phomai_2x2`, `bongcai_2x2`, `baguette_1x3`, `xucxich_2x1`, `diatrong_2x1`, `batkhoaitay_1x2`, `daongan_1x1` (dùng 3 lần), `niadai_1x1`, `cachuabi_1x1`, `toi_1x1`, `nen_1x1`, `tieu_1x1`
+- **Công thức (10/10 dùng được, 10 lần ghép):**
+  1. `daongan_1x1` → `baguette_1x3` ⇒ `banhmivuong_1x2` + dao giữ lại
+  2. `daongan_1x1` → `xucxich_2x1` ⇒ `xucxichcat_1x1` + dao giữ lại
+  3. `daongan_1x1` → `bongcai_2x2` ⇒ `bongcaicat_2x1` + dao giữ lại (dao hết lượt sau 3 lần)
+  4. `niadai_1x1` → `banhmivuong_1x2` ⇒ `banhmixien_1x2`
+  5. `xucxichcat_1x1` → `diatrong_2x1` ⇒ `diaxucxich_2x1`
+  6. `cachuabi_1x1` → `diaxucxich_2x1` ⇒ `diaxucxichday_2x1`
+  7. `toi_1x1` → `noifondue_2x2` ⇒ `noixattoi_2x2`
+  8. `phomai_2x2` → `noixattoi_2x2` ⇒ `noiphomai_2x2`
+  9. `nen_1x1` → `noiphomai_2x2` ⇒ `noiphomaitan_2x2`
+  10. `tieu_1x1` → `batkhoaitay_1x2` ⇒ `batkhoaitaytieu_1x2`
+- **Lời giải (10 lần ghép, 15 bước):** xem `Tools/solutions/sol_076.txt`
+  → nồi phô mai chảy (4) + đĩa xúc xích (2) + súp lơ (2) + bánh mì xiên (2) + bát khoai (2) — 12/12 ô (khít)
 
 ## L77 · fastfood-a — "Fast Pizza Box" (Fast Food)
 - **Bảng:** 9 ô — Grid_1 3x3
@@ -1861,20 +1886,23 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → kệ trên: giỏ tú cầu, sen đá, xương rồng, lan — 5/5; thùng dưới: bó hồng thắt nơ, vòng hoa, xô tulip, lọ cẩm chướng — 10/10 (khít)
 
 ## L97 · picnic-e — "Spring Bento" (Picnic Session)
-- **Bảng:** 15 ô — Grid_1 5x3
-- **Khay 6x4:** `coigobotmochihong_2x2`[4], `chaygo_2x1`[2], `daocatmochi_1x2`[2], `hopbanhmochibavi_2x2`[4], `gangtay_2x2`[4], `nhieuquego_1x2`[2], `diabanhdangobamau_2x2`[4], `khaycomnamrongbien_2x1`[2]  → tổng 24 ô
-- **Công thức (5/6 dùng được):**
-  1. `chaygo_2x1`[2] → `coigobotmochihong_2x2`[4] ⇒ `khaybotmichihong_2x2`[4]
-  2. `daocatmochi_1x2`[2] → `khaybotmichihong_2x2`[4] ⇒ `botmichicat_2x2`[4]
-  3. `gangtay_2x2`[4] → `botmichicat_2x2`[4] ⇒ `banmochihong_1x1`[1]
-  4. `banmochihong_1x1`[1] → `hopbanhmochibavi_2x2`[4] ⇒ `hopbanhmochibonvi_2x2`[4]
-  5. `nhieuquego_1x2`[2] → `diabanhdangobamau_2x2`[4] ⇒ `hopbanhdango_2x1`[2]
-  6. ✗ `nhieularongbien_1x1`[1] → `khaycomnam_2x1`[2] ⇒ `khaycomnamrongbien_2x1`[2]
-- **Lời giải (3 lần ghép, 10 trạng thái khả dĩ):**
-  1. #1: kéo `chaygo_2x1` lên `coigobotmochihong_2x2`
-  2. #2: kéo `daocatmochi_1x2` lên `khaybotmichihong_2x2`
-  3. #3: kéo `gangtay_2x2` lên `botmichicat_2x2`
-  → còn 5 món lên bảng: `banmochihong_1x1`[1], `diabanhdangobamau_2x2`[4], `hopbanhmochibavi_2x2`[4], `khaycomnamrongbien_2x1`[2], `nhieuquego_1x2`[2] — 13/15 ô (dư 2)
+- _Level 110, thiết kế lại 2026-12-18 (hộp jubako 2 tầng dưới gốc anh đào: dango 3 màu, sando dâu kem, khuôn hoa 2 lần cho salad, sữa dâu đá)_
+- **Bảng:** 12 ô — Grid_1 3x2 (tầng trái) | Grid_2 3x2 (tầng phải)
+- **Khay 6x5:** `hopsalad_2x2`, `quexien_3x1`, `banhmimem_2x1`, `carot_1x2`, `dualeo_1x2`, `chaisua_1x2`, `vienhong_1x1`, `vientrang_1x1`, `vienxanh_1x1`, `kemtuoi_1x1`, `dautay_1x1`, `khuonhoa_1x1` (dùng 2 lần), `daunghien_1x1`, `da_1x1`, `thachdau_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `vienhong_1x1` → `quexien_3x1` ⇒ `dango1_3x1`
+  2. `vientrang_1x1` → `dango1_3x1` ⇒ `dango2_3x1`
+  3. `vienxanh_1x1` → `dango2_3x1` ⇒ `dango_3x1`
+  4. `kemtuoi_1x1` → `banhmimem_2x1` ⇒ `banhmikem_2x1`
+  5. `dautay_1x1` → `banhmikem_2x1` ⇒ `sandodau_2x1`
+  6. `khuonhoa_1x1` → `carot_1x2` ⇒ `hoacarot_1x1` + khuôn giữ lại
+  7. `khuonhoa_1x1` → `dualeo_1x2` ⇒ `hoadualeo_1x1` + khuôn giữ lại (khuôn hết lượt sau 2 lần)
+  8. `hoacarot_1x1` → `hopsalad_2x2` ⇒ `salad1_2x2`
+  9. `hoadualeo_1x1` → `salad1_2x2` ⇒ `salad2_2x2`
+  10. `daunghien_1x1` → `chaisua_1x2` ⇒ `suadau_1x2`
+  11. `da_1x1` → `suadau_1x2` ⇒ `suadauda_1x2`
+- **Lời giải (11 lần ghép, 16 bước):** xem `Tools/solutions/sol_097.txt`
+  → salad hoa (4) + sữa dâu đá (2) | dango (3) + sando dâu (2) + thạch dâu (1) — 12/12 ô (khít)
 
 ## L98 · picnic-f — "Summer Picnic" (Picnic Session)
 - **Bảng:** 12 ô — Grid_1 4x3
@@ -1900,19 +1928,23 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → còn 4 món lên bảng: `binhnuoclon_2x2`[4], `cocnuoccotchanh_1x1`[1], `loduongtrang_1x1`[1], `obanhminuong_2x3`[6] — 12/12 ô (khít)
 
 ## L99 · picnic-g — "Autumn Basket" (Picnic Session)
-- **Bảng:** 16 ô — Grid_1 4x4
-- **Khay 6x5:** `obanhmikepdai_4x1`[4], `daongan_1x2`[2] (dùng 1 lần), `cucphomaicamembert_1x1`[1], `banhsungbohlonhinhchuL_2x2`[3], `khaybotbanhcupcake_2x2`[4], `lonuongvuong_2x2`[4] (KHÓA), `tuibatsotdautay_2x1`[2], `tuibatsotvani_2x1`[2], `lodungoliungam_1x1`[1]  → tổng 23 ô
-- **Công thức (6/6 dùng được):**
-  1. `daongan_1x2`[2] → `obanhmikepdai_4x1`[4] ⇒ `obanhmikepcat_1x2`[2] + `obanhmikepcat_1x2`[2]
-  2. `khaybotbanhcupcake_2x2`[4] → `lonuongvuong_2x2`[4] ⇒ `hopdebanhcupcakenuong_1x2`[2]
-  3. `tuibatsotvani_2x1`[2] → `hopdebanhcupcakenuong_1x2`[2] ⇒ `hopdebanhcupcakekemvani_1x2`[2]
-  4. `tuibatsotdautay_2x1`[2] → `hopdebanhcupcakenuong_1x2`[2] ⇒ `hopdebanhcupcakekemdau_1x2`[2]
-  5. `tuibatsotvani_2x1`[2] → `hopdebanhcupcakekemdau_1x2`[2] ⇒ `hopcupcakehoanthien_1x2`[2]
-  6. `tuibatsotdautay_2x1`[2] → `hopdebanhcupcakekemvani_1x2`[2] ⇒ `hopcupcakehoanthien_1x2`[2]
-- **Lời giải (2 lần ghép, 12 trạng thái khả dĩ):**
-  1. #1: kéo `daongan_1x2` lên `obanhmikepdai_4x1`
-  2. #2: kéo `khaybotbanhcupcake_2x2` lên `lonuongvuong_2x2`
-  → còn 8 món lên bảng: `banhsungbohlonhinhchuL_2x2`[3], `cucphomaicamembert_1x1`[1], `hopdebanhcupcakenuong_1x2`[2], `lodungoliungam_1x1`[1], `obanhmikepcat_1x2`[2], `obanhmikepcat_1x2`[2], `tuibatsotdautay_2x1`[2], `tuibatsotvani_2x1`[2] — 15/16 ô (dư 1)
+- _Level 109, thiết kế lại 2026-12-18 (giỏ mây dã ngoại mùa thu 3 ngăn: bình ca cao quế, súp và tart bí đỏ, kem tươi 2 lần, sandwich táo phô mai, táo caramel; không lò, không dao)_
+- **Bảng:** 12 ô — Grid_1 3x2 (ngăn lớn) | Grid_2 2x2 (ngăn vuông) | Grid_3 2x1 (túi trước)
+- **Khay 6x5:** `vobanh_2x2`, `binhgiunhiet_1x2`, `huthuytinh_1x2`, `quego_1x2`, `banhmigoi_2x1`, `botcacao_1x1`, `suanong_1x1`, `quethanh_1x1`, `binghien_1x1` ×2, `kemtuoi_1x1` (dùng 2 lần), `phomai_1x1`, `taolat_1x1`, `taodo_1x1`, `caramel_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `botcacao_1x1` → `binhgiunhiet_1x2` ⇒ `binhcacao_1x2`
+  2. `suanong_1x1` → `binhcacao_1x2` ⇒ `binhsua_1x2`
+  3. `quethanh_1x1` → `binhsua_1x2` ⇒ `binhque_1x2`
+  4. `binghien_1x1` → `huthuytinh_1x2` ⇒ `husup_1x2`
+  5. `binghien_1x1` → `vobanh_2x2` ⇒ `banhbi_2x2`
+  6. `kemtuoi_1x1` → `husup_1x2` ⇒ `husupkem_1x2` + kem giữ lại
+  7. `kemtuoi_1x1` → `banhbi_2x2` ⇒ `banhbikem_2x2` + kem giữ lại (kem hết lượt sau 2 lần)
+  8. `phomai_1x1` → `banhmigoi_2x1` ⇒ `sandwichphomai_2x1`
+  9. `taolat_1x1` → `sandwichphomai_2x1` ⇒ `sandwichtao_2x1`
+  10. `taodo_1x1` → `quego_1x2` ⇒ `taoque_1x2`
+  11. `caramel_1x1` → `taoque_1x2` ⇒ `taocaramel_1x2`
+- **Lời giải (11 lần ghép, 16 bước):** xem `Tools/solutions/sol_099.txt`
+  → tart bí (4) + bình ca cao (2) | súp bí (2) + táo caramel (2) | sandwich (2) — 12/12 ô (khít)
 
 ## L100 · picnic-h — "Winter Treats" (Picnic Session)
 - **Bảng:** 12 ô — Grid_1 4x3

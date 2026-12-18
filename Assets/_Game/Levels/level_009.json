@@ -3,117 +3,372 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 4,
+      "width": 3,
       "height": 3,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 4,
-      "height": 3,
+      "width": 5,
+      "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "suontomahawkgiavi_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
+      "id": "quexien_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "suontomahawknguocgiavi_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "xiengo_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "nhieumangtay_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "suonlon_2x1",
+      "id": "xucxich_2x1",
       "width": 2,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "nhieungocat_2x1",
+      "id": "banhmihotdog_2x1",
       "width": 2,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "ngoxien_1x2",
+      "id": "thitvien_1x1",
       "width": 1,
-      "height": 2,
-      "cells": []
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "otchuong_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hanhtay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tom_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "dua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "choisot_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "marshmallow_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhquy_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "socola_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xienthit1_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xienthit2_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xienthit3_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xientom1_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xientom2_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xienthitsot_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "xientomsot_3x1",
+      "width": 3,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hotdog_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "banhquymarsh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "smores_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "suontomahawkgiavi_1x2",
+      "def": "quexien_3x1",
       "grid": "inventory",
       "x": 0,
-      "y": 1
+      "y": 4
     },
     {
-      "def": "suontomahawknguocgiavi_1x2",
+      "def": "quexien_3x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 3
+    },
+    {
+      "def": "xucxich_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "def": "banhmihotdog_2x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "def": "thitvien_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "otchuong_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "hanhtay_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "tom_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "dua_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "choisot_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1,
+      "usableTimes": 2
+    },
+    {
+      "def": "marshmallow_1x1",
       "grid": "inventory",
       "x": 1,
       "y": 1
     },
     {
-      "def": "xiengo_1x2",
+      "def": "banhquy_1x1",
       "grid": "inventory",
       "x": 2,
       "y": 1
     },
     {
-      "def": "nhieumangtay_1x2",
+      "def": "socola_1x1",
       "grid": "inventory",
       "x": 3,
       "y": 1
-    },
-    {
-      "def": "suonlon_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "nhieungocat_2x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 0
     }
   ],
   "rules": [
     {
       "inputs": [
-        "nhieungocat_2x1",
-        "xiengo_1x2"
+        "thitvien_1x1",
+        "quexien_3x1"
       ],
       "outputs": [
-        "ngoxien_1x2"
+        "xienthit1_3x1"
       ],
-      "isBidirectional": true
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "otchuong_1x1",
+        "xienthit1_3x1"
+      ],
+      "outputs": [
+        "xienthit2_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "hanhtay_1x1",
+        "xienthit2_3x1"
+      ],
+      "outputs": [
+        "xienthit3_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tom_1x1",
+        "quexien_3x1"
+      ],
+      "outputs": [
+        "xientom1_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dua_1x1",
+        "xientom1_3x1"
+      ],
+      "outputs": [
+        "xientom2_3x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "choisot_1x1",
+        "xienthit3_3x1"
+      ],
+      "outputs": [
+        "xienthitsot_3x1",
+        "choisot_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "choisot_1x1",
+        "xientom2_3x1"
+      ],
+      "outputs": [
+        "xientomsot_3x1",
+        "choisot_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "xucxich_2x1",
+        "banhmihotdog_2x1"
+      ],
+      "outputs": [
+        "hotdog_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "marshmallow_1x1",
+        "banhquy_1x1"
+      ],
+      "outputs": [
+        "banhquymarsh_1x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "socola_1x1",
+        "banhquymarsh_1x1"
+      ],
+      "outputs": [
+        "smores_1x1"
+      ],
+      "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:xiengo_1x2>nhieungocat_2x1",
-    "place:suontomahawkgiavi_1x2@Grid_1:0,1",
-    "place:suontomahawknguocgiavi_1x2@Grid_1:1,1",
-    "place:nhieumangtay_1x2@Grid_1:2,1",
-    "place:ngoxien_1x2@Grid_1:3,1",
-    "place:suonlon_2x1@Grid_1:0,0"
+    "combine:xucxich_2x1>banhmihotdog_2x1",
+    "combine:thitvien_1x1>quexien_3x1",
+    "combine:otchuong_1x1>xienthit1_3x1",
+    "combine:hanhtay_1x1>xienthit2_3x1",
+    "combine:tom_1x1>quexien_3x1",
+    "combine:dua_1x1>xientom1_3x1",
+    "combine:choisot_1x1>xienthit3_3x1",
+    "combine:choisot_1x1>xientom2_3x1",
+    "combine:marshmallow_1x1>banhquy_1x1",
+    "combine:socola_1x1>banhquymarsh_1x1",
+    "place:xienthitsot_3x1@Grid_1:0,2",
+    "place:xientomsot_3x1@Grid_1:0,1",
+    "place:hotdog_2x1@Grid_1:0,0",
+    "place:smores_1x1@Grid_1:2,0"
   ]
 }
