@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_046
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: tayphacaphe_2x1
     sprite: {fileID: 21300000, guid: 5d655e117e7969d40adf4820ffb2d59c, type: 3}

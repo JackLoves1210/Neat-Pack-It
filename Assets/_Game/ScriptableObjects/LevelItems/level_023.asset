@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_023
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 120
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: aonhan_2x2
     sprite: {fileID: 21300000, guid: dd81d4f8933533e4882226f7b01f02b1, type: 3}

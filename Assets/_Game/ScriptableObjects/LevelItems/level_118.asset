@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_118
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: tosulon_3x3
     sprite: {fileID: 21300000, guid: 33b017607b31e8942962a2ac3138d4ab, type: 3}

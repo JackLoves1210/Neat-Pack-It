@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_087
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: buchinhadamchuacomaucamxanhtim_3x2
     sprite: {fileID: 21300000, guid: 6216dcc69bf918e47b19414fca995887, type: 3}

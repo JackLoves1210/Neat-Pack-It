@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_005
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 105
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: vayngudacattag_3x2
     sprite: {fileID: 21300000, guid: 3a7eb95871867534380973e1aab0f3c1, type: 3}

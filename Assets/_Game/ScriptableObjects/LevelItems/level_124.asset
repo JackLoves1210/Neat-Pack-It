@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_124
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 0
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: keo03_1x2
     sprite: {fileID: 21300000, guid: 9afc6cd0180f5a149bdc04a21ab5b8c0, type: 3}

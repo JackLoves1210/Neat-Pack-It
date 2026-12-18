@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_036
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 165
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: toongtudong_3x4
     sprite: {fileID: 21300000, guid: c65ca695f7384c64f9b86997f3a2d0b5, type: 3}

@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_188
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 240
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: dentrongcay_2x2
     sprite: {fileID: 21300000, guid: 33d4f59e6cf44f36a06e0b30a7172581, type: 3}

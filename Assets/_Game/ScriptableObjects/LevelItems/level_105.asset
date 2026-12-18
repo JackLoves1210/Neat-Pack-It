@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_105
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 150
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: thungtraicaytrong01_2x2
     sprite: {fileID: 21300000, guid: dd0fad8b4dbdb374692fd52e473922da, type: 3}

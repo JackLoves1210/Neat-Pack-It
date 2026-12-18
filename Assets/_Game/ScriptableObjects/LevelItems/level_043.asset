@@ -13,6 +13,12 @@ MonoBehaviour:
   m_Name: level_043
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
   timeToWin: 210
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: hopbutmautrong_2x2
     sprite: {fileID: 21300000, guid: 85fb1474292e99e40a05e416633c4100, type: 3}
