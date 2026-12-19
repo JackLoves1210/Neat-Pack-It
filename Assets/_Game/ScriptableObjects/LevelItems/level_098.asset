@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_098
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -112,6 +112,126 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: chainuocchanhduong_1x2
     sprite: {fileID: 21300000, guid: 63e2e0ffaf897de4babbee2ef05318ec, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thungda_2x2
+    sprite: {fileID: 21300000, guid: b2c80c6f651b440cab47efd281b85688, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duahau_2x2
+    sprite: {fileID: 21300000, guid: e285d4c0f3b24f9ba22cfe589bfd991c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaytre_2x2
+    sprite: {fileID: 21300000, guid: 88ffc4116f934ac59b6fd5be9b8e98ec, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khuonkem_2x2
+    sprite: {fileID: 21300000, guid: 1429b2cd0a034ef98b9e46d7410b177d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dao_1x2
+    sprite: {fileID: 21300000, guid: 1e42760c17ab45a2937289edd13d16b3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhtra_1x2
+    sprite: {fileID: 21300000, guid: 275020f14ec246c58161c8a270ddbccd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quexien_1x2
+    sprite: {fileID: 21300000, guid: b05d7fb561524ecc9ab6bdf6a43d7a39, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quadao_1x1
+    sprite: {fileID: 21300000, guid: 32db795e018e4f528843b201c4c92cc8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nuocdau_1x1
+    sprite: {fileID: 21300000, guid: d34fe95560f449819a7e22525e442b55, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: quego_1x1
+    sprite: {fileID: 21300000, guid: 9323cc43def349e8b5af7603870da7cb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nho_1x1
+    sprite: {fileID: 21300000, guid: 22edd0db7ec54a88b7f97ffb1011dad4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dua_1x1
+    sprite: {fileID: 21300000, guid: 03f95a22a0b7426ba11659338e273e3b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: laba_1x1
+    sprite: {fileID: 21300000, guid: cb7cd88aa838451c8e9f7163ee0e2ebd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duamieng_2x2
+    sprite: {fileID: 21300000, guid: 688c233bdc384afab84e20f1b137a4f9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydua_2x2
+    sprite: {fileID: 21300000, guid: 2440cacb19a24777898cea3197baf987, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaydualaba_2x2
+    sprite: {fileID: 21300000, guid: c4917e6776254d3d963bb620c654a97e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daolat_1x1
+    sprite: {fileID: 21300000, guid: 5832364056c54663beb94accfe70e76d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhtradao_1x2
+    sprite: {fileID: 21300000, guid: 0bfea73f9fff487ea5403a92c332f4a0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhtramat_1x2
+    sprite: {fileID: 21300000, guid: 9ff05bae4efc4cd18e4c7960d5ee8243, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khuonnuoc_2x2
+    sprite: {fileID: 21300000, guid: 284ea893fae74c4193add2f2041d46b6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khuonque_2x2
+    sprite: {fileID: 21300000, guid: 4fc387c51f744728821a77f91f607944, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khuonkemque_2x2
+    sprite: {fileID: 21300000, guid: b5a2091fb68f48e6bfc4a776e57a6400, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xiennho_1x2
+    sprite: {fileID: 21300000, guid: fb76615caa3d4651887edfce9fe4dc91, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: xientraicay_1x2
+    sprite: {fileID: 21300000, guid: 4d0e264c26af44018600c72766e83839, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

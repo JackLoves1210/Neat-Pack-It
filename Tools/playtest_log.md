@@ -210,3 +210,9 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-18 17:29 | 7aad4f85 | 0 | L109=win | 0/0 | Tools/out/playtest_20261218_1729_*.png | L099: binh giu nhiet ve lai thon |
 | 2026-12-18 17:34 | 7aad4f85 | 0 | L110=win | 0/0 | Tools/out/playtest_20261218_1734_*.png | L097: day hop len, decor duoi hop |
 | 2026-12-18 17:38 | 7aad4f85 | 0 | L110=win | 0/0 | Tools/out/playtest_20261218_1738_*.png | L097: decor len tren hop |
+| 2026-12-18 23:16 | 8a4f10fd | 0 | L113=win L114=win L115=FAIL L116=win L117=win L118=FAIL L119=win L120=win L121=win L122=win L123=win L124=win L125=win L126=win L127=win L128=win L129=win L130=win L131=win L132=win L133=win L134=win L135=win L136=win L137=win L138=win L139=win L140=win L141=win L142=win | 0/2 | Tools/out/playtest_20261218_2316_*.png | LongDuna 27 level: kiem tra sau merge |
+| 2026-12-18 23:30 | 8a4f10fd | 0 | L115=win L118=win | 0/0 | Tools/out/playtest_20261218_2330_*.png | LongDuna: L191 L192 sau Build dang ky |
+| 2026-12-18 23:51 | 48bae0c7 | 0 | L111=win | 0/0 | Tools/out/playtest_20261218_2351_*.png | L100 Winter Treats art moi |
+| 2026-12-18 23:56 | 48bae0c7 | 0 | L111=win | 0/0 | Tools/out/playtest_20261218_2356_*.png | L100 decor to hon |
+| 2026-12-19 00:13 | 48bae0c7 | 0 | L112=win | 0/0 | Tools/out/playtest_20261219_0013_*.png | L098 Summer Picnic art moi |
+| 2026-12-19 00:18 | 48bae0c7 | 0 | L112=win | 0/0 | Tools/out/playtest_20261219_0018_*.png | L098 doi decor vao trong |

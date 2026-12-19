@@ -1,10 +1,17 @@
-level_100.json (picnic-h): THẮNG sau 9 bước (5 lần ghép), bot nhanh
-    ghép: kéo rodungquacaphetrong_2x2 lên mayxatcaphe_3x3
-    ghép: kéo rodunghatcaphetuoi_2x2 lên chaokepbepkhongdau_2x2
-    ghép: kéo chaocapherang_2x2 lên lothuytinhtrong_1x2
-    ghép: kéo tuibatnhanbanhsukem_1x2 lên khaybanhsukemkhongnhanrachday_2x2
-    ghép: kéo batrayduongtrang_2x1 lên hopbanhchurroskemsotchocola_2x1
-    đặt binhmokalaphinhchuL_2x1 vào Grid_1(0,1)
-    đặt lothuytinhhatcaphe_1x2 vào Grid_1(0,0)
-    đặt hopbanhsukembomnhan_2x2 vào Grid_1(2,1)
-    đặt hopbanhchurrosracduongkemsotchocola_2x1 vào Grid_1(1,0)
+level_100.json (picnic-h): THẮNG sau 16 bước (11 lần ghép), bot nhanh
+    ghép: kéo hatde_1x1 lên bepthan_2x2
+    ghép: kéo hatderang_1x1 lên phieuconggiay_1x2
+    ghép: kéo giaybac_1x1 lên khoailang_2x1
+    ghép: kéo khoaibac_2x1 lên bepthan_2x2
+    ghép: kéo bo_1x1 lên khoainuong_2x1
+    ghép: kéo gung_1x1 lên amtra_1x2
+    ghép: kéo chanh_1x1 lên amgung_1x2
+    ghép: kéo banhquy_1x1 lên hopbanh_2x2
+    ghép: kéo duongbot_1x1 lên hopbanh1_2x2
+    ghép: kéo quyt_1x1 lên batgom_2x1
+    ghép: kéo laba_1x1 lên batquyt_2x1
+    đặt khoaibo_2x1 vào Grid_1(0,1)
+    đặt hopbanhduong_2x2 vào Grid_1(2,0)
+    đặt batquytla_2x1 vào Grid_1(0,0)
+    đặt conehatde_1x2 vào Grid_2(0,0)
+    đặt amgungchanh_1x2 vào Grid_2(1,0)

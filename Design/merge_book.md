@@ -1906,27 +1906,23 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → salad hoa (4) + sữa dâu đá (2) | dango (3) + sando dâu (2) + thạch dâu (1) — 12/12 ô (khít)
 
 ## L98 · picnic-f — "Summer Picnic" (Picnic Session)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 7x5:** `tobotmibanh_2x2`[4], `cucbokemdaocat_2x1`[2], `maydanhbot_2x2`[4] (KHÓA), `khaynuongtrong_2x3`[6], `lonuongvuong02_3x3`[9] (KHÓA), `nhieuchanhvang_1x1`[1], `daongan_1x2`[2], `binhvatchanh_1x1`[1], `loduongtrang_1x1`[1], `binhnuoclon_2x2`[4]  → tổng 34 ô
-- **Công thức (10/10 dùng được):**
-  1. `cucbokemdaocat_2x1`[2] → `tobotmibanh_2x2`[4] ⇒ `tobotmibo_2x2`[4]
-  2. `tobotmibo_2x2`[4] ⇄ `maydanhbot_2x2`[4] ⇒ `tobotmidanh_2x2`[4]
-  3. `tobotmidanh_2x2`[4] → `khaynuongtrong_2x3`[6] ⇒ `khaynuongbotmi_2x3`[6]
-  4. `khaynuongbotmi_2x3`[6] → `lonuongvuong02_3x3`[9] ⇒ `obanhminuong_2x3`[6]
-  5. `daongan_1x2`[2] → `nhieuchanhvang_1x1`[1] ⇒ `nhieuchanhvangcat_1x1`[1]
-  6. `nhieuchanhvangcat_1x1`[1] → `binhvatchanh_1x1`[1] ⇒ `cocnuoccotchanh_1x1`[1]
-  7. `cocnuoccotchanh_1x1`[1] → `binhnuoclon_2x2`[4] ⇒ `binhnuoccotchanh_2x2`[4]
-  8. `loduongtrang_1x1`[1] → `binhnuoclon_2x2`[4] ⇒ `binhnuocduong_2x2`[4]
-  9. `loduongtrang_1x1`[1] → `binhnuoccotchanh_2x2`[4] ⇒ `chainuocchanhduong_1x2`[2]
-  10. `cocnuoccotchanh_1x1`[1] → `binhnuocduong_2x2`[4] ⇒ `chainuocchanhduong_1x2`[2]
-- **Lời giải (6 lần ghép, 45 trạng thái khả dĩ):**
-  1. #1: kéo `cucbokemdaocat_2x1` lên `tobotmibanh_2x2`
-  2. #2: kéo `tobotmibo_2x2` lên `maydanhbot_2x2`
-  3. #3: kéo `tobotmidanh_2x2` lên `khaynuongtrong_2x3`
-  4. #4: kéo `khaynuongbotmi_2x3` lên `lonuongvuong02_3x3`
-  5. #5: kéo `daongan_1x2` lên `nhieuchanhvang_1x1`
-  6. #6: kéo `nhieuchanhvangcat_1x1` lên `binhvatchanh_1x1`
-  → còn 4 món lên bảng: `binhnuoclon_2x2`[4], `cocnuoccotchanh_1x1`[1], `loduongtrang_1x1`[1], `obanhminuong_2x3`[6] — 12/12 ô (khít)
+- _Level 112, thiết kế lại 2026-12-18 (thùng giữ lạnh mùa hè: dao dùng 2 lần cho dưa hấu và đào, thùng đá khoá dùng 2 lần cho trà đào và kem que, xiên trái cây)_
+- **Bảng:** 12 ô — Grid_1 3x4 (lòng thùng giữ lạnh đứng dọc)
+- **Khay 7x5:** `thungda_2x2` (KHOÁ, dùng 2 lần), `duahau_2x2`, `khaytre_2x2`, `khuonkem_2x2`, `dao_1x2` (dùng 2 lần), `binhtra_1x2`, `quexien_1x2`, `quadao_1x1`, `nuocdau_1x1`, `quego_1x1`, `nho_1x1`, `dua_1x1`, `laba_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `dao_1x2` → `duahau_2x2` ⇒ `duamieng_2x2` + dao giữ lại
+  2. `duamieng_2x2` → `khaytre_2x2` ⇒ `khaydua_2x2`
+  3. `laba_1x1` → `khaydua_2x2` ⇒ `khaydualaba_2x2`
+  4. `dao_1x2` → `quadao_1x1` ⇒ `daolat_1x1` (dao hết lượt sau 2 lần)
+  5. `daolat_1x1` → `binhtra_1x2` ⇒ `binhtradao_1x2`
+  6. `binhtradao_1x2` → `thungda_2x2` ⇒ `binhtramat_1x2` + thùng giữ lại
+  7. `nuocdau_1x1` → `khuonkem_2x2` ⇒ `khuonnuoc_2x2`
+  8. `quego_1x1` → `khuonnuoc_2x2` ⇒ `khuonque_2x2`
+  9. `khuonque_2x2` → `thungda_2x2` ⇒ `khuonkemque_2x2` (thùng hết lượt sau 2 lần)
+  10. `nho_1x1` → `quexien_1x2` ⇒ `xiennho_1x2`
+  11. `dua_1x1` → `xiennho_1x2` ⇒ `xientraicay_1x2`
+- **Lời giải (11 lần ghép, 15 bước):** xem `Tools/solutions/sol_098.txt`
+  → khay dưa (4) + khuôn kem (4) | bình trà đào (2) + xiên trái cây (2) — 12/12 ô (khít)
 
 ## L99 · picnic-g — "Autumn Basket" (Picnic Session)
 - _Level 109, thiết kế lại 2026-12-18 (giỏ mây dã ngoại mùa thu 3 ngăn: bình ca cao quế, súp và tart bí đỏ, kem tươi 2 lần, sandwich táo phô mai, táo caramel; không lò, không dao)_
@@ -1948,21 +1944,23 @@ Level 19, Chapter 4 — thiết kế lại 2026-12-14, người dùng duyệt.
   → tart bí (4) + bình ca cao (2) | súp bí (2) + táo caramel (2) | sandwich (2) — 12/12 ô (khít)
 
 ## L100 · picnic-h — "Winter Treats" (Picnic Session)
-- **Bảng:** 12 ô — Grid_1 4x3
-- **Khay 6x6:** `binhmokalaphinhchuL_2x1`[3], `lothuytinhtrong_1x2`[2], `rodungquacaphetrong_2x2`[4], `mayxatcaphe_3x3`[9] (KHÓA), `chaokepbepkhongdau_2x2`[4] (KHÓA), `khaybanhsukemkhongnhanrachday_2x2`[4], `tuibatnhanbanhsukem_1x2`[2], `batrayduongtrang_2x1`[2], `hopbanhchurroskemsotchocola_2x1`[2]  → tổng 32 ô
-- **Công thức (5/5 dùng được):**
-  1. `rodungquacaphetrong_2x2`[4] → `mayxatcaphe_3x3`[9] ⇒ `rodunghatcaphetuoi_2x2`[4]
-  2. `rodunghatcaphetuoi_2x2`[4] → `chaokepbepkhongdau_2x2`[4] ⇒ `chaocapherang_2x2`[4]
-  3. `chaocapherang_2x2`[4] → `lothuytinhtrong_1x2`[2] ⇒ `lothuytinhhatcaphe_1x2`[2]
-  4. `tuibatnhanbanhsukem_1x2`[2] → `khaybanhsukemkhongnhanrachday_2x2`[4] ⇒ `hopbanhsukembomnhan_2x2`[4]
-  5. `batrayduongtrang_2x1`[2] → `hopbanhchurroskemsotchocola_2x1`[2] ⇒ `hopbanhchurrosracduongkemsotchocola_2x1`[2]
-- **Lời giải (5 lần ghép, 16 trạng thái khả dĩ):**
-  1. #1: kéo `rodungquacaphetrong_2x2` lên `mayxatcaphe_3x3`
-  2. #2: kéo `rodunghatcaphetuoi_2x2` lên `chaokepbepkhongdau_2x2`
-  3. #3: kéo `chaocapherang_2x2` lên `lothuytinhtrong_1x2`
-  4. #4: kéo `tuibatnhanbanhsukem_1x2` lên `khaybanhsukemkhongnhanrachday_2x2`
-  5. #5: kéo `batrayduongtrang_2x1` lên `hopbanhchurroskemsotchocola_2x1`
-  → còn 4 món lên bảng: `binhmokalaphinhchuL_2x1`[3], `hopbanhchurrosracduongkemsotchocola_2x1`[2], `hopbanhsukembomnhan_2x2`[4], `lothuytinhhatcaphe_1x2`[2] — 11/12 ô (dư 1)
+- _Level 111, thiết kế lại 2026-12-18 (xe trượt tuyết chở đồ dã ngoại mùa đông: bếp than khoá dùng 2 lần cho hạt dẻ rang và khoai lang nướng, trà gừng chanh, hộp bánh quy rắc đường, bát quýt bạc hà)_
+- **Bảng:** 12 ô — Grid_1 4x2 (thùng lớn) | Grid_2 2x2 (giỏ nhỏ phía sau)
+- **Khay 6x5:** `bepthan_2x2` (KHOÁ, dùng 2 lần), `hopbanh_2x2`, `khoailang_2x1`, `batgom_2x1`, `phieuconggiay_1x2`, `amtra_1x2`, `hatde_1x1`, `giaybac_1x1`, `bo_1x1`, `gung_1x1`, `chanh_1x1`, `banhquy_1x1`, `duongbot_1x1`, `quyt_1x1`, `laba_1x1`
+- **Công thức (11/11 dùng được, 11 lần ghép):**
+  1. `hatde_1x1` → `bepthan_2x2` ⇒ `hatderang_1x1` + bếp giữ lại
+  2. `hatderang_1x1` → `phieuconggiay_1x2` ⇒ `conehatde_1x2`
+  3. `giaybac_1x1` → `khoailang_2x1` ⇒ `khoaibac_2x1`
+  4. `khoaibac_2x1` → `bepthan_2x2` ⇒ `khoainuong_2x1` (bếp hết lượt sau 2 lần)
+  5. `bo_1x1` → `khoainuong_2x1` ⇒ `khoaibo_2x1`
+  6. `gung_1x1` → `amtra_1x2` ⇒ `amgung_1x2`
+  7. `chanh_1x1` → `amgung_1x2` ⇒ `amgungchanh_1x2`
+  8. `banhquy_1x1` → `hopbanh_2x2` ⇒ `hopbanh1_2x2`
+  9. `duongbot_1x1` → `hopbanh1_2x2` ⇒ `hopbanhduong_2x2`
+  10. `quyt_1x1` → `batgom_2x1` ⇒ `batquyt_2x1`
+  11. `laba_1x1` → `batquyt_2x1` ⇒ `batquytla_2x1`
+- **Lời giải (11 lần ghép, 16 bước):** xem `Tools/solutions/sol_100.txt`
+  → khoai bơ (2) + hộp bánh quy (4) + bát quýt (2) | phễu hạt dẻ (2) + ấm trà (2) — 12/12 ô (khít)
 
 ## L101 · gift-d — "Graduation Gift" (Gift Box)
 - **Bảng:** 20 ô — Grid_1 5x4 (hộp quà tốt nghiệp)

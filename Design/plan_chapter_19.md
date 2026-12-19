@@ -56,3 +56,33 @@ Thứ tự (chapters.json): Level 107 level_009 Patio Grill Out · 108 level_010
 - Lên bảng: salad 4 + sữa dâu 2 (tầng trái) | dango 3 + sando 2 + thạch dâu 1 (tầng phải) = 12/12. Solver thử: thắng 16 bước, 11 ghép.
 - Thời gian 210 s (5 đặt, 11 ghép: 202 → 210).
 - Art: nền công viên mùa xuân (cây anh đào nở, tấm thảm picnic xanh nhạt, cánh hoa bay). Trang trí: đèn lồng giấy tròn, giỏ hoa tulip nhỏ. Ending vẽ lại (13 file, chỉ L097 dùng → giữ 5, xoá phần còn lại). Món ăn không mặt (kể cả dango).
+
+## Level 111 · L100 picnic-h · Winter Treats (11 ghép, người dùng duyệt 2026-12-18)
+- Bản cũ: giỏ 4x3 = 12 ô, 5 ghép (cối xay cà phê + chảo khoá rang cà phê, bánh su kem bơm nhân, churros rắc đường); art gốc → vẽ lại toàn bộ.
+- Xe trượt tuyết gỗ chở đồ dã ngoại mùa đông, 2 ngăn: Grid_1 4x2 (thùng lớn) + Grid_2 2x2 (giỏ nhỏ phía sau) = 12 ô, khít. Tránh trùng: ca cao/bình giữ nhiệt (L109), dango/sữa dâu (L110), s'more (L107), nhà bánh gừng (Christmas Magic).
+- Khay 6x5: bếp than nhỏ 2x2 (KHOÁ, dùng 2 lần), hộp bánh quy rỗng 2x2, củ khoai lang 2x1, bát gốm 2x1, phễu giấy 1x2, ấm trà rỗng 1x2, hạt dẻ sống, giấy bạc, miếng bơ, lát gừng, lát chanh, bánh quy bơ, đường bột, quả quýt, lá bạc hà (23 ô).
+- 11 ghép:
+  - Hạt dẻ rang (2): hạt dẻ sống → bếp than ⇒ hạt dẻ rang (bếp giữ lại); hạt dẻ rang → phễu giấy ⇒ phễu hạt dẻ nóng.
+  - Khoai lang nướng (3): giấy bạc → khoai ⇒ khoai bọc bạc; khoai bọc bạc → bếp than ⇒ khoai nướng (bếp hết lượt); bơ → ⇒ khoai nướng bơ.
+  - Trà gừng chanh (2): gừng → ấm ⇒ ấm trà gừng; chanh → ⇒ ấm trà gừng chanh.
+  - Hộp bánh quy (2): bánh quy → hộp ⇒ hộp bánh quy; đường bột → ⇒ bánh quy rắc đường tuyết.
+  - Bát quýt (2): quýt → bát ⇒ bát quýt bóc vỏ; lá bạc hà → ⇒ bát quýt bạc hà.
+- Phải rang hạt dẻ trước mới cho vào phễu; khoai phải bọc bạc mới nướng được.
+- Lên bảng: khoai bơ 2 + hộp bánh quy 4 + bát quýt 2 (thùng lớn) | phễu hạt dẻ 2 + ấm trà 2 (giỏ nhỏ) = 12/12. Solver thử: thắng 16 bước, 11 ghép.
+- Thời gian 210 s (5 đặt, 11 ghép: 202 → 210).
+- Art: nền đồi tuyết (thông phủ tuyết, bông tuyết rơi, hàng rào gỗ). Trang trí: người tuyết nhỏ, đôi găng len. Ending vẽ lại (15 file, giữ 5, xoá phần còn lại sau khi kiểm GUID). Món ăn không mặt; không chữ, không nhãn.
+
+## Level 112 · L098 picnic-f · Summer Picnic (11 ghép, người dùng duyệt 2026-12-18)
+- Bản cũ: giỏ 4x3 = 12 ô, 10 công thức nhưng chỉ ~5 ghép (bột mì → bơ → máy đánh → khay → lò nướng; nước chanh đường); art gốc → vẽ lại toàn bộ.
+- Thùng giữ lạnh mở nắp đứng dọc, lòng 3x4 = 12 ô, khít. Tránh trùng: nước chanh (bản cũ), bánh mì/sandwich (Ch16–18), kem dâu (L110 sữa dâu chỉ là đồ uống).
+- Khay 7x5: thùng đá nhỏ 2x2 (KHOÁ, dùng 2 lần), quả dưa hấu 2x2, khay tre 2x2, khuôn kem que rỗng 2x2, dao 1x2 (dùng 2 lần), bình thuỷ tinh 1x2, que xiên 1x2, quả đào, nước ép dâu, que gỗ, nho, miếng dứa, lá bạc hà (27 ô).
+- 11 ghép:
+  - Dưa hấu (3): dao → dưa hấu ⇒ dưa cắt miếng (dao giữ lại); dưa miếng → khay tre ⇒ khay dưa; bạc hà → ⇒ khay dưa bạc hà.
+  - Trà đào (3): dao → đào ⇒ đào lát (dao hết lượt); đào lát → bình ⇒ bình trà đào; bình → thùng đá ⇒ bình trà đào mát (thùng giữ lại).
+  - Kem que (3): nước dâu → khuôn ⇒ khuôn có nước; que gỗ → ⇒ khuôn cắm que; khuôn → thùng đá ⇒ khuôn kem que dâu đông (thùng hết lượt).
+  - Xiên trái cây (2): nho → que xiên ⇒ xiên nho; dứa → ⇒ xiên trái cây.
+- Phải cắt đào trước khi vào bình; trà và kem đều phải qua thùng đá, mà thùng chỉ dùng 2 lần.
+- Lên bảng: khay dưa 2x2 + khuôn kem 2x2 (cột trái) | bình trà 1x2 + xiên 1x2 (cột phải) = 12/12. Solver thử: thắng 15 bước, 11 ghép.
+- Khi cài: đổi id quả đào thành quadao_1x1 (bản thử tạm dùng dao1_1x1, dễ nhầm với dao).
+- Thời gian 210 s (4 đặt, 11 ghép: 196 → 210).
+- Art: khung thùng giữ lạnh đứng dọc (3x4 ô 240 px). Nền bãi cỏ mùa hè ven hồ (nắng, ô dù, hoa cúc). Trang trí: ô dù sọc, kính râm. Ending: 8 file, vẽ lại 5, xoá 3 sau khi kiểm GUID. Món ăn không mặt; không chữ, không nhãn.

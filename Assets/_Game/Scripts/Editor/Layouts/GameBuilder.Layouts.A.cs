@@ -513,27 +513,18 @@ public static partial class GameBuilder
         ["picnic-e"] = new LayoutOverride { containerName = "hopjubako", frontName = "", containerCenter = new Vector2(0f, 2.6f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
             grids = { ["Grid_1"] = new Vector2(-404f, -8f), ["Grid_2"] = new Vector2(406f, -8f) },
             decor = { ["denlong"] = new Vector3(-560f, 465f, 0.6f), ["giotulip"] = new Vector3(560f, 465f, 0.6f) } },
-        // giopicnicnho 1744x1726: giỏ mở nắp, lòng caro dưới ~1096x864 -> 4x3 ô 230 px.
-        ["picnic-f"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.2f),
-            cellPx = 230f,
-            cellSize = 1.1f,
-            grids = { ["Grid_1"] = new Vector2(29f, -262f) },
-            frontPx = new Vector2(-12.5f, 34f),
-        },
+        // thunggiulanh 1122x1657: thùng giữ lạnh đứng dọc, lòng 3x4 ô 240 px.
+        ["picnic-f"] = new LayoutOverride { containerName = "thunggiulanh", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.95f, trayCenter = new Vector2(0f, -4.9f),
+            grids = { ["Grid_1"] = new Vector2(4f, -132.5f) },
+            decor = { ["duche"] = new Vector3(-720f, -300f, 1.5f), ["kinhram"] = new Vector3(720f, -420f, 1.15f) } },
         // giomaythu 1477x1480 (vẽ lại Ch1 2026-12-18, Level 109): giỏ mây mùa thu mở nắp, 3 ngăn lót caro: Grid_1 3x2 (-269.5, -13), Grid_2 2x2 (386.5, -13), Grid_3 2x1 túi trước (-11.5, -421), ô 240 px. Giỏ táo + bí ngô hai bên.
         ["picnic-g"] = new LayoutOverride { containerName = "giomaythu", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.95f, trayCenter = new Vector2(0f, -4.8f),
             grids = { ["Grid_1"] = new Vector2(-269.5f, -13f), ["Grid_2"] = new Vector2(386.5f, -13f), ["Grid_3"] = new Vector2(-11.5f, -421f) },
             decor = { ["giotao"] = new Vector3(-790f, -650f, 0.55f), ["bido"] = new Vector3(790f, -650f, 0.55f) } },
         // giopicnicconapday 1257x1104: lòng vải chấm bi -> 4x3 ô 220 px (đo bằng mắt).
-        ["picnic-h"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.4f),
-            cellPx = 220f,
-            cellSize = 1.3f,
-            grids = { ["Grid_1"] = new Vector2(0f, 30f) },
-            frontPx = new Vector2(-0.5f, 71f),
-        },
+        // xetruottuyet 2242x1072: xe trượt tuyết, thùng gỗ 4x2 + giỏ mây 2x2 ô 240 px.
+        ["picnic-h"] = new LayoutOverride { containerName = "xetruottuyet", frontName = "", containerCenter = new Vector2(0f, 2.4f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-247f, 19f), ["Grid_2"] = new Vector2(615f, -14f) },
+            decor = { ["nguoituyet"] = new Vector3(-660f, 690f, 1.5f), ["gangtay"] = new Vector3(660f, 680f, 1.5f) } },
     };
 }
