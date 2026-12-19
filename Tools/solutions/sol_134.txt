@@ -1,7 +1,14 @@
-level_134.json (fastfood-f): THẮNG sau 6 bước (5 lần ghép), bot nhanh
-    ghép: kéo batnuiluoc01_2x2 lên noibepkhong_3x3
-    ghép: kéo nhieuloaiphomainguyen_2x1 lên caybaophomai_1x2
-    ghép: kéo dianhieuloaiphomaibaosoi_2x1 lên noinui_3x3
-    ghép: kéo chaikemsua_1x1 lên noinuiphomai_3x3
-    ghép: kéo khaynuisotphomai_3x2 lên lonuongvuong02_3x3
-    đặt khaymacncheese_3x2 vào Grid_1(0,0)
+level_134.json (fastfood-f): THẮNG sau 13 bước (11 lần ghép), bot nhanh
+    ghép: kéo phomai_1x1 lên bao_1x2
+    ghép: kéo phomai_1x1 lên bao_1x2
+    ghép: kéo bo_1x1 lên noi_2x2
+    ghép: kéo sua_1x1 lên noibo_2x2
+    ghép: kéo phomaibao_1x1 lên noisotsua_2x2
+    ghép: kéo nui_1x1 lên noisotphomai_2x2
+    ghép: kéo noimac_2x2 lên khaynuong_2x2
+    ghép: kéo phomaibao_1x1 lên khaymac_2x2
+    ghép: kéo khaymacphomai_2x2 lên lonuong_2x2
+    ghép: kéo toi_1x1 lên banhmidai_2x1
+    ghép: kéo banhmitoi_2x1 lên lonuong_2x2
+    đặt banhmitoinuong_2x1 vào Grid_2(0,0)
+    đặt khaymacnuong_2x2 vào Grid_1(0,0)

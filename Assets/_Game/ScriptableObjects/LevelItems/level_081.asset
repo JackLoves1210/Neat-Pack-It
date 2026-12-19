@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_081
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 195
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -127,6 +127,111 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: diabanhpancakehoanthien_2x2
     sprite: {fileID: 21300000, guid: c60e877825d709a4b83bf41e1dca7eb5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chao_2x2
+    sprite: {fileID: 21300000, guid: f7001ee64a6142acb3ce7b9827d07597, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: to_2x2
+    sprite: {fileID: 21300000, guid: 032f1f8850fe4006ade90f5ce487d095, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dia_2x2
+    sprite: {fileID: 21300000, guid: 9f60429913894543a29c41fb9ec3d95e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coc_1x2
+    sprite: {fileID: 21300000, guid: f453cdee117c416d806d8ae0c15a910d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botmi_1x1
+    sprite: {fileID: 21300000, guid: c6591101197d4d9c9ba339b82784dd68, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: sua_1x1
+    sprite: {fileID: 21300000, guid: 34795f6f60fd4410a6f0576310125651, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bo_1x1
+    sprite: {fileID: 21300000, guid: c542e70abfb44e07baa6e30b47f09727, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: matong_1x1
+    sprite: {fileID: 21300000, guid: b783e2695b88497ba38c6966929b54f0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dau_1x1
+    sprite: {fileID: 21300000, guid: 0aa609cb348b47498dc5a14817be3af9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cacao_1x1
+    sprite: {fileID: 21300000, guid: 2a891c0eac8443b98d028e18f71a4672, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: marshmallow_1x1
+    sprite: {fileID: 21300000, guid: 9b52c20732b642f693656449396038bc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tobotmi_2x2
+    sprite: {fileID: 21300000, guid: 615725b9c845403d973d90bf0aa8431a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tobot_2x2
+    sprite: {fileID: 21300000, guid: d033c9fdbada4ab3ab80eb478a93f237, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tobotnua_2x2
+    sprite: {fileID: 21300000, guid: 35f282f2dcef4c7690785e3cb62a2f01, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pancake_1x1
+    sprite: {fileID: 21300000, guid: f99308bd291542d3bf95ecaa0bfa470c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diapancake_2x2
+    sprite: {fileID: 21300000, guid: 8dac4851731d4352b518b92f4f1b776e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diabo_2x2
+    sprite: {fileID: 21300000, guid: 9601d12cd243432aa75a6e079345bc6f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diabomatong_2x2
+    sprite: {fileID: 21300000, guid: f3d9f86f8b494b94a515f0bcb5411780, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diadau_2x2
+    sprite: {fileID: 21300000, guid: 66be83e3373f416bab60f49e6d0777e4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coccacao_1x2
+    sprite: {fileID: 21300000, guid: c8de0404df984aada71c6e304d52b55f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coccacaokeo_1x2
+    sprite: {fileID: 21300000, guid: a26f609ec2b445c1addbb036cd351771, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

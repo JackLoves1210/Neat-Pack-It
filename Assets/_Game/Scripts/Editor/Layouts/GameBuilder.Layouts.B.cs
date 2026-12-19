@@ -67,62 +67,30 @@ public static partial class GameBuilder
         ["roomcabinet-h"] = new LayoutOverride { containerName = "ruongdochoi", frontName = "", containerCenter = new Vector2(0f, 2.4f), itemScale = 1.0f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.9f),
             grids = { ["Grid_1"] = new Vector2(2.5f, -49f) },
             decor = { ["diereu"] = new Vector3(-770f, 120f, 0.8f), ["latdat"] = new Vector3(760f, -520f, 1f) } },
-        // hopdungkimchi 1086x961: hộp kim chỉ 6 hốc (ô 155 px): trái 1x3 (Grid_1), giữa 3x3 (Grid_2), dưới 2x1 + 2x1 (Grid_3, Grid_4),
-        // cột phải 1x2 + 1x2 (Grid_5 trên, Grid_6 dưới). Cuộn chỉ (Bag_44_1) đặt ở góc trên-phải hộp.
-        ["jobskit-a"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.9f),
-            cellPx = 155f,
-            cellSize = 1.1f,
-            trayCenter = new Vector2(0f, -3.6f),
-            grids =
-            {
-                ["Grid_1"] = new Vector2(-355f, 130f),
-                ["Grid_2"] = new Vector2(-8f, 130f),
-                ["Grid_3"] = new Vector2(-277.5f, -246.5f),
-                ["Grid_4"] = new Vector2(63f, -246.5f),
-                ["Grid_5"] = new Vector2(350f, 205f),
-                ["Grid_6"] = new Vector2(350f, -180.5f),
-            },
-            decor = { ["Bag_44_1"] = new Vector3(470f, 410f, 0.75f) },
-        },
-        // hopgodung 1059x788: khay gỗ 2 ngăn (ô 150 px) -> Grid_1 3x4 trái, Grid_2 3x4 phải.
-        ["jobskit-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 3.2f),
-            cellPx = 150f,
-            cellSize = 1.1f,
-            trayCenter = new Vector2(0f, -2.9f),
-            grids = { ["Grid_1"] = new Vector2(-250f, 0f), ["Grid_2"] = new Vector2(244f, 0f) },
-        },
-        // Hopyte 999x883: hộp y tế, lòng xanh x 100..877, y 44..683 -> Grid_1 6x5 ô 122 px. Nhiệt kế (Bag_46_1) trên mặt trước hộp.
-        ["jobskit-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 122f,
-            cellSize = 1.0f,
-            grids = { ["Grid_1"] = new Vector2(-11f, 60f) },
-            decor = { ["Bag_46_1"] = new Vector3(222f, -330f, 1f) },
-        },
-        // hopdungcove 854x888: hộp gỗ 6 hốc (ô 138 px). Hàng trên: 1x3, 3x3, 1x3 (Grid_1..3); hàng dưới: 2x2, 2x2, 1x2 (Grid_4..6).
-        // Ô (0,2) của Grid_3 là khăn tay gấp (Bag_47_1).
-        ["jobskit-d"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 3.1f),
-            cellPx = 138f,
-            cellSize = 1.0f,
-            trayCenter = new Vector2(0f, -3.7f),
-            grids =
-            {
-                ["Grid_1"] = new Vector2(-309.5f, 201.5f),
-                ["Grid_2"] = new Vector2(-1f, 201.5f),
-                ["Grid_3"] = new Vector2(310.5f, 201.5f),
-                ["Grid_4"] = new Vector2(-245.5f, -211f),
-                ["Grid_5"] = new Vector2(65.5f, -211f),
-                ["Grid_6"] = new Vector2(311.5f, -211f),
-            },
-            decor = { ["Bag_47_1"] = new Vector3(310.5f, 339.5f, 1f) },
-        },
+        // giomayva 1749x2044: giỏ may vá mây mở nắp (lót vải hoa), lòng trái 4x2 + túi dọc phải 1x3 ô 240 px.
+        ["jobskit-a"] = new LayoutOverride { containerName = "giomayva", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.85f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-242.5f, -249f), ["Grid_2"] = new Vector2(517.5f, -222f) },
+            decor = { ["manocanh"] = new Vector3(-880f, -2110f, 1.4f), ["giolen"] = new Vector3(870f, -2150f, 1.3f) } },
+        // hopbarista 1845x1187: hộp gỗ barista mở nắp, ngăn lớn 3x2 + ngăn nhỏ 2x2 ô 240 px.
+        ["jobskit-b"] = new LayoutOverride { containerName = "hopbarista", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-302.5f, -182.5f), ["Grid_2"] = new Vector2(523.5f, -182.5f) },
+            decor = { ["baocaphe"] = new Vector3(-740f, -1890f, 1.1f), ["chaucay"] = new Vector3(740f, -1880f, 1.1f) } },
+        // hopsocuu 1096x1341: hộp sơ cứu mở nắp (tim hồng), lòng 4x3 ô 240 px.
+        ["jobskit-c"] = new LayoutOverride { containerName = "hopsocuu", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(0f, -64.5f) },
+            decor = { ["gaubong"] = new Vector3(-700f, -330f, 1.4f), ["binhnuoc"] = new Vector3(700f, -360f, 1.4f) } },
+        // hopdonghe 1371x1357: hộp đồ nghề 2 tầng, thùng dưới 4x2 + khay trên 4x1 ô 240 px.
+        ["jobskit-e"] = new LayoutOverride { containerName = "hopdonghe", frontName = "", containerCenter = new Vector2(0f, 2.4f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-0.5f, -267.5f), ["Grid_2"] = new Vector2(-0.5f, 291.5f) },
+            decor = { ["loxe"] = new Vector3(-740f, -420f, 1.1f), ["candau"] = new Vector3(740f, -430f, 1.1f) } },
+        // hophoacu 1739x1236: hộp hoạ cụ gỗ mở nắp, ngăn trái 4x2 + ngăn phải 2x2 ô 240 px.
+        ["jobskit-d"] = new LayoutOverride { containerName = "hophoacu", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.05f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-263.5f, -197f), ["Grid_2"] = new Vector2(522.5f, -197f) },
+            decor = { ["giave"] = new Vector3(-720f, -1800f, 1.0f), ["munoi"] = new Vector3(720f, -1850f, 1.0f) } },
+        // tuimayanh 1225x1888: túi máy ảnh tím lavender mở khoá kéo, lòng nỉ 3x4 ô 240 px (khoá kéo lòi bên phải).
+        ["jobskit-f"] = new LayoutOverride { containerName = "tuimayanh", frontName = "", containerCenter = new Vector2(0f, 2.5f), itemScale = 1.07f, cellPx = 240f, cellSize = 0.9f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-59.5f, -169f) },
+            decor = { ["softbox"] = new Vector3(-840f, -390f, 1.2f), ["cuonphim"] = new Vector3(830f, -680f, 0.9f) } },
         // khaydiasu 926x445: khay sứ, lòng khay ~735x278 px → lưới 5x2 ô 140 px.
         // Bảng 10 ô, món chỉ lấp 9: ô (4,1) tắt, đặt bình sữa (bag_61_01) lên đó.
         ["lunch-f"] = new LayoutOverride
@@ -287,21 +255,15 @@ public static partial class GameBuilder
             frontPx = new Vector2(0f, 0f),
         },
         // khaynhuadoan 1076x848: khay nhựa đỏ, lòng khay ~896x678 px (tâm lệch 0, +10) → lưới 4x3 ô 210 px.
-        ["fastfood-b"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 210f,
-            cellSize = 1.7f,
-            grids = { ["Grid_1"] = new Vector2(0f, 10f) },
-        },
+        // khaygaran 1697x613: khay nhựa dài lót giấy ca-rô, Grid_1 5x2 ô 240 px.
+        ["fastfood-b"] = new LayoutOverride { containerName = "khaygaran", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(0f, 1f) },
+            decor = { ["hopkhanuot"] = new Vector3(-700f, -1770f, 1.0f), ["tuongot"] = new Vector3(700f, -1760f, 1.0f) } },
         // diasutrang 1474x1183: đĩa sứ tròn trên khăn caro, lòng đĩa ~1140 px (tâm lệch -27, +13) → lưới 4x3 ô 215 px nằm trong đĩa.
-        ["fastfood-c"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.8f),
-            cellPx = 215f,
-            cellSize = 1.4f,
-            grids = { ["Grid_1"] = new Vector2(-27f, 13f) },
-        },
+        // khayburger 1615x821: khay giấy burger lót giấy kẻ ô (3x2) + đế lót cốc bầu dục (1x2) ô 240 px.
+        ["fastfood-c"] = new LayoutOverride { containerName = "khayburger", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-254.7f, 0.2f), ["Grid_2"] = new Vector2(524.1f, -7.4f) },
+            decor = { ["lomutat"] = new Vector3(-700f, -1760f, 1.0f), ["hopkhangiay"] = new Vector3(700f, -1770f, 1.0f) } },
         // diataco 808x594: khay đỏ lót giấy hoa văn, lòng giấy ~661x447 px (tâm lệch -29, +23) → lưới 3x2 ô 200 px.
         ["fastfood-d"] = new LayoutOverride
         {
@@ -488,37 +450,22 @@ public static partial class GameBuilder
             cellSize = 0.85f,
             grids = { ["Grid_1"] = new Vector2(-232f, -136f), ["Grid_2"] = new Vector2(222f, -136f) },
         },
-        ["fastfood-e"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 200f,
-            cellSize = 1.6f,
-            frontPx = new Vector2(-1f, 66f),
-            grids = { ["Grid_1"] = new Vector2(0f, 37f) },
-        },
-        ["fastfood-f"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 210f,
-            cellSize = 1.8f,
-            grids = { ["Grid_1"] = new Vector2(0f, 0f) },
-        },
-        ["fastfood-g"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 200f,
-            cellSize = 1.3f,
-            frontPx = new Vector2(-3f, 61f),
-            grids = { ["Grid_1"] = new Vector2(0f, 25f) },
-        },
-        ["fastfood-h"] = new LayoutOverride
-        {
-            containerCenter = new Vector2(0f, 2.6f),
-            cellPx = 200f,
-            cellSize = 1.25f,
-            frontPx = new Vector2(-1f, 47f),
-            grids = { ["Grid_1"] = new Vector2(-4f, 25f) },
-        },
+        // khaygiaynugget 1541x770: khay giấy đồ ăn nhanh, ngăn lót giấy (3x2) + ngăn cốc/sốt (2x2) ô 240 px.
+        ["fastfood-e"] = new LayoutOverride { containerName = "khaygiaynugget", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-279.6f, 20.5f), ["Grid_2"] = new Vector2(412.4f, 20.5f) },
+            decor = { ["hopkhangiay"] = new Vector3(-700f, -1770f, 1.0f), ["onghut"] = new Vector3(700f, -1760f, 1.0f) } },
+        // khanxanhmac 1135x1228: khăn ca-rô xanh, lót nồi tròn (2x2) ở trên + thớt bánh mì (2x1) ở dưới, ô 240 px.
+        ["fastfood-f"] = new LayoutOverride { containerName = "khanxanhmac", frontName = "", containerCenter = new Vector2(0f, 2.0f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.8f),
+            grids = { ["Grid_1"] = new Vector2(-3.6f, 224.5f), ["Grid_2"] = new Vector2(0.1f, -313.2f) },
+            decor = { ["gangtay"] = new Vector3(-740f, -80f, 1.1f), ["lotieu"] = new Vector3(740f, -60f, 1.1f) } },
+        // giomaytaco 1451x742: giỏ mây lót giấy (2x2) + đế lót cốc bầu dục (1x2) ô 240 px.
+        ["fastfood-g"] = new LayoutOverride { containerName = "giomaytaco", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-231.5f, 40.2f), ["Grid_2"] = new Vector2(363.4f, 8.8f) },
+            decor = { ["xuongrongtaithotho"] = new Vector3(-700f, -1760f, 1.0f), ["binhhoagiay"] = new Vector3(700f, -1760f, 1.0f) } },
+        // thotgotiec 1567x663: thớt gỗ tiệc trên khăn sọc, Grid_1 4x2 ô 240 px.
+        ["fastfood-h"] = new LayoutOverride { containerName = "thotgotiec", frontName = "", containerCenter = new Vector2(0f, 2.3f), itemScale = 1.07f, cellPx = 240f, cellSize = 1.0f, trayCenter = new Vector2(0f, -4.6f),
+            grids = { ["Grid_1"] = new Vector2(-0.5f, 28.5f) },
+            decor = { ["xuongrong"] = new Vector3(-700f, -1760f, 1.0f), ["maracas"] = new Vector3(700f, -1770f, 1.0f) } },
         ["festival-a"] = new LayoutOverride
         {
             containerCenter = new Vector2(0f, 2.6f),

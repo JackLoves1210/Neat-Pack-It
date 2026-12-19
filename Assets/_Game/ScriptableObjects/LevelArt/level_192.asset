@@ -17,73 +17,94 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 7c8a0a48e3921184facdcf73bc704811, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 916f49da88ef4824db2752cae3695ff0, type: 3}
+  container: {fileID: 21300000, guid: 424da1bb08c344ae97e547e3fdac90c4, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 2.605664}
-  containerWidth: 21.2128
+  containerCenter: {x: 0, y: 2.5}
+  containerWidth: 4.797917
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 1.75
+  overlays:
+  - sprite: {fileID: 21300000, guid: ec29a92585f4454fa435fd076c4aad6f, type: 3}
+    center: {x: -3.2900002, y: 0.97249997}
+    sortingOrder: -45
+    scale: 1.2
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: 3b562f4ff65f4415a8786776a94ab44c, type: 3}
+    center: {x: 3.2508335, y: -0.16333342}
+    sortingOrder: -45
+    scale: 0.9
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 0.9
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.85, y: -0.4}
-  - gridId: Grid_2
-    center: {x: -1.85, y: 4.2000003}
-  - gridId: Grid_3
-    center: {x: 2.7, y: 4.25}
-  - gridId: Grid_4
-    center: {x: 2.75, y: -0.35}
+    center: {x: -0.23304167, y: 1.8380833}
   - gridId: inventory
-    center: {x: 0.35, y: -4.3}
+    center: {x: 0, y: -4.8}
   blocks:
-  - defId: bangdinh_1x1
-    sprite: {fileID: 21300000, guid: fe2f63254fa898945be08dab9de23c5d, type: 3}
-  - defId: bomhoi_1x2
-    sprite: {fileID: 21300000, guid: c7f74ea552ddc4f4584aa95fa0652e2c, type: 3}
-  - defId: chupflash_1x1
-    sprite: {fileID: 21300000, guid: 34658188a1e184242a29bca52fc1e493, type: 3}
-  - defId: debi_1x1
-    sprite: {fileID: 21300000, guid: da53b6cc60175de42a7445fa636f58d0, type: 3}
-  - defId: flashchualappin_1x2
-    sprite: {fileID: 21300000, guid: 743c2fec29378a84f819311c07bae2e0, type: 3}
-  - defId: hopthenho_2x2
-    sprite: {fileID: 21300000, guid: e85b0f75ac1409a46993c74544caaad7, type: 3}
-  - defId: khanlau_2x2
-    sprite: {fileID: 21300000, guid: 4b0d210b63a00124eab6720aede33193, type: 3}
-  - defId: khung3chan_1x3
-    sprite: {fileID: 21300000, guid: eb9dd4384a98f0a4789b7c164cb75e18, type: 3}
-  - defId: mayanh_2x2
-    sprite: {fileID: 21300000, guid: fa4df386e00f0994083d521efbd5c3bb, type: 3}
-  - defId: napongfilter_1x1
-    sprite: {fileID: 21300000, guid: fa44beeb85de49b458822569b78f4903, type: 3}
-  - defId: ongfilter_2x1
-    sprite: {fileID: 21300000, guid: d6689d167fde98f47bf04d45f371722f, type: 3}
-  - defId: phuibui_2x1
-    sprite: {fileID: 21300000, guid: 971b6c7b10c25b14b893dd2b2aad8b63, type: 3}
-  - defId: pinaa_1x1
-    sprite: {fileID: 21300000, guid: cc265037f152ffb4fadeb7cdedac3618, type: 3}
-  - defId: pinmayanh_1x1
-    sprite: {fileID: 21300000, guid: c1916efabfc9a0147a6d2d70aa3b2f5c, type: 3}
+  - defId: thanmay_2x2
+    sprite: {fileID: 21300000, guid: 0dca6f8608344bfc8c0dfdae57c22dab, type: 3}
+  - defId: flash_1x2
+    sprite: {fileID: 21300000, guid: 2af486a7aeff4895a9ef22cea7acc0c6, type: 3}
+  - defId: chanmay_1x2
+    sprite: {fileID: 21300000, guid: f910da827c2e47cf8c98f44324de166c, type: 3}
+  - defId: tuiloc_2x1
+    sprite: {fileID: 21300000, guid: 103b2d76b0ff4abb97029cf81c4032d0, type: 3}
+  - defId: hopthe_2x1
+    sprite: {fileID: 21300000, guid: 2f91e99d40124572822b55c818f0bb29, type: 3}
+  - defId: khanlau_1x1
+    sprite: {fileID: 21300000, guid: 128ebf549de54470adcfdbfc663ac2a6, type: 3}
+  - defId: ongkinhbui_1x1
+    sprite: {fileID: 21300000, guid: 95a033fecb784dcc9857abb0db58b072, type: 3}
+  - defId: kinhlocbui_1x1
+    sprite: {fileID: 21300000, guid: fb673460bc254a8c9e2f5884ead6f114, type: 3}
+  - defId: pinmay_1x1
+    sprite: {fileID: 21300000, guid: dc5ba20c875f423da734ee2748e2af2d, type: 3}
   - defId: thenho_1x1
-    sprite: {fileID: 21300000, guid: fa47a20203f5ffa498a87179f0442987, type: 3}
-  - defId: flashdanappin_1x2
-    sprite: {fileID: 21300000, guid: 1a2c070f3386eca44811e07681ac9d24, type: 3}
-  - defId: ongfilterdadaynap_2x1
-    sprite: {fileID: 21300000, guid: c5918fd731c4ce24aaf892951c1fb72f, type: 3}
-  - defId: flashdachup_1x2
-    sprite: {fileID: 21300000, guid: a7d90308c6413194f8560c7d838a75f8, type: 3}
-  - defId: hopthenhodong_2x1
-    sprite: {fileID: 21300000, guid: 8d2b77339bc1bd64f8227285a2769a2f, type: 3}
-  - defId: khung3chandalapde_1x3
-    sprite: {fileID: 21300000, guid: eef30d6f13a98e14dadf8687b9157351, type: 3}
-  - defId: mayanhdalapfilter_2x2
-    sprite: {fileID: 21300000, guid: 30582469bdf992e458c75ba338c0f33d, type: 3}
+    sprite: {fileID: 21300000, guid: f231bf53c5054dc39d992978a928e507, type: 3}
+  - defId: dayeo_1x1
+    sprite: {fileID: 21300000, guid: a6d8048c9908404db64ba75e1523c56f, type: 3}
+  - defId: pinaa_1x1
+    sprite: {fileID: 21300000, guid: 1ff8d05bb6704910956e69df31543bb6, type: 3}
+  - defId: tansang_1x1
+    sprite: {fileID: 21300000, guid: 953442a5e89946ccb15a193c507934ee, type: 3}
+  - defId: daubi_1x1
+    sprite: {fileID: 21300000, guid: e943a7e590964170a2510074e82dd968, type: 3}
+  - defId: ongkinhsach_1x1
+    sprite: {fileID: 21300000, guid: 9e02786935814b2a8596f71f954682c9, type: 3}
+  - defId: kinhlocsach_1x1
+    sprite: {fileID: 21300000, guid: 9abb5fd3828e46bc91a571254e0167c1, type: 3}
+  - defId: maypin_2x2
+    sprite: {fileID: 21300000, guid: 3fb324140c7948cabfb0010506900591, type: 3}
+  - defId: maythe_2x2
+    sprite: {fileID: 21300000, guid: 8209a20a6b17496f824a7580c69110c8, type: 3}
+  - defId: mayongkinh_2x2
+    sprite: {fileID: 21300000, guid: 424c4bafab8a4117842e98b3f6e76c3f, type: 3}
+  - defId: mayday_2x2
+    sprite: {fileID: 21300000, guid: 707b5c7e45ae45b3aae2f9cf55d6c31a, type: 3}
+  - defId: flashpin_1x2
+    sprite: {fileID: 21300000, guid: 861abbb2fc76447795eb191bd84a31bd, type: 3}
+  - defId: flashtan_1x2
+    sprite: {fileID: 21300000, guid: 9514364975294179a6179376128dad80, type: 3}
+  - defId: chandau_1x2
+    sprite: {fileID: 21300000, guid: b0b80f8116ef4c00b510f2da8052833e, type: 3}
+  - defId: tuilocday_2x1
+    sprite: {fileID: 21300000, guid: 47d3b9ad1114446f898966eba61570bd, type: 3}
+  - defId: hoptheday_2x1
+    sprite: {fileID: 21300000, guid: 9ca9e7e2d02e4e998e2033f15bdd6beb, type: 3}
   winPhoto: {fileID: 0}
-  winDecor: []
+  winDecor:
+  - {fileID: 21300000, guid: eae691508ba14c3dbe1442167beb3f8b, type: 3}
+  - {fileID: 21300000, guid: 4a6c45a683584e8797432d4496cec01d, type: 3}
+  - {fileID: 21300000, guid: 9173a564828946069d6eecfaaf267c32, type: 3}
+  - {fileID: 21300000, guid: 0e03202f7a744092b9dd9a937f4e434d, type: 3}
+  - {fileID: 21300000, guid: 43ec4f0bfea648649ff2b6213b54900b, type: 3}
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: 215583c0e4955e54a93780fcdaa72cf7, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

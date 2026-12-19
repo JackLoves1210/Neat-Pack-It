@@ -1,12 +1,17 @@
-level_078.json (fastfood-b): THẮNG sau 11 bước (7 lần ghép), bot nhanh
-    ghép: kéo goibotchienga_1x2 lên tothuytinhkhong_2x2
-    ghép: kéo binhsualanh_1x2 lên batbotkho_2x2
-    ghép: kéo daongan01_1x2 lên tuithitganhieuphan_2x2
-    ghép: kéo thitgacattnhieuphan_2x2 lên batbotuot_2x2
-    ghép: kéo thitgatambotuot_2x2 lên noidauchienlon_2x2
-    ghép: kéo thitgachien_2x2 lên xogiaydungga_2x2
-    ghép: kéo haicocgiaylonchong_1x1 lên mayphasoda_2x3
-    rác: bỏ votuidungthitga_2x1
-    đặt xothitgachien_2x2 vào Grid_1(0,0)
-    đặt cocsodalon_1x1 vào Grid_1(2,1)
-    đặt cocsodalon_1x1 vào Grid_1(2,0)
+level_078.json (fastfood-b): THẮNG sau 16 bước (11 lần ghép), bot nhanh
+    ghép: kéo cocgiay_1x2 lên maysoda_2x2
+    ghép: kéo cocgiay_1x2 lên maysoda_2x2
+    ghép: kéo sua_1x1 lên bat_2x2
+    ghép: kéo bot_1x1 lên batsua_2x2
+    ghép: kéo batbotuot_2x2 lên khaydui_2x1
+    ghép: kéo khayduibot_2x1 lên noichien_2x2
+    ghép: kéo duigaran_2x1 lên xogiay_2x2
+    ghép: kéo hanh_1x1 lên noichien_2x2
+    ghép: kéo hanhchien_1x1 lên hopgiay_1x1
+    ghép: kéo bapcai_1x1 lên cocnhua_1x1
+    ghép: kéo carot_1x1 lên cocbapcai_1x1
+    đặt cocsoda_1x2 vào Grid_1(0,0)
+    đặt xogaran_2x2 vào Grid_1(1,0)
+    đặt cocsoda_1x2 vào Grid_1(3,0)
+    đặt hophanhchien_1x1 vào Grid_1(4,1)
+    đặt coccoleslaw_1x1 vào Grid_1(4,0)

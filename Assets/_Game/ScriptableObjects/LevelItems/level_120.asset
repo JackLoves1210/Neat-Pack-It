@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_120
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -3096,7 +3096,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: salami_2x1
-    sprite: {fileID: 21300000, guid: 9976dfd5438b50f4398c4cdf51183a3b, type: 3}
+    sprite: {fileID: 21300000, guid: 6b0dabae0316497492d0ec46f21eb421, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -3106,7 +3106,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: phomai_2x1
-    sprite: {fileID: 21300000, guid: 535418839b32c6147ba02ea8a5f2bec4, type: 3}
+    sprite: {fileID: 21300000, guid: ec1ea785628f40c29265616736d98d60, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -3142,6 +3142,121 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: daongandung1lan_1x2
     sprite: {fileID: 21300000, guid: 5f0c8bf04686b6047987a99a00eda445, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: duiheo_2x2
+    sprite: {fileID: 21300000, guid: dd3cb5a691ac4e9cb9f6efb63e74e5be, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diatrong_2x2
+    sprite: {fileID: 21300000, guid: d4d26e209e34447794bda66c3108c808, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dao_1x2
+    sprite: {fileID: 21300000, guid: a4c8eb99496642c0a90d57e2e9c08fb7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhquy_1x2
+    sprite: {fileID: 21300000, guid: f452f9080c5545a5b21518c11f276cab, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rotrong_1x2
+    sprite: {fileID: 21300000, guid: cc95d9c6c2194a748343d9e11516f3e4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: oliu_1x1
+    sprite: {fileID: 21300000, guid: 7dd4fb83d0d54ab58db291f21e5b40e6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: huongthao_1x1
+    sprite: {fileID: 21300000, guid: d0e29115d89840beb43a4a129f2c349b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: matong_1x1
+    sprite: {fileID: 21300000, guid: 711f4529a92a446599d5ace045987261, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomaikem_1x1
+    sprite: {fileID: 21300000, guid: 0cec40f9fbad459eba9e5301b884e046, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: mutsung_1x1
+    sprite: {fileID: 21300000, guid: b978f81dbc9440e7a2bbf45613791970, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nho_1x1
+    sprite: {fileID: 21300000, guid: b0101c5a0d934433a5a31417018303b5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dau_1x1
+    sprite: {fileID: 21300000, guid: d0c41c623ed247888934f10775d233b0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitlat_2x2
+    sprite: {fileID: 21300000, guid: 998f8c372cd7496c847d63b58ce40ac9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diathit_2x2
+    sprite: {fileID: 21300000, guid: 385a574733a8442194d8b08dad5b23c0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diathitoliu_2x2
+    sprite: {fileID: 21300000, guid: 749ba50490b44748886d0e4185bba476, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: diathitdu_2x2
+    sprite: {fileID: 21300000, guid: 7980368f4954430fb3f4ddf346ad6489, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: salamilat_2x1
+    sprite: {fileID: 21300000, guid: fd99f36fe522413986b0c0d4ae893af4, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomaicat_2x1
+    sprite: {fileID: 21300000, guid: c1d84ddeaa064fceadddb48c7465c24d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: phomaimatong_2x1
+    sprite: {fileID: 21300000, guid: acbb2bc25b9d42489814f29f09826534, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhquykem_1x2
+    sprite: {fileID: 21300000, guid: 1d29599962cc4f979727b22707d736bc, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: banhquymut_1x2
+    sprite: {fileID: 21300000, guid: 2cc9476362674acc87f2c49f5819d8d5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ronho_1x2
+    sprite: {fileID: 21300000, guid: b5d5352eede541b0a5c9a6d70ea20c4e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: rotraicay_1x2
+    sprite: {fileID: 21300000, guid: 900997a1eced43cf8b19b9e586b3f692, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

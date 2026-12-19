@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0d9820add1925674ba540e966f4619f2
+guid: 2c6daa73b0c84d628bea4712d9a5462a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 282600067093802594
-    second: chuoi_1x2_0
+      213: -8898396625464835108
+    second: nhieubanhquy_2x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 2
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: chuoi_1x2_0
+      name: nhieubanhquy_2x2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 158
-        height: 279
+        width: 455
+        height: 465
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 26ea0a4834ffbe300800000000000000
-      internalID: 282600067093802594
+      spriteID: cd342a43a6b828480800000000000000
+      internalID: -8898396625464835108
       vertices: []
       indices: 
       edges: []
@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      nhieubanhquy_2x2_0: -8898396625464835108
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

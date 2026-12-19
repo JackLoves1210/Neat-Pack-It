@@ -12,7 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_192
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
+  background: {fileID: 0}
+  backgroundBottom: {fileID: 0}
+  backgroundScale: 1
+  backgroundOffset: {x: 0, y: 0}
+  backgroundFollowCamera: 0
+  itemScale: 1
   items:
   - defId: bangdinh_1x1
     sprite: {fileID: 21300000, guid: fe2f63254fa898945be08dab9de23c5d, type: 3}
@@ -75,7 +81,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: pinaa_1x1
-    sprite: {fileID: 21300000, guid: cc265037f152ffb4fadeb7cdedac3618, type: 3}
+    sprite: {fileID: 21300000, guid: 1ff8d05bb6704910956e69df31543bb6, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}
@@ -85,7 +91,7 @@ MonoBehaviour:
     scaleY: 0
     offset: {x: 0, y: 0}
   - defId: thenho_1x1
-    sprite: {fileID: 21300000, guid: fa47a20203f5ffa498a87179f0442987, type: 3}
+    sprite: {fileID: 21300000, guid: f231bf53c5054dc39d992978a928e507, type: 3}
     scale: 0.85
     scaleY: 0.85
     offset: {x: 0, y: 0}
@@ -116,6 +122,121 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: mayanhdalapfilter_2x2
     sprite: {fileID: 21300000, guid: 30582469bdf992e458c75ba338c0f33d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thanmay_2x2
+    sprite: {fileID: 21300000, guid: 0dca6f8608344bfc8c0dfdae57c22dab, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: flash_1x2
+    sprite: {fileID: 21300000, guid: 2af486a7aeff4895a9ef22cea7acc0c6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chanmay_1x2
+    sprite: {fileID: 21300000, guid: f910da827c2e47cf8c98f44324de166c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuiloc_2x1
+    sprite: {fileID: 21300000, guid: 103b2d76b0ff4abb97029cf81c4032d0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopthe_2x1
+    sprite: {fileID: 21300000, guid: 2f91e99d40124572822b55c818f0bb29, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khanlau_1x1
+    sprite: {fileID: 21300000, guid: 128ebf549de54470adcfdbfc663ac2a6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongkinhbui_1x1
+    sprite: {fileID: 21300000, guid: 95a033fecb784dcc9857abb0db58b072, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kinhlocbui_1x1
+    sprite: {fileID: 21300000, guid: fb673460bc254a8c9e2f5884ead6f114, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pinmay_1x1
+    sprite: {fileID: 21300000, guid: dc5ba20c875f423da734ee2748e2af2d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dayeo_1x1
+    sprite: {fileID: 21300000, guid: a6d8048c9908404db64ba75e1523c56f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tansang_1x1
+    sprite: {fileID: 21300000, guid: 953442a5e89946ccb15a193c507934ee, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: daubi_1x1
+    sprite: {fileID: 21300000, guid: e943a7e590964170a2510074e82dd968, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongkinhsach_1x1
+    sprite: {fileID: 21300000, guid: 9e02786935814b2a8596f71f954682c9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: kinhlocsach_1x1
+    sprite: {fileID: 21300000, guid: 9abb5fd3828e46bc91a571254e0167c1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maypin_2x2
+    sprite: {fileID: 21300000, guid: 3fb324140c7948cabfb0010506900591, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: maythe_2x2
+    sprite: {fileID: 21300000, guid: 8209a20a6b17496f824a7580c69110c8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: mayongkinh_2x2
+    sprite: {fileID: 21300000, guid: 424c4bafab8a4117842e98b3f6e76c3f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: mayday_2x2
+    sprite: {fileID: 21300000, guid: 707b5c7e45ae45b3aae2f9cf55d6c31a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: flashpin_1x2
+    sprite: {fileID: 21300000, guid: 861abbb2fc76447795eb191bd84a31bd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: flashtan_1x2
+    sprite: {fileID: 21300000, guid: 9514364975294179a6179376128dad80, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chandau_1x2
+    sprite: {fileID: 21300000, guid: b0b80f8116ef4c00b510f2da8052833e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuilocday_2x1
+    sprite: {fileID: 21300000, guid: 47d3b9ad1114446f898966eba61570bd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hoptheday_2x1
+    sprite: {fileID: 21300000, guid: 9ca9e7e2d02e4e998e2033f15bdd6beb, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

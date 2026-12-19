@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a2ecf933f659f1943a0b0ab5d6be56f9
+guid: cf04c03a7c814b4995f765e887592f7c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7181353815520588363
-    second: burgerthit_2x2_0
+      213: -8898396625464835108
+    second: nhieubanhquy_2x2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: burgerthit_2x2_0
+      name: nhieubanhquy_2x2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 221
-        height: 238
+        width: 455
+        height: 465
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b42308c2f3b49a360800000000000000
-      internalID: 7181353815520588363
+      spriteID: cd342a43a6b828480800000000000000
+      internalID: -8898396625464835108
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      burgerthit_2x2_0: 7181353815520588363
+      nhieubanhquy_2x2_0: -8898396625464835108
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

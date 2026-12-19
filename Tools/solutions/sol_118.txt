@@ -1,8 +1,16 @@
-level_118.json (brunch-b): THẮNG sau 7 bước (6 lần ghép), bot nhanh
-    ghép: kéo tuihat_2x2 lên batlon_3x2
-    ghép: kéo losuachua_2x2 lên batlonhat_3x2
-    ghép: kéo daongan_1x2 lên chuoi_1x2
-    ghép: kéo daongandung1lan_1x2 lên dauchuacat_1x1
-    ghép: kéo diachuoi_1x1 lên batlonsuachuavahat_3x2
-    ghép: kéo daudacat_1x1 lên batlonsuachuahatvachuoi_3x2
-    đặt batlonsuachuahatdauchuoi_3x2 vào Grid_1(0,0)
+level_118.json (brunch-b): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo dao_1x2 lên chuoi_1x2
+    ghép: kéo dao_1x2 lên dau_1x1
+    ghép: kéo yenmach_1x1 lên noi_2x2
+    ghép: kéo yenmachnau_1x1 lên to_2x2
+    ghép: kéo chuoilat_1x1 lên toyenmach_2x2
+    ghép: kéo sua_1x1 lên noi_2x2
+    ghép: kéo suaam_1x1 lên coc_1x2
+    ghép: kéo vietquat_1x1 lên toyenmachchuoi_2x2
+    ghép: kéo suachua_1x1 lên ly_1x2
+    ghép: kéo daucat_1x1 lên lysuachua_1x2
+    ghép: kéo matong_1x1 lên banhmi_2x1
+    đặt toyenmachdu_2x2 vào Grid_1(0,0)
+    đặt banhmimatong_2x1 vào Grid_2(0,0)
+    đặt cocsua_1x2 vào Grid_1(2,0)
+    đặt lyparfait_1x2 vào Grid_1(3,0)

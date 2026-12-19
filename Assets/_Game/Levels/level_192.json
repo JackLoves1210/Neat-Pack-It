@@ -4,334 +4,416 @@
     {
       "id": "Grid_1",
       "width": 3,
-      "height": 2,
+      "height": 4,
       "inactive": []
-    },
-    {
-      "id": "Grid_2",
-      "width": 3,
-      "height": 3,
-      "inactive": []
-    },
-    {
-      "id": "Grid_3",
-      "width": 2,
-      "height": 3,
-      "inactive": []
-    },
-    {
-      "id": "Grid_4",
-      "width": 2,
-      "height": 2,
-      "inactive": [
-        "0,0",
-        "1,0"
-      ]
     },
     {
       "id": "inventory",
-      "width": 7,
+      "width": 6,
       "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "bangdinh_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": []
-    },
-    {
-      "id": "bomhoi_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "chupflash_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": []
-    },
-    {
-      "id": "debi_1x1",
-      "width": 1,
-      "height": 1,
-      "cells": []
-    },
-    {
-      "id": "flashchualappin_1x2",
-      "width": 1,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "hopthenho_2x2",
+      "id": "thanmay_2x2",
       "width": 2,
       "height": 2,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "khanlau_2x2",
-      "width": 2,
-      "height": 2,
-      "cells": []
-    },
-    {
-      "id": "khung3chan_1x3",
+      "id": "flash_1x2",
       "width": 1,
-      "height": 3,
-      "cells": []
-    },
-    {
-      "id": "mayanh_2x2",
-      "width": 3,
       "height": 2,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "napongfilter_1x1",
+      "id": "chanmay_1x2",
       "width": 1,
-      "height": 1,
-      "cells": []
-    },
-    {
-      "id": "ongfilter_2x1",
-      "width": 2,
       "height": 2,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "phuibui_2x1",
+      "id": "tuiloc_2x1",
       "width": 2,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "pinaa_1x1",
-      "width": 1,
+      "id": "hopthe_2x1",
+      "width": 2,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "pinmayanh_1x1",
+      "id": "khanlau_1x1",
       "width": 1,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ongkinhbui_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "kinhlocbui_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "pinmay_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     },
     {
       "id": "thenho_1x1",
       "width": 1,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "flashdanappin_1x2",
+      "id": "dayeo_1x1",
       "width": 1,
-      "height": 2,
-      "cells": []
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "ongfilterdadaynap_2x1",
+      "id": "pinaa_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tansang_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "daubi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "ongkinhsach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "kinhlocsach_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "maypin_2x2",
       "width": 2,
       "height": 2,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "flashdachup_1x2",
+      "id": "maythe_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mayongkinh_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mayday_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "flashpin_1x2",
       "width": 1,
       "height": 2,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "hopthenhodong_2x1",
+      "id": "flashtan_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "chandau_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuilocday_2x1",
       "width": 2,
       "height": 1,
-      "cells": []
+      "cells": [],
+      "usableTimes": 0
     },
     {
-      "id": "khung3chandalapde_1x3",
-      "width": 1,
-      "height": 3,
-      "cells": []
-    },
-    {
-      "id": "mayanhdalapfilter_2x2",
-      "width": 3,
-      "height": 2,
-      "cells": []
+      "id": "hoptheday_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
     }
   ],
   "blocks": [
     {
-      "def": "bangdinh_1x1",
+      "def": "thanmay_2x2",
       "grid": "inventory",
-      "x": 3,
-      "y": 4
-    },
-    {
-      "def": "bomhoi_1x2",
-      "grid": "inventory",
-      "x": 4,
-      "y": 0
-    },
-    {
-      "def": "chupflash_1x1",
-      "grid": "inventory",
-      "x": 3,
-      "y": 1
-    },
-    {
-      "def": "debi_1x1",
-      "grid": "inventory",
-      "x": 3,
-      "y": 0
-    },
-    {
-      "def": "flashchualappin_1x2",
-      "grid": "inventory",
-      "x": 5,
-      "y": 1
-    },
-    {
-      "def": "hopthenho_2x2",
-      "grid": "inventory",
-      "x": 5,
+      "x": 0,
       "y": 3
     },
     {
-      "def": "khanlau_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 2
-    },
-    {
-      "def": "khung3chan_1x3",
-      "grid": "inventory",
-      "x": 6,
-      "y": 0
-    },
-    {
-      "def": "mayanh_2x2",
-      "grid": "inventory",
-      "x": 0,
-      "y": 0
-    },
-    {
-      "def": "napongfilter_1x1",
+      "def": "flash_1x2",
       "grid": "inventory",
       "x": 2,
-      "y": 4
+      "y": 3
     },
     {
-      "def": "ongfilter_2x1",
+      "def": "chanmay_1x2",
       "grid": "inventory",
-      "x": 2,
-      "y": 2
+      "x": 3,
+      "y": 3
     },
     {
-      "def": "phuibui_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 4
-    },
-    {
-      "def": "pinaa_1x1",
+      "def": "tuiloc_2x1",
       "grid": "inventory",
       "x": 4,
+      "y": 4
+    },
+    {
+      "def": "hopthe_2x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "def": "khanlau_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2,
+      "usableTimes": 2
+    },
+    {
+      "def": "ongkinhbui_1x1",
+      "grid": "inventory",
+      "x": 1,
       "y": 2
     },
     {
-      "def": "pinmayanh_1x1",
+      "def": "kinhlocbui_1x1",
       "grid": "inventory",
-      "x": 5,
-      "y": 0
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "pinmay_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
     },
     {
       "def": "thenho_1x1",
       "grid": "inventory",
       "x": 4,
-      "y": 3
+      "y": 2
+    },
+    {
+      "def": "thenho_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "dayeo_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "pinaa_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "tansang_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "daubi_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "napongfilter_1x1",
-        "ongfilter_2x1"
+        "khanlau_1x1",
+        "ongkinhbui_1x1"
       ],
       "outputs": [
-        "ongfilterdadaynap_2x1"
+        "ongkinhsach_1x1",
+        "khanlau_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "debi_1x1",
-        "khung3chan_1x3"
+        "khanlau_1x1",
+        "kinhlocbui_1x1"
       ],
       "outputs": [
-        "khung3chandalapde_1x3"
+        "kinhlocsach_1x1",
+        "khanlau_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "ongfilterdadaynap_2x1",
-        "mayanh_2x2"
+        "pinmay_1x1",
+        "thanmay_2x2"
       ],
       "outputs": [
-        "mayanhdalapfilter_2x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "pinaa_1x1",
-        "flashchualappin_1x2"
-      ],
-      "outputs": [
-        "flashdanappin_1x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "chupflash_1x1",
-        "flashdanappin_1x2"
-      ],
-      "outputs": [
-        "flashdachup_1x2"
+        "maypin_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
         "thenho_1x1",
-        "hopthenho_2x2"
+        "maypin_2x2"
       ],
       "outputs": [
-        "hopthenhodong_2x1"
+        "maythe_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "ongkinhsach_1x1",
+        "maythe_2x2"
+      ],
+      "outputs": [
+        "mayongkinh_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "dayeo_1x1",
+        "mayongkinh_2x2"
+      ],
+      "outputs": [
+        "mayday_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "pinaa_1x1",
+        "flash_1x2"
+      ],
+      "outputs": [
+        "flashpin_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tansang_1x1",
+        "flashpin_1x2"
+      ],
+      "outputs": [
+        "flashtan_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "daubi_1x1",
+        "chanmay_1x2"
+      ],
+      "outputs": [
+        "chandau_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "kinhlocsach_1x1",
+        "tuiloc_2x1"
+      ],
+      "outputs": [
+        "tuilocday_2x1"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "thenho_1x1",
+        "hopthe_2x1"
+      ],
+      "outputs": [
+        "hoptheday_2x1"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:debi_1x1>khung3chan_1x3",
-    "combine:napongfilter_1x1>ongfilter_2x1",
-    "combine:ongfilterdadaynap_2x1>mayanh_2x2",
-    "combine:pinaa_1x1>flashchualappin_1x2",
-    "combine:chupflash_1x1>flashdanappin_1x2",
-    "combine:thenho_1x1>hopthenho_2x2",
-    "place:mayanhdalapfilter_2x2@Grid_1:0,0",
-    "place:khanlau_2x2@Grid_2:0,1",
-    "place:khung3chandalapde_1x3@Grid_2:2,0",
-    "place:bomhoi_1x2@Grid_3:0,1",
-    "place:flashdachup_1x2@Grid_3:1,1",
-    "place:hopthenhodong_2x1@Grid_2:0,0",
-    "place:phuibui_2x1@Grid_3:0,0",
-    "place:bangdinh_1x1@Grid_4:0,1",
-    "place:pinmayanh_1x1@Grid_4:1,1"
+    "combine:khanlau_1x1>ongkinhbui_1x1",
+    "combine:khanlau_1x1>kinhlocbui_1x1",
+    "combine:kinhlocsach_1x1>tuiloc_2x1",
+    "combine:pinmay_1x1>thanmay_2x2",
+    "combine:thenho_1x1>maypin_2x2",
+    "combine:ongkinhsach_1x1>maythe_2x2",
+    "combine:thenho_1x1>hopthe_2x1",
+    "combine:dayeo_1x1>mayongkinh_2x2",
+    "combine:pinaa_1x1>flash_1x2",
+    "combine:tansang_1x1>flashpin_1x2",
+    "combine:daubi_1x1>chanmay_1x2",
+    "place:mayday_2x2@Grid_1:0,2",
+    "place:flashtan_1x2@Grid_1:2,2",
+    "place:chandau_1x2@Grid_1:0,0",
+    "place:tuilocday_2x1@Grid_1:1,1",
+    "place:hoptheday_2x1@Grid_1:1,0"
   ]
 }

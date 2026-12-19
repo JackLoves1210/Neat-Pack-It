@@ -1,9 +1,17 @@
-level_120.json (brunch-d): THẮNG sau 8 bước (3 lần ghép), bot nhanh
-    ghép: kéo lomut_1x1 lên diabanhquy_2x2
-    ghép: kéo daongan_1x2 lên phomai_2x1
-    ghép: kéo daongandung1lan_1x2 lên duiheomuoi_3x3
-    đặt salami_2x1 vào Grid_1(0,2)
-    đặt bathoaqua_1x1 vào Grid_1(2,2)
-    đặt batphomaidacat_1x1 vào Grid_1(3,2)
-    đặt diaphomaicomut_2x2 vào Grid_1(0,0)
-    đặt diaduiheodacat_2x2 vào Grid_1(2,0)
+level_120.json (brunch-d): THẮNG sau 16 bước (11 lần ghép), bot nhanh
+    ghép: kéo dao_1x2 lên duiheo_2x2
+    ghép: kéo thitlat_2x2 lên diatrong_2x2
+    ghép: kéo dao_1x2 lên salami_2x1
+    ghép: kéo dao_1x2 lên phomai_2x1
+    ghép: kéo oliu_1x1 lên diathit_2x2
+    ghép: kéo huongthao_1x1 lên diathitoliu_2x2
+    ghép: kéo matong_1x1 lên phomaicat_2x1
+    ghép: kéo phomaikem_1x1 lên banhquy_1x2
+    ghép: kéo mutsung_1x1 lên banhquykem_1x2
+    ghép: kéo nho_1x1 lên rotrong_1x2
+    ghép: kéo dau_1x1 lên ronho_1x2
+    đặt diathitdu_2x2 vào Grid_1(0,0)
+    đặt salamilat_2x1 vào Grid_1(2,1)
+    đặt phomaimatong_2x1 vào Grid_1(2,0)
+    đặt banhquymut_1x2 vào Grid_2(0,0)
+    đặt rotraicay_1x2 vào Grid_2(1,0)

@@ -1,12 +1,17 @@
-level_045.json (jobskit-a): THẮNG sau 11 bước (4 lần ghép), bot nhanh
-    ghép: kéo cucao_1x1 lên khaydungcuc_2x1
-    ghép: kéo keocatchi2_1x2 lên kimluonchi_2x2
-    ghép: kéo tamvai_2x2 lên khungtheu_3x3
-    ghép: kéo cuonchido2_1x1 lên khaychi_1x3
-    đặt keocatchi2_1x2 vào Grid_5(0,0)
-    đặt khaychidathemchido_1x3 vào Grid_1(0,0)
-    đặt khaydungcucdaycuc_2x1 vào Grid_3(0,0)
-    đặt khungtheudaganvai_3x3 vào Grid_2(0,0)
-    đặt thuocday2_1x1 vào Grid_4(0,0)
-    đặt thuocmaydo_1x2 vào Grid_6(0,0)
-    đặt kimluonchidacat_1x1 vào Grid_4(1,0)
+level_045.json (jobskit-a): THẮNG sau 16 bước (11 lần ghép), bot nhanh
+    ghép: kéo vainhan_2x2 lên banui_2x2
+    ghép: kéo vaiphang_2x2 lên khungtheu_2x2
+    ghép: kéo khannhan_2x1 lên banui_2x2
+    ghép: kéo chihong_1x1 lên kim_1x1
+    ghép: kéo kimchi_1x1 lên khungvai_2x2
+    ghép: kéo ren_1x1 lên khanphang_2x1
+    ghép: kéo ghim_1x1 lên goikim_1x1
+    ghép: kéo kimbang_1x1 lên goighim_1x1
+    ghép: kéo cucdo_1x1 lên hopcuc_2x1
+    ghép: kéo cucxanh_1x1 lên hopcucdo_2x1
+    ghép: kéo cuonlen_1x1 lên quedan_1x2
+    đặt khanren_2x1 vào Grid_1(0,1)
+    đặt khungtheuhoa_2x2 vào Grid_1(2,0)
+    đặt hopcucday_2x1 vào Grid_1(0,0)
+    đặt quedanlen_1x2 vào Grid_2(0,1)
+    đặt goikimday_1x1 vào Grid_2(0,0)

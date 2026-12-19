@@ -1,12 +1,16 @@
-level_046.json (jobskit-b): THẮNG sau 11 bước (3 lần ghép), bot nhanh
-    ghép: kéo keptuicaphe_1x1 lên tuihatcaphemo_2x2
-    ghép: kéo napcoccaphe_1x1 lên coccapherong_1x2
-    ghép: kéo naplohatcaphe_2x1 lên lohatcaphe_2x2
-    đặt tachcaphe_2x1 vào Grid_1(0,3)
-    đặt chaisyrup_1x4 vào Grid_1(2,0)
-    đặt cadanhsua_2x2 vào Grid_1(0,1)
-    đặt coccapheday_1x2 vào Grid_2(0,2)
-    đặt dungcunen_1x2 vào Grid_2(0,0)
-    đặt lohatcaphedong_2x2 vào Grid_2(1,2)
-    đặt tuicaphedong_2x2 vào Grid_2(1,0)
-    đặt tayphacaphe_2x1 vào Grid_1(0,0)
+level_046.json (jobskit-b): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo hatcaphe_1x1 lên mayxay_2x2
+    ghép: kéo botcaphe_1x1 lên taypha_1x2
+    ghép: kéo hatcaphe_1x1 lên mayxay_2x2
+    ghép: kéo dungcunen_1x1 lên tayphabot_1x2
+    ghép: kéo giayloc_1x1 lên pheuloc_2x2
+    ghép: kéo botcaphe_1x1 lên pheulocgiay_2x2
+    ghép: kéo amnuoc_1x2 lên pheulocbot_2x2
+    ghép: kéo suatuoi_1x1 lên cadanhsua_1x2
+    ghép: kéo da_1x1 lên cocnhua_1x2
+    ghép: kéo siro_1x1 lên cocda_1x2
+    ghép: kéo nap_1x1 lên cocdasiro_1x2
+    đặt binhcaphe_2x2 vào Grid_1(0,0)
+    đặt tayphanen_1x2 vào Grid_1(2,0)
+    đặt casua_1x2 vào Grid_2(0,0)
+    đặt cocdanap_1x2 vào Grid_2(1,0)

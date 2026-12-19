@@ -17,82 +17,96 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 3c40f58883195d5479da7390ab35b89d, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: 7db3d98a8a38f034ab5ee52ef1f4c422, type: 3}
+  container: {fileID: 21300000, guid: 10a1e5e32dcd46b5b0cdf0188cfb3e02, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0, y: 3.1}
-  containerWidth: 6.4359417
+  containerCenter: {x: 0, y: 2.3}
+  containerWidth: 7.897958
   containerFrontOffset: {x: 0, y: 0}
   overlays:
-  - sprite: {fileID: 21300000, guid: 6d4ac0c8102e7d04a8da2dc391c62900, type: 3}
-    center: {x: 2.34, y: 5.6585503}
+  - sprite: {fileID: 21300000, guid: c764e237bdbb4706a419ef08b05325f5, type: 3}
+    center: {x: -3.2699997, y: -5.874999}
     sortingOrder: -45
     scale: 1
     scaleY: 0
     ghostAlpha: 0
     revealOnWin: 0
-  cellSize: 1
+  - sprite: {fileID: 21300000, guid: 644822bac56d4eb286517d4f2d0d8a06, type: 3}
+    center: {x: 3.2699997, y: -6.1020823}
+    sortingOrder: -45
+    scale: 1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1.05
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -2.3324637, y: 4.6185503}
+    center: {x: -1.1967291, y: 1.4052917}
   - gridId: Grid_2
-    center: {x: -0.0075362315, y: 4.6185503}
-  - gridId: Grid_3
-    center: {x: 2.34, y: 4.6185503}
-  - gridId: Grid_4
-    center: {x: -1.8501449, y: 1.509855}
-  - gridId: Grid_5
-    center: {x: 0.49362317, y: 1.509855}
-  - gridId: Grid_6
-    center: {x: 2.347536, y: 1.509855}
+    center: {x: 2.3730206, y: 1.4052917}
   - gridId: inventory
-    center: {x: 0, y: -3.7}
+    center: {x: 0, y: -4.8}
   blocks:
-  - defId: albumtranhmo_4x2
-    sprite: {fileID: 21300000, guid: 27ee8807d614ad549a87d3a6b6daf40c, type: 3}
-  - defId: bayphamau_2x1
-    sprite: {fileID: 21300000, guid: 20fa52217d72415448d4d00de35f2a70, type: 3}
-  - defId: cocphamau_1x2
-    sprite: {fileID: 21300000, guid: 3ee836343ac27ea4397316e888295006, type: 3}
-  - defId: codet_1x3
-    sprite: {fileID: 21300000, guid: e3dce79bb0659894f894f0b86f3a8783, type: 3}
-  - defId: conhon_1x2
-    sprite: {fileID: 21300000, guid: 821da4cee5f39184b8bdaa54f0ed86f3, type: 3}
-  - defId: khaydungmau_3x1
-    sprite: {fileID: 21300000, guid: 8c7f08c01bdafc44fa77ffffff2cf42a, type: 3}
-  - defId: lomauxanh_1x1
-    sprite: {fileID: 21300000, guid: 02ddcf2a94acba24dac0dde34f3f1e0a, type: 3}
-  - defId: tranhsketch_2x2
-    sprite: {fileID: 21300000, guid: 648db12bdf5306143845e7ae4aaab292, type: 3}
-  - defId: tuypmauden_2x1
-    sprite: {fileID: 21300000, guid: 8e90bd925a0d3424c83d41f7a34b3b94, type: 3}
-  - defId: tuypmautrang_2x1
-    sprite: {fileID: 21300000, guid: 6238a377dd5aa5442bc5c09e0470a9f8, type: 3}
-  - defId: khaymau_2x2
-    sprite: {fileID: 21300000, guid: ff13469b8ecef5a4284c46354b66744e, type: 3}
-  - defId: albumtranhdong_2x2
-    sprite: {fileID: 21300000, guid: e8d2bef83b23e754e8603a14c2ffb984, type: 3}
-  - defId: khaydungmaufull_3x1
-    sprite: {fileID: 21300000, guid: 53ab48e0a77d8aa4e94e35a760bbf560, type: 3}
-  - defId: khaymaucomau_2x2
-    sprite: {fileID: 21300000, guid: 6164527a721c1bb4885c16020f715423, type: 3}
-  - defId: tranhdatomau_2x2
-    sprite: {fileID: 21300000, guid: f6e327922eac87340b278fe4da70270e, type: 3}
+  - defId: bangpha_2x2
+    sprite: {fileID: 21300000, guid: 6aa978032bbb45c89d17595971d7a800, type: 3}
+  - defId: giayve_2x2
+    sprite: {fileID: 21300000, guid: 4da482832f154d63bb86e8e2f045d3bf, type: 3}
+  - defId: khungtranh_2x2
+    sprite: {fileID: 21300000, guid: f0937e3ec34b42788831e03842eeafe8, type: 3}
+  - defId: cocnuoc_1x2
+    sprite: {fileID: 21300000, guid: b7a403ce444d46a4afec1b3f008c2673, type: 3}
+  - defId: coto_1x2
+    sprite: {fileID: 21300000, guid: 850e702e851f4089872446a121d40282, type: 3}
+  - defId: conho_1x2
+    sprite: {fileID: 21300000, guid: e4a13f9c8fbc411f87ed1051347feca2, type: 3}
+  - defId: ongcamco_1x2
+    sprite: {fileID: 21300000, guid: 829988fcd76c4366b94c95faecc0978d, type: 3}
+  - defId: ongbut_1x2
+    sprite: {fileID: 21300000, guid: 5680998f8d014524bb7280c9783b85ce, type: 3}
+  - defId: tuypvang_1x1
+    sprite: {fileID: 21300000, guid: 256b8e6c3a9549f3b41bc3adaa668901, type: 3}
+  - defId: tuypxanh_1x1
+    sprite: {fileID: 21300000, guid: 400fd7f5fdcb4161b914f2f65ff06216, type: 3}
+  - defId: butchi_1x1
+    sprite: {fileID: 21300000, guid: cf01e584627c4e7e9f1663f67c763771, type: 3}
+  - defId: butmau_1x1
+    sprite: {fileID: 21300000, guid: 988ae5a5a75248a392489f0733d462c2, type: 3}
+  - defId: tay_1x1
+    sprite: {fileID: 21300000, guid: e70cfa47040a4680b6b9dc0d1357533e, type: 3}
+  - defId: bangvang_2x2
+    sprite: {fileID: 21300000, guid: 040cd6d03b3e46839d9b988467782091, type: 3}
+  - defId: bangxanhla_2x2
+    sprite: {fileID: 21300000, guid: 1dc3d692afa14e79888aa14375c8db82, type: 3}
+  - defId: bangban_2x2
+    sprite: {fileID: 21300000, guid: 1abcf93b9830471baca0c278b73b45dd, type: 3}
+  - defId: cotosach_1x2
+    sprite: {fileID: 21300000, guid: 762f2a97d9064441a1672772a539a1b1, type: 3}
+  - defId: conhosach_1x2
+    sprite: {fileID: 21300000, guid: 274f000b8811405589057c25f64ed464, type: 3}
+  - defId: ongco1_1x2
+    sprite: {fileID: 21300000, guid: 4e8062d66aeb4a64b717d7f4fbd0ff7f, type: 3}
+  - defId: ongco2_1x2
+    sprite: {fileID: 21300000, guid: 0c14e66b450f41b1a732302ebebfcd5a, type: 3}
+  - defId: tranhphac_2x2
+    sprite: {fileID: 21300000, guid: 4f5721a92f934423b2fec8700c35069d, type: 3}
+  - defId: tranhmau_2x2
+    sprite: {fileID: 21300000, guid: d2f53058bb2246ef9e8eb8f29c1a62db, type: 3}
+  - defId: tranhkhung_2x2
+    sprite: {fileID: 21300000, guid: ed02e15d55d9408fb21d4ce03fef48b8, type: 3}
+  - defId: ongbutmau_1x2
+    sprite: {fileID: 21300000, guid: 8fe01bff3eea4d56b95f71a4cf339993, type: 3}
+  - defId: ongbutday_1x2
+    sprite: {fileID: 21300000, guid: a723e49e880b43c3b78fc31f5f1ba597, type: 3}
   winPhoto: {fileID: 0}
   winDecor:
-  - {fileID: 21300000, guid: 3f11cd9a46423e04db356604c263ef90, type: 3}
-  - {fileID: 21300000, guid: c60c8417d66339c4cae18d8425eccff4, type: 3}
-  - {fileID: 21300000, guid: ee52bbf957062084e88eb65e028b37e4, type: 3}
-  - {fileID: 21300000, guid: 05448ecbfc3af2445bfd363207082366, type: 3}
   - {fileID: 21300000, guid: 4ba965002f35ff14088ffa1f22eb5a9f, type: 3}
   - {fileID: 21300000, guid: f186a8f8e913dbf48917794a49e168e2, type: 3}
   - {fileID: 21300000, guid: 916d4bc861671b349a267347c53bd307, type: 3}
   - {fileID: 21300000, guid: c8d100bfeae337e4eb11199ee88a7644, type: 3}
   - {fileID: 21300000, guid: 42785469bcc1a3344aa5971adc213443, type: 3}
-  - {fileID: 21300000, guid: bcefe508b21115f47979890f60c08e87, type: 3}
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
-  slotSprite: {fileID: 0}
+  slotSprite: {fileID: 21300000, guid: cfea85165b1143f8babaff5325812877, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

@@ -3,70 +3,195 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 4,
+      "width": 3,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 2,
       "height": 2,
       "inactive": []
     },
     {
       "id": "inventory",
-      "width": 5,
+      "width": 6,
       "height": 5,
       "inactive": []
     }
   ],
   "defs": [
     {
-      "id": "tuiucgacatvuong_2x2",
+      "id": "noichien_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "keothucpham_2x1",
+      "id": "hopnugget_2x2",
+      "width": 2,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaygasong_2x1",
       "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tobotuot_2x2",
+      "id": "tuikhoai_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaycham_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocgiay_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "trung_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "botchienxu_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khoaicat_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "muoi_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "tuongca_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "mayo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "da_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nuocchanh_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaygatrung_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "khaygabot_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "nuggetchin_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "hopnuggetday_2x2",
       "width": 2,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "chaodausoi01_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "khoaichien_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "banhcheeseburger_2x2",
-      "width": 2,
+      "id": "tuikhoaichien_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieumienggacatmiengvuong_2x2",
-      "width": 2,
+      "id": "tuikhoaimuoi_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "nhieumiengucgatambot_2x2",
-      "width": 2,
+      "id": "khaycham1_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "hopdungganugget_2x2",
-      "width": 2,
+      "id": "khaycham2_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocda_1x2",
+      "width": 1,
+      "height": 2,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocnuocchanh_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
@@ -74,74 +199,221 @@
   ],
   "blocks": [
     {
-      "def": "tuiucgacatvuong_2x2",
+      "def": "noichien_2x2",
       "grid": "inventory",
-      "x": 3,
+      "x": 0,
+      "y": 3,
+      "usableTimes": 2,
+      "locked": true
+    },
+    {
+      "def": "hopnugget_2x2",
+      "grid": "inventory",
+      "x": 2,
       "y": 3
     },
     {
-      "def": "keothucpham_2x1",
+      "def": "khaygasong_2x1",
       "grid": "inventory",
-      "x": 2,
-      "y": 0
+      "x": 4,
+      "y": 4
     },
     {
-      "def": "tobotuot_2x2",
+      "def": "tuikhoai_1x2",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "khaycham_1x2",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "cocgiay_1x2",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "def": "trung_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "botchienxu_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "khoaicat_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "muoi_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "def": "tuongca_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "def": "mayo_1x1",
       "grid": "inventory",
       "x": 3,
       "y": 1
     },
     {
-      "def": "chaodausoi01_3x3",
+      "def": "da_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 2,
-      "locked": true
+      "x": 4,
+      "y": 1
     },
     {
-      "def": "banhcheeseburger_2x2",
+      "def": "nuocchanh_1x1",
       "grid": "inventory",
-      "x": 0,
-      "y": 0
+      "x": 5,
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "keothucpham_2x1",
-        "tuiucgacatvuong_2x2"
+        "trung_1x1",
+        "khaygasong_2x1"
       ],
       "outputs": [
-        "nhieumienggacatmiengvuong_2x2"
+        "khaygatrung_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "nhieumienggacatmiengvuong_2x2",
-        "tobotuot_2x2"
+        "botchienxu_1x1",
+        "khaygatrung_2x1"
       ],
       "outputs": [
-        "nhieumiengucgatambot_2x2"
+        "khaygabot_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "nhieumiengucgatambot_2x2",
-        "chaodausoi01_3x3"
+        "khaygabot_2x1",
+        "noichien_2x2"
       ],
       "outputs": [
-        "hopdungganugget_2x2"
+        "nuggetchin_2x1",
+        "noichien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nuggetchin_2x1",
+        "hopnugget_2x2"
+      ],
+      "outputs": [
+        "hopnuggetday_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoaicat_1x1",
+        "noichien_2x2"
+      ],
+      "outputs": [
+        "khoaichien_1x1",
+        "noichien_2x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "khoaichien_1x1",
+        "tuikhoai_1x2"
+      ],
+      "outputs": [
+        "tuikhoaichien_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "muoi_1x1",
+        "tuikhoaichien_1x2"
+      ],
+      "outputs": [
+        "tuikhoaimuoi_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "tuongca_1x1",
+        "khaycham_1x2"
+      ],
+      "outputs": [
+        "khaycham1_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "mayo_1x1",
+        "khaycham1_1x2"
+      ],
+      "outputs": [
+        "khaycham2_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "da_1x1",
+        "cocgiay_1x2"
+      ],
+      "outputs": [
+        "cocda_1x2"
+      ],
+      "isBidirectional": false
+    },
+    {
+      "inputs": [
+        "nuocchanh_1x1",
+        "cocda_1x2"
+      ],
+      "outputs": [
+        "cocnuocchanh_1x2"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:keothucpham_2x1>tuiucgacatvuong_2x2",
-    "combine:nhieumienggacatmiengvuong_2x2>tobotuot_2x2",
-    "combine:nhieumiengucgatambot_2x2>chaodausoi01_3x3",
-    "place:hopdungganugget_2x2@Grid_1:0,0",
-    "place:banhcheeseburger_2x2@Grid_1:2,0"
+    "combine:trung_1x1>khaygasong_2x1",
+    "combine:botchienxu_1x1>khaygatrung_2x1",
+    "combine:khaygabot_2x1>noichien_2x2",
+    "combine:nuggetchin_2x1>hopnugget_2x2",
+    "combine:khoaicat_1x1>noichien_2x2",
+    "combine:khoaichien_1x1>tuikhoai_1x2",
+    "combine:muoi_1x1>tuikhoaichien_1x2",
+    "combine:tuongca_1x1>khaycham_1x2",
+    "combine:mayo_1x1>khaycham1_1x2",
+    "combine:da_1x1>cocgiay_1x2",
+    "combine:nuocchanh_1x1>cocda_1x2",
+    "place:hopnuggetday_2x2@Grid_1:0,0",
+    "place:tuikhoaimuoi_1x2@Grid_1:2,0",
+    "place:khaycham2_1x2@Grid_2:0,0",
+    "place:cocnuocchanh_1x2@Grid_2:1,0"
   ]
 }

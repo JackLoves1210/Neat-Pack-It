@@ -17,59 +17,96 @@ MonoBehaviour:
   gameplayLift: 0
   background: {fileID: 21300000, guid: 2eaee29888692ee4a8b6909c5f1f10c3, type: 3}
   backgroundBottom: {fileID: 0}
-  container: {fileID: 21300000, guid: b4902ec0640bf464483ae2d119b51b30, type: 3}
+  container: {fileID: 21300000, guid: d55a3021d36a47d2bc037ba2ba490439, type: 3}
   containerFront: {fileID: 0}
-  containerCenter: {x: 0.05, y: 2.15}
-  containerWidth: 18.412798
+  containerCenter: {x: 0, y: 2.4}
+  containerWidth: 5.9409995
   containerFrontOffset: {x: 0, y: 0}
-  overlays: []
-  cellSize: 1.5
+  overlays:
+  - sprite: {fileID: 21300000, guid: ce01b88d535a46c4b48e011e70d5b51d, type: 3}
+    center: {x: -3.2066665, y: 0.58000016}
+    sortingOrder: -45
+    scale: 1.1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  - sprite: {fileID: 21300000, guid: b9a437e735ab4348a0d17b73c0866d80, type: 3}
+    center: {x: 3.2066665, y: 0.53666687}
+    sortingOrder: -45
+    scale: 1.1
+    scaleY: 0
+    ghostAlpha: 0
+    revealOnWin: 0
+  cellSize: 1
   cellGap: 0.04
   grids:
   - gridId: Grid_1
-    center: {x: -1.7, y: 5.4500003}
+    center: {x: -0.0021666666, y: 1.2408335}
   - gridId: Grid_2
-    center: {x: -1.7, y: 1.2}
-  - gridId: Grid_3
-    center: {x: 2.4, y: 1.2}
-  - gridId: Grid_4
-    center: {x: 2.4, y: 5.4500003}
+    center: {x: -0.0021666666, y: 3.6631665}
   - gridId: inventory
-    center: {x: -0.05, y: -4.3}
+    center: {x: 0, y: -4.8}
   blocks:
-  - defId: bangdinh_1x1
-    sprite: {fileID: 21300000, guid: c82da112451efea4aa97d37ad324a812, type: 3}
-  - defId: caybua_2x2
-    sprite: {fileID: 21300000, guid: 4b29a2c1e60930c49b3d2a9830a971ca, type: 3}
-  - defId: caykim_1x2
-    sprite: {fileID: 21300000, guid: 81765e7d3c8808a4e9923422e469bfdc, type: 3}
-  - defId: colenho_1x2
-    sprite: {fileID: 21300000, guid: b81d66a18e809bc4d8c3e6b06433c8cd, type: 3}
-  - defId: cole_2x2
-    sprite: {fileID: 21300000, guid: e4ba56c2b02c254428378047c2693363, type: 3}
-  - defId: dongbulong_1x1
-    sprite: {fileID: 21300000, guid: 1d9fc207b71a07745bb681a8f4f722b5, type: 3}
-  - defId: khaychuabulong_2x2
-    sprite: {fileID: 21300000, guid: 291e02c370b2e4f4f904ce778674c5e2, type: 3}
-  - defId: khoandien_2x2
-    sprite: {fileID: 21300000, guid: 0ab910eeb76d73640a270f8e362282a7, type: 3}
-  - defId: pinkkhoandien_2x1
-    sprite: {fileID: 21300000, guid: bddac05bf69887048b24a87fc9401d6f, type: 3}
-  - defId: tuavitdet_2x1
-    sprite: {fileID: 21300000, guid: 0f9a665de32f26842856bf9bc8be52c3, type: 3}
-  - defId: tuavitnhon_2x1
-    sprite: {fileID: 21300000, guid: 02ddbffe37e99f24ba9e8f7ca73845fe, type: 3}
-  - defId: coledoi_2x2
-    sprite: {fileID: 21300000, guid: 796de04ca888f2b4db5455a98add2342, type: 3}
-  - defId: khaychuabulongdafull_2x2
-    sprite: {fileID: 21300000, guid: 79f7452ad87836c4eb3e0f975902b028, type: 3}
-  - defId: khoandiendalappin_2x2
-    sprite: {fileID: 21300000, guid: 49cedbc349124474f9dd075983005c04, type: 3}
+  - defId: maykhoan_2x2
+    sprite: {fileID: 21300000, guid: 530d28d89f0f421a8d1e9cfc8babee25, type: 3}
+  - defId: tuicuon_2x2
+    sprite: {fileID: 21300000, guid: 6be7fc8dce694df7894221493a42df94, type: 3}
+  - defId: coleban_2x1
+    sprite: {fileID: 21300000, guid: 2bc735ab615d4eeeaea5cfac026975c0, type: 3}
+  - defId: hopbugi_2x1
+    sprite: {fileID: 21300000, guid: 989d7898f3b24117bd4217c730aa67ea, type: 3}
+  - defId: khay_2x1
+    sprite: {fileID: 21300000, guid: 369c08202c954c048a24f93500c2818c, type: 3}
+  - defId: cantuavit_1x2
+    sprite: {fileID: 21300000, guid: b303f96a3214458f8b885eb52d79b9d2, type: 3}
+  - defId: gie_1x1
+    sprite: {fileID: 21300000, guid: 1ecab0e4d505480c84ad587c5779ef95, type: 3}
+  - defId: bugiban_1x1
+    sprite: {fileID: 21300000, guid: e46faa90b4e44ef1b8d6e3fdbf215b44, type: 3}
+  - defId: pin_1x1
+    sprite: {fileID: 21300000, guid: 2f7e1e48c5c54c0b9d14f1f2bc233e03, type: 3}
+  - defId: mukhoan_1x1
+    sprite: {fileID: 21300000, guid: 8a72219e9a9f41be8cf71d66e48869c5, type: 3}
+  - defId: bulong_1x1
+    sprite: {fileID: 21300000, guid: 24ac473c9fbd49c69ec184f6d3a158de, type: 3}
+  - defId: daioc_1x1
+    sprite: {fileID: 21300000, guid: 94f982387a784cc9911d98c17efa61c5, type: 3}
+  - defId: vongdem_1x1
+    sprite: {fileID: 21300000, guid: 85219a8843514fba869bf997ee5b42d2, type: 3}
+  - defId: dauvit_1x1
+    sprite: {fileID: 21300000, guid: 390d54cd2efa4685b1242039b709fe10, type: 3}
+  - defId: colesach_2x1
+    sprite: {fileID: 21300000, guid: 75a04881da4b493a98254ab39572f68c, type: 3}
+  - defId: bugisach_1x1
+    sprite: {fileID: 21300000, guid: fa8535ce9504422bb47f0b72210ad4b7, type: 3}
+  - defId: hopbugiday_2x1
+    sprite: {fileID: 21300000, guid: f149603203784a60807af6f698ff9f9a, type: 3}
+  - defId: khoanpin_2x2
+    sprite: {fileID: 21300000, guid: f2e036f1294c49daa1e4ecca59b377dd, type: 3}
+  - defId: khoanmui_2x2
+    sprite: {fileID: 21300000, guid: 9e7e1d7cf53e49ce87e3cdcd8e73c4d7, type: 3}
+  - defId: khaybulong_2x1
+    sprite: {fileID: 21300000, guid: 73a335ecd4fb4287a912345bc5307c77, type: 3}
+  - defId: khaydaioc_2x1
+    sprite: {fileID: 21300000, guid: 26ce33a4444946dfb2ca9015e421a459, type: 3}
+  - defId: khayday_2x1
+    sprite: {fileID: 21300000, guid: 62a4ba1f40b348958f48da3663aaa21d, type: 3}
+  - defId: tuavit_1x2
+    sprite: {fileID: 21300000, guid: 4ff545acf7c542448201005e86491cd7, type: 3}
+  - defId: tuicole_2x2
+    sprite: {fileID: 21300000, guid: 4dc85fc84db748d9ad80235114a51290, type: 3}
+  - defId: tuicuonday_2x2
+    sprite: {fileID: 21300000, guid: eeb927e1971b477fafabcf4b6ca9576d, type: 3}
   winPhoto: {fileID: 0}
-  winDecor: []
+  winDecor:
+  - {fileID: 21300000, guid: 89c5b2f6a9d042aeb8ca5430a73e4713, type: 3}
+  - {fileID: 21300000, guid: e218e5555bd0481182c3d64c3c3582a7, type: 3}
+  - {fileID: 21300000, guid: 6f51c8c2b90041698ec09b6c69b7fb03, type: 3}
+  - {fileID: 21300000, guid: b4b9add43719435e825e60d174373f20, type: 3}
+  - {fileID: 21300000, guid: f9d8c7e37a6642278bcf553e4631dfdf, type: 3}
   winDecorFixed: []
   frameWinDecor: 0
   winDecorScale: 1
   slotSprite: {fileID: 21300000, guid: da252b0193232a945ad993ab3dfef15b, type: 3}
   tagBadge: {fileID: 0}
-  blockScale: 1
+  blockScale: 1.07

@@ -216,3 +216,28 @@ Mỗi dòng = một lần chạy `bash Tools/playtest.sh`. Trước khi chạy l
 | 2026-12-18 23:56 | 48bae0c7 | 0 | L111=win | 0/0 | Tools/out/playtest_20261218_2356_*.png | L100 decor to hon |
 | 2026-12-19 00:13 | 48bae0c7 | 0 | L112=win | 0/0 | Tools/out/playtest_20261219_0013_*.png | L098 Summer Picnic art moi |
 | 2026-12-19 00:18 | 48bae0c7 | 0 | L112=win | 0/0 | Tools/out/playtest_20261219_0018_*.png | L098 doi decor vao trong |
+| 2026-12-19 11:11 | 344a24a0 | 0 | L113=win L114=win L115=win L116=win | 0/0 | Tools/out/playtest_20261219_1111_*.png | Ch20 L113-116 art moi |
+| 2026-12-19 11:19 | 344a24a0 | 0 | L113=win L115=win L116=win | 0/0 | Tools/out/playtest_20261219_1119_*.png | Ch20 sua luoi 115, decor 113/116 |
+| 2026-12-19 11:26 | 344a24a0 | 0 | L113=win L115=win L116=win | 0/0 | Tools/out/playtest_20261219_1126_*.png | Ch20 decor vao trong |
+| 2026-12-19 11:51 | 344a24a0 | 0 | L117=win | 0/0 | Tools/out/playtest_20261219_1151_*.png | L045 Sewing box art moi |
+| 2026-12-19 11:56 | 344a24a0 | 0 | L117=win | 0/0 | Tools/out/playtest_20261219_1156_*.png | L045 decor goc duoi |
+| 2026-12-19 12:01 | 344a24a0 | 0 | L117=win | 0/0 | Tools/out/playtest_20261219_1201_*.png | L045 decor vao trong |
+| 2026-12-19 12:06 | 344a24a0 | 0 | L117=win | 0/0 | Tools/out/playtest_20261219_1206_*.png | L045 decor len |
+| 2026-12-19 12:12 | 344a24a0 | 0 | L118=win | 0/0 | Tools/out/playtest_20261219_1212_*.png | L192 Photographer Bag art moi |
+| 2026-12-19 12:39 | 344a24a0 | 0 | L119=win | 0/0 | Tools/out/playtest_20261219_1239_*.png | L119 Simple Breakfast art moi |
+| 2026-12-19 12:44 | 344a24a0 | 0 | L119=win | 0/0 | Tools/out/playtest_20261219_1244_*.png | L119 decor goc duoi |
+| 2026-12-19 13:05 | 344a24a0 | 0 | L120=win | 0/0 | Tools/out/playtest_20261219_1305_*.png | L120 ColdCut art moi |
+| 2026-12-19 13:33 | 344a24a0 | 0 | L120=win L121=win | 0/0 | Tools/out/playtest_20261219_1333_*.png | L120 cellSize 0.76 + L118 Oatmeal art moi |
+| 2026-12-19 13:39 | 344a24a0 | 0 | L120=win | 0/0 | Tools/out/playtest_20261219_1339_*.png | L120 cellSize 0.64 |
+| 2026-12-19 13:45 | 344a24a0 | 0 | L120=win | 0/0 | Tools/out/playtest_20261219_1345_*.png | L120 frame 4096 import |
+| 2026-12-19 13:53 | 344a24a0 | 0 | L122=win L123=win | 0/0 | Tools/out/playtest_20261219_1353_*.png | L082 L081 art moi |
+| 2026-12-19 13:58 | 344a24a0 | 0 | L122=win | 0/0 | Tools/out/playtest_20261219_1358_*.png | L082 decor goc duoi |
+| 2026-12-19 14:14 | 344a24a0 | 0 | L124=win | 0/0 | Tools/out/playtest_20261219_1414_*.png | L083 art moi |
+| 2026-12-19 14:20 | 344a24a0 | 0 | L124=win | 0/0 | Tools/out/playtest_20261219_1420_*.png | L083 decor goc duoi |
+| 2026-12-19 14:25 | 344a24a0 | 0 | L124=win | 0/0 | Tools/out/playtest_20261219_1425_*.png | L083 decor nang len |
+| 2026-12-19 14:33 | 344a24a0 | 0 | L125=win L126=win | 0/0 | Tools/out/playtest_20261219_1433_*.png | L133 L134 art moi |
+| 2026-12-19 14:49 | 344a24a0 | 0 | L127=win | 0/0 | Tools/out/playtest_20261219_1449_*.png | L136 art moi |
+| 2026-12-19 14:56 | 344a24a0 | 0 | L128=win | 0/0 | Tools/out/playtest_20261219_1456_*.png | L135 art moi |
+| 2026-12-19 15:04 | 344a24a0 | 0 | L129=win | 0/0 | Tools/out/playtest_20261219_1504_*.png | L078 art moi |
+| 2026-12-19 15:10 | 344a24a0 | 0 | L130=win | 0/0 | Tools/out/playtest_20261219_1510_*.png | L079 art moi |
+| 2026-12-19 15:16 | 344a24a0 | 0 | L128=win | 0/0 | Tools/out/playtest_20261219_1516_*.png | L135 cat lai 4 hinh |

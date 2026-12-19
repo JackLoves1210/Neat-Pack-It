@@ -1,14 +1,16 @@
-level_048.json (jobskit-d): THẮNG sau 13 bước (4 lần ghép), bot nhanh
-    ghép: kéo lomauxanh_1x1 lên khaydungmau_3x1
-    ghép: kéo khaydungmaufull_3x1 lên khaymau_2x2
-    ghép: kéo khaymaucomau_2x2 lên tranhsketch_2x2
-    ghép: kéo tranhdatomau_2x2 lên albumtranhmo_4x2
-    đặt albumtranhdong_2x2 vào Grid_2(0,1)
-    đặt bayphamau_2x1 vào Grid_2(2,1)
-    đặt cocphamau_1x2 vào Grid_3(0,0)
-    đặt codet_1x3 vào Grid_1(0,0)
-    đặt conhon_1x2 vào Grid_6(0,0)
-    đặt khaydungmaufull_3x1 vào Grid_2(0,0)
-    đặt tuypmauden_2x1 vào Grid_4(0,1)
-    đặt tuypmautrang_2x1 vào Grid_4(0,0)
-    đặt khaymaucomau_2x2 vào Grid_5(0,0)
+level_048.json (jobskit-d): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo coto_1x2 lên cocnuoc_1x2
+    ghép: kéo cotosach_1x2 lên ongcamco_1x2
+    ghép: kéo conho_1x2 lên cocnuoc_1x2
+    ghép: kéo conhosach_1x2 lên ongco1_1x2
+    ghép: kéo tuypvang_1x1 lên bangpha_2x2
+    ghép: kéo tuypxanh_1x1 lên bangvang_2x2
+    ghép: kéo butchi_1x1 lên giayve_2x2
+    ghép: kéo bangxanhla_2x2 lên tranhphac_2x2
+    ghép: kéo tranhmau_2x2 lên khungtranh_2x2
+    ghép: kéo butmau_1x1 lên ongbut_1x2
+    ghép: kéo tay_1x1 lên ongbutmau_1x2
+    đặt bangban_2x2 vào Grid_1(0,0)
+    đặt tranhkhung_2x2 vào Grid_1(2,0)
+    đặt ongco2_1x2 vào Grid_2(0,0)
+    đặt ongbutday_1x2 vào Grid_2(1,0)

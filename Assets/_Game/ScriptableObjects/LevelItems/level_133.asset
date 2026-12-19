@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_133
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -57,6 +57,131 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: hopdungganugget_2x2
     sprite: {fileID: 21300000, guid: 5da4ab5535602ac4ea98d9cdfc626a8b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: noichien_2x2
+    sprite: {fileID: 21300000, guid: d1974c2a8c6f49b7ae98814f67c2cba5, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopnugget_2x2
+    sprite: {fileID: 21300000, guid: be7d3d8219144dab89c3246912230559, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaygasong_2x1
+    sprite: {fileID: 21300000, guid: f84aba5390fa48d5a2b49fa916bd8d9d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuikhoai_1x2
+    sprite: {fileID: 21300000, guid: 03c5f85a1a5141ef984e066ddf72da44, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycham_1x2
+    sprite: {fileID: 21300000, guid: 2c4f9a2209cc43239217328d071ae02a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocgiay_1x2
+    sprite: {fileID: 21300000, guid: b126d1e13c414a059f44384ee8213315, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: trung_1x1
+    sprite: {fileID: 21300000, guid: 9af76462e7d24bf79c1cf9c2989a1daf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botchienxu_1x1
+    sprite: {fileID: 21300000, guid: a5d8705fa5a24230a9938709a958e5aa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaicat_1x1
+    sprite: {fileID: 21300000, guid: d36cce53bc1940f5abde167f38056c07, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: muoi_1x1
+    sprite: {fileID: 21300000, guid: af7e65bd5e8e4757bd46e7a02747980e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuongca_1x1
+    sprite: {fileID: 21300000, guid: e99d0ee922494cb29133036a0661e9eb, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: mayo_1x1
+    sprite: {fileID: 21300000, guid: 7fd08bbdf92e4ecbbb5b9793101a9e47, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: da_1x1
+    sprite: {fileID: 21300000, guid: 044f11ce38324d2981b4907cb8c9abf1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nuocchanh_1x1
+    sprite: {fileID: 21300000, guid: 76299c0a23d449858fda932b9ff4bd4c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaygatrung_2x1
+    sprite: {fileID: 21300000, guid: 8b1fb16f7efa48a1a16bbcc736090330, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaygabot_2x1
+    sprite: {fileID: 21300000, guid: 59edc0bc7b4b40c4bb306a45782d891a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nuggetchin_2x1
+    sprite: {fileID: 21300000, guid: 1b5ee314d9734bee8e1e94b79a3717fa, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hopnuggetday_2x2
+    sprite: {fileID: 21300000, guid: 444ee46e429a43b8b6af34e595245893, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khoaichien_1x1
+    sprite: {fileID: 21300000, guid: 87fcba3a6f4f46e4acfdfc3f5f4ec156, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuikhoaichien_1x2
+    sprite: {fileID: 21300000, guid: 49febaa72f51458880cc06e8d0cb560a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuikhoaimuoi_1x2
+    sprite: {fileID: 21300000, guid: d6d1fc0041f34811bf9cc1b45a9cb8c9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycham1_1x2
+    sprite: {fileID: 21300000, guid: 02a2ee7ddcee48b0ac4424ac81906e13, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khaycham2_1x2
+    sprite: {fileID: 21300000, guid: 2dc868620bb3431a9455265c6f381b0e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocda_1x2
+    sprite: {fileID: 21300000, guid: 7dc2b6c2e1fd4812ab4606c1e6d74cad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocnuocchanh_1x2
+    sprite: {fileID: 21300000, guid: d019e6e850cf469481ec69067ce5351e, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

@@ -3,7 +3,13 @@
   "grids": [
     {
       "id": "Grid_1",
-      "width": 3,
+      "width": 2,
+      "height": 2,
+      "inactive": []
+    },
+    {
+      "id": "Grid_2",
+      "width": 1,
       "height": 2,
       "inactive": []
     },
@@ -16,148 +22,176 @@
   ],
   "defs": [
     {
-      "id": "tambanhtortilla_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "chaogang_2x2",
+      "width": 2,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "khaythitbonuongxesoi_2x1",
+      "id": "tortilla_2x1",
       "width": 2,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "khaysotguacamole_2x1",
-      "width": 2,
-      "height": 1,
+      "id": "coc_1x2",
+      "width": 1,
+      "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "khaypicodegallo_2x1",
-      "width": 2,
-      "height": 1,
-      "cells": [],
-      "usableTimes": 0
-    },
-    {
-      "id": "losotsourcream_1x1",
+      "id": "coida_1x1",
       "width": 1,
       "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "chaorankembep_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "batpico_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthit_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "thitbo_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhsot_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "com_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhpico_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "dau_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhsour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "bo_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthitsot_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "chanh_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthitpico_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "cachua_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthitsour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "hanh_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhsotpico_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "suagao_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhsotsour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "que_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhpicosour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "thitboxao_1x1",
+      "width": 1,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthitsotpico_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "tortillathit_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhthitsotsour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "tortillacom_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "tambanhsotpicosour_3x3",
-      "width": 3,
-      "height": 3,
+      "id": "tortilladay_2x1",
+      "width": 2,
+      "height": 1,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cuonbanhburritos_3x2",
-      "width": 3,
+      "id": "burrito_2x1",
+      "width": 2,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coibo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "coiguac_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batcachua_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "batpicodegallo_1x1",
+      "width": 1,
+      "height": 1,
+      "cells": [],
+      "usableTimes": 0
+    },
+    {
+      "id": "cocsuagao_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
     },
     {
-      "id": "cuonbanhburritosapchao_3x2",
-      "width": 3,
+      "id": "cochorchata_1x2",
+      "width": 1,
       "height": 2,
       "cells": [],
       "usableTimes": 0
@@ -165,341 +199,221 @@
   ],
   "blocks": [
     {
-      "def": "tambanhtortilla_3x3",
+      "def": "chaogang_2x2",
       "grid": "inventory",
       "x": 0,
-      "y": 0
+      "y": 3,
+      "usableTimes": 2,
+      "locked": true
     },
     {
-      "def": "khaythitbonuongxesoi_2x1",
-      "grid": "inventory",
-      "x": 2,
-      "y": 3
-    },
-    {
-      "def": "khaysotguacamole_2x1",
+      "def": "tortilla_2x1",
       "grid": "inventory",
       "x": 2,
       "y": 4
     },
     {
-      "def": "khaypicodegallo_2x1",
-      "grid": "inventory",
-      "x": 0,
-      "y": 3
-    },
-    {
-      "def": "losotsourcream_1x1",
+      "def": "coc_1x2",
       "grid": "inventory",
       "x": 4,
       "y": 3
     },
     {
-      "def": "chaorankembep_3x3",
+      "def": "coida_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "def": "batpico_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "def": "thitbo_1x1",
       "grid": "inventory",
       "x": 3,
-      "y": 0,
-      "locked": true
+      "y": 3
+    },
+    {
+      "def": "com_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "def": "dau_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "def": "bo_1x1",
+      "grid": "inventory",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "def": "chanh_1x1",
+      "grid": "inventory",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "def": "cachua_1x1",
+      "grid": "inventory",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "def": "hanh_1x1",
+      "grid": "inventory",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "def": "suagao_1x1",
+      "grid": "inventory",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "def": "que_1x1",
+      "grid": "inventory",
+      "x": 0,
+      "y": 1
     }
   ],
   "rules": [
     {
       "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhtortilla_3x3"
+        "thitbo_1x1",
+        "chaogang_2x2"
       ],
       "outputs": [
-        "tambanhthit_3x3"
+        "thitboxao_1x1",
+        "chaogang_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhtortilla_3x3"
+        "thitboxao_1x1",
+        "tortilla_2x1"
       ],
       "outputs": [
-        "tambanhsot_3x3"
+        "tortillathit_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhtortilla_3x3"
+        "com_1x1",
+        "tortillathit_2x1"
       ],
       "outputs": [
-        "tambanhpico_3x3"
+        "tortillacom_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "losotsourcream_1x1",
-        "tambanhtortilla_3x3"
+        "dau_1x1",
+        "tortillacom_2x1"
       ],
       "outputs": [
-        "tambanhsour_3x3"
+        "tortilladay_2x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhthit_3x3"
+        "tortilladay_2x1",
+        "chaogang_2x2"
       ],
       "outputs": [
-        "tambanhthitsot_3x3"
+        "burrito_2x1",
+        "chaogang_2x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhthit_3x3"
+        "bo_1x1",
+        "coida_1x1"
       ],
       "outputs": [
-        "tambanhthitpico_3x3"
+        "coibo_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "losotsourcream_1x1",
-        "tambanhthit_3x3"
+        "chanh_1x1",
+        "coibo_1x1"
       ],
       "outputs": [
-        "tambanhthitsour_3x3"
+        "coiguac_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhsot_3x3"
+        "cachua_1x1",
+        "batpico_1x1"
       ],
       "outputs": [
-        "tambanhthitsot_3x3"
+        "batcachua_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhsot_3x3"
+        "hanh_1x1",
+        "batcachua_1x1"
       ],
       "outputs": [
-        "tambanhsotpico_3x3"
+        "batpicodegallo_1x1"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "losotsourcream_1x1",
-        "tambanhsot_3x3"
+        "suagao_1x1",
+        "coc_1x2"
       ],
       "outputs": [
-        "tambanhsotsour_3x3"
+        "cocsuagao_1x2"
       ],
       "isBidirectional": false
     },
     {
       "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhpico_3x3"
+        "que_1x1",
+        "cocsuagao_1x2"
       ],
       "outputs": [
-        "tambanhthitpico_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhpico_3x3"
-      ],
-      "outputs": [
-        "tambanhsotpico_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "losotsourcream_1x1",
-        "tambanhpico_3x3"
-      ],
-      "outputs": [
-        "tambanhpicosour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhsour_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhsour_3x3"
-      ],
-      "outputs": [
-        "tambanhsotsour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhsour_3x3"
-      ],
-      "outputs": [
-        "tambanhpicosour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhthitsot_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotpico_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "losotsourcream_1x1",
-        "tambanhthitsot_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotsour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhthitpico_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotpico_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhthitsour_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotsour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhsotpico_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotpico_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "losotsourcream_1x1",
-        "tambanhsotpico_3x3"
-      ],
-      "outputs": [
-        "tambanhsotpicosour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhsotsour_3x3"
-      ],
-      "outputs": [
-        "tambanhthitsotsour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhsotsour_3x3"
-      ],
-      "outputs": [
-        "tambanhsotpicosour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaysotguacamole_2x1",
-        "tambanhpicosour_3x3"
-      ],
-      "outputs": [
-        "tambanhsotpicosour_3x3"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "losotsourcream_1x1",
-        "tambanhthitsotpico_3x3"
-      ],
-      "outputs": [
-        "cuonbanhburritos_3x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaypicodegallo_2x1",
-        "tambanhthitsotsour_3x3"
-      ],
-      "outputs": [
-        "cuonbanhburritos_3x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "khaythitbonuongxesoi_2x1",
-        "tambanhsotpicosour_3x3"
-      ],
-      "outputs": [
-        "cuonbanhburritos_3x2"
-      ],
-      "isBidirectional": false
-    },
-    {
-      "inputs": [
-        "cuonbanhburritos_3x2",
-        "chaorankembep_3x3"
-      ],
-      "outputs": [
-        "cuonbanhburritosapchao_3x2"
+        "cochorchata_1x2"
       ],
       "isBidirectional": false
     }
   ],
   "solution": [
-    "combine:khaythitbonuongxesoi_2x1>tambanhtortilla_3x3",
-    "combine:khaysotguacamole_2x1>tambanhthit_3x3",
-    "combine:khaypicodegallo_2x1>tambanhthitsot_3x3",
-    "combine:losotsourcream_1x1>tambanhthitsotpico_3x3",
-    "combine:cuonbanhburritos_3x2>chaorankembep_3x3",
-    "place:cuonbanhburritosapchao_3x2@Grid_1:0,0"
+    "combine:thitbo_1x1>chaogang_2x2",
+    "combine:thitboxao_1x1>tortilla_2x1",
+    "combine:com_1x1>tortillathit_2x1",
+    "combine:dau_1x1>tortillacom_2x1",
+    "combine:tortilladay_2x1>chaogang_2x2",
+    "combine:bo_1x1>coida_1x1",
+    "combine:chanh_1x1>coibo_1x1",
+    "combine:cachua_1x1>batpico_1x1",
+    "combine:hanh_1x1>batcachua_1x1",
+    "combine:suagao_1x1>coc_1x2",
+    "combine:que_1x1>cocsuagao_1x2",
+    "place:burrito_2x1@Grid_1:0,1",
+    "place:cochorchata_1x2@Grid_2:0,0",
+    "place:coiguac_1x1@Grid_1:0,0",
+    "place:batpicodegallo_1x1@Grid_1:1,0"
   ]
 }

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_046
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -144,4 +144,119 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 2208cf263ee2cd640a2e8fa2be3b1c7e, type: 3}
     scale: 0.85
     scaleY: 0.85
+    offset: {x: 0, y: 0}
+  - defId: mayxay_2x2
+    sprite: {fileID: 21300000, guid: 12fd41036c1f469d9e47bc5cf43d8387, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pheuloc_2x2
+    sprite: {fileID: 21300000, guid: 089f59e5d90f46e29a39dfe1c8de8bf1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: taypha_1x2
+    sprite: {fileID: 21300000, guid: a52a68f14fa740ba801b1d5b8ef98a5f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: amnuoc_1x2
+    sprite: {fileID: 21300000, guid: 03ffcc0c52c44ae09c0bb4be36a2411f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cadanhsua_1x2
+    sprite: {fileID: 21300000, guid: 85aa5c40a349401ab9acc7f80da53406, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocnhua_1x2
+    sprite: {fileID: 21300000, guid: b584a68e1c9b41b6b5abd05a5cd66641, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hatcaphe_1x1
+    sprite: {fileID: 21300000, guid: dd0297a506ca4ec7b383557ec3a491a1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dungcunen_1x1
+    sprite: {fileID: 21300000, guid: 09e5b49690134b2bba1252da6901337a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giayloc_1x1
+    sprite: {fileID: 21300000, guid: a6363e76e0fa42d0a5ca4ff52aaf651c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: suatuoi_1x1
+    sprite: {fileID: 21300000, guid: 3e5026dc61034c89847edc91c80b3089, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: da_1x1
+    sprite: {fileID: 21300000, guid: 6157a872e8f949c0961fec53e535fa1c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: siro_1x1
+    sprite: {fileID: 21300000, guid: 685bcfdb3b734910b42343e7dddc3d4f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: nap_1x1
+    sprite: {fileID: 21300000, guid: 1d3da1c9751a47cba92e71fe352c5fad, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: botcaphe_1x1
+    sprite: {fileID: 21300000, guid: 3851c8eb6c2f4ab09040006f92f90f5b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tayphabot_1x2
+    sprite: {fileID: 21300000, guid: 89f871f493ec4c348d39d2102abc882c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tayphanen_1x2
+    sprite: {fileID: 21300000, guid: c25333aeec1e4316ac7810c2bfafc0f7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pheulocgiay_2x2
+    sprite: {fileID: 21300000, guid: 13b1d63931eb4c5699c7507506699d33, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: pheulocbot_2x2
+    sprite: {fileID: 21300000, guid: 7b24f98df5c74839b1431ec0f017f557, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: binhcaphe_2x2
+    sprite: {fileID: 21300000, guid: 033d585585594c26bc5191ec0f0419af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: casua_1x2
+    sprite: {fileID: 21300000, guid: bb3631916cfb4298aff7da80a3c032ab, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocda_1x2
+    sprite: {fileID: 21300000, guid: 7b70bc2d4ce74ababb70a44874c4dac0, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocdasiro_1x2
+    sprite: {fileID: 21300000, guid: 0c8dcad8911b4ef38ba287317aa2a1b9, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocdanap_1x2
+    sprite: {fileID: 21300000, guid: eae1325e724e4e169098730e1112da84, type: 3}
+    scale: 1
+    scaleY: 0
     offset: {x: 0, y: 0}

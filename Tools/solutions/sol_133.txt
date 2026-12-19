@@ -1,6 +1,16 @@
-level_133.json (fastfood-e): THẮNG sau 5 bước, duyệt 41 trạng thái
-    ghép: kéo keothucpham_2x1 lên tuiucgacatvuong_2x2
-    ghép: kéo nhieumienggacatmiengvuong_2x2 lên tobotuot_2x2
-    ghép: kéo nhieumiengucgatambot_2x2 lên chaodausoi01_3x3
-    đặt hopdungganugget_2x2 vào Grid_1(0,0)
-    đặt banhcheeseburger_2x2 vào Grid_1(2,0)
+level_133.json (fastfood-e): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo trung_1x1 lên khaygasong_2x1
+    ghép: kéo botchienxu_1x1 lên khaygatrung_2x1
+    ghép: kéo khaygabot_2x1 lên noichien_2x2
+    ghép: kéo nuggetchin_2x1 lên hopnugget_2x2
+    ghép: kéo khoaicat_1x1 lên noichien_2x2
+    ghép: kéo khoaichien_1x1 lên tuikhoai_1x2
+    ghép: kéo muoi_1x1 lên tuikhoaichien_1x2
+    ghép: kéo tuongca_1x1 lên khaycham_1x2
+    ghép: kéo mayo_1x1 lên khaycham1_1x2
+    ghép: kéo da_1x1 lên cocgiay_1x2
+    ghép: kéo nuocchanh_1x1 lên cocda_1x2
+    đặt hopnuggetday_2x2 vào Grid_1(0,0)
+    đặt tuikhoaimuoi_1x2 vào Grid_1(2,0)
+    đặt khaycham2_1x2 vào Grid_2(0,0)
+    đặt cocnuocchanh_1x2 vào Grid_2(1,0)

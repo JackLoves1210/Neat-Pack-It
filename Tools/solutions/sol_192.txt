@@ -1,16 +1,17 @@
-level_192.json (jobskit-f): THẮNG sau 15 bước (6 lần ghép), bot nhanh
-    ghép: kéo debi_1x1 lên khung3chan_1x3
-    ghép: kéo napongfilter_1x1 lên ongfilter_2x1
-    ghép: kéo ongfilterdadaynap_2x1 lên mayanh_2x2
-    ghép: kéo pinaa_1x1 lên flashchualappin_1x2
-    ghép: kéo chupflash_1x1 lên flashdanappin_1x2
-    ghép: kéo thenho_1x1 lên hopthenho_2x2
-    đặt bangdinh_1x1 vào Grid_2(0,2)
-    đặt bomhoi_1x2 vào Grid_1(0,0)
-    đặt flashdachup_1x2 vào Grid_3(0,1)
-    đặt hopthenhodong_2x1 vào Grid_2(1,2)
-    đặt khanlau_2x2 vào Grid_1(1,0)
-    đặt khung3chandalapde_1x3 vào Grid_3(1,0)
-    đặt mayanhdalapfilter_2x2 vào Grid_2(0,0)
-    đặt phuibui_2x1 vào Grid_4(0,1)
-    đặt pinmayanh_1x1 vào Grid_3(0,0)
+level_192.json (jobskit-f): THẮNG sau 16 bước (11 lần ghép), bot nhanh
+    ghép: kéo khanlau_1x1 lên ongkinhbui_1x1
+    ghép: kéo khanlau_1x1 lên kinhlocbui_1x1
+    ghép: kéo kinhlocsach_1x1 lên tuiloc_2x1
+    ghép: kéo pinmay_1x1 lên thanmay_2x2
+    ghép: kéo thenho_1x1 lên maypin_2x2
+    ghép: kéo ongkinhsach_1x1 lên maythe_2x2
+    ghép: kéo thenho_1x1 lên hopthe_2x1
+    ghép: kéo dayeo_1x1 lên mayongkinh_2x2
+    ghép: kéo pinaa_1x1 lên flash_1x2
+    ghép: kéo tansang_1x1 lên flashpin_1x2
+    ghép: kéo daubi_1x1 lên chanmay_1x2
+    đặt mayday_2x2 vào Grid_1(0,2)
+    đặt flashtan_1x2 vào Grid_1(2,2)
+    đặt chandau_1x2 vào Grid_1(0,0)
+    đặt tuilocday_2x1 vào Grid_1(1,1)
+    đặt hoptheday_2x1 vào Grid_1(1,0)

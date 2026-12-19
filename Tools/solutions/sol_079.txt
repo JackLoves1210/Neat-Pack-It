@@ -1,11 +1,15 @@
-level_079.json (fastfood-c): THẮNG sau 10 bước (9 lần ghép), bot nhanh
-    ghép: kéo phannapbanhburger_2x2 lên bepnuong_3x2
-    ghép: kéo phandebanhburger_2x2 lên bepnuong_3x2
-    ghép: kéo miengthivaitbo_2x2 lên mayxaythit_2x3
-    ghép: kéo phanthitbobamsongburger_2x2 lên bepnuong_3x2
-    ghép: kéo phanthitburgerchin_2x2 lên phandebanhnuong_2x2
-    ghép: kéo latphomailon_2x2 lên burgerthit_2x2
-    ghép: kéo latcachualon_2x2 lên burgerthitphomai_2x2
-    ghép: kéo latxalachlon_2x2 lên burgerthitcachuaphomai_2x2
-    ghép: kéo phannapbanhnuong_2x2 lên burgerdunhan_2x2
+level_079.json (fastfood-c): THẮNG sau 14 bước (11 lần ghép), bot nhanh
+    ghép: kéo banhburger_2x2 lên vinuong_2x2
+    ghép: kéo bap_1x2 lên vinuong_2x2
+    ghép: kéo thitvien_1x1 lên vinuong_2x2
+    ghép: kéo thitnuong_1x1 lên banhburgernuong_2x2
+    ghép: kéo phomai_1x1 lên burgerthit_2x2
+    ghép: kéo xalach_1x1 lên burgerphomai_2x2
+    ghép: kéo cachua_1x1 lên burgerxalach_2x2
+    ghép: kéo kemvani_1x1 lên coc_1x2
+    ghép: kéo dau_1x1 lên cockem_1x2
+    ghép: kéo kemtuoi_1x1 lên cockemdau_1x2
+    ghép: kéo bo_1x1 lên bapnuong_1x2
     đặt burgerhoanthien_2x2 vào Grid_1(0,0)
+    đặt milkshakedau_1x2 vào Grid_1(2,0)
+    đặt bapnuongbo_1x2 vào Grid_2(0,0)

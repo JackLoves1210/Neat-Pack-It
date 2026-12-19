@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_048
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -172,6 +172,131 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: tranhdatomau_2x2
     sprite: {fileID: 21300000, guid: f6e327922eac87340b278fe4da70270e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangpha_2x2
+    sprite: {fileID: 21300000, guid: 6aa978032bbb45c89d17595971d7a800, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: giayve_2x2
+    sprite: {fileID: 21300000, guid: 4da482832f154d63bb86e8e2f045d3bf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: khungtranh_2x2
+    sprite: {fileID: 21300000, guid: f0937e3ec34b42788831e03842eeafe8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocnuoc_1x2
+    sprite: {fileID: 21300000, guid: b7a403ce444d46a4afec1b3f008c2673, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coto_1x2
+    sprite: {fileID: 21300000, guid: 850e702e851f4089872446a121d40282, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: conho_1x2
+    sprite: {fileID: 21300000, guid: e4a13f9c8fbc411f87ed1051347feca2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongcamco_1x2
+    sprite: {fileID: 21300000, guid: 829988fcd76c4366b94c95faecc0978d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongbut_1x2
+    sprite: {fileID: 21300000, guid: 5680998f8d014524bb7280c9783b85ce, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuypvang_1x1
+    sprite: {fileID: 21300000, guid: 256b8e6c3a9549f3b41bc3adaa668901, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tuypxanh_1x1
+    sprite: {fileID: 21300000, guid: 400fd7f5fdcb4161b914f2f65ff06216, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butchi_1x1
+    sprite: {fileID: 21300000, guid: cf01e584627c4e7e9f1663f67c763771, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: butmau_1x1
+    sprite: {fileID: 21300000, guid: 988ae5a5a75248a392489f0733d462c2, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tay_1x1
+    sprite: {fileID: 21300000, guid: e70cfa47040a4680b6b9dc0d1357533e, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangvang_2x2
+    sprite: {fileID: 21300000, guid: 040cd6d03b3e46839d9b988467782091, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangxanhla_2x2
+    sprite: {fileID: 21300000, guid: 1dc3d692afa14e79888aa14375c8db82, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bangban_2x2
+    sprite: {fileID: 21300000, guid: 1abcf93b9830471baca0c278b73b45dd, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cotosach_1x2
+    sprite: {fileID: 21300000, guid: 762f2a97d9064441a1672772a539a1b1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: conhosach_1x2
+    sprite: {fileID: 21300000, guid: 274f000b8811405589057c25f64ed464, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongco1_1x2
+    sprite: {fileID: 21300000, guid: 4e8062d66aeb4a64b717d7f4fbd0ff7f, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongco2_1x2
+    sprite: {fileID: 21300000, guid: 0c14e66b450f41b1a732302ebebfcd5a, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tranhphac_2x2
+    sprite: {fileID: 21300000, guid: 4f5721a92f934423b2fec8700c35069d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tranhmau_2x2
+    sprite: {fileID: 21300000, guid: d2f53058bb2246ef9e8eb8f29c1a62db, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tranhkhung_2x2
+    sprite: {fileID: 21300000, guid: ed02e15d55d9408fb21d4ce03fef48b8, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongbutmau_1x2
+    sprite: {fileID: 21300000, guid: 8fe01bff3eea4d56b95f71a4cf339993, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: ongbutday_1x2
+    sprite: {fileID: 21300000, guid: a723e49e880b43c3b78fc31f5f1ba597, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

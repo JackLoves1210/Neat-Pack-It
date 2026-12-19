@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dcdfca59ee2ab742a9a64e00a50f20c, type: 3}
   m_Name: level_135
   m_EditorClassIdentifier: Assembly-CSharp::LevelItemConfigSO
-  timeToWin: 0
+  timeToWin: 210
   background: {fileID: 0}
   backgroundBottom: {fileID: 0}
   backgroundScale: 1
@@ -122,6 +122,131 @@ MonoBehaviour:
     offset: {x: 0, y: 0}
   - defId: cuonbanhburritosapchao_3x2
     sprite: {fileID: 21300000, guid: c9b023b50a77da249b7640efadae49a7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chaogang_2x2
+    sprite: {fileID: 21300000, guid: 0e9b5743cb1648369b8b9fa77fd440cf, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tortilla_2x1
+    sprite: {fileID: 21300000, guid: c0776d44f0f34d82afa073d89c3c1c20, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coc_1x2
+    sprite: {fileID: 21300000, guid: d30e6d755f654933b01a67a5c40cdc4c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coida_1x1
+    sprite: {fileID: 21300000, guid: e48bf9ec26c547e0a00dd9f5ac7c84de, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batpico_1x1
+    sprite: {fileID: 21300000, guid: fa15cab0de7a4ecb8c71cab6d00f62a1, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitbo_1x1
+    sprite: {fileID: 21300000, guid: f4d6df8dbda649b99467a46693b0cd36, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: com_1x1
+    sprite: {fileID: 21300000, guid: 8771fcadbe30454fb144a7bab379f109, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: dau_1x1
+    sprite: {fileID: 21300000, guid: 838859cc025a43c38d4d403832309214, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: bo_1x1
+    sprite: {fileID: 21300000, guid: 2d3b7b0875474fcebbdaa4ba66123051, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: chanh_1x1
+    sprite: {fileID: 21300000, guid: 8a6cccb17e8e4b7fa0917f55eea49e00, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cachua_1x1
+    sprite: {fileID: 21300000, guid: c8895ae3b8ff47d0961a6de11e5d2b05, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: hanh_1x1
+    sprite: {fileID: 21300000, guid: 88e487cd1e0c40cebb8afc79c1958499, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: suagao_1x1
+    sprite: {fileID: 21300000, guid: 789d2202fbb641eeabc68ec52d518fa3, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: que_1x1
+    sprite: {fileID: 21300000, guid: 3e55449397444db999f9a5aea051af7d, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: thitboxao_1x1
+    sprite: {fileID: 21300000, guid: b9a507f9ba45413e8abe652d233f568c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tortillathit_2x1
+    sprite: {fileID: 21300000, guid: c7366ad93a934658b66338b0c2b62af7, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tortillacom_2x1
+    sprite: {fileID: 21300000, guid: 1a620cf3bb0144b88850092f108e0981, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: tortilladay_2x1
+    sprite: {fileID: 21300000, guid: efb9a33fe64c40f0afe49c4b1604a93c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: burrito_2x1
+    sprite: {fileID: 21300000, guid: cbcf8f9534e54cab90f8b340e2ecd3d6, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coibo_1x1
+    sprite: {fileID: 21300000, guid: 907df22763454a44bb64c27c6a88c82b, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: coiguac_1x1
+    sprite: {fileID: 21300000, guid: ce50f8db8f4742948a4cc6f23fdd0764, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batcachua_1x1
+    sprite: {fileID: 21300000, guid: 1419c14682c348758b6490cc250e6c8c, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: batpicodegallo_1x1
+    sprite: {fileID: 21300000, guid: e449f96b599148f288fee7d83477b545, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cocsuagao_1x2
+    sprite: {fileID: 21300000, guid: 027cce5727994e47b9cbae7b204209af, type: 3}
+    scale: 1
+    scaleY: 0
+    offset: {x: 0, y: 0}
+  - defId: cochorchata_1x2
+    sprite: {fileID: 21300000, guid: fa62bb4508b84657bad6bdead5b4283f, type: 3}
     scale: 1
     scaleY: 0
     offset: {x: 0, y: 0}

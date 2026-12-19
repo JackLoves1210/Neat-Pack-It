@@ -1,7 +1,16 @@
-level_135.json (fastfood-g): THẮNG sau 6 bước (5 lần ghép), bot nhanh
-    ghép: kéo khaythitbonuongxesoi_2x1 lên tambanhtortilla_3x3
-    ghép: kéo khaysotguacamole_2x1 lên tambanhthit_3x3
-    ghép: kéo khaypicodegallo_2x1 lên tambanhthitsot_3x3
-    ghép: kéo losotsourcream_1x1 lên tambanhthitsotpico_3x3
-    ghép: kéo cuonbanhburritos_3x2 lên chaorankembep_3x3
-    đặt cuonbanhburritosapchao_3x2 vào Grid_1(0,0)
+level_135.json (fastfood-g): THẮNG sau 15 bước (11 lần ghép), bot nhanh
+    ghép: kéo thitbo_1x1 lên chaogang_2x2
+    ghép: kéo thitboxao_1x1 lên tortilla_2x1
+    ghép: kéo com_1x1 lên tortillathit_2x1
+    ghép: kéo dau_1x1 lên tortillacom_2x1
+    ghép: kéo tortilladay_2x1 lên chaogang_2x2
+    ghép: kéo bo_1x1 lên coida_1x1
+    ghép: kéo chanh_1x1 lên coibo_1x1
+    ghép: kéo cachua_1x1 lên batpico_1x1
+    ghép: kéo hanh_1x1 lên batcachua_1x1
+    ghép: kéo suagao_1x1 lên coc_1x2
+    ghép: kéo que_1x1 lên cocsuagao_1x2
+    đặt burrito_2x1 vào Grid_1(0,1)
+    đặt cochorchata_1x2 vào Grid_2(0,0)
+    đặt coiguac_1x1 vào Grid_1(0,0)
+    đặt batpicodegallo_1x1 vào Grid_1(1,0)
